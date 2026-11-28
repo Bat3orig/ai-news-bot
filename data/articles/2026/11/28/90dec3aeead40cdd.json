@@ -1,0 +1,17 @@
+{
+ "id": "90dec3aeead40cdd",
+ "subtopic": "tauri",
+ "source": "tauri-apps/tauri",
+ "source_label": "tauri-apps/tauri",
+ "url": "https://github.com/tauri-apps/tauri/releases/tag/tauri-v2.13.0",
+ "image": "https://opengraph.githubassets.com/7506255b7a6fe6536851e06fb382919ef3ff04bba240c00e46e3cecb988f5113/tauri-apps/tauri/releases/tag/tauri-v2.13.0",
+ "title": "tauri v2.13.0",
+ "summary_en": "Cargo Audit Fetching advisory database from `https://github.com/RustSec/advisory-db.git` Loaded 1571 security advisories (from /home/runner/.cargo/advisory-db) Updating crates.io index Scanning Cargo.lock for vulnerabilities (1066 crate dependencies) Crate: chrono Version: 0.4.41 Warning: unmaintained Title: chrono is unmaintained Date: 2026-09-14 ID: RUSTSEC-2026-0543 URL: https://rustsec.org/advisories/RUSTSEC-2026-0543 Solution: No fixed upgrade is available! Crate: fxhash Version: 0.2.1 Warning: unmaintained Title: fxhash - no longer maintained Date: 2025-09-05 ID: RUSTSEC-2025-0057 URL…",
+ "title_mn": "Tauri v2.13.0 хувилбар шинэ боломжуудтайгаар гарлаа",
+ "summary_mn": "Tauri v2.13.0 хувилбар Android платформын Activity болон буцах товчны сайжруулалт, Linux дээрх GStreamer медиа тоглуулалт зэрэг шинэ боломжуудыг нэмжээ.",
+ "body_mn": "Tauri фрэймворкийн шинэ v2.13.0 хувилбар хөгжүүлэгчдэд зориулсан олон шинэ боломж болон сайжруулалтыг авчирлаа. Тухайлбал, Android системд цонхгүйгээр үүсэх Activity-г удирдах RunEvent::ActivityRequested болон WindowBuilder::activity_id нэмэгдсэн байна. Мөн Android 16-ийн урьдчилсан буцах анимацийг дэмжих зорилгоор буцах товчны логикийг сайжруулжээ.\n\nҮүнээс гадна Linux дээр asset:// URL ашиглан аудио, видео тоглуулах боломжийг GStreamer плагины тусламжтайгаар шийдвэрлэсэн бөгөөд уг плагиныг багцлах явцад автоматаар татаж авах юм. Мөн tauri::command_metadata! макро нэмэгдснээр хөгжүүлэгчид команды нэр, баримт бичиг болон аргументуудыг кодоос шууд шалгах боломжтой боллоо.\n\nЭнэхүү шинэчлэлт нь desktop болон mobile апп хөгжүүлж буй хөгжүүлэгчдийн хувьд платформ хоорондын ажиллагааг илүү уян хатан болгож байгаагаараа чухал юм.",
+ "published": "2026-11-28T13:31:09Z",
+ "added": "2026-11-28T14:01:00Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
