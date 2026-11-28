@@ -58,5 +58,25 @@
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "bdbaea902fa39f9e",
+   "subtopic": "ai-devtools",
+   "source": "Hacker News",
+   "source_label": "Hacker News",
+   "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+   "image": "https://malspark.com/blog/malicious-gguf-models-hugging-face/cover.png",
+   "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+   "summary_en": "Article URL: https://malspark.com/blog/malicious-gguf-models-hugging-face/ Comments URL: https://news.ycombinator.com/item?id=50676752 Points: 112 # Comments: 38",
+   "title_mn": "Hugging Face дахь зарим GGUF загваруудад хортой программ нуужээ",
+   "summary_mn": "Hugging Face дээрх GGUF загваруудын чат шаблон болон файлын төгсгөлд хортой программ (Windows RAT) нуусан кампанит ажлууд илэржээ. gguf-radar хэрэгслээр үүнийг илрүүлж цэвэрлэх боломжтой.",
+   "body_mn": "Локал LLM ашиглахад өргөн хэрэглэгддэг GGUF файлуудад чат шаблон болон тенсоруудын дараа нуугдсан хортой кодыг шалгах явцад аюулгүй байдлын ноцтой эрсдэл илэржээ. Hugging Face дээрх олон нийтийн загваруудаас Mir2k болон timdedid зэрэг кампанит ажлууд нь загварын файлынхаа төгсгөлд windows RAT (ollie) суулгаж, чат шаблоноо өөрчлөн хэрэглэгчдийг PowerShell команд ажиллуулахаар албадах оролдлого хийсэн байна.\n\nСудалгаагаар 3 сая гаруй загвараас хортой код агуулсан 5 загвар олдож, 2400 гаруй таталт авсан болохыг тогтоожээ. Хортой кодууд нь файлыг уншихад runtime системд үл мэдэгдэх байдлаар нуугдаж, хэрэглэгчийн чат цонхонд харагдахгүйгээр агентууд болон системд команд өгөх эрсдэлтэй аж.\n\nЭнэхүү аюулаас урьдчилан сэргийлэх зорилгоор нээлттэй эх сурвалжтай gguf-radar хэрэгслийг бүтээсэн байна. Энэ хэрэгсэл нь файлыг ажиллуулалгүйгээр шаблоны гажиг болон нуугдсан байдлыг илрүүлж, цэвэр GGUF файл болгон дахин бүтээх чадвартай юм. Хөгжүүлэгчид lokal загвар татаж авахдаа эх сурвалжаа сайтар шалгаж, зохих сканер хэрэгслүүдийг ашиглах нь чухал байна.",
+   "published": "2026-11-28T11:57:04Z",
+   "added": "2026-11-28T16:30:53Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 3
+  }
  }
 ]
