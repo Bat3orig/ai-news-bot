@@ -78,5 +78,25 @@
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 3
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "dd05f6b63cb65485",
+   "subtopic": "vibe-coding",
+   "source": "Simon Willison",
+   "source_label": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+   "image": "https://static.simonwillison.net/static/2026/kakapo-design-card.webp",
+   "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+   "summary_en": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly, because these images are defined using code you (or the model) can make further edits to them without any of the weirdness that comes from iterating with a text-input, image-output model. Poster…",
+   "title_mn": "Коodo суурилсан AI дүрслэл нь зураг үүсгэгч модель бүрт илүү үр дүнтэй",
+   "summary_mn": "Орчин үеийн LLM-үүд код бичих замаар SVG, HTML болон бусад форматын дүрслэл, тоглоомын элементүүдийг бүтээх чадвараараа илүү давуу болжээ. Энэ нь хөгжүүлэгчдэд бүтээгдсэн объектыг кодоор нь шууд засах, өөрчлөх боломжийг олгодог.",
+   "body_mn": "Сүүлийн үеийн дэвшилтэт LLM-үүд дүрслэх ухаан болон бүтээлч дизайны хувьд илүү сайжирч, код бичих замаар чанартай график бүтээх чадвартай болжээ. Тухайлбал, текст болон кодыг хослуулан ашигласнаар хэрэглэгчид SVG плакат, 3D загвар болон бусад визуал хэрэглэгдэхүүнийг хялбархан гаргаж авч байна.\n\nУламжлалт bitmap зураг үүсгэгч модель буюу Midjourney, DALL-E зэрэг хэрэгслүүд нь пикселийн түвшинд ажилладаг тул засах явцад алдаа гарах магадлалтай байдаг. Харин кодоор (SVG, HTML/CSS, Blender скрипт гэх мэт) дүрслэл үүсгэх нь үр дүнг бүрэн хянах, текстийг шууд засварлах, загварыг хүссэн хэлбэрээрээ өөрчлөх боломжийг олгодог.\n\nХөгжүүлэгчид болон хиймэл оюун ухаанаар програм бүтээгчид (vibe coders) энэ аргаар тоглоомын asset, веб элементүүдийг амжилттай үүсгэж байна. Модель алдааг олж засварлах эсвэл дахин код бичих замаар хүссэн үр дүндээ хүрэх боломжтой нь уг хандлагын гол давуу тал юм.",
+   "published": "2026-11-28T17:45:40Z",
+   "added": "2026-11-28T18:00:55Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
  }
 ]
