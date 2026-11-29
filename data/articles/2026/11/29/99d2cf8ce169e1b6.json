@@ -1,0 +1,17 @@
+{
+ "id": "99d2cf8ce169e1b6",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/google-ai-account-bans/",
+ "image": "https://images.flaviocopes.com/google-ai-account-bans/og.jpg",
+ "title": "Google Antigravity and Gemini Neon: what gets accounts banned (and how to stay safe)",
+ "summary_en": "What Google's Antigravity Terms allow and ban for Gemini 4 Neon, why developers fear Google account bans, what changes on Dec 2, and how to stay safe.",
+ "title_mn": "Google Antigravity болон Gemini Neon-ийг аюулгүй ашиглах: ямар үйлдэл дансыг хаахад хүргэдэг вэ",
+ "summary_mn": "Google Antigravity-ийн Үйлчилгээний нөхцөлд гуравдагч талын харилцуурууд, OAuth токен болон автомат бот ашиглахыг хориглосон байна. Хөгжүүлэгчид ашиглахаасаа өмнө нөхцөлийг сайтар ойлгох хэрэгтэй.",
+ "body_mn": "Flavio Copes нийтлэлд Gemini 4 Neon загвар болон Google AI Ultra төлөвлөгөөний талаар дурдсан боловч гол анхаарлыг хөгжүүлэгчдийн Google дансыг хаагдах эрсдэлд чиглүүлжээ. 2026 оны 11-р сарын 28-нд нэг хэрэглэгч Google-ээс бүрэн дансаа идэвхгүй болгосон дэлгэцийн зургийг нийтэлсэн байна.\n\nGoogle-ийн Antigravity Additional Terms of Service-ийн 6-р зүйлд гуравдагч талын програм хангамж, жишээлбэл OpenClaw-ийг Antigravity OAuth-тай ашиглах нь зөрчил гэж заасан байна. Мөн албан ёсны FAQ-д Claude Code, OpenClaw, OpenCode-ийг нэрлэж, headless горим (agy -p) болон дансны эргүүлэлтийг хориглосон байна.\n\nХөгжүүлэгчдэд гол зөвлөмж нь Google-ийн албан ёсны Agent Client Protocol серверийг agy acp командаар ашиглах нь зөвшөөрөгдсөн гэдгийг ойлгох явдал юм. Энэ серверийг ачаалахдаа локал дээр stdio JSON-RPC-ээр холбогдож, аюулгүй байдлын нөхцөлд нийцдэг. Ажлаа эхлүүлэхээсээ өмнө ямар хандалт зөвшөөрөгдсөнийг шалгаарай.",
+ "published": "2026-11-29T09:25:00Z",
+ "added": "2026-11-29T10:00:55Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 3
+}
