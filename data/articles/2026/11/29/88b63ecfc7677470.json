@@ -1,0 +1,17 @@
+{
+ "id": "88b63ecfc7677470",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/rag-basics/",
+ "image": "https://images.flaviocopes.com/rag-basics/og.jpg",
+ "title": "RAG basics: build, measure, and debug a retrieval pipeline from scratch",
+ "summary_en": "Build a zero-framework RAG pipeline in Node.js with SQLite FTS5, OpenAI embeddings, hybrid Reciprocal Rank Fusion, grounding citations, and Recall@k evaluation.",
+ "title_mn": "Node.js болон SQLite ашиглан фреймворкгүйгээр RAG шугам хоолой хэрхэн бүтээх вэ",
+ "summary_mn": "Ямар ч гадны фреймворк ашиглахгүйгээр Node.js 22 болон SQLite FTS5 ашиглан RAG систем хэрхэн хийхийг суралцаарай.",
+ "body_mn": "Хиймэл оюун ухааны загварууд таны хувийн болон дотоод баримт бичгийг шууд мэдэхгүй тул RAG (retrieval-augmented generation) архитектур ашиглан мэдээллээр хангах шаардлагатай болдог. Энэхүү нийтлэлд ямар ч нэмэлт фреймворк ашиглалгүйгээр цэвэр Node.js болон SQLite ашиглан RAG систем хэрхэн бүтээх талаар дэлгэрэнгүй тайлбарлажээ.\n\nСистемийг бүтээх явцад баримт бичгийг цэвэрлэх, жижиг хэсгүүдэд хуваах, вектор болон түлхүүр үгийн хайлтыг хослуулан ашиглах аргуудыг авч үзсэн байна. Мөн мэдээлэл оруулах (ingestion) болон асуулга илгээх (query) үйл явцыг хооронд нь салгаснаар системийн хурдыг сайжруулж, алдааг хялбар олж засварлах боломжтойг онцолжээ.\n\nХөгжүүлэгчид энэхүү арга барилыг ашиглан өөрсдийн төсөл дээр үр дүнтэй, найдвартай хайлтын системийг хялбархан босгох боломжтой юм. Баримт бичгийн чанар болон кэшлэлтийн үр дүнг сайжруулснаар LLM загварын хариу өгөх чанар эрс сайжирдаг.",
+ "published": "2026-11-29T08:00:00Z",
+ "added": "2026-11-29T08:30:49Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
