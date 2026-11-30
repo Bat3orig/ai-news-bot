@@ -1,0 +1,17 @@
+{
+ "id": "7c699c5b3a141762",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/git-diff-review/",
+ "image": "https://images.flaviocopes.com/git-diff-review/og.jpg?v=bbc9ea80",
+ "title": "Review an agent's diff in the terminal with git diff",
+ "summary_en": "The git diff options that make a coding agent's change quick to review: stats, pathspecs, whitespace, moved code, renames, three dots, add -p and delta.",
+ "title_mn": "AI кодын агент ажлаа дууссаны дараа өөрчлөлтийг терминал дээр хэрхэн шалгах вэ",
+ "summary_mn": "Код бичих агент олон файлыг өөрчилсний дараа тэдгээрийг терминал дээр git diff болон бусад команд ашиглан хэрхэн үр дүнтэй хянах талаар зөвлөмж хүргэж байна.",
+ "body_mn": "AI агент даалгавраа биелүүлж олон файлд өөрчлөлт оруулахад тэдгээрийг нэг бүрчлэн шалгах нь чухал байдаг. Энгийн git diff команд бүх өөрчлөлтийг нэг дор харуулдаг бол Git-ийн туслах команд болон шүүлтүүрүүдийг ашигласнаар ажлаа ихээхэн хөнгөвчлөх боломжтой.\n\nЖишээлбэл, шинээр үүссэн файлуудыг шалгахын тулд git status -sb болон git add -N командыг ашиглан инде бүртгэх хэрэгтэй. Ингэснээр git diff шинээр үүссэн файлуудыг алдалгүй харуулах болно. Мөн --compact-summary болон --stat аргуудыг ашиглан ямар файлууд өөрчлөгдсөнийг хүснэгт хэлбэрээр харах боломжтой.\n\nТүүнчлэн lockfile эсвэл хүсээгүй файлуудаа шалгалтаас хасахын тулд pathspec шүүлтүүр ашиглаж болно. Тухайлбал, ':(exclude)package-lock.json' гэж бичсэнээр зөвхөн хөгжүүлэгчийн бичсэн бизнесийн логик болон кодын өөрчлөлтөд анхаарлаа төвлөрүүлж, цаг хэмнэх боломжтой юм.",
+ "published": "2026-11-30T14:00:00Z",
+ "added": "2026-11-30T14:31:00Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}

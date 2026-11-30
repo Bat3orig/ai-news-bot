@@ -1,1 +1,82 @@
-[]
+[
+ {
+  "kind": "article",
+  "article": {
+   "id": "543b4116236bde06",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "Crypto Briefing",
+   "url": "https://cryptobriefing.com/kaepora-claude-cryptography-result-anthropic/",
+   "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/30074829/library-cryptographer-kaepora-says-claude-found-a-major-cryptogr-800x450.jpg",
+   "title": "Cryptographer Kaepora says Claude found a major cryptography result, and RSA is not the target",
+   "summary_en": "Cryptographer Kaepora says Anthropic's Claude found a significant cryptography result that skips RSA and is unlikely to hit Bitcoin or Ethereum.",
+   "title_mn": "Claude загвар криптографийн чухал үр дүнд хүрсэн тухай криптографч мэдэгдэв",
+   "summary_mn": "Anthropic компанийн Claude загвар криптографийн салбарт шинэ үр дүнд хүрсэн бөгөөд уг нээлт нь Bitcoin болон Ethereum-д нөлөөлөхгүй гэж мэдэгджээ.",
+   "body_mn": "Криптографч Надим Кобейссигийн мэдээлснээр, Anthropic компанийн Claude загвар криптографийн салбарт гүн гүнзгий үр дүнд хүрсэн шинэ судалгаа гаргажээ. Гэхдээ уг ололт нь RSA системд хамааралгүй бөгөөд Bitcoin болон Ethereum сүлжээнд ямар нэгэн аюул учруулахгүй гэдгийг онцолсон байна.\n\nЭнэхүү үр дүнг хүний оролцоогүйгээр зөвхөн Claude-д өгсөн асуултуудын тусламжтайгаар олж илрүүлсэн нь олны анхаарлыг татаж байна. Урьдчилсан мэдээллээр уг судалгаа нь олон хэмжээст цэгийн сүлжээнд суурилсан lattice-based криптографийн онолын дэвшилтэй холбоотой ажээ.\n\nAnthropic компани өмнө нь ч мөн HAWK гарын үсгийн систем болон AES шифрт халдлага хийх замаар загварынхаа чадамжийг шалгаж байсан туршлагатай. Судалгааны албан ёсны баримт бичиг бүрэн хэлбэрээр хэвлэгдсэний дараа уг ололтын цар хүрээ илүү тодорхой болох юм.",
+   "published": "2026-11-30T12:48:36Z",
+   "added": "2026-11-30T14:31:00Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "32fcdeb00233e418",
+   "subtopic": "gemini",
+   "source": "Hacker News",
+   "source_label": "Hacker News",
+   "url": "https://weights-as-code.pages.dev/",
+   "image": "https://weights-as-code.pages.dev/og.png",
+   "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
+   "summary_en": "Article URL: https://weights-as-code.pages.dev/ Comments URL: https://news.ycombinator.com/item?id=50699217 Points: 121 # Comments: 24",
+   "title_mn": "Gemini 4 ашиглан жин анхдагч жинг код хэлбэрээр бичсэн LLM загвар гарлаа",
+   "summary_mn": "Градиент бууралт ашиглалгүйгээр LLM загвар ашиглан жингийн 97%-ийг код хэлбэрээр шууд үүсгэдэг шинэ арга танилцуулагдлаа.",
+   "body_mn": "Жин-орон зайн програмчлалын (WSP) хүрээнд хөгжүүлэгчид анхдагч жингийн 97 гаруй хувийг градиент бууралт ашиглалгүйгээр шууд үүсгэх боломжтой хэлний загварыг бүтээжээ. Энэхүү арга нь корпусын статистик мэдээллийг ашиглан санах ойн хүснэгтүүдийг шууд бүрдүүлдэг байна.\n\nЗагварын үндсэн суурь нь 103 сая параметртэй сүлжээ бөгөөд претрейнинг хийсний дараа гадаад засварлах давхаргын тусламжтайгаар шинэ мэдээллийг ямар нэгэн дахин сургалтгүйгээр нэмэх боломжийг олгодог. Үр дүнд нь үг түвшний перплексийн үзүүлэлт сайжирч, мэдээллийг хурдан шинэчлэх боломж бүрджээ.\n\nЭнэхүү арга нь хөгжүүлэгчдэд том хэмжээний загваруудыг илүү үр ашигтайгаар сургах, байнгын шинэчлэл хийх шинэ хандлагыг нээж өгч байгаагаараа онцлог юм. Код болон судалгааны үр дүн олон нийтэд нээлттэй болсон байна.",
+   "published": "2026-11-30T13:00:19Z",
+   "added": "2026-11-30T14:31:00Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 5
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "18e8daa114aab091",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "Crypto Briefing",
+   "url": "https://cryptobriefing.com/anthropic-replaces-third-party-software-in-house/",
+   "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/30085833/library-anthropic-is-swapping-third-party-software-for-in-house--800x450.jpg",
+   "title": "Anthropic is swapping third-party software for in-house tools, and Claude is doing much of the building",
+   "summary_en": "Anthropic is replacing third-party software with in-house tools like Scion, and CEO Dario Amodei says Claude has accelerated the shift.",
+   "title_mn": "Anthropic компани Git системээс татгалзаж, өөрсдийн Scion хэрэгсэлд шилжив",
+   "summary_mn": "Anthropic компани хувилбар хяналтын Git системээс татгалзаж, Claude загварын тусламжтайгаар бүтээсэн Scion системд бүрэн шилжжээ.",
+   "body_mn": "Anthropic компани гуравдагч талын программ хангамжуудыг өөрсдийн бүтээсэн хэрэгслүүдээр солих ажлын хүрээнд хувилбар хяналтын Git системээс татгалзаж, Scion хэмээх дотоодын систем рүү шилжжээ. Гүйцэтгэх захирал Дарио Амодейгийн мэдээлснээр Claude загвар энэхүү шилжилтийн хурдыг эрс нэмэгдүүлсэн байна.\n\nӨөрчлөлтийн гол шалтгаан нь кодын хэмжээ бөгөөд тус компанид өдөрт нийлүүлэгддэг кодын өөрчлөлт 2,500-аас 30,000 гаруй болж өссөн байна. Scion систем нь Git-тэй харьцуулахад CPU болон санах ойн хэрэглээг 200 дахин бага шаардаж, кодын чекөут хийх хурдыг 100 дахин хурдасгажээ.\n\nМөн тус компани Messages API-аа Python-оос Rust хэл рүү шилжүүлж, CPU зарцуулалтыг 70 хувиар бууруулсан байна. Кодын дийлэнх хэсгийг AI загвар бичиж байгаа энэ үед дотоодын дэд бүтцийг хөгжүүлэх нь хөгжүүлэгчдийн үүргийг кодын хяналт болон чиглүүлэг рүү шилжүүлж байна.",
+   "published": "2026-11-30T13:58:41Z",
+   "added": "2026-11-30T14:31:00Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "7c699c5b3a141762",
+   "subtopic": "vibe-coding",
+   "source": "Flavio Copes",
+   "source_label": "Flavio Copes",
+   "url": "https://flaviocopes.com/git-diff-review/",
+   "image": "https://images.flaviocopes.com/git-diff-review/og.jpg?v=bbc9ea80",
+   "title": "Review an agent's diff in the terminal with git diff",
+   "summary_en": "The git diff options that make a coding agent's change quick to review: stats, pathspecs, whitespace, moved code, renames, three dots, add -p and delta.",
+   "title_mn": "AI кодын агент ажлаа дууссаны дараа өөрчлөлтийг терминал дээр хэрхэн шалгах вэ",
+   "summary_mn": "Код бичих агент олон файлыг өөрчилсний дараа тэдгээрийг терминал дээр git diff болон бусад команд ашиглан хэрхэн үр дүнтэй хянах талаар зөвлөмж хүргэж байна.",
+   "body_mn": "AI агент даалгавраа биелүүлж олон файлд өөрчлөлт оруулахад тэдгээрийг нэг бүрчлэн шалгах нь чухал байдаг. Энгийн git diff команд бүх өөрчлөлтийг нэг дор харуулдаг бол Git-ийн туслах команд болон шүүлтүүрүүдийг ашигласнаар ажлаа ихээхэн хөнгөвчлөх боломжтой.\n\nЖишээлбэл, шинээр үүссэн файлуудыг шалгахын тулд git status -sb болон git add -N командыг ашиглан инде бүртгэх хэрэгтэй. Ингэснээр git diff шинээр үүссэн файлуудыг алдалгүй харуулах болно. Мөн --compact-summary болон --stat аргуудыг ашиглан ямар файлууд өөрчлөгдсөнийг хүснэгт хэлбэрээр харах боломжтой.\n\nТүүнчлэн lockfile эсвэл хүсээгүй файлуудаа шалгалтаас хасахын тулд pathspec шүүлтүүр ашиглаж болно. Тухайлбал, ':(exclude)package-lock.json' гэж бичсэнээр зөвхөн хөгжүүлэгчийн бичсэн бизнесийн логик болон кодын өөрчлөлтөд анхаарлаа төвлөрүүлж, цаг хэмнэх боломжтой юм.",
+   "published": "2026-11-30T14:00:00Z",
+   "added": "2026-11-30T14:31:00Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 5
+  }
+ }
+]
