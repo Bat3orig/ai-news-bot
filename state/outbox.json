@@ -98,5 +98,65 @@
    "ai": "claude:claude-haiku-5-5",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "4c95f7217b267b6f",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "Crypto Briefing",
+   "url": "https://cryptobriefing.com/anthropic-mythos-opus-aws-govcloud/",
+   "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/30091641/library-anthropic-brings-mythos-5-2-and-opus-5-5-to-aws-govcloud-800x450.jpg",
+   "title": "Anthropic brings Mythos 5.2 and Opus 5.5 to AWS GovCloud US",
+   "summary_en": "Anthropic brings Claude Mythos 5.2 and Opus 5.5 to AWS GovCloud US, with Mythos gated behind cyber and life sciences verification programs.",
+   "title_mn": "Anthropic Mythos 5.2 болон Opus 5.5 загваруудыг AWS GovCloud US дээр нээлээ",
+   "summary_mn": "Anthropic Mythos 5.2 болон Opus 5.5 загваруудыг Amazon Bedrock-ийн AWS GovCloud US дээр ашиглах боломжтой болголоо. Mythos 5.2 нь зөвхөн баталгаажуулалт давсан байгууллагад нээлттэй.",
+   "body_mn": "Anthropic хоёр шинэ Claude загварыг AWS GovCloud (US) дээр нээжээ. Mythos 5.2 нь кибер аюулгүй байдал болон амьдрал шинжлэх ухааны судалгаанд зориулагдсан хамгийн дэвшилтэт загвар бөгөөд Amazon Bedrock-оор дамжин ажиллана.\n\nMythos 5.2 нь Cyber Verification Program эсвэл Life Sciences Verification Program-д тэнцсэн байгууллагад л нээлттэй. Компанийн мэдээлснээр CVE Rediscovery бенчмаркт 89.6% сайжирсан байна. Үнэ нь сая input token тутамд $8, output token тутамд $40 бөгөөд fast mode-д хоёр дахин өснө.\n\nOpus 5.5 нь 9-р сарын 22-нд Bedrock-д гарсан Claude 5.5 цувралын анхны загвар юм. Зардлын хувьд илүү хямд бөгөөд zero data retention амлалттай. Хоёр загвар хоёулаа 1 сая token-ий контекст цонхтой.\n\nХөгжүүлэгчдэд энэ нь засгийн газар болон хамгаалалтын салбарын төслүүдэд илүү дэвшилтэт кодын болон аюулгүй байдлын шинжилгээний хэрэгсэл нээгдэж байгааг харуулж байна.",
+   "published": "2026-11-30T14:16:49Z",
+   "added": "2026-11-30T15:30:59Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "3cdaaeef63605909",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "South China Morning Post",
+   "url": "https://www.scmp.com/tech/big-tech/article/3376322/situational-awareness-anthropic-forecast-sparks-debate-and-doubt-china",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/11/30/0e2e6422-0d53-435a-acd5-6b511fccb110_3e8abce0.jpg?itok=o40kiidE&v=1796041076",
+   "title": "Not fact: Aschenbrenner’s viral Anthropic forecast sparks disbelief in China",
+   "summary_en": "Many in China question former OpenAI researcher’s prediction that Anthropic could soon become the world’s most valuable company.",
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-11-30T14:30:08Z",
+   "added": "2026-11-30T15:30:59Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "a5b261eb143af56b",
+   "subtopic": "gemini",
+   "source": "Google AI Blog",
+   "source_label": "Google AI Blog",
+   "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-1440x810.png",
+   "title": "We're rolling out a new model training control for Search Services History.",
+   "summary_en": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+   "title_mn": "Google Search Services History-д генератив AI сургалтаас татгалзах шинэ тохиргоо нэмлээ",
+   "summary_mn": "Google хэрэглэгчид Search Services History-г асаалттай байлгаж, Search, Maps, Shopping дахь идэвхээ генератив AI загвар сургахад ашиглуулахгүй байх боломжтой болгожээ. Тохиргоо бүх дэлхийд аажмаар нэвтэрнэ.",
+   "body_mn": "Google Search Services History-ийн шинэ тохиргоог танилцуулж, хэрэглэгчид түүхээ асаалттай байлгаж байсаар генератив AI загвар сургахад ирээдүйн идэвхээ ашиглуулахгүй байх боломжтой болсон.\n\nЭнэ тохиргоо Google Search, Maps болон Shopping үйлчилгээнд хамаарна. Шинэ сонголт дэлхий даяар ирэх хэдэн сарын хугацаанд нэвтрэх юм.\n\nХөгжүүлэгчдэд шууд код өөрчлөлт шаарддаггүй боловч хэрэглэгчийн өгөгдөл, нууцлалын бодлогод нөлөөлөх тул мэдэж байх нь зүйтэй.",
+   "published": "2026-11-30T15:00:00Z",
+   "added": "2026-11-30T15:30:59Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 3
+  }
  }
 ]
