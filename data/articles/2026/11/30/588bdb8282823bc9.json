@@ -1,0 +1,17 @@
+{
+ "id": "588bdb8282823bc9",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/context-degradation/",
+ "image": "https://images.flaviocopes.com/context-degradation/og.jpg",
+ "title": "Context degradation in long conversations: measuring context rot and fixing it",
+ "summary_en": "Why long agent chats slow down, cost 25x more, and drift before hitting the context limit, with live 2k to 52k token benchmarks and recovery patterns.",
+ "title_mn": "Урт кодын сесс дэх контекст деградаци буюу контекстийн ялзралыг хэмжих нь",
+ "summary_mn": "Урт хугацааны чатын үед контекст цонх дүүрээгүй байсан ч загварын гүйцэтгэл муудаж, хоцролт болон токены өртөг өсдөг шалтгааныг Node.js benchmark ашиглан судлав.",
+ "body_mn": "Хиймэл оюун ухаантай удаан хугацаагаар ажиллахад систем статус бар дээр 28% зай үлдсэн гэж заасан ч загвар өмнөх заавруудыг мартдаг үзэгдлийг контекстийн ялзрал гэнэ. Энэ нь санах ойн хязгаар дүүрснээс биш, харин attention mechanism буюу анхаарлын түвшинд хуримтлагдсан олон тооны хуучин систем дүрэм, алдааны мөрүүдтэй холбоотой юм. Flavio Copes OpenAI-ийн gpt-4.1-mini загвар дээр Node.js benchmark хийж үзэхэд контекст уртсах тусам needle-in-a-haystack шалгалт алдаагүй байсан ч latency хоёр дахин өсч, токены үнэ 25 дахин өсчээ.\n\nЭнэхүү асуудлыг шийдвэрлэхийн тулд хөгжүүлэгчид чатынхаа түүхийг цэвэрлэж, хуучин хэрэгцээгүй diff болон stack trace-үүдийг автоматаар хасах workflow буюу хандлагыг хэрэгжүүлэх шаардлагатай. Загварын API хязгаар болон бодит үр дүнтэй ажиллах хүчин чадал хоёр ялгаатай тул сесс бүрийн түүхийг оновчтой удирдах нь чухал юм.",
+ "published": "2026-11-30T08:00:00Z",
+ "added": "2026-11-30T08:30:53Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
