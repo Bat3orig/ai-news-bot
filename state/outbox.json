@@ -198,5 +198,45 @@
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "757d295df471dd78",
+   "subtopic": "gemini",
+   "source": "Google Developers Blog",
+   "source_label": "Google Developers Blog",
+   "url": "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-1-scaling-to-8k-chips/",
+   "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Ironwood_header_banner.2e16d0ba.fill-1200x600.jpg",
+   "title": "Benchmarking MoE Training on Ironwood, Part 1: Scaling to 8K Chips",
+   "summary_en": "This blog post details how to benchmark and scale large Mixture-of-Experts (MoE) models like DeepSeek-V3 up to 8,192 Ironwood chips using MaxText and JAX. It highlights developer strategies such as combining heavy Fully Sharded Data Parallelism (FSDP) with Expert Parallelism (EP), integrating FP8 quantization to slash communication overhead, and applying custom kernel optimizations like GMM v2 and splash attention to maximize training efficiency.",
+   "title_mn": "Google Cloud TPU Ironwood ашиглан DeepSeek-V3 загварыг сургаж туржив",
+   "summary_mn": "Google компани өөрийн долоо дахь үеийн Ironwood (TPU7x) чип дээр 671 тэрбум параметр бүхий DeepSeek-V3 MoE загварыг амжилттай сургаж, үр дүнгээ хуваалцлаа.",
+   "body_mn": "Google компани өөрийн долоо дахь үеийн Ironwood (TPU7x) чипийг ашиглан 671 тэрбум параметр бүхий DeepSeek-V3 Mixture-of-Experts загварыг сургах тест хийсэн тухайгаа мэдээллээ. Энэхүү туршилтаар 8,192 ширхэг чипийг холбож, загварыг ердөө 1.70 минутад сургасан байна.\n\nIronwood чип бүр 4,614 TFLOP/s FP8 тооцоолох хүчин чадалтай бөгөөд нэг под нь 9,216 хүртэлх чипийг хооронд нь холбох боломжтой юм. Судалгааны баг MaxText болон JAX фреймворкийг ашиглан FSDP болон EP аргыг хослуулан хөгжүүлжээ. Ингэснээр хэрхэн том хэмжээний MoE загваруудын сургалтын үр ашгийг нэмэгдүүлэх боломжтойг харуулсан нь хөгжүүлэгчдэд чухал туршлага болж байна.",
+   "published": "2026-11-30T17:30:57Z",
+   "added": "2026-11-30T17:30:57Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "87b19ecdfdede591",
+   "subtopic": "ai-devtools",
+   "source": "GitHub Blog",
+   "source_label": "GitHub Blog",
+   "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+   "image": "https://github.blog/wp-content/uploads/2026/11/85f849f54f3addc4e52244098b988f47a71aa707256a113882161675f9f1f1fe-1920x1080-1.png?fit=1920%2C1080",
+   "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+   "summary_en": "How Copilot code review combines independent AI reviewers to find more bugs with less noise.",
+   "title_mn": "GitHub Copilot кодын хяналтыг хэрхэн шинэчлэв?",
+   "summary_mn": "GitHub Copilot кодын хяналтын системийг шинэчилж, олон загварыг зэрэг ашиглах замаар алдаа олох магадлалыг нэмэгдүүлжээ.",
+   "body_mn": "GitHub компани Copilot кодын хяналтын (code review) Lite болон Balanced түвшнүүдийг шинэчилж, хамгийн чухал pull request-үүдэд зориулсан шинэ Max түвшний үйлчилгээг танилцууллаа. Багуудад ирж буй кодын хэмжээ өсөхийн хэрээр хүний анхаарлыг хөнгөвчлөх зорилгоор хиймэл оюун ухааны хяналтыг сайжруулсан байна.\n\nНэг загварыг дангаар нь ашиглахын оронд хараат бус хэд хэдэн загварыг зэрэг ажиллуулж, тэдгээрийн дүгнэлтийг нэгтгэснээр чухал алдаануудыг илрүүлэх магадлалыг эрс өсгөжээ. Жишээлбэл, өөр өөр үйллүүлэгчдийн загваруудыг хослуулан ашигласнаар кодын хяналтын чанар дээшилж, худал эерэг (false positive) үр дүн буурдаг болохыг туршилтаар тогтоосон байна.",
+   "published": "2026-11-30T17:30:00Z",
+   "added": "2026-11-30T17:30:57Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
  }
 ]
