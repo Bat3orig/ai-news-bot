@@ -438,5 +438,45 @@
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 5
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "98d33035d74eee50",
+   "subtopic": "vercel-cloud",
+   "source": "Vercel",
+   "source_label": "Vercel",
+   "url": "https://vercel.com/changelog/vercel-connect-adds-a-managed-aws-connector",
+   "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/34VnZxJ4z3lVgbUc1oeaBb/b2f6e69a2374ed8d13d218386059a88d/og-connect-aws-triangle.png",
+   "title": "Vercel Connect adds a managed AWS connector",
+   "summary_en": "Vercel Connect now has a managed AWS connector. Apps and agents on Vercel can call AWS services like Amazon Bedrock, S3, DynamoDB, and Aurora with short-lived credentials, without storing an AWS access key. At runtime, apps and agents exchange their OIDC identity for temporary AWS STS credentials, with no keys to rotate. Credentials are scoped to IAM roles, with up to 100 roles per connector, so you can set permissions per app or agent. AWS connectors can also receive events. Add an SNS topic to a connector's allowlist, and Vercel Connect confirms the subscription with SNS once, then…",
+   "title_mn": "Vercel Connect нь удирдлагатай AWS холбогчийг нэмлээ",
+   "summary_mn": "Vercel Connect нь Amazon Bedrock, S3, DynamoDB зэрэг AWS үйлчилгээнд түр эрхээр хандах удирдлагатай AWS холбогчтой боллоо. Ингэснээр хөгжүүлэгчид AWS хандалтын түлхүүргүйгээр апп болон агентуудаа холбох боломжтой болж байна.",
+   "body_mn": "Vercel Connect платформад AWS үйлчилгээнд холбогдох шинэ удирдлагатай холбогч нэмэгдсэнийг зарлалаа. Энэхүү шинэ боломжийн тусламжтайгаар Vercel дээрх апп болон агентууд Amazon Bedrock, S3, DynamoDB, Aurora зэрэг AWS үйлчилгээ рүү AWS хандалтын түлхүүрийг хадгалахгүйгээр богино хугацааны эрхээр хандах боломжтой болж байна.\n\nАжиллах явцдаа апп болон агентууд өөрсдийн OIDC таних тэмдгээ түр хугацааны AWS STS эрхээр сольж, түлхүүр солих шаардлагагүй болно. Эрхүүд нь IAM үүргүүдээр хязгаарлагдах ба холбогч бүрт 100 хүртэлх үүрэг тохируулж, апп эсвэл агент бүрээр зөвшөөрлийг нарийвчлан удирдах боломжтой.\n\nМөн AWS холбогч нь eventos хүлээж авах чадвартай. Холбогчийн зөвшөөрөгдсөн жагсаалтад SNS topic нэмснээр Vercel Connect захиалгыг баталгаажуулж, мессеж бүрийн гарын үсгийг шалгасны үндсэн дээр төсөл рүү дамжуулах юм. Хөгжүүлэгчид үүнийг хянах самбар эсвэл Vercel CLI ашиглан үүсгэж төсөлдөө холбох боломжтой.",
+   "published": "2026-11-30T00:00:00Z",
+   "added": "2026-11-30T22:30:54Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "d1fd402ebcc59870",
+   "subtopic": "ai-devtools",
+   "source": "anthropics/claude-code",
+   "source_label": "anthropics/claude-code",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
+   "image": "https://opengraph.githubassets.com/8774c9f3dfc09aba6055837a61bda2df4254cc54092ca4c4d47b95932c28a27f/anthropics/claude-code/releases/tag/v2.1.333",
+   "title": "claude-code v2.1.333",
+   "summary_en": "What's changed Added REVIEW.md support to /code-review : local reviews now follow the root REVIEW.md on your repository's default branch Added the ability for Claude to stop one running agent of a workflow while the others continue Gateway: Added error.details.error_code: spend_limit_reached to the 429 for a user's reached spend limit Added CLAUDE_CODE_DISABLE_POWERSHELL_PARSER_OVERLAP=1 to stop a slow PowerShell parser before its retry starts, so the two don't run together Added a notice when a held message from another session expires unanswered Self-hosted runner: Added a one-time notice…",
+   "title_mn": "claude-code v2.1.333 хувилбар гарлаа",
+   "summary_mn": "Claude Code хэрэгслийн шинэ v2.1.333 хувилбар нь REVIEW.md дэмжлэг, модод зориулсан шинэ API болон хөгжүүлэгчдэд хэрэгтэй олон сайжруулалтыг багтаажээ.",
+   "body_mn": "Claude Code хэрэгслийн шинэчлэлт гарч, репозиторын үндсэн салбар дахь REVIEW.md файлыг орон нутгийн код хяналтад ашигладаг боллоо. Мөн ажлын урсгалын үеэр ажиллаж буй агентуудын нэгийг бусдыгаа үргэлжлүүлж байх хооронд зогсоох боломжтой болсон.\n\nШинэ хувилбарт зарцуулалтын хязгаартаа хүрсэн хэрэглэгчдэд зориулсан 429 алдааны хариуд spend_limit_reached код нэмэгдсэн ба PowerShell парсерын удаашралыг зогсоох орчны хувьсагч нэмэгджээ. Түүнчлэн модулиудад зориулсан шинэ команд, HTTP урсгал унших, OpenTelemetry рүү өгөгдөл илгээх зэрэг хөгжүүлэгчдэд зориулсан өргөн хүрээний API боломжууд болон алдаа засалтууд хийгдсэн байна.",
+   "published": "2026-11-30T22:30:49Z",
+   "added": "2026-11-30T22:30:54Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
  }
 ]

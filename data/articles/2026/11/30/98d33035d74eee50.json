@@ -1,0 +1,17 @@
+{
+ "id": "98d33035d74eee50",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/vercel-connect-adds-a-managed-aws-connector",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/34VnZxJ4z3lVgbUc1oeaBb/b2f6e69a2374ed8d13d218386059a88d/og-connect-aws-triangle.png",
+ "title": "Vercel Connect adds a managed AWS connector",
+ "summary_en": "Vercel Connect now has a managed AWS connector. Apps and agents on Vercel can call AWS services like Amazon Bedrock, S3, DynamoDB, and Aurora with short-lived credentials, without storing an AWS access key. At runtime, apps and agents exchange their OIDC identity for temporary AWS STS credentials, with no keys to rotate. Credentials are scoped to IAM roles, with up to 100 roles per connector, so you can set permissions per app or agent. AWS connectors can also receive events. Add an SNS topic to a connector's allowlist, and Vercel Connect confirms the subscription with SNS once, then…",
+ "title_mn": "Vercel Connect нь удирдлагатай AWS холбогчийг нэмлээ",
+ "summary_mn": "Vercel Connect нь Amazon Bedrock, S3, DynamoDB зэрэг AWS үйлчилгээнд түр эрхээр хандах удирдлагатай AWS холбогчтой боллоо. Ингэснээр хөгжүүлэгчид AWS хандалтын түлхүүргүйгээр апп болон агентуудаа холбох боломжтой болж байна.",
+ "body_mn": "Vercel Connect платформад AWS үйлчилгээнд холбогдох шинэ удирдлагатай холбогч нэмэгдсэнийг зарлалаа. Энэхүү шинэ боломжийн тусламжтайгаар Vercel дээрх апп болон агентууд Amazon Bedrock, S3, DynamoDB, Aurora зэрэг AWS үйлчилгээ рүү AWS хандалтын түлхүүрийг хадгалахгүйгээр богино хугацааны эрхээр хандах боломжтой болж байна.\n\nАжиллах явцдаа апп болон агентууд өөрсдийн OIDC таних тэмдгээ түр хугацааны AWS STS эрхээр сольж, түлхүүр солих шаардлагагүй болно. Эрхүүд нь IAM үүргүүдээр хязгаарлагдах ба холбогч бүрт 100 хүртэлх үүрэг тохируулж, апп эсвэл агент бүрээр зөвшөөрлийг нарийвчлан удирдах боломжтой.\n\nМөн AWS холбогч нь eventos хүлээж авах чадвартай. Холбогчийн зөвшөөрөгдсөн жагсаалтад SNS topic нэмснээр Vercel Connect захиалгыг баталгаажуулж, мессеж бүрийн гарын үсгийг шалгасны үндсэн дээр төсөл рүү дамжуулах юм. Хөгжүүлэгчид үүнийг хянах самбар эсвэл Vercel CLI ашиглан үүсгэж төсөлдөө холбох боломжтой.",
+ "published": "2026-11-30T00:00:00Z",
+ "added": "2026-11-30T22:30:54Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
