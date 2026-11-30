@@ -178,5 +178,25 @@
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "f79beee43b91fb50",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "Wccftech",
+   "url": "https://wccftech.com/elon-musk-said-he-heard-anthropic-cracked-2048-bit-rsa-encryption-but-the-upcoming-papers-leaked-title-suggests-otherwise/",
+   "image": "https://cdn.wccftech.com/wp-content/uploads/2026/11/Anthropic-Dario-Amodei-1.jpg",
+   "title": "Elon Musk Said He ‘Heard’ Anthropic Cracked 2048-Bit RSA Encryption, But The Upcoming Paper’s Leaked Title Suggests Otherwise",
+   "summary_en": "Kobeissi calls Anthropic's paper a 'deeply remarkable' result found by prompting Claude, but the method needs a quantum computer.",
+   "title_mn": "Anthropic-ийн криптографийн шинэ судалгаа RSA шифрлэлтийг эвдээгүй болохыг батлав",
+   "summary_mn": "Anthropic-ийн удахгүй гаргах судалгааны ажил 2048 битийн RSA шифрлэлтийг биш, харин квантын дараах криптографид хамаарахыг шинжээчид батлав.",
+   "body_mn": "Anthropic компани 2048 битийн RSA шифрлэлтийг эвдсэн гэх цуу яриа гарсан хэдий ч тус компанийн гаргах гэж буй шинэ судалгааны өгүүллийн нэр уг асуудалтай ямар ч холбоогүй болохыг криптографийн шинжээчид баталжээ. Elon Musk болон бусад хүмүүсийн дунд уг яриа эрчимтэй тархсан ч криптографч Надим Кобейсси судалгааны өгүүллийн албан ёсны нэрийг олж авснаар уг таамгийг няцаасан байна.\n\nӨгүүллийн гарчиг нь квантад суурилсан пост-квантын криптографийн сэдэвтэй бөгөөд энэ нь үндсэн бүхэл тооны үржвэрт тулгуурладаг RSA шифрлэлтээс тэс өөр юм. Уг шинжлэх ухааны үр дүн нь Claude загварт зөвлөгөө өгөх замаар бүрэн нээгдсэн нь гайхалтай үр дүн болсныг мэргэжилтнүүд онцолжээ.\n\nХэдийгээр өнөөгийн сонгодог офлайн техник хангамж болон Биткоин, Эфириум зэрэг криптовалютуудад шууд аюул учруулахгүй ч энэхүү квант алгоритм нь криптографийн салбарт томоохон дэвшил болох юм. Anthropic компани өөрийн дараагийн үеийн загварын хөгжүүлэлтийг хойшлуулж, аюулгүй байдалд түлхүү анхаарч байгаа энэ үед уг судалгаа олон нийтийн анхаарлыг татаж байна.",
+   "published": "2026-11-30T16:32:59Z",
+   "added": "2026-11-30T17:01:03Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
  }
 ]
