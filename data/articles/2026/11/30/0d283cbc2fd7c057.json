@@ -1,0 +1,17 @@
+{
+ "id": "0d283cbc2fd7c057",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/rex/",
+ "image": "https://images.flaviocopes.com/rex/og.jpg",
+ "title": "A deep dive into Rex",
+ "summary_en": "Rex from Superlogical: client-server architecture, libghostty, CLI automation, Lua scripting, OSC 7501 and OSC 7577 protocols, agent skills, iOS, and remote servers.",
+ "title_mn": "Mitchell Hashimoto-гийн Superlogical компани Rex терминалыг танилцууллаа",
+ "summary_mn": "HashiCorp болон Ghostty-г үүсгэн байгуулагч Mitchell Hashimoto-гийн шинэ Superlogical компани Rex нэртэй терминал болон multiplexer хэрэгслийг танилцууллаа. Энэхүү хэрэгсэл нь локал болон алсын сервер, гар утас, AI код бичих агентуудыг нэгтгэсэн байнгын сесс үүсгэх зорилготой.",
+ "body_mn": "Ghostty, Terraform, Vagrant зэрэг төслүүдээрээ алдартай Mitchell Hashimoto шинээр байгуулсан Superlogical компаниараа дамжуулан Rex хэмээх GPU хурдасгууртай терминал болон мультиплексорыг олон нийтэд зарлалаа. Rex нь уламжлалт tmux болон терминал эмуляторын давхаргыг нэгтгэж, фонтод ажиллах сервер дээр үндэслэн бүх сесс, таб, хуваалтыг удирдах боломжийг олгодог.\n\nЭнэхүү хэрэгсэл нь Ghostty-ийн линцензтэй libghostty дүрслэх кодыг ашигладаг бөгөөд macOS болон iOS үйлдлийн системүүдийг хооронд нь Tailscale эсвэл SSH-ээр дамжуулан шууд холбодог. Хэрэглэгч Mac дээрх аппаа хаасан ч сервер талд ажиллаж буй процесс тасардаггүй байна. Мөн Claude Code, Codex зэрэг гаُад талын AI код бичих агентуудад зориулсан удирдлагын API болон тусгай протоколуудыг дэмждэг.\n\nОдоогоор Rex нь зөвхөн урилгаар турших боломжтой буюу public testing шатандаа яваа юм. Хөгжүүлэгчид JSON CLI болон Lua ашиглан автоматжуулалт хийх боломжтой бөгөөд хөдөлгөөнт төхөөрөмжөөсөө шууд терминал руу хандах шинэ боломжийг туршиж үзэх боломжтой болж байна.",
+ "published": "2026-11-30T09:00:00Z",
+ "added": "2026-11-30T10:01:08Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}
