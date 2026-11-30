@@ -1,0 +1,17 @@
+{
+ "id": "cfab4a08565889e6",
+ "subtopic": "css-web",
+ "source": "CSS-Tricks",
+ "source_label": "CSS-Tricks",
+ "url": "https://css-tricks.com/css-timeline-scope-multiple-carousels/",
+ "image": "https://css-tricks.com/wp-content/uploads/2019/12/carousel-slides.png",
+ "title": "CSS timeline-scope: One Scroll, Multiple Carousels",
+ "summary_en": "When an element tracks a timeline, like a scroll timeline or view timeline, that timeline can drive an animation in any of the parent element’s children or descendants because they’re all in scope. One scroll, many elements. CSS timeline-scope: One Scroll, Multiple Carousels originally handwritten and published with love on CSS-Tricks . You should really get the newsletter as well.",
+ "title_mn": "CSS timeline-scope: нэг scroll-оор хэд хэдэн carousel-ийг хамт хөдөлгөх",
+ "summary_mn": "CSS-ийн timeline-scope шинж чанар нь нэг scroll timeline-ийг эцэг элементийн бусад хүүхэд элементүүдэд ашиглах боломж олгодог. Нарийвчилсан жишээ дээр нэг carousel-ийг скроллоход нөгөө carousel-ийн анимейшн синхрончлогдож ажилладаг. Гэхдээ энэ шинж чанар одоогоор Baseline болоогүй тул зөвхөн декоратив хэсэгт ашиглахыг зөвлөж байна.",
+ "body_mn": "CSS-ийн animation timeline нь зөвхөн түүнийг тодорхойлсон элемент болон түүний хүүхэд элементүүдэд ажиллодог байсан. Шинэ timeline-scope шинж чанараар нэрлэгдсэн animation timeline-ийг ижил өвөг эцэгтэй элементүүд ашиглах боломжтой болсон.\n\nЗохиолч хоёр carousel бүхий жишээ гаргажээ. Нэг нь хэвтээ чиглэлд скроллдог, нөгөө нь скроллдоггүй бөгөөд зөвхөн анимейшнаар хөдөлдөг. Анхдагч carousel-д scroll snapping нэмсэн бөгөөд хоёрдахь carousel-ийн overflow-ийг таслан хаасан байна.\n\nХоёрдахь carousel-ийн слайд бүрт keyframe анимейшн хэрэглэж, түүний timeline-ийг анхдагч carousel-ийн scroll timeline --carousel-scroll-тай холбосон. Ингэснээр хэрэглэгч скроллох тусам хоёр дахь хэсэг синхрон хөдөлнө. Зохиолч мөн шинэ sibling-count() функцийг ашигласан бөгөөд энэ нь хүүхэд элементийн тоог тоолдог.\n\nЭнэ арга нь тэмцээний профайл эсвэл тоглоомын машины мэдээлэл зэрэг олон visual төвийг нэг скроллоор удирдах интерфэйст хэрэгтэй. Хөгжүүлэгчид үүнийг ашиглахдаа браузерийн дэмжлэгийг анхаарах хэрэгтэй.",
+ "published": "2026-11-30T14:51:09Z",
+ "added": "2026-11-30T15:01:03Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}
