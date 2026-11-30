@@ -1,0 +1,17 @@
+{
+ "id": "96dfe53cc714a56c",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/safari-mcp/",
+ "image": "https://images.flaviocopes.com/safari-mcp/og.jpg",
+ "title": "Safari's built-in MCP server for AI coding agents",
+ "summary_en": "Safari 27 ships with a native MCP server inside safaridriver. Here's how to enable it, connect Claude Code, Codex, or Cursor, inspect its 17 tools, and see how it compares to Playwright MCP.",
+ "title_mn": "Safari браузерт суурилуулсан Model Context Protocol (MCP) серверийг хэрхэн ашиглах вэ",
+ "summary_mn": "macOS 27 болон Safari 27-оос эхлэн Apple компани SafariDriver дотор Model Context Protocol (MCP) серверийн дэмжлэгийг шууд суулгажээ. Ингэснээр хөгжүүлэгчид нэмэлт npm пакет болон Node.js суулгах шаардлагагүйгээр AI кодинг агент руу Safari-г холбох боломжтой болсон байна.",
+ "body_mn": "Apple компани macOS үйлдлийн системийн Safari 27 хувилбараас эхлэн /usr/bin/safaridriver дотор Model Context Protocol (MCP) серверийг шууд суулгажээ. Энэ нь ямар нэгэн нэмэлт Node.js болон npm пакет шаардалгүйгээр хиймэл оюун ухааны кодинг агентуудыг вэб хөтөчтэй холбох боломжийг бүрдүүлж байна. Хөгжүүлэгчид /usr/bin/safarimcp команд ашиглан шууд JSON-RPC протоколоор холболт хийх боломжтой юм.\n\nЭнэхүү функц нь Claude Code, OpenAI Codex, мөн Cursor зэрэг mcp.json файлуудыг уншдаг хэрэгслүүдээр дамжуулан вэб хуудсыг автомат байдлаар удирдах, тестийн ажиллагааг сайжруулахад маш хэрэгтэй. Гэхдээ хэрэглэгчид Safari-ийн тохиргооноос алсын удирдлагын тохиргоог идэвхжүүлэх шаардлагатай бөгөөд үүний дараа агент вэб хуудсыг хянах эрхтэй болно.\n\nSafari-ийн бүртгэсэн 17 төрлийн хэрэгслүүд нь хөгжүүлэгчдэд зориулагдсан бөгөөд get_page_content гэх мэт функцүүд нь HTML-ийн оронд текст хэлбэрээр хуудасны мэдээллийг шууд буцаадаг. Энэ нь контекст санах ойн ачааллыг багасгаж, агентын ажиллах хурдыг мэдэгдэхүйц нэмэгдүүлж байгаа юм.",
+ "published": "2026-11-30T11:00:00Z",
+ "added": "2026-11-30T11:30:53Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}
