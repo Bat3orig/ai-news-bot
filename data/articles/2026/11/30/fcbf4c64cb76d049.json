@@ -1,0 +1,17 @@
+{
+ "id": "fcbf4c64cb76d049",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/luna-translator",
+ "image": "https://opengraph.githubassets.com/1/vuilabsai/luna-translator",
+ "title": "Open-source real-time speech translation with Web, Go backend, and iOS clients",
+ "summary_en": "You're sitting in a talk delivered in a language you don't speak, or you're the one presenting to an audience that doesn't share your language. Live interpretation is expensive, and generic transcription tools give you text but not the translated audio you actually need to follow along. Luna Transla... GitHub Repository: https://github.com/vuilabsai/luna-translator",
+ "title_mn": "Luna Translator: Вэб, Go backend болон iOS клиент бүхий нээлттэй эх сурвалжтай яриа орчуулагч",
+ "summary_mn": "Luna Translator бол яриаг бодит цаг хугацаанд орчуулж, хадгалах боломжтой нээлттэй эх сурвалжтай орчуулгын систем юм.",
+ "body_mn": "Luna Translator нь оролцож буй яриаг эх хэл дээр нь хадгалах субтитр, зорилтот хэлний орчуулга болон дуут орчуулга болгон хувиргадаг нээлттэй эх сурвалжтай програм юм. Уг төсөл нь вэб frontend, Go хэл дээр бичигдсэн backend болон iOS клиентийг нэг дор багтаасан бөгөөд гадаад API ашиглан ажилладаг тул дотоод системд хүчирхэг GPU шаардахгүй.\n\nЭнэхүү систем нь яриаг шууд орчуулаад зогсохгүй хурал семинар, шууд дамжуулалт, хичээлийн танхимд ашиглах зориулалттай хувилбаруудыг санал болгодог. Мөн сессүүдийг дараа нь давтаж үзэх зорилгоор хадгалдаг бөгөөд Docker Compose ашиглан хялбархан өөр дээрээ байрлуулах боломжтой.\n\nОлон хэлний орчуулгын шийдэл хөгжүүлж буй хөгжүүлэгчдэд зориулсан энэхүү бүрэн стек бүхий төсөл нь бодит хэрэглээнд шууд нэвтрүүлэхэд тохиромжтой бүтээгдэхүүн юм.",
+ "published": "2026-11-30T05:30:07Z",
+ "added": "2026-11-30T07:00:59Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

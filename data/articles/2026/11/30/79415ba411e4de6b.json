@@ -1,0 +1,17 @@
+{
+ "id": "79415ba411e4de6b",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/sophon-realtime",
+ "image": "https://opengraph.githubassets.com/1/adventists-ai/sophon-realtime",
+ "title": "An open full-duplex voice model that hears your tone and answers with one",
+ "summary_en": "You've probably talked to a voice assistant that answered the words but missed everything else—the sarcasm, the hesitation, the sigh before the \"fine.\" Sophon-Realtime v1 is an open full-duplex voice model family built to close that gap. It listens while you talk, picks up on *how* you say things, a... GitHub Repository: https://github.com/adventists-ai/sophon-realtime",
+ "title_mn": "Sophon-Realtime: Хүний өнгө аясыг мэдэрдэг нээлттэй эх сурвалжтай ярианы загвар",
+ "summary_mn": "Sophon-Realtime v1 нь санал бодол, инээх, санаа алдах зэрэг өнгө аясыг ялгаж, бодит цаг хугацаанд хариу өгдөг нээлттэй эх сурвалжтай дуу хоолойн загвар юм.",
+ "body_mn": "Sophon-Realtime нь хэрэглэгчийн яриаг хүлээлгүйгээр шууд сонсож, сэтгэл хөдлөл, ёгтлол, инээх болон санаа алдах зэрэг паралингвистик шинж тэмдгүүдийг таньж чаддаг бүтэн дуплекс ярианы загваруудын гэр бүл юм. Энэхүү систем нь Tag, Flash, E2E гэсэн гурван хувилбартай бөгөөд 4B Flash загвар нь ганц 24GB GPU эсвэл 16GB Mac дээр ажиллах боломжтойгоороо онцлогтой.\n\nЭнэхүү төсөл нь Apache-2.0 лицензтэй бөгөөд VoiceBench болон Big Bench Audio тестүүдэд нээлттэй загваруудын дунд өндөр үр дүн үзүүлжээ. Мөн Хятад, Англи, Итали, Испани зэрэг олон хэлийг дэмждэг бөгөөд Hugging Face Space болон ModelScope дээр шууд туршиж үзэх боломжтой браузер демо хувилбартай.\n\nДуу хоолойн интерфейс хөгжүүлж буй хөгжүүлэгчдэд зориулсан энэхүү төсөл нь нөөцийн бага шаардлагаар орон нутгийн орчинд туршилт хийх боломжийг олгож байгаагаараа чухал юм.",
+ "published": "2026-11-30T05:28:56Z",
+ "added": "2026-11-30T07:00:59Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

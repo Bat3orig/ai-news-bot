@@ -1,0 +1,17 @@
+{
+ "id": "9b7d3adfd9da24d3",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/mailflare",
+ "image": "https://opengraph.githubassets.com/1/hieunc229/mailflare",
+ "title": "Self-hosted email, calendar, booking, and Drive on Cloudflare or Docker",
+ "summary_en": "You've got a domain. Maybe you've even got a few mailboxes on it. But if you want calendar invites, file sharing, and a public booking link to go along with your email, you're probably looking at a monthly bill that keeps creeping up. Mailflare is a self-hosted take on that whole stack—email, calend... GitHub Repository: https://github.com/hieunc229/mailflare",
+ "title_mn": "Mailflare: Cloudflare болон Docker дээр ажилладаг имэйл, календарь, Drive систем",
+ "summary_mn": "Mailflare бол Google Workspace-ийг орлох зорилготой, өөрийн сервер дээр байрлуулах боломжтой имэйл, календарь болон AI агент бүхий нээлттэй эх сурвалжтай платформ юм.",
+ "body_mn": "Mailflare нь өөрийн домэйн дээр имэйл, календарь, цаг товлох линк болон файл хуваалцах Drive үйлчилгээг цогцоор нь ажиллуулах боломжийг олгодог өөрөө байрлуулах (self-hosted) систем юм. Энэхүү төсөл нь Cloudflare Workers, Docker эсвэл Vercel дээр байрлахаар зохион бүтээгдсэн бөгөөд зардлаа маш бага байлгах боломжийг олгодог.\n\nӨгөгдлийн сангийн хувьд Cloudflare D1, PostgreSQL, MySQL, Turso эсвэл SQLite файлаас сонгох боломжтой бөгөөд файлын хадгалалтад Cloudflare R2, Backblaze B2 эсвэл AWS S3 ашигладаг. Мөн имэйл хайх, хариу бичих үүрэгтэй Model Context Protocol (MCP) дэмждэг хиймэл оюун ухааны агентуудыг өөртөө агуулсан байна.\n\nӨөрийн инфраструктур дээр имэйл болон бусад үйлчилгээгээ хямд бөгөөд уян хатан байдлаар авч явахыг хүссэн хөгжүүлэгчдэд энэхүү платформ нь маш тохиромжтой шийдэл юм.",
+ "published": "2026-11-30T05:32:08Z",
+ "added": "2026-11-30T07:00:59Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

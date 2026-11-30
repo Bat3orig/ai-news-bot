@@ -1,0 +1,17 @@
+{
+ "id": "8a320547c8923dc4",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/colmap",
+ "image": "https://opengraph.githubassets.com/1/colmap/colmap",
+ "title": "Structure-from-Motion and Multi-View Stereo for ordered and unordered image collections",
+ "summary_en": "You've got a folder full of photos of the same building, statue, or room, taken from slightly different angles. Somewhere in that overlap is a 3D structure waiting to be reconstructed—but turning those images into a usable model is a problem you probably don't want to solve from scratch. COLMAP is t... GitHub Repository: https://github.com/colmap/colmap",
+ "title_mn": "COLMAP: Зургаас 3D дүрс гаргах Structure-from-Motion болон Multi-View Stereo систем",
+ "summary_mn": "COLMAP нь олон гэрэл зургийг ашиглан 3D орчин болон барилга байгууламжийг автоматаар сэргээдэг нээлттэй эх сурвалжтай хэрэгсэл юм.",
+ "body_mn": "COLMAP нь зураг цуглуулгаас 3D сцен болон биетүүдийг сэргээхэд зориулагдсан ерөнхий зориулалтын Structure-from-Motion (SfM) болон Multi-View Stereo (MVS) дамжуулах шугам юм. Энэ нь дараалсан видео кадр эсвэл санамсаргүй байдлаар авсан гэрэл зургуудын аль алиных нь өгөгдөлтэй ажиллах чадвартай.\n\nЭнэхүү хэрэгсэл нь графика болон команд мөрний интерфейсийг (CLI) хоёуланг нь дэмждэг ба ceres-solver, poselib зэрэг сангаар дамжуулан үр дүнтэй ажилладаг. Мөн Python хэл дээр ашиглах боломжтой PyCOLMAP сан нь PyPI дээр байрладаг бөгөөд CUDA болон HIP/ROCm технологиудыг дэмждэг.\n\nКомпьютер вижн болон 3D загварчлалын чиглэлээр ажиллаж буй хөгжүүлэгчдэд зориулсан уг төсөл нь судалгаа болон арилжааны зорилгоор ашиглахад нэн тохиромжтой.",
+ "published": "2026-11-30T05:30:50Z",
+ "added": "2026-11-30T07:00:59Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

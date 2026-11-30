@@ -1,0 +1,17 @@
+{
+ "id": "f33a035f44c0b0b2",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/zeroshot",
+ "image": "https://opengraph.githubassets.com/1/the-open-engine/zeroshot",
+ "title": "Coding agents shouldn't grade their own work—so zeroshot runs your process as a graph",
+ "summary_en": "You've been there: you ask an agent to implement a feature, it writes the code, then confidently declares the work done—even when it isn't. As the context window fills up, requirements slip, assumptions go unexamined, and the agent stops questioning itself. The thing that wrote the code is also the ... GitHub Repository: https://github.com/the-open-engine/zeroshot",
+ "title_mn": "zeroshot: Код бичдэг агентуудын ажлыг график хэлбэрээр удирдах оркестрацийн хэрэгсэл",
+ "summary_mn": "zeroshot нь код бичсэн агент өөрөө өөрийгөө шалгахын оронд хөгжүүлэлтийн процессыг граф хэлбэрээр хатуу хянаж, бие даасан хяналт хийдэг олон агентын систем юм.",
+ "body_mn": "Хиймэл оюун ухааны агентууд кодыг бичээд өөрөө сайн болсон гэж мэдэгдэх тохиолдол олон гардаг бөгөөд zeroshot энэ асуудлыг шийдэхээр бүтээгджээ. Энэхүү хэрэгсэл нь хөгжүүлэлтийн процессийг график хэлбэрээр тодорхойлж, хэн код бичих, хэн хянах, ямар шалгуур давөх ёстойг агентуудад үүрэг болгодог.\n\nЖишээлбэл, код бичсэний дараа тусдаа бие даасан шалгах агент руу илгээх ба амжилтгүй болвол засвар хийх хэсэг рүү автоматаар буцаадаг. Энэ нь Claude Code, Codex, Copilot CLI зэрэг хэрэгслүүдийг дэмждэг бөгөөд npm ашиглан суулгаж орон нутгийн орчинд ажиллуулах боломжтой.\n\nАгент ашиглан программ хөгжүүлж буй инженерүүдэд зориулсан уг хэрэгсэл нь агентуудын ажлын урсгалыг илүү найдвартай, алдаа багатай болгох зорилготой юм.",
+ "published": "2026-11-30T05:31:26Z",
+ "added": "2026-11-30T07:00:59Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
