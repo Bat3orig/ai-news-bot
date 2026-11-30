@@ -478,5 +478,25 @@
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "02e69830436c0dc4",
+   "subtopic": "vercel-cloud",
+   "source": "Vercel",
+   "source_label": "Vercel",
+   "url": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser",
+   "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/72FlgwO8OxewvHfj42RLDE/18382866f8c2058c3d49b0e591a3c036/stream_a_vercel_sandbox.png",
+   "title": "Stream a Vercel Sandbox desktop to your browser",
+   "summary_en": "You can now stream the desktop of a Vercel Sandbox to your browser with screen-relay , an open-source tool from Vercel Labs. Anything displayed on the desktop streams live, like a browser, Blender, a game, or a terminal. You can control it in your browser, or watch your agent control the same desktop with the screen-relay CLI. To try it from your terminal, install and sign in to Sandbox CLI 4.12.0 or later. The prebuilt image includes screen-relay and a desktop, so you can start streaming in seconds. The last command prints a viewer link with an access token. Open the full link in your…",
+   "title_mn": "Vercel Sandbox-ийн десктопыг хөтөч рүү шууд дамжуулах боломжтой боллоо",
+   "summary_mn": "Vercel Labs-аас Vercel Sandbox-ийн десктопыг хөтөч рүү шууд дамжуулах screen-relay нээлттэй эх сурвалжтай хэрэгслийг гаргажээ. Ингэснээр хөгжүүлэгчид болон AI агентууд десктопын дэлгэцийг бодит цагт харж, хянах боломжтой болж байна.",
+   "body_mn": "Vercel Labs компани Vercel Sandbox-ийн десктопыг хөтөч рүү шууд дамжуулах зориулалттай screen-relay хэмээх нээлттэй эх сурвалжтай хэрэгслийг танилцууллаа. Энэхүү хэрэгслийн тусламжтайгаар хөтөч, тоглоом, Blender эсвэл терминал зэрэг десктоп дээр гарч буй бүх зүйлийг шууд дамжуулж үзэх боломжтой бөгөөд хөгжүүлэгч өөрөө эсвэл AI агент үүнийг удирдах боломжтой юм.\n\nЭнэ функцтэй танилцахын тулд хөгжүүлэгчид Sandbox CLI-ийн 4.12.0 болон түүнээс хойших хувилбарыг суулгаж нэвтрэх шаардлагатай. Sandbox десктопыг ажиллуулсны дараа хандах эрхийн токен бүхий линк үүсэх бөгөөд уг холбоосоор орж шууд хяналт хийх боломжтой аж.\n\nНэг удаад зөвхөн нэг хүн эсвэл агент оролт хийх буюу удирдах хязгаарлалттай бөгөөд агент руу удирдлагыг шилжүүлэх эсвэл буцааж авах боломжийг шийдэж өгсөн байна. Дэлгэрэнгүй мэдээллийг Vercel Sandbox-ийн screen-relay баримт бичгээс харж болно.",
+   "published": "2026-11-30T05:00:00Z",
+   "added": "2026-11-30T23:00:59Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
  }
 ]
