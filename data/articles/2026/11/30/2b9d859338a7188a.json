@@ -1,0 +1,17 @@
+{
+ "id": "2b9d859338a7188a",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/vercel-sandbox-adds-session-lifecycle-webhooks",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/5NmuhrZ7FqHxJpxPftZhBK/e4e95e22b986526b7b9db2ddeb38c037/sandbox-lifecycle-webhooks-og.png",
+ "title": "Vercel Sandbox adds session lifecycle webhooks",
+ "summary_en": "Vercel Sandbox now sends webhooks when a sandbox session is ready, is approaching its timeout, or is stopped. Use these notifications to update application state, decide whether to extend an agent session, or trigger cleanup. Subscribe to sandbox.session.started , sandbox.session.expiring , and sandbox.session.stopped in your team's webhook settings . Each event includes sandbox and session details, so your backend can identify the affected session. Stopped events include the stop reason ( requested , snapshot , timeout , exited , or error ) and the session's duration, active CPU time, and…",
+ "title_mn": "Vercel Sandbox session lifecycle webhooks нэмэгдлээ",
+ "summary_mn": "Vercel Sandbox нь сесс эхлэх, хугацаа нь дуусах дөхөх, зогсох үед вэбхүүх илгээдэг боллоо. Энэ нь хөгжүүлэгчдэд агентын сессийг сунгах эсвэл нөөц цэвэрлэх ажлыг автоматаар удирдах боломж олгоно.",
+ "body_mn": "Vercel Sandbox үйлчилгээ нь хөгжүүлэгчдэд сессийн төлөв байдлыг хянах зорилгоор session.started, session.expiring, session.stopped гэсэн шинэ вэбхүүхүүдийг нэмж гаргалаа. Сесс дуусахаас 1 минутын өмнө expiring мэдэгдэл ирэх ба хөгжүүлэгчид болон агентууд Vercel MCP ашиглан хугацааг сунгах хүсэлт явуулах боломжтой юм.\n\nЭнэхүү шинэ боломж нь сессийн хугацаа дуусах үед зогссон шалтгаан, үргэлжилсэн хугацаа, CPU болон сүлжээний ашиглалтын мэдээллийг агуулдаг тул сервер талдаа хялбархан таних боломжийг бүрдүүлдэг. Хөгжүүлэгчид болон агентууд Vercel Workflows болон MCP ашиглан сессийн амьдралын циклийг polling хийхгүйгээр шууд удирдах боломжтой болж байна.\n\nЭнэ нь агент болон автоматжуулсан ажлын урсгалуудын тогтвортой байдлыг сайжруулахад чухал ач холбогдолтой шинэчлэл юм.",
+ "published": "2026-11-30T00:00:00Z",
+ "added": "2026-11-30T21:01:06Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
