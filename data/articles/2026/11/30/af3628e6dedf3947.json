@@ -1,0 +1,17 @@
+{
+ "id": "af3628e6dedf3947",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/mcp-go",
+ "image": "https://opengraph.githubassets.com/1/mark3labs/mcp-go",
+ "title": "A Go implementation of MCP for connecting LLM apps to tools and data",
+ "summary_en": "You've got an LLM application, and now you want it to actually do things—call a calculator, look up data, run a tool. The Model Context Protocol (MCP) is the standard that makes that connection possible, but implementing the protocol from scratch is a lot of plumbing you probably don't want to write... GitHub Repository: https://github.com/mark3labs/mcp-go",
+ "title_mn": "mcp-go: LLM програмуудад зориулсан Model Context Protocol-ийн Go хэрэгжүүлэлт",
+ "summary_mn": "Go хэл дээр MCP серверүүдийг хялбар бөгөөд бага boilerplate кодоор бүтээхэд зориулсан mcp-go сангийн танилцуулга.",
+ "body_mn": "MCP (Model Context Protocol) нь LLM програмуудыг гадаад багаж хэрэгсэл болон өгөгдөлтэй холбох стандарт юм. mcp-go сан нь Go хэлний хөгжүүлэгчдэд энэ протоколыг ашиглан сервер болон хэрэгслүүдийг хялбархан үүсгэх боломжийг олгодог.\n\nЭнэхүү сан нь server.NewMCPServer болон mcp.NewTool зэрэг хялбаршуулсан объектуудыг санал болгож, stdio болон бусад тээвэрлэлтийн протоколоор ажиллах боломжийг олгодог. Мөн төрөлжсөн параметрийн туслахууд нь гар аргаар аргумент задлах ажлыг халж байна.\n\nGo хэлээр хиймэл оюун ухааны агент болон багаж хэрэгсэл хөгжүүлж буй инженерүүдэд энэхүү сан нь код бичих явцыг хурдасгаж, protocol-ийн нарийн төвөгтэй байдлыг нууж өгдөгөөрөө чухал ач холбогдолтой юм.",
+ "published": "2026-11-30T01:48:00Z",
+ "added": "2026-11-30T03:00:59Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

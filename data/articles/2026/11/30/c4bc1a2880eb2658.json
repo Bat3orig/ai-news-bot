@@ -1,0 +1,17 @@
+{
+ "id": "c4bc1a2880eb2658",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/webbrain",
+ "image": "https://opengraph.githubassets.com/1/webbrain-one/webbrain",
+ "title": "A browser agent that runs on whichever LLM you pick",
+ "summary_en": "You've probably got a dozen browser extensions that promise to \"summarize this page\" with AI. Most of them quietly route everything through one vendor's API, and you have no idea what happens to your data or which model is actually answering. WebBrain takes a different angle: it's an open-source bro... GitHub Repository: https://github.com/webbrain-one/webbrain",
+ "title_mn": "WebBrain: Өөрийн сонгосон LLM дээр ажиллах нээлттэй эх сурвалжтай браузер агент",
+ "summary_mn": "Локал llama.cpp эсвэл үүлэн API ашиглан вэб хуудсыг удирдаж, асуултад хариулдаг браузер өргөтгөл.",
+ "body_mn": "WebBrain нь хэрэглэгчийн хүссэн хиймэл оюун ухааны загвараар ажилладаг, нээлттэй эх сурвалжтай браузер өргөтгөл юм. Энэ нь Chrome, Firefox, Edge браузеруудад дэмжигдэх бөгөөд локал загваруудаас эхлээд үүлэн API хүртэл холбогдох боломжтой.\n\nУг агент нь асуултад хариулах read-only горим, вэб хуудсаар аялах, товчлуур дарж маягт бөглөх Act горим, мөн хөгжүүлэгчдэд зориулсан Dev горим гэсэн 3 түвшний аюулгүй байдлын горимтойгоор ажилладаг.\n\nХөгжүүлэгчдэд зориулж вэб автоматжуулалт хийх, хуудасны кодыг шалгах болон өөрийн хүссэн LLM загвараа нууцлалтайгаар ашиглах боломжийг олгож буйгаараа онцлог юм.",
+ "published": "2026-11-30T01:49:20Z",
+ "added": "2026-11-30T03:00:59Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
