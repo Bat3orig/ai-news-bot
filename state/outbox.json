@@ -258,5 +258,45 @@
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "74a11ea707a21fda",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "the-decoder.com",
+   "url": "https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/11/math-crypto.png",
+   "title": "Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers",
+   "summary_en": "Anthropic's Claude discovered a vulnerability in lattice-based post-quantum encryption, according to cryptography researcher Nadim Kobeissi. The flaw affects ML-KEM, Falcon, and ML-DSA. The result only concerns quantum computers for now.",
+   "title_mn": "Anthropic компани Claude ашиглан квантын эсрэг шифрлэлтийн сул талыг илрүүлжээ",
+   "summary_mn": "Судлаачдын мэдээлснээр Anthropic компани Claude загварыг ашиглан ирээдүйн квант компьютерт тэсвэртэй байх ёстой криптографийн аргуудад сул тал олохоор ажиллажээ. Энэхүү судалгааны үр дүн нь өнөөдрийн RSA болон криптовалютуудад шууд аюул учруулахгүй ч урт хугацааны аюулгүй байдлын төлөвлөлтөд чухал юм.",
+   "body_mn": "криптографич Надим Кобейсси болон аюулгүй байдлын судлаач Жэк Кэйбл нарын мэдээлж буйгаар, Anthropic компани Claude загвараар дамжуулан lattice-based буюу тор суурьтай шифрлэлтийн аргуудад судалгаа хийжээ. Уг судалгаа нь ML-KEM, Falcon, ML-DSA зэрэг ирээдүйд RSA-г орлох төлөвлөгөөтэй аргуудад хамаарч байна.\n\nМэргэжилтнүүдийн үзэж байгаагаар өнөөдөр өргөн хэрэглэгдэж буй сүлжээ болон крипто системүүд одоогоор аюулгүй хэвээр байна. Гэсэн хэдий ч AI загварууд криптографийн суурь судалгаанд ямар хувь нэмэр оруулж эхэлж буйг энэ үйл явдал тод харуулж байна.",
+   "published": "2026-11-30T19:10:31Z",
+   "added": "2026-11-30T19:30:53Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "246fdeff8c120a5a",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "R&D World",
+   "url": "https://www.rdworldonline.com/anthropic-delays-training-its-next-frontier-model-by-six-weeks/",
+   "image": "https://www.rdworldonline.com/wp-content/uploads/2026/11/AdobeStock_2090677869_Editorial_Use_Only.jpeg",
+   "title": "Anthropic delays training its next frontier model by at least six weeks as CEO again calls for AI speed limits",
+   "summary_en": "Anthropic delays pretraining its next model to January, CEO Dario Amodei writes, and sets a 14-day wait before new models can do AI capabilities research.",
+   "title_mn": "Anthropic дараагийн үеийн загварын бэлтгэл ажлаа хойшлуулж, аюулгүй байдалд анхаарна",
+   "summary_mn": "Гүйцэтгэх захирал Дарио Амодейгийн мэдэгдлээр Anthropic дараагийн үеийн загвараа сургаж эхлэх хугацааг нэгдүгээр сар хүртэл хойшлуулжээ. Тус компани энэ хугацаанд загварын жинг хамгаалах, аюулгүй байдлын хяналтыг сайжруулахад олон арван ажилтнаа шилжүүлж байна.",
+   "body_mn": "Anthropic компани хиймэл оюун ухааны хөгжлийн хурдыг сааруулах шаардлагатайг онцолж, шинэ загварын урьдчилсан сургалтын ажлыг 11 дүгээр сараас 1 дүгээр сар болгон хойшлууллаа. Гүйцэтгэх захирал Дарио Амодейгийн хэлснээр, энэхүү завсарлага нь шинээр хувьцаат компани болсон тэдэнд загварын жингийн аюулгүй байдал, зохицуулалт (alignment)-ыг сайжруулах боломж олгоно.\n\nКомпани энэ хүрээнд арвин туршлагатай инженерүүдээ аюулгүй байдал, мониторингийн төслүүдэд шилжүүлж, дотоод систем дэх 18,000 гаруй сул талыг зассан байна. Мөн хиймэл оюун ухааныг өөрийгөө хөгжүүлэх (recursive self-improvement) үйл явцад сайн дурын хурдны хязгаарлалт тогтоож туршиж эхэлжээ.\n\nЭнэхүү шийдвэр нь AI хөгжүүлэлтийн өрсөлдөөн ширүүссэн үед гарч байгаа бөгөөд Anthropic аюулгүй байдлыг технологийн хурдаас дээгүүрт тавьж буйг харуулж байна. Хөгжүүлэгчид болон хөрөнгө оруулагчдын хувьд энэ нь салбарын зохицуулалт болон аюулгүй байдлын бодлогод томоохон өөрчлөлт авчирч магадгүй юм.",
+   "published": "2026-11-30T19:20:22Z",
+   "added": "2026-11-30T19:30:53Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 5
+  }
  }
 ]
