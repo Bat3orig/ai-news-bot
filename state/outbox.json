@@ -238,5 +238,25 @@
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "4e121889421f319d",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "TestingCatalog AI News",
+   "url": "https://www.testingcatalog.com/anthropic-prepares-new-memory-controls-for-claude/",
+   "image": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/11/New-session-Claude-11-29-2026_09_39_PM.jpg",
+   "title": "Anthropic prepares new memory controls for Claude",
+   "summary_en": "Claude may let users choose how Claude Code accesses their memory, including a read-only option, and export memory as a ZIP of Markdown files in one click.",
+   "title_mn": "Anthropic компани Claude-д санах ойн шинэ хяналт болон тохиргоо нэмэхээр бэлдэж байна",
+   "summary_mn": "Anthropic компани хэрэглэгчдэд Claude-ийн санах ойд хандах апп болон хэрэгслүүдийн эрхийг нарийвчлан удирдах боломж олгохоор ажиллаж байна. Мөн санах ойгоо Markdown файл хэлбэрээр нэг товчлуураар татаж авах боломжтой болно.",
+   "body_mn": "Anthropic компани Claude системд санах ойн шинэ хяналтын тохиргоонуудыг нэмэхээр бэлтгэж байна. Энэхүү шинэчлэлтээр хэрэглэгчид ямар апп болон хэрэгслүүд хадгалсан санах ойд хандах эрхтэйг нарийвчлан тохируулах боломжтой болох бөгөөд одоогоор Claude Code уг жагсаалтад оржээ.\n\nШинэ интерфейсийн тусламжтайгаар хэрэглэгчид хувийн болон програмчлалын контекст мэдээллийг хооронд нь ялгаж салгах боломж бүрдэх юм. Тухайлбал, Claude Code-ийн хандах түвшнийг зөвхөн унших горимд тохируулах боломжтой байна.\n\nҮүнээс гадна хэрэглэгчид өөрсдийн санах ойгоо Markdown файлаар архивлан нэг товчлуураар татаж авах эсвэл импортлох боломжтой болно. Эдгээр шинэчлэлтүүд нь Claude Cowork болон чат хоорондын санах ойн нэгдлийг сайжруулахад чиглэгджээ.",
+   "published": "2026-11-30T17:41:33Z",
+   "added": "2026-11-30T18:01:01Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
  }
 ]
