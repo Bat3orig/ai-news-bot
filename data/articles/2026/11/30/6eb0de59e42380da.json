@@ -1,0 +1,17 @@
+{
+ "id": "6eb0de59e42380da",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/centralized-firewall-management-now-in-public-beta",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/caa14c6c57c6296d340da1bd/517e03097cf2660d56f3e670e486d5df/centralized-firewall-management-og.png",
+ "title": "Centralized firewall management now in public beta",
+ "summary_en": "Centralized firewall management is now in public beta for Enterprise customers. You can configure shared rules in the Vercel Firewall , and they are applied automatically to all projects in a team. Previously, shared rules had to be copied into each project. Now you can define rules centrally via the dashboard or CLI, and every project is protected under those policies. How it works Centralized configuration adds a layer of team-level rule management on top of project-level rules. Projects keep their own rules, and centralized policies add: Shared rules that run before project rules: the…",
+ "title_mn": "Vercel Firewall системд төвлөрсөн удирдлага нэмэгдлээ",
+ "summary_mn": "Vercel Enterprise хэрэглэгчдэд зориулсан галт хананы төвлөрсөн удирдлагын систем олон нийтийн beta туршилтад орлоо. Хөгжүүлэгчид одоо CLI эсвэл хянах самбараар дамжуулан багийн бүх төсөлд нэгдсэн журмаар хамгаалалтын дүрэм тохируулах боломжтой боллоо.",
+ "body_mn": "Vercel платфорст багийн хэмжээнд галт хананы дүрэм боловсруулах төвлөрсөн удирдлагын боломж Enterprise хэрэглэгчдэд зориулагдан нээгдлээ. Өмнө нь хуваалцсан дүрэм журмыг төсөл бүрт тус бүр хуулж тавих шаардлагатай байсан бол одоо самбар эсвэл CLI ашиглан нэгдсэн байдлаар удирдах боломжтой болж байна.\n\nШинэ боломжийн тусламжтайгаар төслийн дүрмийн өмнө болон хойно ажиллах хуваалцсан дүрэм тохируулах, IP болон CIDR хаягуудын жагсаалт үүсгэх, мөн OWASP Core Ruleset зэрэг удирдлагатай дүрэм горимуудыг шууд идэвхжүүлэх боломжтой. Тухайлбал, шаардлагатай дүрмийг төсөл бүрт заавал дагуулахаар тохируулж болдог байна.\n\nVercel CLI ашиглах үед командууд дээр --team-level нэмэлт өргөтгөлийг дамжуулан ямар нэгэн холбогдсон төсөлгүйгээр багийн түвшний дүрмийг удирдах боломжтой. Энэхүү шинэчлэл нь олон төслүүдийг зэрэг хөгжүүлж буй томоохон багуудад аюулгүй байдлын бодлогыг төвлөрсөн байдлаар хэрэгжүүлэхэд чухал нөлөө үзүүлнэ.",
+ "published": "2026-11-30T00:00:00Z",
+ "added": "2026-11-30T20:01:07Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
