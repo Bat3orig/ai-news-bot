@@ -1,0 +1,17 @@
+{
+ "id": "10cbb036353a22f3",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/vercel-ci-now-supports-public-github-repositories",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/7CuHhn1VRLZMSM2GzxKKY2/b705fe12ec8ae2e36c5b281f706f6607/vercel_ci_gh.png",
+ "title": "Vercel CI now supports public GitHub repositories",
+ "summary_en": "Vercel CI now supports public GitHub repositories. Setup and task configuration work the same way as for private repositories. From a local clone of your repository, run: In turbo.json , tag the tasks you want to run in Vercel CI: On each push, Vercel CI runs affected, uncached tasks tagged ci and any dependencies they need. It reuses cached results and skips unaffected tasks. For pull requests from forks, Vercel CI does not run automatically, since fork code would otherwise run with the repository’s CI permissions. The pull request’s Vercel CI check shows that approval is required and links…",
+ "title_mn": "Vercel CI оniйн GitHub репозиториудыг дэмжиж эхэллээ",
+ "summary_mn": "Vercel CI нь оник GitHub репозиторуудыг дэмждэг болсноор хувийн бус төслүүдэд мөн CI тохиргоо хийх боломжтой боллоо. Форк хийсэн PR-уудын хувьд багийн гишүүний зөвшөөрлөөр ажиллана.",
+ "body_mn": "Vercel CI систем нь оник GitHub репозиторуудыг албан ёсоор дэмжиж эхэлсэн бөгөөд тохиргоо болон даалгаврын удирдлага нь хувийн репозиторуудтай яг адилхан ажиллах юм. Хөгжүүлэгчид өөрсдийн локал клоноос тохиргоог хийж, turbo.json файлаар дамжуулан Vercel CI дээр ажиллах даалгавруудыг шошголох боломжтой.\n\nШинэчлэлтийн хүрээнд шинэ push бүрт Vercel CI нь өөрчлөгдсөн, кэшлэгдээгүй ci шошготой даалгаврууд болон тэдгээрийн хамаарлыг автоматаар гүйцэтгэдэг. Энэ нь өөрчлөлт ороогүй ажлуудыг алгасаж, кэшлэгдсэн үр дүнг дахин ашиглах замаар бүтээх хугацааг хэмнэдэг.\n\nГэсэн хэдий ч fork репозитороос ирсэн pull request-уудын хувьд аюулгүй байдлын үүднээс шууд автоматаар ажиллахгүй. Тодруулбал, багийн гишүүн Vercel хяналтын самбараас зөвшөөрөл олгосны дараа л багийн CI эрхээр ажиллах юм.",
+ "published": "2026-12-01T20:13:00Z",
+ "added": "2026-12-01T23:01:10Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
