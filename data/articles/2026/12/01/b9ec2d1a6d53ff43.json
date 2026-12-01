@@ -1,0 +1,17 @@
+{
+ "id": "b9ec2d1a6d53ff43",
+ "subtopic": "anthropic",
+ "source": "Anthropic (Google News)",
+ "source_label": "CyberSecurityNews",
+ "url": "https://cybersecuritynews.com/claude-security-scans-to-github/",
+ "image": "http://cybersecuritynews.com/wp-content/uploads/2026/12/Claude-Security-Scans-to-GitHub.webp",
+ "title": "Anthropic Brings Claude Security Scans to GitHub Pull Requests",
+ "summary_en": "Anthropic has expanded its Claude Security plugin for Claude Code to scan GitHub pull requests for vulnerabilities before they merge.",
+ "title_mn": "Anthropic Claude Security-г GitHub Pull Request-д холбож, код шалгалтыг автоматжуулав",
+ "summary_mn": "Anthropic Claude Security plugin-ээ GitHub Actions дээр ажиллуулах боломжтой болгож, pull request бүрийг аюулгүй байдлын эмзэг байдлаар шалгана. Олдсон асуудалд засварын санал гаргаж, merge-ийг блоклох тохиргоотой. Бета хувилбар бөгөөд API эсвэл дэмжигдсэн клаудын үйлчилгээ шаардана.",
+ "body_mn": "Anthropic өөрийн Claude Security plugin-ийг Claude Code-д зориулж GitHub pull request-үүдийг merge хийхээс өмнө аюулгүй байдлын эмзэг байдлаар шалгах боломжтой болголоо. GitHub Actions интеграци нь өөрчлөлтийг шалгаад олдсон асуудлуудыг санал болгож буй засварын хамт тайлагнана. Тодорхой ноцтойн түвшин тогтоосон бол merge-ийг бүр зогсоож чадна.\n\nШинэчлэл нь 11-р сарын 30-ны өдөр гарсан бөгөөд хөгжүүлэгчид тестээ ажиллуулдаг, кодоо шалгадаг ижил урсгалд багтана. Full repository scan-д Claude агентууд аппликешны ажиллагааг ойлгож, эмзэг байдлыг хайж, баталгаажуулах тусдаа агентууд руу илгээнэ. Vulnerability Triage нь SARIF 2.1.0 форматтай одоо байгаа сканнерын анхааруулгыг кодтой нь тулгаж, баталгаажсан асуудлуудыг засварын дарааллаар жагсаана.\n\nПлагин бета шатанд байгаа. Төлбөртэй Claude хэрэглэгчид Claude Code дотор ажиллуулах боломжтой ч GitHub Actions job нь subscription нэвтрэлтийг дэмжихгүй, харин GitHub-hosted Linux runner болон Anthropic API эсвэл дэмжигдсэн үүлэн үйлчилгээний эрх шаардана. Anthropic сканд их токен зарцуулж болохыг анхааруулсан.\n\nХөгжүүлэгчдэд энэ нь PR шалгалтыг автоматжуулах боломж боловч бүх репозиторийн цэвэр байдлыг баталгаажуулдаггүй гэдгийг санах хэрэгтэй. Fork pull request-үүд анхдагчаар амжилтгүй болдог тул push эрхтэй хүмүүсийг итгэмжлэгдсэн байлгахыг Anthropic зөвлөж байна.",
+ "published": "2026-12-01T01:57:54Z",
+ "added": "2026-12-01T03:30:54Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}
