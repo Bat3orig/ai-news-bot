@@ -1,0 +1,17 @@
+{
+ "id": "02f2a05faa99dd0f",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/antigravity-subagent/",
+ "image": "https://images.flaviocopes.com/antigravity-subagent/og.jpg?v=844cbb5d",
+ "title": "How to call Google Antigravity (agy -p) as a subagent from Claude Code or Codex",
+ "summary_en": "Run Gemini 4 Neon through Google's unmodified agy CLI as a subagent from Claude Code or Codex, with real benchmarks, structured JSON output, and the gotchas I hit.",
+ "title_mn": "Google Antigravity-г Claude Code эсвэл Codex-оос дэд агент хэлбэрээр дуудах нь",
+ "summary_mn": "Google Antigravity үйлчилгээний нөхцөл шинэчлэгдснээр agy CLI-г Claude Code эсвэл Codex дотроос дэд агент байдлаар ашиглах боломжтой боллоо.",
+ "body_mn": "Google саяхан Antigravity үйлчилгээний нөхцөлдөө өөрчлөлт оруулж, unmodified agy CLI хэрэгслийг (agy -p headless горимыг оролруулан) өөр код бичих системээс дэд агент эсвэл хэрэгсэл болгон дуудахыг албан ёсоор зөвшөөрөв. Ингэснээр хөгжүүлэгчид Claude Code эсвэл Codex-ийг үндсэн удирдлагаа болгож байгаад, кодын хяналт болон архитектурын шалгалтыг Gemini 4 Neon руу шилжүүлэх боломжтой болж байна.\n\nҮүнийг тохируулахын тулд agy CLI-г өөрийн Google AI Pro эсвэл Ultra захиалгаараа нэг удаа нэвтэрч бэлтгэх шаардлагатай. Хэрэглэгчид --mode plan горимыг ашиглан сессийг засварлах горимгүй байлгаж, prompt дээрээ shell команд ажиллуулахгүй байхыг зааж өгөх замаар аюулгүй байдлаа хангана. Жишээ нь, src/plugins/remark-pele.mjs файлд код хяналт хийлгэхэд Gemini 4 Neon нь HTML wrapper болон virtual VFile дээр гарч болох TypeError зэрэг чухал эрсдэлүүдийг амжилттай илрүүлжээ.\n\nТуршилтаар gemini-4-neon-high загвар нь 9,787 thinking token зарцуулж илүү нарийн алдаанууд олсон бол gemini-4-neon-low нь хамаагүй хурдан хариу өгч байв. Хөгжүүлэгчид өдөр тутмын ажилдаа эдгээр агентуудыг хослуулан ашигласнаар ажлын хурдаа мэдэгдэхүйц нэмэгдүүлэх боломжтой.",
+ "published": "2026-12-01T07:45:00Z",
+ "added": "2026-12-01T08:01:01Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}
