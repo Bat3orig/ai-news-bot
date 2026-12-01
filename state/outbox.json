@@ -338,5 +338,45 @@
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "4c247c74953ea7e7",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "BetaNews",
+   "url": "https://betanews.com/article/anthropic-claude-lattice-cryptography-papers/",
+   "image": "https://media.betanews.com/uploads/2026/12/anthropic-cryptography-research-artwork.webp",
+   "title": "Claude models find theoretical attack on lattice encryption",
+   "summary_en": "Anthropic released four lattice cryptography papers from unreleased Claude models. The quantum attack is theoretical and poses no risk to encryption today.",
+   "title_mn": "Anthropic-ийн Claude модель lattice суурилсан криптографын эмзэг байдлыг илрүүлэв",
+   "summary_mn": "Anthropic компани lattice криптографын стандартуудад чиглэсэн квант алгоритмын талаарх судалгааны бүтээлүүдийг танилцууллаа. Шинэ загварууд ML-KEM болон ML-DSA стандартын математик суурьт онолын хувьд халдлага хийх боломжтойг харуулсан боловч өнөөдрийн системд бодит аюул учруулахгүй гэж дүгнэжээ.",
+   "body_mn": "Anthropic компани lattice суурилсан криптографын тухай дөрвөн онолын судалгааны өгүүллийг нийтэлж, түүний дотор Claude загваруудын тусламжтайгаар боловсруулсан квант алгоритмын үр дүнг танилцууллаа. Энэхүү алгоритм нь пост-квантын криптографын ML-KEM болон ML-DSA стандартуудын суурь математикийн бодлогод чиглэсэн ажээ.\n\nСудалгааны үр дүнгээс үзэхэд, түлхүүрийн хэмжээ хэт том байх шаардлагатай бөгөөд бодит амьдрал дээр ашиглагдаж буй системүүдэд ямар нэгэн шууд аюул учруулахгүй аж. Компанийн мэдээлснээр уг халдлага нь одоогийн аюулгүй байдлын системд практик нөлөөгүй бөгөөд зөвхөн бүтэцлэгдсэн lattice загваруудын ирээдүйн сул талыг үнэлэх хязгаарлагдмал сорил юм.\n\nУг бүтээлийг олон нийтэд зарлахаас өмнө АНУ-ын засгийн газар болон хараат бус криптографын экспертүүдээс бүрдсэн 21 хүний бүрэлдэхүүнтэй Cryptography Incident Review Group-т хянуулан шалгуулжээ. Шинжээчдийн баг уг халдлагыг амжилттай гүйцэтгэхэд маш их хэмжээний тооцооллын хүчин чадал шаардагдах бөгөөд одоогийн байдлаар аюулгүй байдалд эрсдэл учрахгүй гэж санал нэгджээ.\n\nЭнэхүү судалгаа нь хиймэл оюун ухааны модель шинжлэх ухаан болон криптографын судалгаанд хэрхэн хувь нэмэр оруулж болохыг харуулсан чухал алхам болж байна. Хөгжүүлэгчид болон судлаачид уг үр дүнг шалгаж, илүү бат бөх стандарт бүтээхэд GitHub дээрх Lean хэл дээрх албан ёсны баталгаажуулалтыг ашиглах боломжтой юм.",
+   "published": "2026-12-01T16:37:04Z",
+   "added": "2026-12-01T19:30:57Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "dd4f0b757b1a7c11",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "Unite.AI",
+   "url": "https://www.unite.ai/anthropic-launches-claude-managed-agents-beta-on-amazon-bedrock/",
+   "image": "https://www.unite.ai/wp-content/uploads/2026/12/anthropic-launches-claude-managed-agents-beta-on-amazon-bedrock.jpg",
+   "title": "Anthropic Launches Claude Managed Agents Beta on Amazon Bedrock",
+   "summary_en": "Anthropic brought Claude Managed Agents to Amazon Bedrock in beta on December 1, 2026, with AWS operating the service and billing usage, while AWS IAM controls access. The release makes Anthropic’s managed agent harness...",
+   "title_mn": "Anthropic компани Claude Managed Agents үйлчилгээгээ Amazon Bedrock дээр нэвтрүүллээ",
+   "summary_mn": "Anthropic компани Claude Managed Agents үйлчилгээгээ Amazon Bedrock дээр бета хувилбараар гаргалаа. AWS үүнийг удирдаж, төлбөр тооцоог хариуцах ба хөгжүүлэгчид автоматжуулсан урт хугацааны ажлуудад ашиглах боломжтой боллоо.",
+   "body_mn": "Anthropic компани өөрийн Claude Managed Agents үйлчилгээг Amazon Bedrock платформ дээр бета хэлбэрээр албан ёсоор нэвтрүүлж эхэлснийг зарлалаа. Энэхүү үйлчилгээг AWS компани бие даан ажиллуулж, тооцоо болон хэрэглэгчийн хандалтын удирдлагыг AWS IAM-ээр дамжуулан гүйцэтгэх юм.\n\nЭнэхүү шинэ боломж нь хөгжүүлэгчдэд олон цаг эсвэл минут үргэлжлэх урт хугацааны, бие даасан даалгавруудыг гүйцэтгэхэд шууд Messages API ашиглах шаардлагагүйгээр агентын ажиллагааг удирдах боломжийг олгож байна. Агент нь загвар, систем prompt, хэрэгслүүд болон MCP серверийн холболтуудаар тодорхойлогддог.\n\nBedrock орчинд ажиллах үед хэрэгслүүд нь хэрэглэгчийн AWS данс дотор ажиллах ба сесс бүр тусдаа контейнерт ажилладаг байна. Мөн Claude нь Bash командуудыг ажиллуулах, файл унших болон өөрчлөх, вэбээс мэдээлэл хайх зэрэг чадваруудыг эзэмшсэн байна.\n\nГэсэн хэдий ч уг үйлчилгээ нь Zero Data Retention шаардлагыг хангахгүй бөгөөд мэдээлэл хадгалагдахтай холбоотой тодорхой хязгаарлалтуудтай аж. Хөгжүүлэгчид өөрсдийн хэрэгцээнд тохируулан AWS бүсүүдэд уг үйлчилгээг туршиж, бета хувилбарын толгой хэсгийг тохируулан ашиглах боломжтой.",
+   "published": "2026-12-01T19:02:02Z",
+   "added": "2026-12-01T19:30:57Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 5
+  }
  }
 ]

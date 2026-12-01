@@ -1,0 +1,17 @@
+{
+ "id": "dd4f0b757b1a7c11",
+ "subtopic": "anthropic",
+ "source": "Anthropic (Google News)",
+ "source_label": "Unite.AI",
+ "url": "https://www.unite.ai/anthropic-launches-claude-managed-agents-beta-on-amazon-bedrock/",
+ "image": "https://www.unite.ai/wp-content/uploads/2026/12/anthropic-launches-claude-managed-agents-beta-on-amazon-bedrock.jpg",
+ "title": "Anthropic Launches Claude Managed Agents Beta on Amazon Bedrock",
+ "summary_en": "Anthropic brought Claude Managed Agents to Amazon Bedrock in beta on December 1, 2026, with AWS operating the service and billing usage, while AWS IAM controls access. The release makes Anthropic’s managed agent harness...",
+ "title_mn": "Anthropic компани Claude Managed Agents үйлчилгээгээ Amazon Bedrock дээр нэвтрүүллээ",
+ "summary_mn": "Anthropic компани Claude Managed Agents үйлчилгээгээ Amazon Bedrock дээр бета хувилбараар гаргалаа. AWS үүнийг удирдаж, төлбөр тооцоог хариуцах ба хөгжүүлэгчид автоматжуулсан урт хугацааны ажлуудад ашиглах боломжтой боллоо.",
+ "body_mn": "Anthropic компани өөрийн Claude Managed Agents үйлчилгээг Amazon Bedrock платформ дээр бета хэлбэрээр албан ёсоор нэвтрүүлж эхэлснийг зарлалаа. Энэхүү үйлчилгээг AWS компани бие даан ажиллуулж, тооцоо болон хэрэглэгчийн хандалтын удирдлагыг AWS IAM-ээр дамжуулан гүйцэтгэх юм.\n\nЭнэхүү шинэ боломж нь хөгжүүлэгчдэд олон цаг эсвэл минут үргэлжлэх урт хугацааны, бие даасан даалгавруудыг гүйцэтгэхэд шууд Messages API ашиглах шаардлагагүйгээр агентын ажиллагааг удирдах боломжийг олгож байна. Агент нь загвар, систем prompt, хэрэгслүүд болон MCP серверийн холболтуудаар тодорхойлогддог.\n\nBedrock орчинд ажиллах үед хэрэгслүүд нь хэрэглэгчийн AWS данс дотор ажиллах ба сесс бүр тусдаа контейнерт ажилладаг байна. Мөн Claude нь Bash командуудыг ажиллуулах, файл унших болон өөрчлөх, вэбээс мэдээлэл хайх зэрэг чадваруудыг эзэмшсэн байна.\n\nГэсэн хэдий ч уг үйлчилгээ нь Zero Data Retention шаардлагыг хангахгүй бөгөөд мэдээлэл хадгалагдахтай холбоотой тодорхой хязгаарлалтуудтай аж. Хөгжүүлэгчид өөрсдийн хэрэгцээнд тохируулан AWS бүсүүдэд уг үйлчилгээг туршиж, бета хувилбарын толгой хэсгийг тохируулан ашиглах боломжтой.",
+ "published": "2026-12-01T19:02:02Z",
+ "added": "2026-12-01T19:30:57Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}
