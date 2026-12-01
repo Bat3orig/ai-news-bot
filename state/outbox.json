@@ -398,5 +398,25 @@
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "8f2a2d0a4f4e6653",
+   "subtopic": "vercel-cloud",
+   "source": "Vercel",
+   "source_label": "Vercel",
+   "url": "https://vercel.com/changelog/vercel-security-deep-scans",
+   "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/67DNKrXdJrBBxboEckL2sB/b38b6ebc78b429841922765a8e0fcbb9/security-review-now-supports-deep-scans.png",
+   "title": "Security Review now supports Deep Scans",
+   "summary_en": "Vercel Security Review can now run Deep Scans, which review your entire codebase for vulnerabilities. Scans can be run on a repository or project. For projects, a Deep Scan reviews the root directory and the local packages it depends on in the same repository. For repositories, a Deep Scan reviews all of the code in a repository, including code not deployed by projects. How Deep Scans work A Deep Scan snapshots your default branch, splits the code that can run into partitions, and reviews each partition with its own Security Review agent. Agents run in parallel and read each file’s commit…",
+   "title_mn": "Vercel Security Review бүх кодоос эмзэг байдал хайх Deep Scans горим нэмлээ",
+   "summary_mn": "Vercel-ийн Security Review систем кодын санг бүхэлд нь шалгах Deep Scans функцийг танилцууллаа. AI агентууд эх код болон коммитын түүхийг зэрэгцээ шинжлэн эмзэг байдлыг илрүүлдэг бөгөөд Vercel CLI-ээр эхлүүлэх боломжтой.",
+   "body_mn": "Vercel платформ Security Review хэрэгсэлдээ төсөл болон репозиторын бүх кодоос эмзэг байдлыг илрүүлэх Deep Scans боломжийг нэмлээ. Төслийн түвшний шалгалт нь үндсэн сан болон дотоод хамааралтай багцуудыг хамардаг бол репозиторын түвшний шалгалт нь деплой хийгдээгүй кодыг ч үлдээлгүй бүрэн шалгадаг байна.\n\nDeep Scan нь default салбарын хуулбарыг авч, кодыг хэд хэдэн хэсэгт хуваан тус бүрд нь бие даасан аюулгүй байдлын агент ажиллуулдаг. Эдгээр агентууд нь кодыг ажиллуулахгүйгээр зөвхөн эх код болон коммитын түүхийг шинжилдэг тул өмнө нь байсан хандалтын эрхийн шалгалтыг санамсаргүй устгасан зэрэг эрсдэлтэй өөрчлөлтүүдийг илрүүлэх боломжтой.\n\nШалгалтыг Vercel дашбордоос гадна шинэчлэгдсэн Vercel CLI-ээр дамжуулан vercel security scan командаар бэлдэж, эхлүүлнэ. Шалгалтыг эхлүүлэхээс өмнө хуваалтын тоо болон тооцоолсон зардал нь тодорхой харагдах бөгөөд өмнөх шалгалтаас хойш өөрчлөгдөөгүй хэсгүүдийг алгасаж хугацаа, зардлаа хэмнэдэг байна.",
+   "published": "2026-12-01T00:00:00Z",
+   "added": "2026-12-01T22:01:02Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 3
+  }
  }
 ]
