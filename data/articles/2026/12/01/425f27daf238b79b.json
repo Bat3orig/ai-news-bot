@@ -1,0 +1,17 @@
+{
+ "id": "425f27daf238b79b",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/byok-teams-on-ai-gateway-can-now-use-their-own-keys-for-fallback",
+ "image": "https://vercel.com/api/dynamic-og?title=BYOK%20teams%20on%20AI%20Gateway%20can%20now%20use%20their%20own%20keys%20for%20fallback&format=changelog",
+ "title": "BYOK teams on AI Gateway can now use their own keys for fallback",
+ "summary_en": "Teams that bring their own provider keys (BYOK) on AI Gateway can now fall back to their own keys instead of Vercel keys. By default, if a request on your provider keys fails, AI Gateway retries it on Vercel keys. You can now turn off fallback to Vercel keys so that failed requests retry only on your own keys. You can now choose to use your own keys for fallback requests. For teams with strict compliance requirements, such as HIPAA, or provider agreements that keep all usage on their own accounts, this lets them use AI Gateway as one API across every provider, without sending a single…",
+ "title_mn": "Vercel AI Gateway дээр хувийн түлхүүрээр нөөцлөх (fallback) тохиргоо нэмэгдлээ",
+ "summary_mn": "BYOK ашигладаг багууд одоо AI Gateway дээр Vercel-ийн түлхүүрийн оронд өөрсдийн үйлчилгээ үзүүлэгчийн түлхүүрээр хүсэлтийг давтан оролцуулах боломжтой боллоо.",
+ "body_mn": "Vercel платформын шинэчлэлтээр BYOK (Bring Your Own Key) ашигладаг багуудад зориулсан чухал боломж нэмэгдлээ. Өмнө нь провайдерийн хүсэлт амжилтгүй болоход Vercel-ийн түлхүүр рүү автоматаар шилжиж дахин оролддог байсан бол одоо энэ нөөцлөх (fallback) үйлдлийг болиулж, зөвхөн өөрсдийн хувийн түлхүүрийг ашиглахаар тохируулах боломжтой боллоо.\n\nЭнэхүү шинэчлэлт нь HIPAA болон бусад өгөгдөл хамгааллын хатуу шаардлагатай компаниудад маш чухал юм. Ингэснээр ямар ч хүсэлт Vercel-ийн түлхүүрээр дамжихгүйгээр бүрэн хяналтад байх бөгөөд дата төв болон үйлчилгээний аюулгүй байдлаа бүрэн хангах боломжийг олгож байна.\n\nХэрэглэхийн тулд хөгжүүлэгчид хяналтын самбар дахь AI Gateway Settings хэсэг рүү орж, Fallback to Vercel Keys тохиргоог унтраахад хангалттай. Хувийн түлхүүрээр fallback хийхэд амжилттай хүсэлт бүрт 1,000 хүсэлт тутамд $0.20-ийн төлбөртэй байх ба эрх идэвхжүүлсэн байх шаардлагатай.",
+ "published": "2026-12-01T08:00:00Z",
+ "added": "2026-12-01T20:01:01Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
