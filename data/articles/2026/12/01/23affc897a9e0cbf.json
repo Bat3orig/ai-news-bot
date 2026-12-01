@@ -1,0 +1,17 @@
+{
+ "id": "23affc897a9e0cbf",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/unity-mcp-80",
+ "image": "https://opengraph.githubassets.com/1/coplaydev/unity-mcp",
+ "title": "Let your LLM drive the Unity Editor through MCP",
+ "summary_en": "You've probably had this experience: you're deep in a Unity session, you know exactly what you want—a cube at the origin with a Rigidbody, a new scene, a script tweak—and yet you're still clicking through menus to make it happen. What if you could just ask? That's the premise behind MCP for Unity, a... GitHub Repository: https://github.com/coplaydev/unity-mcp",
+ "title_mn": "MCP for Unity: ИИ туслахаар Unity Editor-ийг удирдах нь",
+ "summary_mn": "MCP for Unity нь хөгжүүлэгчдэд хиймэл оюун ухааны тусламжтайгаар Unity хөдөлгүүр дээр объект үүсгэх, код засварлах болон тайлбар хийх ажлыг автоматжуулах боломж олгоно.",
+ "body_mn": "MCP for Unity бол хиймэл оюун ухааны туслахуудыг Unity Editor-тэй Model Context Protocol (MCP) ашиглан холбодог нээлттэй эх сурвалжтай төсөл юм. Энэ нь Claude, Cursor, VS Code болон бусад ИИ клиентүүдээр дамжуулан Unity дотор сцен барих, C# скрипт засах, тест гүйцэтгэх ажлыг энгийн ярианы хэлээр хийх боломжийг олгодог.\n\nТөсөл нь 50 гаруй зорилтот MCP хэрэгслийг агуулсан бөгөөд Unity Package Manager-ээр дамжуулан хялбархан суулгах боломжтой. Хөгжүүлэгчид тухайн хэрэгслийн тусламжтайгаар хөдөлгөөнт дүрс, UI болон туршилтын хэсгүүдийг удирдах боломжтой.\n\nЭнэ нь тоглоом хөгжүүлэгчдийн өдөр тутмын давтагддаг ажлуудыг автоматжуулж, бүтээмжийг эрс нэмэгдүүлэх ач холбогдолтой шийдэл юм.",
+ "published": "2026-12-01T06:05:52Z",
+ "added": "2026-12-01T07:30:51Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
