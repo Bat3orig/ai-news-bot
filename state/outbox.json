@@ -138,5 +138,105 @@
    "ai": "claude:claude-haiku-5-5",
    "score": 3
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "6d6e37f3f558e83b",
+   "subtopic": "vercel-cloud",
+   "source": "Vercel",
+   "source_label": "Vercel",
+   "url": "https://vercel.com/changelog/vercel-egress-firewall-is-available-in-private-beta",
+   "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/4dAWRcmD2pTqfiWxl31WHz/5e63862eda8e0f96423d2f62d64c4fac/Pasted_2026-11-24_at_11.47.24_AM.png",
+   "title": "Vercel Egress Firewall is available in private beta",
+   "summary_en": "Vercel Egress Firewall is now available in private beta, giving teams centralized control over where their applications and AI agents can send data. It lets teams define reusable security policies and enforce them consistently across Vercel Functions and Sandboxes. With Egress Firewall, teams can: Control outbound traffic: Allow or block connections to specific domains and IP addresses to prevent data from reaching unintended destinations. Centralize security policies: Define an egress policy once and apply it across multiple projects and workloads, without configuring networking…",
+   "title_mn": "Vercel Egress Firewallprivate beta хэлбэрээр нээгдлээ",
+   "summary_mn": "Vercel Egress Firewall нь багуудад аппликейшн болон AI агентуудынхаа гадагш илгээх өгөгдлийг төвлөрсөн байдлаар хянах боломжийг олгож байна. Энэ нь аюулгүй байдлын бодлогыг олон төсөл дээр нэгдмэл байдлаар хэрэгжүүлэх боломж өгөх юм.",
+   "body_mn": "Vercel платформоос хөгжүүлэгчдэд зориулсан шинэ боломж болох Vercel Egress Firewall-ийг private beta хэлбэрээр зарлалаа. Энэхүү хэрэгсэл нь багуудад аппликейшн болон AI агентуудын гадагш холбогдох сүлжээний урсгалыг төвлөрсөн байдлаар хянах, хязгаарлах боломжийг олгодог байна.\n\nШинэ боломжийн тусламжтайгаар тодорхой домэйн болон IP хаягууд руу холбогдох холболтыг зөвшөөрөх эсвэл хаах замаар өгөгдөл санаанд ороогүй газруудад алдагдахаас урьдчилан сэргийлнэ. Аюулгүй байдлын бодлогыг нэг удаа тодорхойлоод олон төсөл болон ажлын ачаалал дээр дэд бүтцийн нэмэлт тохиргоо хийхгүйгээр шууд хэрэгжүүлэх боломжтой.\n\nМөн гарч буй холболтуудыг хянах, хаагдсан урсгалыг шалгах, бодлогын өөрчлөлтийг мөрдөх зэрэг аудитын боломжуудтай. Egress Firewall нь Secure Compute үйлчилгээтэй интеграцчилснаар гадагш гарах урсгалыг тусгай зориулалтын сүлжээгээр дамжуулан чиглүүлэх боломжийг бүрдүүлж байна.",
+   "published": "2026-12-01T00:00:00Z",
+   "added": "2026-12-01T17:30:51Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "11e5e82d02ce3504",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "Yahoo Tech",
+   "url": "https://tech.yahoo.com/ai/claude/articles/anthropic-ai-finds-theoretical-ways-040105159.html",
+   "image": "https://s.yimg.com/lo/mysterio/api/d79a7c12ec90dc16ffac61c408f289a9caa54565118d2c0722ca379ce6bc8544/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcnn_business_articles_218%2Fe2f7c28839c76bb9e698fe3a0129770f.jpg_up.jpg",
+   "title": "Anthropic’s AI finds theoretical ways to attack data-protecting encryption",
+   "summary_en": "Anthropic announced Monday that it had achieved a mathematical breakthrough with potentially important implications for the future of cybersecurity – but experts say that future is still a way’s off.",
+   "title_mn": "Anthropic-ийн Claude загварууд квант шифрлэлтийг шалгах онолын арга олов",
+   "summary_mn": "Anthropic компани квант тооцоололд тэсвэртэй байхаар бүтээгдсэн криптографийн системд онолын хувьд нөлөөлөхүйц математикийн судалгаа гаргаснаа зарлав. Гэсэн хэдий ч энэ нь одоогийн өдөр тутмын аюулгүй байдалд бодит аюул учруулахгүй гэдгийг мэргэжилтнүүд онцоллоо.",
+   "body_mn": "Anthropic компани кибер аюулгүй байдлын ирээдүйд чухал нөлөө үзүүлж болох математикийн судалгааны үр дүнг танилцууллаа. Тус компанийн шинэ, олон нийтэд дэлгээгүй Claude загварууд нь ирээдүйн квант компьютерийн дайралтаас хамгаалахад зориулагдсан lattice суурилсан криптографийн системд сул тал байгаа эсэхийг судлахад ашиглагдсан байна.\n\nСудалгааны хүрээнд маш хүчирхэг квант компьютер онолын хувьд шифрлэлтийг хэрхэн довтолж болохыг харуулсан математикийн баталгаа болон дөрвөн өгүүлэл нийтэлжээ. Энэхүү ололт нь хиймэл оюун ухаан криптографийн суурь зарчмуудыг сориход хэрхэн тусалж болохыг харуулсан томоохон алхам юм.\n\nГэсэн хэдий ч мэргэжилтнүүд болон бие даасан криптографчдын бүлэг уг халдлага нь бодит байдал дээр маш их тооцооллын хүч шаардах бөгөөд одоо ашиглагдаж буй пост-квант стандартад ямар нэгэн шууд аюул учруулахгүй гэж дүгнэжээ. Anthropic компани өөрсдийн олж илрүүлсэн үр дүнг АНУ-ын засгийн газар болон холбогдох мэргэжилтнүүдэд урьдчилан хуваалцсан байна.",
+   "published": "2026-12-01T04:01:00Z",
+   "added": "2026-12-01T17:30:51Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "2762668a75586848",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "ExecutiveBiz",
+   "url": "https://www.executivebiz.com/articles/anthropic-claude-mythos-5-2-aws-govcloud",
+   "image": "",
+   "title": "Anthropic Opens Claude Mythos 5.2 to Vetted Government Cyber Teams in AWS GovCloud",
+   "summary_en": "",
+   "title_mn": "Anthropic Claude Mythos 5.2 загвараа AWS GovCloud дахь засгийн газрын багуудад нээлээ",
+   "summary_mn": "Anthropic компани өөрийн Claude Mythos 5.2 загвараа AWS GovCloud орчинд шаардлага хангасан засгийн газрын кибер аюулгүй байдлын багуудад ашиглах боломжтой болгожээ.",
+   "body_mn": "Anthropic компани өөрийн дэвшилтэт Claude Mythos 5.2 загвараа AWS GovCloud орчин дахь тусгайлан шалгагдсан засгийн газрын кибер аюулгүй байдлын багуудад нээж өгсөн байна. Энэхүү алхам нь төрийн байгууллагуудад өндөр түвшний аюулгүй орчинд AI хэрэгслүүдийг ашиглан кибер аюулгүй байдлын сорилтуудыг шийдвэрлэх боломжийг олгох юм.\n\nAWS GovCloud дотор уг загвар байршсанаар засгийн газрын агентлагууд болон аюулгүй байдлын мэргэжилтнүүд өгөгдлийн нууцлалын өндөр шаардлагыг хангасан орчинд ажиллах нөхцөлтэй болж байна. Энэ нь төрийн салбарт хиймэл оюун ухааныг дэвшилтэт түвшинд нэвтрүүлэх чухал алхам болж байна.",
+   "published": "2026-12-01T16:52:21Z",
+   "added": "2026-12-01T17:30:51Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "4f8d22f88240f7e4",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "TechTarget",
+   "url": "https://www.techtarget.com/news/anthropics-ai-quantum-findings-put-future-encryption-under-scrutiny/876011/",
+   "image": "https://imgproxy.divecdn.com/bPhRB5d-b9jQvTyTwPPw6cxu4c_IYSEyyMbDAtB8N-8/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9DbGF1ZGVfRWNwUHljVi5qcGc=.webp",
+   "title": "Anthropic’s AI quantum findings put future encryption under scrutiny",
+   "summary_en": "Anthropic’s Claude discovered a theoretical quantum attack on ML-KEM and ML-DSA, highlighting AI’s role in cryptanalysis and post-quantum readiness.",
+   "title_mn": "Anthropic-ийн квант шифрлэлтийн судалгаа ирээдүйн аюулгүй байдлыг анхааруулав",
+   "summary_mn": "Anthropic компани post-quantum криптографийн стандарт руу чиглэсэн хиймэл оюун ухаанаар бүтээгдсэн квант алгоритмын судалгааг танилцууллаа. Энэ нь одоогийн хамгаалалтад шууд аюул учруулахгүй ч AI-ийн криптографийн судалгаа дахь үүргийг тэлж байна.",
+   "body_mn": "Anthropic компани ML-KEM болон ML-DSA зэрэг NIST-ийн баталсан post-quantum криптографийн стандарт алгоритмуудын суурь математикт сорилт болохуйц квант алгоритмын судалгааг дөрвөн өгүүлэл болгон нийтэлжээ. Эдгээр стандарт нь ирээдүйн квант компьютерийн дайралтаас өгөгдлийг хамгаалах зорилготой юм.\n\nКомпанийн мэдээлснээр уг шинэ алгоритм нь одоо ашиглагдаж буй стандартуудад ямар нэгэн практик аюул учруулахгүй аж. Гэсэн хэдий ч криптографийн инцидэнтийг хянах бүлэг (CIRG) уг халдлагыг гүйцэтгэхэд асар их буюу галактикийн хэмжээний квант тооцооллын хүчин чадал шаардагдахыг тэмдэглэжээ.\n\nСудалгааны хүрээнд Claude загвар нь математикийн үр дүнг гаргахаас гадна тэдгээрийг Lean 4 хэл рүү хөрвүүлж баталгаажуулсан байна. Энэ нь аж ахуйн нэгжүүдэд ирээдүйн квант аюул заналхийлэлд бэлтгэх, криптографийн өөрчлөлт хийх шаардлагатай эсэхийг сайтар нягтлах шаардлагатайг харуулж байна.",
+   "published": "2026-12-01T16:54:59Z",
+   "added": "2026-12-01T17:30:51Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "44bff40c9fe9a872",
+   "subtopic": "gemini",
+   "source": "Google DeepMind",
+   "source_label": "Google DeepMind",
+   "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png",
+   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+   "summary_en": "CellGemma predicts how human cells respond to candidate treatments to help researchers prioritize cancer therapy strategies.",
+   "title_mn": "Google DeepMind хавдрын судалгааг хурдасгах CellGemma загварыг танилцууллаа",
+   "summary_mn": "Google DeepMind хүний эс эмчилгээнд хэрхэн хариу үйлдэл үзүүлдэг болохыг урьдчилан таамаглах зорилготой CellGemma нээлттэй суурь загвараа танилцууллаа. Энэхүү загвар нь судлаачдад олон мянган эмийн туршилтыг виртуал орчинд хурдан хийх боломж олгоно.",
+   "body_mn": "Google DeepMind компани хүний эс эмчилгээний кандидатуудад хэрхэн хариу үйлдэл үзүүлэхийг урьдчилан таамаглах шинэ нээлттэй суурь загвар болох CellGemma-г олон нийтэд зарлалаа. Энэхүү загвар нь био-судлаачдад олон мянган эм болон ген боловсруулах стратегиудыг виртуал хэлбэрээр хурдан бөгөөд хямд зардалтайгаар шалгах боломжийг олгодог.\n\nCellGemma нь Gemma 4 E4B архитектур дээр суурилсан бөгөөд асар том үүлэн тооцооллын кластер шаардалгүйгээр ердийн ажлын станцын GPU дээр шууд ажиллах чадвартай юм. 564 сая гаруй эсийн төлөв дээр суурилж бэлтгэгдсэн уг загвар нь генетикийн олон өөрчлөлтийг хослуулан судлах, хорт хавдар эмчилгээг хэрхэн даван туулж буйг ойлгоход тусалдаг.\n\nЭрдэм шинжилгээний түншүүдтэйгээ хамтран уг загварын таамаглалыг лабораторийн түвшинд туршиж үзэхэд өмнө нь эмэнд тэсвэртэй байсан хавдрын эсийг CAR T дархлаа эмчилгээнд мэдтөмтгий болгох шинэ эмүүдийг амжилттай тодорхойлжээ. Энэ нь эмийн туршилтын уламжлалт удаан бөгөөд өндөр өртөгтэй явцыг эрс хурдасгах ач холбогдолтой юм.",
+   "published": "2026-12-01T17:01:46Z",
+   "added": "2026-12-01T17:30:51Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 5
+  }
  }
 ]
