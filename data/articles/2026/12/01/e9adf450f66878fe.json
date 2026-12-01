@@ -1,0 +1,17 @@
+{
+ "id": "e9adf450f66878fe",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/gitleaks/",
+ "image": "https://images.flaviocopes.com/gitleaks/og.jpg?v=302779a0",
+ "title": "Scan your repo for leaked secrets with gitleaks before an agent pushes",
+ "summary_en": "Use gitleaks to find API keys in Git history and files, tune it with a config, and block commits and pushes from coding agents with hooks and CI.",
+ "title_mn": "AI агент кодолж байхад түлхүүр алдахаас урьдчилан сэргийлэх нь",
+ "summary_mn": "AI код бичих хэрэгслүүд болон агентууд Git түүхэнд санамсаргүйгээр API түлхүүр эсвэл нууц мэдээлэл үлдээх эрсдэлтэй байдаг. gitleaks хэрэгслийг git commit болон CI/CD урсгалд холбосноор эдгээр нууц мэдээллийг автоматаар илрүүлж зогсоох боломжтой.",
+ "body_mn": "Код бичих агентууд болон AI туслахууд S3 upload тохируулах эсвэл тест хийх явцдаа API түлхүүр, access token зэрэг нууц мэдээллийг код эсвэл .env файл руу санамсаргүйгээр бичиж commit хийх тохиолдол олон гардаг. Нэгэнт git түүхэнд орсон нууц түлхүүрийг дараагийн commit дээр устгасан ч түүхэнд үлддэг нь аюулгүй байдлын томоохон эрсдэл болдог.\n\nOpen source gitleaks хэрэгсэл нь git түүх, диск дээрх файлууд болон stdin-ээр дамжуулан код дахь нууц мэдээллийг сканнердаж илрүүлдэг. Уг хэрэгсэл нь 222 гаруй суурь дүрэм, regex болон entropy буюу санамсаргүй байдлын шинжилгээг ашиглан нууц түлхүүрийг маш хурдан шүүж тогтоодог байна. Мөн base64 зэргээр кодолсон текпийг хүртэл задлан шалгах чадвартай.\n\nХөгжүүлэгчид gitleaks git болон gitleaks protect команд ашиглан git commit, push болон CI урсгалдаа урьдчилан сэргийлэх байдлаар суулгаж өгөх хэрэгтэй. Ингэснээр AI агент кодолж байх явцдаа нууц түлхүүр Git систем рүү алдахаас бүрэн хамгаалагдах юм.",
+ "published": "2026-12-01T14:00:00Z",
+ "added": "2026-12-01T14:30:56Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}
