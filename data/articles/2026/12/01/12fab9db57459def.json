@@ -1,0 +1,17 @@
+{
+ "id": "12fab9db57459def",
+ "subtopic": "css-web",
+ "source": "CSS-Tricks",
+ "source_label": "CSS-Tricks",
+ "url": "https://css-tricks.com/almanac/functions/a/alpha/",
+ "image": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp",
+ "title": "alpha()",
+ "summary_en": "The CSS alpha() function takes a relative color and adds transparency to it. alpha() originally handwritten and published with love on CSS-Tricks . You should really get the newsletter as well.",
+ "title_mn": "CSS alpha() функц нь өнгөнд тунгалагшил нэмэх шинэ боломжийг олгож байна",
+ "summary_mn": "CSS-ийн alpha() функц нь relative color синтакс ашиглан өнгөнд тунгалагшил нэмдэг. Named color болон design token-той хамт ашиглах боломжтой. Браузерын дэмжлэг Newly Available статустай болсон.",
+ "body_mn": "CSS-ийн alpha() функц нь харьцангуй өнгө авч түүнд тунгалаг байдал нэмдэг. Энэ нь named color-тэй ажиллах боломжтой бөгөөд ихэвчлэн hex эсвэл өнгөний функцээр хийх ёстой ажлыг хялбаршуулдаг.\n\nЖишээ нь дизайн token нь өнгөний утгатай бол түүнийг холбоосын доош зураасанд эсвэл background-color-д ашиглаж, light болон dark горимд тохируулах боломжтой. Мөн тунгалагшил аль хэдийн тодорхойлогдсон токеныг өөрчлөхгүйгээр илүү тунгалаг болгож чадна.\n\nФункцийн синтакс нь alpha-value хэлбэрийн тоо эсвэл хувь байж болно. calc() функцтэй хослуулан эх өнгөний alpha утгаас харьцангуй тооцоолол хийх боломжтой.\n\nУнших ёстой зүйл бол энэ функц CSS Color Module Level 5-д тодорхойлогдсон боловч одоогоор Editor's Draft байгаа явдал юм. Тиймээс хэрэглэхийн өмнө браузерын дэмжлэг болон стандартын өөрчлөлтийг шалгах нь зүйтэй.",
+ "published": "2026-12-01T17:39:54Z",
+ "added": "2026-12-01T18:01:04Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}

@@ -238,5 +238,45 @@
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 5
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "98ea31ff5a424093",
+   "subtopic": "anthropic",
+   "source": "Hacker News",
+   "source_label": "Hacker News",
+   "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+   "image": "https://weli.dev/images/social_card_bg_hu_656ba5a49c23f352.webp",
+   "title": "Anthropic suspended us in the most critical time of the year",
+   "summary_en": "Article URL: https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/ Comments URL: https://news.ycombinator.com/item?id=50716345 Points: 149 # Comments: 106",
+   "title_mn": "Anthropic нэг AI support agent компанийн Claude хандалтыг хаажээ",
+   "summary_mn": "Онлайн дэлгүүрт зориулсан AI support agent бүтээгч нэг стартап Anthropic-ийн Claude загвартаа хандах эрхээ гэнэт алдсан гэж мэдээлсэн. Компани distillation сэжигтэй гэж үзэн, тестийн трафикаа тайлбарласан ч хариу ирээгүй. Тэд fallback загвар ашигласнаар үйлчилгээгээ хадгалсан.",
+   "body_mn": "Нийтлэлийн зохиогч Claude загвараа ашигладаг AI support agent бүтээдэг компанийн нэр юм. Black Friday-ийн дараах долоо хоног тэдний хувьд хамгийн хүнд үе байсан. Тэр үед Anthropic-ийн Trust & Safety баг inference провайдераараа дамжуулан трафик Usage Policy-тэй нийцэхгүй байна гэж имэйл илгээж, 24 цагийн дотор тайлбар өгөхийг шаардсан.\n\nТэдний хэлснээр сэжигтэй гэсэн трафик нь тестийн багц байжээ. Агент шинэчлэхээс өмнө тогтмол скриптэн харилцаануудыг хуучин болон шинэ хувилбар дээр ажиллуулж, загвараар хариултыг үнэлдэг. Ийм давтамжтай ижил төстэй хүсэлт илгээх нь automated шинжилгээнд сэжигтэй харагдсан байж болох гэж тэд үзэж байна. Тэд түлхүүрийн мэдээлэл, prompt-ууд, гаралтыг хэзээ ч сургалтанд ашиглаагүйгээ нотолж, тусдаа түлхүүр зөвшөөрөх саналыг ч тавьжээ.\n\nАнтропик хариу өгөөгүй бөгөөд нэг долоо хоногийн дараа загвар бүрмөсөн хаагдсан. Харин компанийн архитектур нэг загвар эсвэл нэг провайдерээс хамаарахгүйгээр бүх дуудлагад өөр загварын бүлэгт fallback хийсэн тул үйлчлүүлэгчдэд алдагдал гарсангүй. Тэд хуучин Claude загварт түр шилжсэн байна.\n\nХөгжүүлэгчдэд энэ нь сургамжтай. Бусдын загварт суурилсан системд хамгаалалтын давхар хангах шаардлагатай бөгөөд API хандалт гэнэт хаагдаж болзошгүйг анхаарах хэрэгтэй.",
+   "published": "2026-12-01T15:41:50Z",
+   "added": "2026-12-01T18:01:04Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "12fab9db57459def",
+   "subtopic": "css-web",
+   "source": "CSS-Tricks",
+   "source_label": "CSS-Tricks",
+   "url": "https://css-tricks.com/almanac/functions/a/alpha/",
+   "image": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp",
+   "title": "alpha()",
+   "summary_en": "The CSS alpha() function takes a relative color and adds transparency to it. alpha() originally handwritten and published with love on CSS-Tricks . You should really get the newsletter as well.",
+   "title_mn": "CSS alpha() функц нь өнгөнд тунгалагшил нэмэх шинэ боломжийг олгож байна",
+   "summary_mn": "CSS-ийн alpha() функц нь relative color синтакс ашиглан өнгөнд тунгалагшил нэмдэг. Named color болон design token-той хамт ашиглах боломжтой. Браузерын дэмжлэг Newly Available статустай болсон.",
+   "body_mn": "CSS-ийн alpha() функц нь харьцангуй өнгө авч түүнд тунгалаг байдал нэмдэг. Энэ нь named color-тэй ажиллах боломжтой бөгөөд ихэвчлэн hex эсвэл өнгөний функцээр хийх ёстой ажлыг хялбаршуулдаг.\n\nЖишээ нь дизайн token нь өнгөний утгатай бол түүнийг холбоосын доош зураасанд эсвэл background-color-д ашиглаж, light болон dark горимд тохируулах боломжтой. Мөн тунгалагшил аль хэдийн тодорхойлогдсон токеныг өөрчлөхгүйгээр илүү тунгалаг болгож чадна.\n\nФункцийн синтакс нь alpha-value хэлбэрийн тоо эсвэл хувь байж болно. calc() функцтэй хослуулан эх өнгөний alpha утгаас харьцангуй тооцоолол хийх боломжтой.\n\nУнших ёстой зүйл бол энэ функц CSS Color Module Level 5-д тодорхойлогдсон боловч одоогоор Editor's Draft байгаа явдал юм. Тиймээс хэрэглэхийн өмнө браузерын дэмжлэг болон стандартын өөрчлөлтийг шалгах нь зүйтэй.",
+   "published": "2026-12-01T17:39:54Z",
+   "added": "2026-12-01T18:01:04Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
  }
 ]
