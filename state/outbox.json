@@ -2,206 +2,6 @@
  {
   "kind": "article",
   "article": {
-   "id": "757d295df471dd78",
-   "subtopic": "gemini",
-   "source": "Google Developers Blog",
-   "source_label": "Google Developers Blog",
-   "url": "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-1-scaling-to-8k-chips/",
-   "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Ironwood_header_banner.2e16d0ba.fill-1200x600.jpg",
-   "title": "Benchmarking MoE Training on Ironwood, Part 1: Scaling to 8K Chips",
-   "summary_en": "This blog post details how to benchmark and scale large Mixture-of-Experts (MoE) models like DeepSeek-V3 up to 8,192 Ironwood chips using MaxText and JAX. It highlights developer strategies such as combining heavy Fully Sharded Data Parallelism (FSDP) with Expert Parallelism (EP), integrating FP8 quantization to slash communication overhead, and applying custom kernel optimizations like GMM v2 and splash attention to maximize training efficiency.",
-   "title_mn": "Google Cloud TPU Ironwood ашиглан DeepSeek-V3 загварыг сургаж туржив",
-   "summary_mn": "Google компани өөрийн долоо дахь үеийн Ironwood (TPU7x) чип дээр 671 тэрбум параметр бүхий DeepSeek-V3 MoE загварыг амжилттай сургаж, үр дүнгээ хуваалцлаа.",
-   "body_mn": "Google компани өөрийн долоо дахь үеийн Ironwood (TPU7x) чипийг ашиглан 671 тэрбум параметр бүхий DeepSeek-V3 Mixture-of-Experts загварыг сургах тест хийсэн тухайгаа мэдээллээ. Энэхүү туршилтаар 8,192 ширхэг чипийг холбож, загварыг ердөө 1.70 минутад сургасан байна.\n\nIronwood чип бүр 4,614 TFLOP/s FP8 тооцоолох хүчин чадалтай бөгөөд нэг под нь 9,216 хүртэлх чипийг хооронд нь холбох боломжтой юм. Судалгааны баг MaxText болон JAX фреймворкийг ашиглан FSDP болон EP аргыг хослуулан хөгжүүлжээ. Ингэснээр хэрхэн том хэмжээний MoE загваруудын сургалтын үр ашгийг нэмэгдүүлэх боломжтойг харуулсан нь хөгжүүлэгчдэд чухал туршлага болж байна.",
-   "published": "2026-11-30T17:30:57Z",
-   "added": "2026-11-30T17:30:57Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "87b19ecdfdede591",
-   "subtopic": "ai-devtools",
-   "source": "GitHub Blog",
-   "source_label": "GitHub Blog",
-   "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
-   "image": "https://github.blog/wp-content/uploads/2026/11/85f849f54f3addc4e52244098b988f47a71aa707256a113882161675f9f1f1fe-1920x1080-1.png?fit=1920%2C1080",
-   "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
-   "summary_en": "How Copilot code review combines independent AI reviewers to find more bugs with less noise.",
-   "title_mn": "GitHub Copilot кодын хяналтыг хэрхэн шинэчлэв?",
-   "summary_mn": "GitHub Copilot кодын хяналтын системийг шинэчилж, олон загварыг зэрэг ашиглах замаар алдаа олох магадлалыг нэмэгдүүлжээ.",
-   "body_mn": "GitHub компани Copilot кодын хяналтын (code review) Lite болон Balanced түвшнүүдийг шинэчилж, хамгийн чухал pull request-үүдэд зориулсан шинэ Max түвшний үйлчилгээг танилцууллаа. Багуудад ирж буй кодын хэмжээ өсөхийн хэрээр хүний анхаарлыг хөнгөвчлөх зорилгоор хиймэл оюун ухааны хяналтыг сайжруулсан байна.\n\nНэг загварыг дангаар нь ашиглахын оронд хараат бус хэд хэдэн загварыг зэрэг ажиллуулж, тэдгээрийн дүгнэлтийг нэгтгэснээр чухал алдаануудыг илрүүлэх магадлалыг эрс өсгөжээ. Жишээлбэл, өөр өөр үйллүүлэгчдийн загваруудыг хослуулан ашигласнаар кодын хяналтын чанар дээшилж, худал эерэг (false positive) үр дүн буурдаг болохыг туршилтаар тогтоосон байна.",
-   "published": "2026-11-30T17:30:00Z",
-   "added": "2026-11-30T17:30:57Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "4e121889421f319d",
-   "subtopic": "anthropic",
-   "source": "Anthropic (Google News)",
-   "source_label": "TestingCatalog AI News",
-   "url": "https://www.testingcatalog.com/anthropic-prepares-new-memory-controls-for-claude/",
-   "image": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/11/New-session-Claude-11-29-2026_09_39_PM.jpg",
-   "title": "Anthropic prepares new memory controls for Claude",
-   "summary_en": "Claude may let users choose how Claude Code accesses their memory, including a read-only option, and export memory as a ZIP of Markdown files in one click.",
-   "title_mn": "Anthropic компани Claude-д санах ойн шинэ хяналт болон тохиргоо нэмэхээр бэлдэж байна",
-   "summary_mn": "Anthropic компани хэрэглэгчдэд Claude-ийн санах ойд хандах апп болон хэрэгслүүдийн эрхийг нарийвчлан удирдах боломж олгохоор ажиллаж байна. Мөн санах ойгоо Markdown файл хэлбэрээр нэг товчлуураар татаж авах боломжтой болно.",
-   "body_mn": "Anthropic компани Claude системд санах ойн шинэ хяналтын тохиргоонуудыг нэмэхээр бэлтгэж байна. Энэхүү шинэчлэлтээр хэрэглэгчид ямар апп болон хэрэгслүүд хадгалсан санах ойд хандах эрхтэйг нарийвчлан тохируулах боломжтой болох бөгөөд одоогоор Claude Code уг жагсаалтад оржээ.\n\nШинэ интерфейсийн тусламжтайгаар хэрэглэгчид хувийн болон програмчлалын контекст мэдээллийг хооронд нь ялгаж салгах боломж бүрдэх юм. Тухайлбал, Claude Code-ийн хандах түвшнийг зөвхөн унших горимд тохируулах боломжтой байна.\n\nҮүнээс гадна хэрэглэгчид өөрсдийн санах ойгоо Markdown файлаар архивлан нэг товчлуураар татаж авах эсвэл импортлох боломжтой болно. Эдгээр шинэчлэлтүүд нь Claude Cowork болон чат хоорондын санах ойн нэгдлийг сайжруулахад чиглэгджээ.",
-   "published": "2026-11-30T17:41:33Z",
-   "added": "2026-11-30T18:01:01Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "74a11ea707a21fda",
-   "subtopic": "anthropic",
-   "source": "Anthropic (Google News)",
-   "source_label": "the-decoder.com",
-   "url": "https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/11/math-crypto.png",
-   "title": "Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers",
-   "summary_en": "Anthropic's Claude discovered a vulnerability in lattice-based post-quantum encryption, according to cryptography researcher Nadim Kobeissi. The flaw affects ML-KEM, Falcon, and ML-DSA. The result only concerns quantum computers for now.",
-   "title_mn": "Anthropic компани Claude ашиглан квантын эсрэг шифрлэлтийн сул талыг илрүүлжээ",
-   "summary_mn": "Судлаачдын мэдээлснээр Anthropic компани Claude загварыг ашиглан ирээдүйн квант компьютерт тэсвэртэй байх ёстой криптографийн аргуудад сул тал олохоор ажиллажээ. Энэхүү судалгааны үр дүн нь өнөөдрийн RSA болон криптовалютуудад шууд аюул учруулахгүй ч урт хугацааны аюулгүй байдлын төлөвлөлтөд чухал юм.",
-   "body_mn": "криптографич Надим Кобейсси болон аюулгүй байдлын судлаач Жэк Кэйбл нарын мэдээлж буйгаар, Anthropic компани Claude загвараар дамжуулан lattice-based буюу тор суурьтай шифрлэлтийн аргуудад судалгаа хийжээ. Уг судалгаа нь ML-KEM, Falcon, ML-DSA зэрэг ирээдүйд RSA-г орлох төлөвлөгөөтэй аргуудад хамаарч байна.\n\nМэргэжилтнүүдийн үзэж байгаагаар өнөөдөр өргөн хэрэглэгдэж буй сүлжээ болон крипто системүүд одоогоор аюулгүй хэвээр байна. Гэсэн хэдий ч AI загварууд криптографийн суурь судалгаанд ямар хувь нэмэр оруулж эхэлж буйг энэ үйл явдал тод харуулж байна.",
-   "published": "2026-11-30T19:10:31Z",
-   "added": "2026-11-30T19:30:53Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "246fdeff8c120a5a",
-   "subtopic": "anthropic",
-   "source": "Anthropic (Google News)",
-   "source_label": "R&D World",
-   "url": "https://www.rdworldonline.com/anthropic-delays-training-its-next-frontier-model-by-six-weeks/",
-   "image": "https://www.rdworldonline.com/wp-content/uploads/2026/11/AdobeStock_2090677869_Editorial_Use_Only.jpeg",
-   "title": "Anthropic delays training its next frontier model by at least six weeks as CEO again calls for AI speed limits",
-   "summary_en": "Anthropic delays pretraining its next model to January, CEO Dario Amodei writes, and sets a 14-day wait before new models can do AI capabilities research.",
-   "title_mn": "Anthropic дараагийн үеийн загварын бэлтгэл ажлаа хойшлуулж, аюулгүй байдалд анхаарна",
-   "summary_mn": "Гүйцэтгэх захирал Дарио Амодейгийн мэдэгдлээр Anthropic дараагийн үеийн загвараа сургаж эхлэх хугацааг нэгдүгээр сар хүртэл хойшлуулжээ. Тус компани энэ хугацаанд загварын жинг хамгаалах, аюулгүй байдлын хяналтыг сайжруулахад олон арван ажилтнаа шилжүүлж байна.",
-   "body_mn": "Anthropic компани хиймэл оюун ухааны хөгжлийн хурдыг сааруулах шаардлагатайг онцолж, шинэ загварын урьдчилсан сургалтын ажлыг 11 дүгээр сараас 1 дүгээр сар болгон хойшлууллаа. Гүйцэтгэх захирал Дарио Амодейгийн хэлснээр, энэхүү завсарлага нь шинээр хувьцаат компани болсон тэдэнд загварын жингийн аюулгүй байдал, зохицуулалт (alignment)-ыг сайжруулах боломж олгоно.\n\nКомпани энэ хүрээнд арвин туршлагатай инженерүүдээ аюулгүй байдал, мониторингийн төслүүдэд шилжүүлж, дотоод систем дэх 18,000 гаруй сул талыг зассан байна. Мөн хиймэл оюун ухааныг өөрийгөө хөгжүүлэх (recursive self-improvement) үйл явцад сайн дурын хурдны хязгаарлалт тогтоож туршиж эхэлжээ.\n\nЭнэхүү шийдвэр нь AI хөгжүүлэлтийн өрсөлдөөн ширүүссэн үед гарч байгаа бөгөөд Anthropic аюулгүй байдлыг технологийн хурдаас дээгүүрт тавьж буйг харуулж байна. Хөгжүүлэгчид болон хөрөнгө оруулагчдын хувьд энэ нь салбарын зохицуулалт болон аюулгүй байдлын бодлогод томоохон өөрчлөлт авчирч магадгүй юм.",
-   "published": "2026-11-30T19:20:22Z",
-   "added": "2026-11-30T19:30:53Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 5
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "6eb0de59e42380da",
-   "subtopic": "vercel-cloud",
-   "source": "Vercel",
-   "source_label": "Vercel",
-   "url": "https://vercel.com/changelog/centralized-firewall-management-now-in-public-beta",
-   "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/caa14c6c57c6296d340da1bd/517e03097cf2660d56f3e670e486d5df/centralized-firewall-management-og.png",
-   "title": "Centralized firewall management now in public beta",
-   "summary_en": "Centralized firewall management is now in public beta for Enterprise customers. You can configure shared rules in the Vercel Firewall , and they are applied automatically to all projects in a team. Previously, shared rules had to be copied into each project. Now you can define rules centrally via the dashboard or CLI, and every project is protected under those policies. How it works Centralized configuration adds a layer of team-level rule management on top of project-level rules. Projects keep their own rules, and centralized policies add: Shared rules that run before project rules: the…",
-   "title_mn": "Vercel Firewall системд төвлөрсөн удирдлага нэмэгдлээ",
-   "summary_mn": "Vercel Enterprise хэрэглэгчдэд зориулсан галт хананы төвлөрсөн удирдлагын систем олон нийтийн beta туршилтад орлоо. Хөгжүүлэгчид одоо CLI эсвэл хянах самбараар дамжуулан багийн бүх төсөлд нэгдсэн журмаар хамгаалалтын дүрэм тохируулах боломжтой боллоо.",
-   "body_mn": "Vercel платфорст багийн хэмжээнд галт хананы дүрэм боловсруулах төвлөрсөн удирдлагын боломж Enterprise хэрэглэгчдэд зориулагдан нээгдлээ. Өмнө нь хуваалцсан дүрэм журмыг төсөл бүрт тус бүр хуулж тавих шаардлагатай байсан бол одоо самбар эсвэл CLI ашиглан нэгдсэн байдлаар удирдах боломжтой болж байна.\n\nШинэ боломжийн тусламжтайгаар төслийн дүрмийн өмнө болон хойно ажиллах хуваалцсан дүрэм тохируулах, IP болон CIDR хаягуудын жагсаалт үүсгэх, мөн OWASP Core Ruleset зэрэг удирдлагатай дүрэм горимуудыг шууд идэвхжүүлэх боломжтой. Тухайлбал, шаардлагатай дүрмийг төсөл бүрт заавал дагуулахаар тохируулж болдог байна.\n\nVercel CLI ашиглах үед командууд дээр --team-level нэмэлт өргөтгөлийг дамжуулан ямар нэгэн холбогдсон төсөлгүйгээр багийн түвшний дүрмийг удирдах боломжтой. Энэхүү шинэчлэл нь олон төслүүдийг зэрэг хөгжүүлж буй томоохон багуудад аюулгүй байдлын бодлогыг төвлөрсөн байдлаар хэрэгжүүлэхэд чухал нөлөө үзүүлнэ.",
-   "published": "2026-11-30T00:00:00Z",
-   "added": "2026-11-30T20:01:07Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "4fa80021a48c6614",
-   "subtopic": "gemini",
-   "source": "Google AI Blog",
-   "source_label": "Google AI Blog",
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x1566.width-1300.png",
-   "title": "How agents are reshaping software engineering",
-   "summary_en": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.",
-   "title_mn": "Google Antigravity-ийн Orchestrator, /swarm болон Remote Agents нь програм хөгжүүлэлтийг хэрхэн өөрчилж байна",
-   "summary_mn": "Google DeepMind-ийн Antigravity хөтөлбөрийн удирдагч Varun Mohan агент суурьтай кодлолын шинэ боломжуудыг тайлбарлав. Gemini 4 Neon, Hydrogen, Carbon загваруудыг нэг даалгаварт хэрхэн зохицуулдгийг мөн дурджээ.",
-   "body_mn": "Google DeepMind-ийн Antigravity хөтөлбөрийн удирдагч Varun Mohan Google AI Blog-д өгсөн ярилцлагадаа шинэ агент суурьтай боломжуудын талаар ярьжээ. Шинэ боломжид Orchestrator, /swarm болон Remote Agents орно. Эдгээр нь олон алхамтай, олон репозиторитой кодлолын даалгаврыг удирдахад зориулагдсан.\n\nТэрээр Antigravity-ийн Plugin Marketplace-ээр агентууд 50 гаруй хөгжүүлэгчийн хэрэгсэл, үүлэн үйлчилгээ болон MCP сервер зэрэгт холбогдож контекст авах боломжтой гэжээ. Remote Agents нь үүлэн виртуал машин дээр бие даан ажилладаг тул хөгжүүлэгч лаптопоосоо холдсон ч шинэчлэлтийг утас эсвэл вэб хөтчөөс шалгаж, тестүүд тэнцсэн болон pull request бэлэн болсныг харах боломжтой.\n\nGemini 4 Neon нь өргөн кодын санд зориулсан өдөр тутмын ажлын загвар, Carbon нь хамгийн хүнд сэтгэлгээ болон баталгаажуулалтыг хариуцдаг гэж тайлбарлажээ. Hydrogen нь дөрвөн сэтгэлгээний түвшинтэй, хурдан гүйцэтгэлтэй загвар юм. Эдгээрийг нэг даалгаварт янз бүрийн загвар ашиглан зохицуулах нь урт хугацааны ажлын явцад чухал гэж үзжээ.\n\nЭнэ нь хөгжүүлэгчдэд агентийн ажлын урсгалыг даалгавар түвшинд төлөвлөх шаардлагатайг харуулж байна. Кодын санг агентийн туршилт болон сайжруулалтад тохируулан зохион байгуулах нь цаашдын ажлын чухал хэсэг гэж ярилцлагад дурдагдсан.",
-   "published": "2026-11-30T17:00:00Z",
-   "added": "2026-11-30T20:31:07Z",
-   "ai": "claude:claude-haiku-5-5",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "99f1203c621dbf07",
-   "subtopic": "ai-devtools",
-   "source": "GitHub Changelog",
-   "source_label": "GitHub Changelog",
-   "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
-   "image": "https://github.blog/wp-content/themes/github-2021-child/dist/img/social-v3-new-releases.jpg",
-   "title": "Automation and more in GitHub Copilot for JetBrains",
-   "summary_en": "This update brings automation, more model options, and expanded change review to GitHub Copilot for JetBrains. It also makes settings easier to navigate and chat sessions more reliable. What’s new…",
-   "title_mn": "GitHub Copilot for JetBrains хуваарьт автомат даалгавар, MCP ерөнхийд нь бэлэн болсон шинэчлэлт гаргалаа",
-   "summary_mn": "GitHub Copilot for JetBrains-д хуваарьт автомат даалгавар, Microsoft Foundry болон Azure OpenAI загварууд, MCP серверийн интеграци нэмэгдлээ. Чатын сесс болон олон алдааг засварласан байна.",
-   "body_mn": "GitHub Changelog-д JetBrains IDE-ийн Copilot-ийн шинэ шинэчлэлийн талаар мэдээлсэн байна. Шинэчлэлд автомат даалгавар үүсгэж тогтмол хуваарийн дагуу ажиллуулах боломж нэмэгдсэн. Мөн Copilot агент дээр Microsoft Foundry болон Azure OpenAI загваруудыг тохируулж, сэтгэлгээний түвшинг сонгох боломжтой боллоо.\n\nМөн IntelliJ IDEA нь Copilot аппликейшнээс нээсэн сесст шууд очдог болсон. Кастом агентууд өөрсдийн жагсаалтын эхний боломжтой загварыг автоматаар ашигладаг. Өөрчлөлтийн хяналтыг хялбарчилж, background агентын файлын өөрчлөлтийг илүү тодорхой харуулдаг.\n\nЗасварын хувьд чат түүхийг устгах, том сессийг удаашруулах, HTTPS прокси-ийн ард нэвтрэлтийг хаах алдааг засжээ. Мөн JetBrains MCP серверийн интеграци JetBrains IDE 2026.1 болон түүнээс хойшхи хувилбарт ерөнхийд нь бэлэн болсон байна.\n\nХөгжүүлэгчдэд хамгийн чухал зүйл бол GitHub Copilot нь JetBrains IDE 2025.2-ийг дэмжихээ больсон тул 2025.3 эсвэл түүнээс дээш хувилбарт шинэчлэх шаардлагатай.",
-   "published": "2026-11-30T19:59:59Z",
-   "added": "2026-11-30T20:31:07Z",
-   "ai": "claude:claude-haiku-5-5",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "2b9d859338a7188a",
-   "subtopic": "vercel-cloud",
-   "source": "Vercel",
-   "source_label": "Vercel",
-   "url": "https://vercel.com/changelog/vercel-sandbox-adds-session-lifecycle-webhooks",
-   "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/5NmuhrZ7FqHxJpxPftZhBK/e4e95e22b986526b7b9db2ddeb38c037/sandbox-lifecycle-webhooks-og.png",
-   "title": "Vercel Sandbox adds session lifecycle webhooks",
-   "summary_en": "Vercel Sandbox now sends webhooks when a sandbox session is ready, is approaching its timeout, or is stopped. Use these notifications to update application state, decide whether to extend an agent session, or trigger cleanup. Subscribe to sandbox.session.started , sandbox.session.expiring , and sandbox.session.stopped in your team's webhook settings . Each event includes sandbox and session details, so your backend can identify the affected session. Stopped events include the stop reason ( requested , snapshot , timeout , exited , or error ) and the session's duration, active CPU time, and…",
-   "title_mn": "Vercel Sandbox session lifecycle webhooks нэмэгдлээ",
-   "summary_mn": "Vercel Sandbox нь сесс эхлэх, хугацаа нь дуусах дөхөх, зогсох үед вэбхүүх илгээдэг боллоо. Энэ нь хөгжүүлэгчдэд агентын сессийг сунгах эсвэл нөөц цэвэрлэх ажлыг автоматаар удирдах боломж олгоно.",
-   "body_mn": "Vercel Sandbox үйлчилгээ нь хөгжүүлэгчдэд сессийн төлөв байдлыг хянах зорилгоор session.started, session.expiring, session.stopped гэсэн шинэ вэбхүүхүүдийг нэмж гаргалаа. Сесс дуусахаас 1 минутын өмнө expiring мэдэгдэл ирэх ба хөгжүүлэгчид болон агентууд Vercel MCP ашиглан хугацааг сунгах хүсэлт явуулах боломжтой юм.\n\nЭнэхүү шинэ боломж нь сессийн хугацаа дуусах үед зогссон шалтгаан, үргэлжилсэн хугацаа, CPU болон сүлжээний ашиглалтын мэдээллийг агуулдаг тул сервер талдаа хялбархан таних боломжийг бүрдүүлдэг. Хөгжүүлэгчид болон агентууд Vercel Workflows болон MCP ашиглан сессийн амьдралын циклийг polling хийхгүйгээр шууд удирдах боломжтой болж байна.\n\nЭнэ нь агент болон автоматжуулсан ажлын урсгалуудын тогтвортой байдлыг сайжруулахад чухал ач холбогдолтой шинэчлэл юм.",
-   "published": "2026-11-30T00:00:00Z",
-   "added": "2026-11-30T21:01:06Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "e153c69c5d57e3d9",
-   "subtopic": "ai-devtools",
-   "source": "Hacker News",
-   "source_label": "Hacker News",
-   "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
-   "image": "",
-   "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
-   "summary_en": "Article URL: https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/ Comments URL: https://news.ycombinator.com/item?id=50703563 Points: 116 # Comments: 79",
-   "title_mn": "DoorDash LLM хайлтын зардлаа 98%-иар бууруулжээ",
-   "summary_mn": "DoorDash компани чанарыг алдагдуулалгүйгээр хиймэл оюун ухааны хайлтын зардлаа 98 хувиар бууруулсан арга барилаа хуваалцлаа.",
-   "body_mn": "DoorDash компанийн инженерүүд LLM ашигласан хайлтын системийнхээ зардлыг хэрхэн эрс багасгасан талаар дэлгэрэнгүй туршлагаасаа хуваалцжээ. Энэхүү техникийн нийтлэл нь томоохон хэмжээний хэрэглээтэй системд хиймэл оюун ухааныг зардал багатайгаар нэвтрүүлэхэд хөгжүүлэгчдэд чухал санаа өгөхүйц туршлага болж байна.\n\nИнженерүүд зардлыг бууруулах явцдаа хайлтын нарийвчлалыг хэрхэн хадгалж үлдсэн тухай болон оновчлолын аргуудаа тайлбарласан нь хиймэл оюун ухаан хөгжүүлэгчдэд үнэ цэнэтэй мэдээлэл юм.",
-   "published": "2026-11-30T18:11:45Z",
-   "added": "2026-11-30T21:01:06Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
    "id": "ca05aa11881f9341",
    "subtopic": "ai-devtools",
    "source": "GitHub Changelog",
@@ -375,6 +175,26 @@
    "body_mn": "Node.js 24.23.0 урт хугацааны дэмжлэгтэй (LTS) шинэ хувилбар албан ёсоор цацагдлаа. Энэхүү шинэ хувилбар нь хөгжүүлэгчдэд тогтвортой орчныг санал болгодог.\n\nWindows, macOS, Linux зэрэг томоохон үйлдлийн системүүдийн x64 болон ARM64 архитектурын суулгагч файлууд, мөн эх код нь Node.js албан ёсны сайтад байршсан байна.\n\nБүтээгдэхүүн хөгжүүлж буй багууд болон серверийн орчин бүрдүүлж буй инженерүүд энэхүү хувилбарт шилжсэнээр алдаа засалт болон сайжруулалтуудыг ашиглах боломжтой.",
    "published": "2026-11-30T23:08:34Z",
    "added": "2026-12-01T00:01:04Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "f83ce815f625df55",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "R&D World",
+   "url": "https://www.rdworldonline.com/anthropic-claude-quantum-attack-lattice-encryption/",
+   "image": "https://www.rdworldonline.com/wp-content/uploads/2026/11/claude-lattice-quantum-attack-adobestock-770x500-1.jpg",
+   "title": "Anthropic's Claude finds attack on post-quantum cryptography",
+   "summary_en": "Anthropic's AI found a theoretical quantum attack on NIST's ML-KEM and ML-DSA encryption standards. Reviewing cryptographers call its cost 'galactic.'",
+   "title_mn": "Anthropic компанийн Claude квант криптографийн стандарт руу дайрах арга олжээ",
+   "summary_mn": "Anthropic компани Claude загвараа ашиглан NIST-ийн квантын дараах криптографийн стандарт болсон ML-KEM болон ML-DSA стандартын математик суурьт сул тал байгааг илрүүлжээ. Эдгээр үр дүнг баталгаажуулсан Lean 4 формализац болон судалгааны баримтуудыг GitHub дээр байршуулсан байна.",
+   "body_mn": "Anthropic компанийн судалгааны хэсэг Claude загварыг ашиглан NIST-ээс гаргасан квантын дараах криптографийн стандартууд болох ML-KEM болон ML-DSA загваруудад онолын хувьд нөлөөлөх боломжтой сул талыг илрүүлжээ. Криптографийн хяналтын бүлгийн (CIRG) мэдээлж буйгаар энэхүү дайралтын алгоритмыг бодит амьдрал дээр хэрэгжүүлэхэд маш их буюу галактикийн хэмжээний тооцооллын хүчин чадал шаардагдах ажээ.\n\nТухайлбал, ML-KEM-512 эсвэл ML-DSA-44 хувилбарууд дээр уг дайралтыг гүйцэтгэхэд орчлон ертөнцийн атомын тооноос ч олон квант үйлдэл хэрэгтэй бөгөөд практик дээр шууд аюул учруулахгүй юм. Гэсэн хэдий ч Amazon, Signal болон бусад төрийн байгууллагуудын өргөнөөр ашигладаг энэхүү стандарт нь хэрэглэгчдийн нууцлалыг хамгаалахад чухал үүрэгтэй тул энэхүү нээлт нь криптографийн салбарт анхаарал татаж байна.\n\nAnthropic компани уг судалгааны үр дүнг ماشین баталгаажуулалттайгаар GitHub дээр байршуулсан бөгөөд 132 үндсэн теоремыг хамарсан Lean 4 формализацыг AI загваруудын тусламжтайгаар бүтээжээ. Судлаачид цаашид энэхүү алгоритмыг сайжруулж параметрүүдийн өртгийг бууруулах эсэхийг анхааралтай ажиглаж байна.",
+   "published": "2026-12-01T00:18:26Z",
+   "added": "2026-12-01T00:30:56Z",
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 4
   }

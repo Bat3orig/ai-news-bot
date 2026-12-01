@@ -1,0 +1,17 @@
+{
+ "id": "f83ce815f625df55",
+ "subtopic": "anthropic",
+ "source": "Anthropic (Google News)",
+ "source_label": "R&D World",
+ "url": "https://www.rdworldonline.com/anthropic-claude-quantum-attack-lattice-encryption/",
+ "image": "https://www.rdworldonline.com/wp-content/uploads/2026/11/claude-lattice-quantum-attack-adobestock-770x500-1.jpg",
+ "title": "Anthropic's Claude finds attack on post-quantum cryptography",
+ "summary_en": "Anthropic's AI found a theoretical quantum attack on NIST's ML-KEM and ML-DSA encryption standards. Reviewing cryptographers call its cost 'galactic.'",
+ "title_mn": "Anthropic компанийн Claude квант криптографийн стандарт руу дайрах арга олжээ",
+ "summary_mn": "Anthropic компани Claude загвараа ашиглан NIST-ийн квантын дараах криптографийн стандарт болсон ML-KEM болон ML-DSA стандартын математик суурьт сул тал байгааг илрүүлжээ. Эдгээр үр дүнг баталгаажуулсан Lean 4 формализац болон судалгааны баримтуудыг GitHub дээр байршуулсан байна.",
+ "body_mn": "Anthropic компанийн судалгааны хэсэг Claude загварыг ашиглан NIST-ээс гаргасан квантын дараах криптографийн стандартууд болох ML-KEM болон ML-DSA загваруудад онолын хувьд нөлөөлөх боломжтой сул талыг илрүүлжээ. Криптографийн хяналтын бүлгийн (CIRG) мэдээлж буйгаар энэхүү дайралтын алгоритмыг бодит амьдрал дээр хэрэгжүүлэхэд маш их буюу галактикийн хэмжээний тооцооллын хүчин чадал шаардагдах ажээ.\n\nТухайлбал, ML-KEM-512 эсвэл ML-DSA-44 хувилбарууд дээр уг дайралтыг гүйцэтгэхэд орчлон ертөнцийн атомын тооноос ч олон квант үйлдэл хэрэгтэй бөгөөд практик дээр шууд аюул учруулахгүй юм. Гэсэн хэдий ч Amazon, Signal болон бусад төрийн байгууллагуудын өргөнөөр ашигладаг энэхүү стандарт нь хэрэглэгчдийн нууцлалыг хамгаалахад чухал үүрэгтэй тул энэхүү нээлт нь криптографийн салбарт анхаарал татаж байна.\n\nAnthropic компани уг судалгааны үр дүнг ماشین баталгаажуулалттайгаар GitHub дээр байршуулсан бөгөөд 132 үндсэн теоремыг хамарсан Lean 4 формализацыг AI загваруудын тусламжтайгаар бүтээжээ. Судлаачид цаашид энэхүү алгоритмыг сайжруулж параметрүүдийн өртгийг бууруулах эсэхийг анхааралтай ажиглаж байна.",
+ "published": "2026-12-01T00:18:26Z",
+ "added": "2026-12-01T00:30:56Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
