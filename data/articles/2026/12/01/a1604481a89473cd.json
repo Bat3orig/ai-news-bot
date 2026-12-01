@@ -1,0 +1,17 @@
+{
+ "id": "a1604481a89473cd",
+ "subtopic": "gh-rust",
+ "source": "GitHub Trending Rust",
+ "source_label": "GitHub Trending Rust",
+ "url": "https://github.com/oxc-project/tsrs",
+ "image": "https://opengraph.githubassets.com/f72ac24feb44ac26b1b920d3829f3adfbecefbf6b754e46b6648a4466d36336e/oxc-project/tsrs",
+ "title": "oxc-project/tsrs",
+ "summary_en": "Rust port of the TypeScript 7 type checker https://www.npmjs.com/package/tsrs tsrs tsrs is a drop-in replacement for the TypeScript 7 compiler and language server, written in Rust. Our goal is 100% conformance, with much lower memory use and faster type checking. Read the announcement . Get started pnpm add -D tsrs pnpm exec tsrs --noEmit --fast --fast enables performance optimizations, including adaptive checker counts and additional caches. See fast mode for details. You can try tsrs today and give us feedback on performance, memory usage, and conformance. Try checking and emitting code in…",
+ "title_mn": "oxc-project/tsrs: TypeScript 7 компиляторыг Rust хэл дээр илүү хурдан бөгөөд бага санах ой зарцуулалтаар орлох хэрэгсэл",
+ "summary_mn": "Rust хэл дээр бичигдсэн TypeScript компилятор болон хэлний сервер бөгөөд төрөл шалгах хурдыг сайжруулж, санах ойн зарцуулалтыг эрс бууруулна.",
+ "body_mn": "oxc-project/tsrs нь TypeScript 7 компилятор болон хэлний серверийг Rust хэл дээр бүрэн орлох зорилготой шинэ нээлттэй эх сурвалжтай төсөл юм. Энэхүү төсөл нь TypeScript-ийн анхны компиляторын зан төлөвийг 100% хадгалахын зэрэгцээ санах ойн ашиглалтыг эрс багасгаж, төрөл шалгах (type checking) хурдыг нэмэгдүүлэхийг зорьдог.\n\nХөгжүүлэгчид --fast горимыг идэвхжүүлснээр машин болон төслийн онцлогт тохируулан шалгуурын тоог зохицуулах, нэмэлт кэш ашиглах боломжтой. Мөн tsrs-lint модулиар дамжуулан Oxlint хэрэгслийн төрөл мэддэг (type-aware) дүрэм шалгах процессыг орлож ажиллах чадвартай.\n\nУг төсөл нь WebAssembly дэмжлэгтэйгээр хөтөч дотор ажиллах боломжийг олгодог бөгөөд NPM дээр pnpm add -D tsrs@next гэсэн командаар туршиж үзэх боломжтой. Том хэмжээний TypeScript төслүүдийн компиляцийн хурдыг хурдасгахад чиглэсэн чухал хэрэгсэл юм.",
+ "published": "2026-12-01T18:30:52Z",
+ "added": "2026-12-01T18:30:52Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}
