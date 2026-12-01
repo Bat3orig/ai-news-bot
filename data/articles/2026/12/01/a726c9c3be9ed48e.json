@@ -1,0 +1,17 @@
+{
+ "id": "a726c9c3be9ed48e",
+ "subtopic": "ai-devtools",
+ "source": "anthropics/claude-code",
+ "source_label": "anthropics/claude-code",
+ "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
+ "image": "https://opengraph.githubassets.com/042c634aedb3b79b87a554f1c5a41349ea04b39106f7925a307a745f7b888f58/anthropics/claude-code/releases/tag/v2.1.334",
+ "title": "claude-code v2.1.334",
+ "summary_en": "What's changed Added a search box to /model when the list has more than 25 models, matching names and model IDs; press ↓ for s and number keys ( #99239 ) ( #107237 ) Windows: Added /desktop and claude --desktop on Arm computers Added an Auto-compact window row to /config to see and change the size that /autocompact sets Self-hosted runner: Added --health-host 127.0.0.1 to the orchestrator, for its health and metrics pages Added placement: \"full\" and Client autoFocus so a mod's pane can fill the terminal in fullscreen mode until you press Esc, with its Client taking keys from the start Added…",
+ "title_mn": "claude-code v2.1.334 хувилбар гарлаа",
+ "summary_mn": "Claude Code-ийн шинэ v2.1.334 хувилбар гарч, олон шинэ боломж болон алдаануудыг заслаа. Үүнд Windows ARM дээр /desktop дэмжих, хайлтын хайрцаг болон бусад сайжруулалт багтжээ.",
+ "body_mn": "Claude Code хэрэгслийн шинэ v2.1.334 хувилбар албан ёсоор цацагдлаа. Энэхүү шинэчлэлтээр хөгжүүлэгчдэд зориулсан олон чухал өөрчлөлт, сайжруулалтууд хийгдсэн байна.\n\nТухайлбал, 25-аас дээш моделтой үед /model командын хувьд хайлтын хайрцаг нэмэгдсэн байна. Мөн Windows ARM компьютер дээр /desktop болон claude --desktop ашиглах боломжтой болжээ. Тохиргоонд Auto-compact цонхны мөр нэмэгдсэн бөгөөд ингэснээр /autocompact хэрхэн ажиллаж байгааг харах боломжтой болсон байна.\n\nҮүнээс гадна гүүр болон өөрөө байрших (self-hosted) рэнерүүдэд зориулсан олон чухал алдаануудыг засжээ. Тухайлбал, хүсэлт илгээх явцад үүсдэг зарим алдааг залруулж, гишүүдийн ажиллах орчныг илүү тогтвортой болгосон байна.",
+ "published": "2026-12-01T22:12:28Z",
+ "added": "2026-12-01T22:30:57Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

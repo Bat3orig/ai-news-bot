@@ -418,5 +418,65 @@
    "ai": "gemini:gemini-3.8-flash",
    "score": 3
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "7a85510c572661ab",
+   "subtopic": "nextjs",
+   "source": "Next.js Blog",
+   "source_label": "Next.js Blog",
+   "url": "https://nextjs.org/blog/upcoming-nextjs-security-release-december-2026",
+   "image": "https://h8dxkfmaphn8o0p3.public.blob.vercel-storage.com/static/blog/upcoming-nextjs-security-release-december-2026/twitter-card.png",
+   "title": "Upcoming Next.js December Security Release",
+   "summary_en": "Next.js is preparing a scheduled December security release for December 15, 2026.",
+   "title_mn": "Next.js-ийн 12-р сарын аюулгүй байдлын шинэчлэлт зарлагдлаа",
+   "summary_mn": "Next.js баг 12-р сарын 15-нд аюулгүй байдлын хуваарьт шинэчлэлт гаргахаа мэдэгдлээ. Энэхүү шинэчлэлт нь 8 өндөр, 1 дунд, 1 бага эрсдэлтэй сул талыг засах юм.",
+   "body_mn": "Next.js баг 2026 оны 12-р сарын 15-ны Мягмар гарагт аюулгүй байдлын тусгай шинэчлэлт гаргахаар төлөвлөж байгаагаа зарлалаа. Энэхүү урьдчилсан мэдэгдэл нь хөгжүүлэлтийн багуудад засвар гарахаас өмнө шинэчлэлт хийх ажлаа төлөвлөх боломжийг олгож байна.\n\nУдахгүй гарах засвараар Next.js дэх өндөр эрсдэлтэй найман сул тал, түүнчлэн Vercel-ийн Next.js интеграци дахь дунд зэргийн эрсдэлтэй нэг эмзэг байдлыг засах юм. Мөн энэ үеэр Next.js 16.5.0 хувилбарыг 12-р сарын 2-нд гаргахаар төлөвлөж байгаа бөгөөд аюулгүй байдлын патч нь 16.5.x шугам дээр хийгдэх ажээ.\n\nЗарим багуудад бага хувилбарын шинэчлэлтийг туршихад илүү цаг хэрэгтэй гэдгийг харгалзан ердийн нэг долоо хоногийн өмнөх мэдэгдлийн оронд хоёр долоо хоногийн өмнө урьдчилан мэдэгдэж байна. Хөгжүүлэгчид албан ёсны зөвлөмжийг дагаж аль болох хурдан шинэчлэхийг зөвлөж байна.",
+   "published": "2026-12-01T18:00:00Z",
+   "added": "2026-12-01T22:30:57Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 5
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "683bb7efdaa1276c",
+   "subtopic": "ai-devtools",
+   "source": "GitHub Changelog",
+   "source_label": "GitHub Changelog",
+   "url": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/",
+   "image": "https://blog.github.com/changelog-social/deprecations.jpg",
+   "title": "Targeted organization model rules are closing down",
+   "summary_en": "We are closing down the preview of targeted organization model rules for Copilot Business and Copilot Enterprise on github.com and GHE.com. Support for Copilot targeted model rules ends on January 12…",
+   "title_mn": "GitHub Copilot: Байгууллагын моделийн дүрмүүдийг хаахаар болжээ",
+   "summary_mn": "GitHub Copilot Business болон Enterprise хэрэглэгчдэд зориулсан байгууллагын моделийн дүрмийн урьдчилсан байдлыг 2027 оны 1-р сарын 12-ноос зогсооно.",
+   "body_mn": "GitHub компани Copilot Business болон Copilot Enterprise үйлчилгээний байгууллагын моделийн дүрмийн урьдчилсан шатны туршилтыг зогсоож байгаагаа зарлалаа. Copilot-ын зорилтот моделийн дүрмийг дэмжих ажиллагаа 2027 оны 1-р сарын 12-нд албан ёсоор дуусах юм.\n\nХэрэглэгчид ямар нэгэн тасалдалгүйгээр ижил моделуудыг ашиглаж үлдэх зорилгоор шилжилтийн үе шатыг бэлтгэжээ. Хөгжүүлэгчид болон байгууллагын админууд дээрх хугацаанаас өмнө моделийн тохиргоогоо шинэчилж, хуучин дүрмүүдийг устгах шаардлагатай аж.\n\nХэрэв танай байгууллага моделийн бодлогод зориулсан enterprise teams mode горимыг ашиглаж байгаа бол одоохондоо ямар нэгэн үйлдэл хийх шаардлагагүй юм. Гэсэн хэдий ч дээрх хугацаанаас өмнө тохиргоогоо шалгаж, шаардлагатай өөрчлөлтийг хийхийг зөвлөж байна.",
+   "published": "2026-12-01T22:10:45Z",
+   "added": "2026-12-01T22:30:57Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "a726c9c3be9ed48e",
+   "subtopic": "ai-devtools",
+   "source": "anthropics/claude-code",
+   "source_label": "anthropics/claude-code",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
+   "image": "https://opengraph.githubassets.com/042c634aedb3b79b87a554f1c5a41349ea04b39106f7925a307a745f7b888f58/anthropics/claude-code/releases/tag/v2.1.334",
+   "title": "claude-code v2.1.334",
+   "summary_en": "What's changed Added a search box to /model when the list has more than 25 models, matching names and model IDs; press ↓ for s and number keys ( #99239 ) ( #107237 ) Windows: Added /desktop and claude --desktop on Arm computers Added an Auto-compact window row to /config to see and change the size that /autocompact sets Self-hosted runner: Added --health-host 127.0.0.1 to the orchestrator, for its health and metrics pages Added placement: \"full\" and Client autoFocus so a mod's pane can fill the terminal in fullscreen mode until you press Esc, with its Client taking keys from the start Added…",
+   "title_mn": "claude-code v2.1.334 хувилбар гарлаа",
+   "summary_mn": "Claude Code-ийн шинэ v2.1.334 хувилбар гарч, олон шинэ боломж болон алдаануудыг заслаа. Үүнд Windows ARM дээр /desktop дэмжих, хайлтын хайрцаг болон бусад сайжруулалт багтжээ.",
+   "body_mn": "Claude Code хэрэгслийн шинэ v2.1.334 хувилбар албан ёсоор цацагдлаа. Энэхүү шинэчлэлтээр хөгжүүлэгчдэд зориулсан олон чухал өөрчлөлт, сайжруулалтууд хийгдсэн байна.\n\nТухайлбал, 25-аас дээш моделтой үед /model командын хувьд хайлтын хайрцаг нэмэгдсэн байна. Мөн Windows ARM компьютер дээр /desktop болон claude --desktop ашиглах боломжтой болжээ. Тохиргоонд Auto-compact цонхны мөр нэмэгдсэн бөгөөд ингэснээр /autocompact хэрхэн ажиллаж байгааг харах боломжтой болсон байна.\n\nҮүнээс гадна гүүр болон өөрөө байрших (self-hosted) рэнерүүдэд зориулсан олон чухал алдаануудыг засжээ. Тухайлбал, хүсэлт илгээх явцад үүсдэг зарим алдааг залруулж, гишүүдийн ажиллах орчныг илүү тогтвортой болгосон байна.",
+   "published": "2026-12-01T22:12:28Z",
+   "added": "2026-12-01T22:30:57Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
  }
 ]
