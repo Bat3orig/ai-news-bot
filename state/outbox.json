@@ -2,206 +2,6 @@
  {
   "kind": "article",
   "article": {
-   "id": "543b4116236bde06",
-   "subtopic": "anthropic",
-   "source": "Anthropic (Google News)",
-   "source_label": "Crypto Briefing",
-   "url": "https://cryptobriefing.com/kaepora-claude-cryptography-result-anthropic/",
-   "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/30074829/library-cryptographer-kaepora-says-claude-found-a-major-cryptogr-800x450.jpg",
-   "title": "Cryptographer Kaepora says Claude found a major cryptography result, and RSA is not the target",
-   "summary_en": "Cryptographer Kaepora says Anthropic's Claude found a significant cryptography result that skips RSA and is unlikely to hit Bitcoin or Ethereum.",
-   "title_mn": "Claude загвар криптографийн чухал үр дүнд хүрсэн тухай криптографч мэдэгдэв",
-   "summary_mn": "Anthropic компанийн Claude загвар криптографийн салбарт шинэ үр дүнд хүрсэн бөгөөд уг нээлт нь Bitcoin болон Ethereum-д нөлөөлөхгүй гэж мэдэгджээ.",
-   "body_mn": "Криптографч Надим Кобейссигийн мэдээлснээр, Anthropic компанийн Claude загвар криптографийн салбарт гүн гүнзгий үр дүнд хүрсэн шинэ судалгаа гаргажээ. Гэхдээ уг ололт нь RSA системд хамааралгүй бөгөөд Bitcoin болон Ethereum сүлжээнд ямар нэгэн аюул учруулахгүй гэдгийг онцолсон байна.\n\nЭнэхүү үр дүнг хүний оролцоогүйгээр зөвхөн Claude-д өгсөн асуултуудын тусламжтайгаар олж илрүүлсэн нь олны анхаарлыг татаж байна. Урьдчилсан мэдээллээр уг судалгаа нь олон хэмжээст цэгийн сүлжээнд суурилсан lattice-based криптографийн онолын дэвшилтэй холбоотой ажээ.\n\nAnthropic компани өмнө нь ч мөн HAWK гарын үсгийн систем болон AES шифрт халдлага хийх замаар загварынхаа чадамжийг шалгаж байсан туршлагатай. Судалгааны албан ёсны баримт бичиг бүрэн хэлбэрээр хэвлэгдсэний дараа уг ололтын цар хүрээ илүү тодорхой болох юм.",
-   "published": "2026-11-30T12:48:36Z",
-   "added": "2026-11-30T14:31:00Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "32fcdeb00233e418",
-   "subtopic": "gemini",
-   "source": "Hacker News",
-   "source_label": "Hacker News",
-   "url": "https://weights-as-code.pages.dev/",
-   "image": "https://weights-as-code.pages.dev/og.png",
-   "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
-   "summary_en": "Article URL: https://weights-as-code.pages.dev/ Comments URL: https://news.ycombinator.com/item?id=50699217 Points: 121 # Comments: 24",
-   "title_mn": "Gemini 4 ашиглан жин анхдагч жинг код хэлбэрээр бичсэн LLM загвар гарлаа",
-   "summary_mn": "Градиент бууралт ашиглалгүйгээр LLM загвар ашиглан жингийн 97%-ийг код хэлбэрээр шууд үүсгэдэг шинэ арга танилцуулагдлаа.",
-   "body_mn": "Жин-орон зайн програмчлалын (WSP) хүрээнд хөгжүүлэгчид анхдагч жингийн 97 гаруй хувийг градиент бууралт ашиглалгүйгээр шууд үүсгэх боломжтой хэлний загварыг бүтээжээ. Энэхүү арга нь корпусын статистик мэдээллийг ашиглан санах ойн хүснэгтүүдийг шууд бүрдүүлдэг байна.\n\nЗагварын үндсэн суурь нь 103 сая параметртэй сүлжээ бөгөөд претрейнинг хийсний дараа гадаад засварлах давхаргын тусламжтайгаар шинэ мэдээллийг ямар нэгэн дахин сургалтгүйгээр нэмэх боломжийг олгодог. Үр дүнд нь үг түвшний перплексийн үзүүлэлт сайжирч, мэдээллийг хурдан шинэчлэх боломж бүрджээ.\n\nЭнэхүү арга нь хөгжүүлэгчдэд том хэмжээний загваруудыг илүү үр ашигтайгаар сургах, байнгын шинэчлэл хийх шинэ хандлагыг нээж өгч байгаагаараа онцлог юм. Код болон судалгааны үр дүн олон нийтэд нээлттэй болсон байна.",
-   "published": "2026-11-30T13:00:19Z",
-   "added": "2026-11-30T14:31:00Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 5
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "18e8daa114aab091",
-   "subtopic": "anthropic",
-   "source": "Anthropic (Google News)",
-   "source_label": "Crypto Briefing",
-   "url": "https://cryptobriefing.com/anthropic-replaces-third-party-software-in-house/",
-   "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/30085833/library-anthropic-is-swapping-third-party-software-for-in-house--800x450.jpg",
-   "title": "Anthropic is swapping third-party software for in-house tools, and Claude is doing much of the building",
-   "summary_en": "Anthropic is replacing third-party software with in-house tools like Scion, and CEO Dario Amodei says Claude has accelerated the shift.",
-   "title_mn": "Anthropic компани Git системээс татгалзаж, өөрсдийн Scion хэрэгсэлд шилжив",
-   "summary_mn": "Anthropic компани хувилбар хяналтын Git системээс татгалзаж, Claude загварын тусламжтайгаар бүтээсэн Scion системд бүрэн шилжжээ.",
-   "body_mn": "Anthropic компани гуравдагч талын программ хангамжуудыг өөрсдийн бүтээсэн хэрэгслүүдээр солих ажлын хүрээнд хувилбар хяналтын Git системээс татгалзаж, Scion хэмээх дотоодын систем рүү шилжжээ. Гүйцэтгэх захирал Дарио Амодейгийн мэдээлснээр Claude загвар энэхүү шилжилтийн хурдыг эрс нэмэгдүүлсэн байна.\n\nӨөрчлөлтийн гол шалтгаан нь кодын хэмжээ бөгөөд тус компанид өдөрт нийлүүлэгддэг кодын өөрчлөлт 2,500-аас 30,000 гаруй болж өссөн байна. Scion систем нь Git-тэй харьцуулахад CPU болон санах ойн хэрэглээг 200 дахин бага шаардаж, кодын чекөут хийх хурдыг 100 дахин хурдасгажээ.\n\nМөн тус компани Messages API-аа Python-оос Rust хэл рүү шилжүүлж, CPU зарцуулалтыг 70 хувиар бууруулсан байна. Кодын дийлэнх хэсгийг AI загвар бичиж байгаа энэ үед дотоодын дэд бүтцийг хөгжүүлэх нь хөгжүүлэгчдийн үүргийг кодын хяналт болон чиглүүлэг рүү шилжүүлж байна.",
-   "published": "2026-11-30T13:58:41Z",
-   "added": "2026-11-30T14:31:00Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "7c699c5b3a141762",
-   "subtopic": "vibe-coding",
-   "source": "Flavio Copes",
-   "source_label": "Flavio Copes",
-   "url": "https://flaviocopes.com/git-diff-review/",
-   "image": "https://images.flaviocopes.com/git-diff-review/og.jpg?v=bbc9ea80",
-   "title": "Review an agent's diff in the terminal with git diff",
-   "summary_en": "The git diff options that make a coding agent's change quick to review: stats, pathspecs, whitespace, moved code, renames, three dots, add -p and delta.",
-   "title_mn": "AI кодын агент ажлаа дууссаны дараа өөрчлөлтийг терминал дээр хэрхэн шалгах вэ",
-   "summary_mn": "Код бичих агент олон файлыг өөрчилсний дараа тэдгээрийг терминал дээр git diff болон бусад команд ашиглан хэрхэн үр дүнтэй хянах талаар зөвлөмж хүргэж байна.",
-   "body_mn": "AI агент даалгавраа биелүүлж олон файлд өөрчлөлт оруулахад тэдгээрийг нэг бүрчлэн шалгах нь чухал байдаг. Энгийн git diff команд бүх өөрчлөлтийг нэг дор харуулдаг бол Git-ийн туслах команд болон шүүлтүүрүүдийг ашигласнаар ажлаа ихээхэн хөнгөвчлөх боломжтой.\n\nЖишээлбэл, шинээр үүссэн файлуудыг шалгахын тулд git status -sb болон git add -N командыг ашиглан инде бүртгэх хэрэгтэй. Ингэснээр git diff шинээр үүссэн файлуудыг алдалгүй харуулах болно. Мөн --compact-summary болон --stat аргуудыг ашиглан ямар файлууд өөрчлөгдсөнийг хүснэгт хэлбэрээр харах боломжтой.\n\nТүүнчлэн lockfile эсвэл хүсээгүй файлуудаа шалгалтаас хасахын тулд pathspec шүүлтүүр ашиглаж болно. Тухайлбал, ':(exclude)package-lock.json' гэж бичсэнээр зөвхөн хөгжүүлэгчийн бичсэн бизнесийн логик болон кодын өөрчлөлтөд анхаарлаа төвлөрүүлж, цаг хэмнэх боломжтой юм.",
-   "published": "2026-11-30T14:00:00Z",
-   "added": "2026-11-30T14:31:00Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 5
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "cfab4a08565889e6",
-   "subtopic": "css-web",
-   "source": "CSS-Tricks",
-   "source_label": "CSS-Tricks",
-   "url": "https://css-tricks.com/css-timeline-scope-multiple-carousels/",
-   "image": "https://css-tricks.com/wp-content/uploads/2019/12/carousel-slides.png",
-   "title": "CSS timeline-scope: One Scroll, Multiple Carousels",
-   "summary_en": "When an element tracks a timeline, like a scroll timeline or view timeline, that timeline can drive an animation in any of the parent element’s children or descendants because they’re all in scope. One scroll, many elements. CSS timeline-scope: One Scroll, Multiple Carousels originally handwritten and published with love on CSS-Tricks . You should really get the newsletter as well.",
-   "title_mn": "CSS timeline-scope: нэг scroll-оор хэд хэдэн carousel-ийг хамт хөдөлгөх",
-   "summary_mn": "CSS-ийн timeline-scope шинж чанар нь нэг scroll timeline-ийг эцэг элементийн бусад хүүхэд элементүүдэд ашиглах боломж олгодог. Нарийвчилсан жишээ дээр нэг carousel-ийг скроллоход нөгөө carousel-ийн анимейшн синхрончлогдож ажилладаг. Гэхдээ энэ шинж чанар одоогоор Baseline болоогүй тул зөвхөн декоратив хэсэгт ашиглахыг зөвлөж байна.",
-   "body_mn": "CSS-ийн animation timeline нь зөвхөн түүнийг тодорхойлсон элемент болон түүний хүүхэд элементүүдэд ажиллодог байсан. Шинэ timeline-scope шинж чанараар нэрлэгдсэн animation timeline-ийг ижил өвөг эцэгтэй элементүүд ашиглах боломжтой болсон.\n\nЗохиолч хоёр carousel бүхий жишээ гаргажээ. Нэг нь хэвтээ чиглэлд скроллдог, нөгөө нь скроллдоггүй бөгөөд зөвхөн анимейшнаар хөдөлдөг. Анхдагч carousel-д scroll snapping нэмсэн бөгөөд хоёрдахь carousel-ийн overflow-ийг таслан хаасан байна.\n\nХоёрдахь carousel-ийн слайд бүрт keyframe анимейшн хэрэглэж, түүний timeline-ийг анхдагч carousel-ийн scroll timeline --carousel-scroll-тай холбосон. Ингэснээр хэрэглэгч скроллох тусам хоёр дахь хэсэг синхрон хөдөлнө. Зохиолч мөн шинэ sibling-count() функцийг ашигласан бөгөөд энэ нь хүүхэд элементийн тоог тоолдог.\n\nЭнэ арга нь тэмцээний профайл эсвэл тоглоомын машины мэдээлэл зэрэг олон visual төвийг нэг скроллоор удирдах интерфэйст хэрэгтэй. Хөгжүүлэгчид үүнийг ашиглахдаа браузерийн дэмжлэгийг анхаарах хэрэгтэй.",
-   "published": "2026-11-30T14:51:09Z",
-   "added": "2026-11-30T15:01:03Z",
-   "ai": "claude:claude-haiku-5-5",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "4c95f7217b267b6f",
-   "subtopic": "anthropic",
-   "source": "Anthropic (Google News)",
-   "source_label": "Crypto Briefing",
-   "url": "https://cryptobriefing.com/anthropic-mythos-opus-aws-govcloud/",
-   "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/30091641/library-anthropic-brings-mythos-5-2-and-opus-5-5-to-aws-govcloud-800x450.jpg",
-   "title": "Anthropic brings Mythos 5.2 and Opus 5.5 to AWS GovCloud US",
-   "summary_en": "Anthropic brings Claude Mythos 5.2 and Opus 5.5 to AWS GovCloud US, with Mythos gated behind cyber and life sciences verification programs.",
-   "title_mn": "Anthropic Mythos 5.2 болон Opus 5.5 загваруудыг AWS GovCloud US дээр нээлээ",
-   "summary_mn": "Anthropic Mythos 5.2 болон Opus 5.5 загваруудыг Amazon Bedrock-ийн AWS GovCloud US дээр ашиглах боломжтой болголоо. Mythos 5.2 нь зөвхөн баталгаажуулалт давсан байгууллагад нээлттэй.",
-   "body_mn": "Anthropic хоёр шинэ Claude загварыг AWS GovCloud (US) дээр нээжээ. Mythos 5.2 нь кибер аюулгүй байдал болон амьдрал шинжлэх ухааны судалгаанд зориулагдсан хамгийн дэвшилтэт загвар бөгөөд Amazon Bedrock-оор дамжин ажиллана.\n\nMythos 5.2 нь Cyber Verification Program эсвэл Life Sciences Verification Program-д тэнцсэн байгууллагад л нээлттэй. Компанийн мэдээлснээр CVE Rediscovery бенчмаркт 89.6% сайжирсан байна. Үнэ нь сая input token тутамд $8, output token тутамд $40 бөгөөд fast mode-д хоёр дахин өснө.\n\nOpus 5.5 нь 9-р сарын 22-нд Bedrock-д гарсан Claude 5.5 цувралын анхны загвар юм. Зардлын хувьд илүү хямд бөгөөд zero data retention амлалттай. Хоёр загвар хоёулаа 1 сая token-ий контекст цонхтой.\n\nХөгжүүлэгчдэд энэ нь засгийн газар болон хамгаалалтын салбарын төслүүдэд илүү дэвшилтэт кодын болон аюулгүй байдлын шинжилгээний хэрэгсэл нээгдэж байгааг харуулж байна.",
-   "published": "2026-11-30T14:16:49Z",
-   "added": "2026-11-30T15:30:59Z",
-   "ai": "claude:claude-haiku-5-5",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "3cdaaeef63605909",
-   "subtopic": "anthropic",
-   "source": "Anthropic (Google News)",
-   "source_label": "South China Morning Post",
-   "url": "https://www.scmp.com/tech/big-tech/article/3376322/situational-awareness-anthropic-forecast-sparks-debate-and-doubt-china",
-   "image": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/11/30/0e2e6422-0d53-435a-acd5-6b511fccb110_3e8abce0.jpg?itok=o40kiidE&v=1796041076",
-   "title": "Not fact: Aschenbrenner’s viral Anthropic forecast sparks disbelief in China",
-   "summary_en": "Many in China question former OpenAI researcher’s prediction that Anthropic could soon become the world’s most valuable company.",
-   "title_mn": "",
-   "summary_mn": "",
-   "body_mn": "",
-   "published": "2026-11-30T14:30:08Z",
-   "added": "2026-11-30T15:30:59Z",
-   "ai": "",
-   "score": null
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "a5b261eb143af56b",
-   "subtopic": "gemini",
-   "source": "Google AI Blog",
-   "source_label": "Google AI Blog",
-   "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-1440x810.png",
-   "title": "We're rolling out a new model training control for Search Services History.",
-   "summary_en": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
-   "title_mn": "Google Search Services History-д генератив AI сургалтаас татгалзах шинэ тохиргоо нэмлээ",
-   "summary_mn": "Google хэрэглэгчид Search Services History-г асаалттай байлгаж, Search, Maps, Shopping дахь идэвхээ генератив AI загвар сургахад ашиглуулахгүй байх боломжтой болгожээ. Тохиргоо бүх дэлхийд аажмаар нэвтэрнэ.",
-   "body_mn": "Google Search Services History-ийн шинэ тохиргоог танилцуулж, хэрэглэгчид түүхээ асаалттай байлгаж байсаар генератив AI загвар сургахад ирээдүйн идэвхээ ашиглуулахгүй байх боломжтой болсон.\n\nЭнэ тохиргоо Google Search, Maps болон Shopping үйлчилгээнд хамаарна. Шинэ сонголт дэлхий даяар ирэх хэдэн сарын хугацаанд нэвтрэх юм.\n\nХөгжүүлэгчдэд шууд код өөрчлөлт шаарддаггүй боловч хэрэглэгчийн өгөгдөл, нууцлалын бодлогод нөлөөлөх тул мэдэж байх нь зүйтэй.",
-   "published": "2026-11-30T15:00:00Z",
-   "added": "2026-11-30T15:30:59Z",
-   "ai": "claude:claude-haiku-5-5",
-   "score": 3
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "ff2c26cf76143bb1",
-   "subtopic": "vercel-cloud",
-   "source": "Vercel",
-   "source_label": "Vercel",
-   "url": "https://vercel.com/changelog/agents-can-now-investigate-and-manage-vercel-firewall-from-the-cli",
-   "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/6jdShxl4WfElEYrQ8bvg8l/7f66461219e6eccd345c7bb6e9f2d1e6/vercel_firewall_CLI.png",
-   "title": "Agents can now investigate and manage Vercel Firewall from the CLI",
-   "summary_en": "The Vercel CLI now lets agents inspect Firewall configuration and traffic, review alerts and bot activity, and configure managed rulesets. Investigate traffic From a project directory linked with vercel link , run: Each command supports --json for structured output. Configure managed rulesets vercel firewall managed-rulesets lets agents turn the OWASP Core Ruleset, Bot Protection, and AI Bots on or off, and change actions for individual rule groups. On Pro, the OWASP Core Ruleset requires a Priority project . Changes are staged as drafts. Review them with vercel firewall diff ; vercel…",
-   "title_mn": "Vercel CLI дээр Firewall-ийг удирдах шинэ команд болон агентын дэмжлэг нэмэгдлээ",
-   "summary_mn": "Vercel CLI хэрэгсэл шинэчлэгдэж, агентууд Firewall-ийн тохиргоо, урсгал болон аюулгүй байдлын дүрмийг шууд шалгаж, удирдах боломжтой боллоо. Өөрчлөлтийг туршиж үзээд зөвшөөрсний дараа нийтлэх боломжтой.",
-   "body_mn": "Vercel CLI хэрэгсэл шинэчлэлт гаргаж, хөгжүүлэгчийн агентуудад Firewall тохиргоо болон замын хөдөлгөөнийг шалгах, анхааруулга болон ботын үйл ажиллагааг хянах боломжийг олгож байна. Хөгжүүлэгчид vercel link холбогдсон төслийн директороос командаар дамжуулан аюулгүй байдлын мэдээллийг шууд авах боломжтой.\n\nШинэ боломжийн хүрээнд vercel firewall managed-rulesets ашиглан OWASP Core Ruleset, Bot Protection болон AI Bots тохиргоог асааж унтраах, дүрэм бүрийн үйлдлийг өөрчлөх боломжтой. Мөн агентуудад зориулсан Vercel Firewall ур чадварыг (skill) суулгах боломжтой болжээ.\n\nӨөрчлөлтүүд эхлээд төсөл хэлбэрээр хадгалагдах бөгөөд vercel firewall diff ашиглан шалгаад vercel firewall publish команчаар албан ёсоор амьдруулах боломжтой юм. Энэ нь хөгжүүлэгчдэд аюулгүй байдлын тохиргоогоо автоматжуулах болон агент ашиглан удирдах ажлыг хөнгөвчилж байна.",
-   "published": "2026-11-30T05:00:00Z",
-   "added": "2026-11-30T16:30:57Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "f79beee43b91fb50",
-   "subtopic": "anthropic",
-   "source": "Anthropic (Google News)",
-   "source_label": "Wccftech",
-   "url": "https://wccftech.com/elon-musk-said-he-heard-anthropic-cracked-2048-bit-rsa-encryption-but-the-upcoming-papers-leaked-title-suggests-otherwise/",
-   "image": "https://cdn.wccftech.com/wp-content/uploads/2026/11/Anthropic-Dario-Amodei-1.jpg",
-   "title": "Elon Musk Said He ‘Heard’ Anthropic Cracked 2048-Bit RSA Encryption, But The Upcoming Paper’s Leaked Title Suggests Otherwise",
-   "summary_en": "Kobeissi calls Anthropic's paper a 'deeply remarkable' result found by prompting Claude, but the method needs a quantum computer.",
-   "title_mn": "Anthropic-ийн криптографийн шинэ судалгаа RSA шифрлэлтийг эвдээгүй болохыг батлав",
-   "summary_mn": "Anthropic-ийн удахгүй гаргах судалгааны ажил 2048 битийн RSA шифрлэлтийг биш, харин квантын дараах криптографид хамаарахыг шинжээчид батлав.",
-   "body_mn": "Anthropic компани 2048 битийн RSA шифрлэлтийг эвдсэн гэх цуу яриа гарсан хэдий ч тус компанийн гаргах гэж буй шинэ судалгааны өгүүллийн нэр уг асуудалтай ямар ч холбоогүй болохыг криптографийн шинжээчид баталжээ. Elon Musk болон бусад хүмүүсийн дунд уг яриа эрчимтэй тархсан ч криптографч Надим Кобейсси судалгааны өгүүллийн албан ёсны нэрийг олж авснаар уг таамгийг няцаасан байна.\n\nӨгүүллийн гарчиг нь квантад суурилсан пост-квантын криптографийн сэдэвтэй бөгөөд энэ нь үндсэн бүхэл тооны үржвэрт тулгуурладаг RSA шифрлэлтээс тэс өөр юм. Уг шинжлэх ухааны үр дүн нь Claude загварт зөвлөгөө өгөх замаар бүрэн нээгдсэн нь гайхалтай үр дүн болсныг мэргэжилтнүүд онцолжээ.\n\nХэдийгээр өнөөгийн сонгодог офлайн техник хангамж болон Биткоин, Эфириум зэрэг криптовалютуудад шууд аюул учруулахгүй ч энэхүү квант алгоритм нь криптографийн салбарт томоохон дэвшил болох юм. Anthropic компани өөрийн дараагийн үеийн загварын хөгжүүлэлтийг хойшлуулж, аюулгүй байдалд түлхүү анхаарч байгаа энэ үед уг судалгаа олон нийтийн анхаарлыг татаж байна.",
-   "published": "2026-11-30T16:32:59Z",
-   "added": "2026-11-30T17:01:03Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
    "id": "757d295df471dd78",
    "subtopic": "gemini",
    "source": "Google Developers Blog",
@@ -495,6 +295,86 @@
    "body_mn": "Vercel Labs компани Vercel Sandbox-ийн десктопыг хөтөч рүү шууд дамжуулах зориулалттай screen-relay хэмээх нээлттэй эх сурвалжтай хэрэгслийг танилцууллаа. Энэхүү хэрэгслийн тусламжтайгаар хөтөч, тоглоом, Blender эсвэл терминал зэрэг десктоп дээр гарч буй бүх зүйлийг шууд дамжуулж үзэх боломжтой бөгөөд хөгжүүлэгч өөрөө эсвэл AI агент үүнийг удирдах боломжтой юм.\n\nЭнэ функцтэй танилцахын тулд хөгжүүлэгчид Sandbox CLI-ийн 4.12.0 болон түүнээс хойших хувилбарыг суулгаж нэвтрэх шаардлагатай. Sandbox десктопыг ажиллуулсны дараа хандах эрхийн токен бүхий линк үүсэх бөгөөд уг холбоосоор орж шууд хяналт хийх боломжтой аж.\n\nНэг удаад зөвхөн нэг хүн эсвэл агент оролт хийх буюу удирдах хязгаарлалттай бөгөөд агент руу удирдлагыг шилжүүлэх эсвэл буцааж авах боломжийг шийдэж өгсөн байна. Дэлгэрэнгүй мэдээллийг Vercel Sandbox-ийн screen-relay баримт бичгээс харж болно.",
    "published": "2026-11-30T05:00:00Z",
    "added": "2026-11-30T23:00:59Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "97194eaf77a1639c",
+   "subtopic": "qwen",
+   "source": "Qwen (Google News)",
+   "source_label": "KuCoin",
+   "url": "https://www.kucoin.com/news/flash/alibaba-launches-qwen-4-max-with-2-4t-parameters-closed-weights",
+   "image": "https://assets.staticimg.com/@kudos/runtime/1.0.1/assets/og-ea52b6f9440e857c.jpg",
+   "title": "Alibaba Launches Qwen 4-Max with 2.4T Parameters, Closed Weights",
+   "summary_en": "Alibaba released Qwen 4-Max on November 16, 2026, a hosted flagship model with 2.4 trillion parameters, native vision and a context window of roughly one millio",
+   "title_mn": "Alibaba Qwen 4-Max загvaraа 2.4 их наяд параметр болон 1 сая токен контексттэйгээр танилцууллаа",
+   "summary_mn": "Alibaba компани 2.4 их наяд параметр бүхий Qwen 4-Max загвараа гаргалаа. Уг загвар нь хаалттай жинтэй бөгөөд нэг сая хүртэлх токен контекстийг дэмждэг.",
+   "body_mn": "Alibaba компани 2026 оны 11 дүгээр сарын 16-нд 2.4 их наяд параметр бүхий Qwen 4-Max нэртэй шинэ загвараа танилцууллаа. Энэхүү загвар нь уугуул харааны чадвартай бөгөөд ойролцоогоор нэг сая токен контекстийг боловсруулах чадвартай юм.\n\nMoE буюу холимог шинжээчдийн архитектурыг ашигладаг энэхүү загвар нь токень тутамд 71 тэрбум параметрыг идэвхжүүлдэг байна. Qwen Cloud үйлчилгээнд оролт нь 1 сая токен тутамд 1.50 ам.доллар, гаралт нь 4.50 ам.долларын үнэтэйгээр зарагдаж байна.\n\nХөгжүүлэгчдийн хувьд нээлттэй болон хаалттай жинтэй загваруудыг сонгох боломж өргөжиж байгаа бөгөөд Qwen цуврал нь олон нийтийн дунд өргөн тархсан экосистемтэй хэвээр байна. Жижиг хэмжээний татаж авах боломжтой хувилбарууд болон агентуудын дэмжлэг нь програм хангамжийн багуудад чухал сонголт болж байна.",
+   "published": "2026-11-30T11:59:21Z",
+   "added": "2026-12-01T00:01:04Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 5
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "798435b83cf3d58f",
+   "subtopic": "anthropic",
+   "source": "Hacker News",
+   "source_label": "Hacker News",
+   "url": "https://cirg.org/statements/1/?dedupe",
+   "image": "",
+   "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
+   "summary_en": "Article URL: https://cirg.org/statements/1/?dedupe Comments URL: https://news.ycombinator.com/item?id=50707834 Points: 156 # Comments: 85",
+   "title_mn": "Anthropic-ийн квантын дараах криптографийн судалгааны үр дүнд хийсэн анхны дүгнэлт",
+   "summary_mn": "Anthropic компани торлог криптографийн чиглэлээр шинэ судалгаа хуваалцсан бөгөөд одоогийн NIST стандарт шууд аюулд ороогүй байна.",
+   "body_mn": "Anthropic компани квант компьютерийн дайралтад тэсвэртэй байх ёстой торлог криптографийн чиглэлээр математикийн шинэ үр дүнгүүдийг судалгааны нийгэмлэгтэй хуваалцжээ.\n\nСудалгаагаар засварласан модулийн торлогод суурилсан бодлогуудыг шийдвэрлэх кваз-полином хугацааны алгоритмыг олсон гэж мэдэгдсэн байна. Гэсэн хэдий ч энэхүү довтолгоог хэрэгжүүлэхэд асар их тооцооллын хүчин чадал шаардлагатай бөгөөд одоогийн NIST стандартуудыг шууд эвдэх хэмжээнд хүрээгүй байна.\n\nКриптографийн мэргэжилтнүүд энэхүү судалгааг эергээр хүлээн авч, пост-квантын криптографийн шилжилтийг үргэлжлүүлэхийг зөвлөж байна. Хөгжүүлэгчид болон аюулгүй байдлын багууд шинэ стандартуудыг сонгохдоо аюулгүй байдлын хамгийн өндөр түвшнийг баримтлах нь зүйтэй юм.",
+   "published": "2026-11-30T22:55:32Z",
+   "added": "2026-12-01T00:01:04Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "0a01cd9b632fc9e4",
+   "subtopic": "node",
+   "source": "Node.js Blog",
+   "source_label": "Node.js Blog",
+   "url": "https://nodejs.org/en/blog/release/v26.14.0",
+   "image": "https://nodejs.org/en/next-data/og/release/Node.js%20%E2%80%94%20Node.js%2026.14.0%20(LTS)",
+   "title": "Node.js 26.14.0 (LTS)",
+   "summary_en": "Node.js® is a free, open-source, cross-platform JavaScript runtime environment that lets developers create servers, web apps, command line tools and scripts.",
+   "title_mn": "Node.js 26.14.0 хувилбар LTS болж гарлаа",
+   "summary_mn": "Node.js 26.14.0 LTS хувилбар бэлэн болж, Windows, macOS болон Linux үйлдлийн системүүдэд зориулсан суулгагч файлууд гарлаа.",
+   "body_mn": "Node.js платформын 26.14.0 тоот урт хугацааны дэмжлэгтэй (LTS) шинэ хувилбар албан ёсоор хэрэглэгчдэд хүрлээ. Энэхүү шинэ хувилбарт төрөл бүрийн үйлдлийн системд зориулсан суулгагч болон хоёртын файлууд багтсан байна.\n\nТухайлбал, Windows болон macOS системүүдийн x64, ARM64 архитектуруудад зориулсан суулгагцууд болон Linux, AIX системүүдэд зориулсан эх кодууд болон багцууд бэлэн болжээ.\n\nХөгжүүлэгчид албан ёсны баримтжуулалт болон татаж авах холбоосоор дамжуулан төслүүдээ шинэчлэх боломжтой бөгөөд тогтвортой байдлыг хангах үүднээс LTS хувилбарыг ашиглах нь зүйтэй юм.",
+   "published": "2026-11-30T23:08:18Z",
+   "added": "2026-12-01T00:01:04Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "40f653a4d450f06e",
+   "subtopic": "node",
+   "source": "Node.js Blog",
+   "source_label": "Node.js Blog",
+   "url": "https://nodejs.org/en/blog/release/v24.23.0",
+   "image": "https://nodejs.org/en/next-data/og/release/Node.js%20%E2%80%94%20Node.js%2024.23.0%20(LTS)",
+   "title": "Node.js 24.23.0 (LTS)",
+   "summary_en": "Node.js® is a free, open-source, cross-platform JavaScript runtime environment that lets developers create servers, web apps, command line tools and scripts.",
+   "title_mn": "Node.js 24.23.0 LTS хувилбар татаж авахаар гарлаа",
+   "summary_mn": "Node.js 24.23.0 LTS шинэ хувилбар гарч, бүх үндсэн үйлдлийн системд зориулсан суулгагч болон багцууд бэлэн боллоо.",
+   "body_mn": "Node.js 24.23.0 урт хугацааны дэмжлэгтэй (LTS) шинэ хувилбар албан ёсоор цацагдлаа. Энэхүү шинэ хувилбар нь хөгжүүлэгчдэд тогтвортой орчныг санал болгодог.\n\nWindows, macOS, Linux зэрэг томоохон үйлдлийн системүүдийн x64 болон ARM64 архитектурын суулгагч файлууд, мөн эх код нь Node.js албан ёсны сайтад байршсан байна.\n\nБүтээгдэхүүн хөгжүүлж буй багууд болон серверийн орчин бүрдүүлж буй инженерүүд энэхүү хувилбарт шилжсэнээр алдаа засалт болон сайжруулалтуудыг ашиглах боломжтой.",
+   "published": "2026-11-30T23:08:34Z",
+   "added": "2026-12-01T00:01:04Z",
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 4
   }
