@@ -1,0 +1,17 @@
+{
+ "id": "55d793bb25ab85cd",
+ "subtopic": "packages",
+ "source": "JavaScript Weekly",
+ "source_label": "JavaScript Weekly",
+ "url": "https://javascriptweekly.com/issues/813",
+ "image": "https://res.cloudinary.com/cpress/image/upload/w_1280,e_sharpen:60,q_auto/txkuwxh9dqdpnptfvmlv.jpg",
+ "title": "A month with JavaScript off by default",
+ "summary_en": "#​813 — December 1, 2026 Read on the Web JavaScript Weekly Which JavaScript Table Library Should You Use? — Needing a table for his dataset service, Rufus spun up nine examples to weigh up his options (one as a plain <table> and eight using libraries like AG Grid and TanStack Table ). You can see/play with them all here, as well as see the code and performance results of each when tested with up to 500K rows. Rufus Pollock (DataHub) 💡 Rufus's write-up of the experiment goes into more depth and explains what separated the options beyond merely speed. Free Course: Land a Dev Job in the Age of…",
+ "title_mn": "Node.js 26.14, Vite 8.4 болон JavaScript экосистемийн шинэ мэдээлэл",
+ "summary_mn": "JavaScript Weekly тоймд AWS Lambda-ийн Node.js 26 дэмжлэг, Vite 8.4-ийн шинэ боломжууд болон Hammerspoon 2 хэрэгсэл Lua хэлнээс JavaScript руу шилжсэн тухай мэдээллээ.",
+ "body_mn": "JavaScript Weekly сонин хэвлэлд хөгжүүлэгчдийн анхаарлыг татах олон сонирхолтой шинэчлэлтүүд гарлаа. Тухайлбал, macOS үйлдлийн системийн автоматжуулалтын алдартай Hammerspoon 2 хэрэгсэл нь скрипт бичих хэлээ Lua-аас JavaScript болгон өөрчилсөн байна. Ингэснээр хөгжүүлэгчид өөрсдийн сайн мэдэх хэлээр төрөл бүрийн автоматжуулалт хийх боломжтой болжээ.\n\nҮүний зэрэгцээ AWS Lambda дээр Node.js 26 хувилбар албан ёсоор нэмэгдэж, Temporal API болон бусад шинэ боломжуудыг сервергүй орчинд ашиглах боломжийг бүрдүүлэв. Мөн Vite 8.4 хувилбар гарч, хөгжүүлэгчийн серверт үйлчлэхийг зөвшөөрсөн файлуудын цагаан жагсаалтыг нэмсэн бөгөөд энэ нь дараагийн томоохон хувилбарт үндсэн тохиргоо болох юм.\n\nNode.js экосистемд v26.14.0 болон v24.23.0 LTS хувилбарууд шинэчлэгдэн гарсан байна. Эдгээрт fs.mkstemp() болон subprocess.timedOut функцууд нэмэгдсэнээс гадна тест боловсруулах орчинд зориулсан шинэ туслах хэрэгслүүд оржээ. Эдгээр шинэчлэлтүүд нь өдөр тутмын хөгжүүлэлтийн бүтээмжийг дээшлүүлэхэд чухал ач холбогдолтой юм.",
+ "published": "2026-12-01T00:00:00Z",
+ "added": "2026-12-01T16:30:53Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
