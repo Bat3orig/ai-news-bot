@@ -278,5 +278,45 @@
    "ai": "claude:claude-haiku-5-5",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "d7e5a10aadaf0ff7",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "Anthropic",
+   "url": "https://www.anthropic.com/research/finding-logic-bugs",
+   "image": "https://assets.claude.com/88c3bb9a64c119e7f9dceeff7a647438286592d0.jpg",
+   "title": "Finding logic bugs without general-purpose bug oracles",
+   "summary_en": "Logic bugs rarely trigger the failures that automated tools detect. We tested four ways of using LLMs to find them, and found that the simplest methods worked best.",
+   "title_mn": "Claude model LLM ашиглан логикийн алдаа хэрхэн илрүүлэх вэ?",
+   "summary_mn": "Anthropic компани программ хангамжийн логикийн алдааг LLM ашиглан хэрхэн илрүүлэх талаар судалгаа танилцууллаа. Энгийн агент арга хэрэгслүүд тусгай багажнуудаас илүү үр дүнтэй болохыг тогтоожээ.",
+   "body_mn": "Anthropic-ийн судлаачид программ хангамжийн кодын далд дүрмүүд буюу инварианттай зөрчилддөг логикийн алдааг илрүүлэхэд LLM хэрхэн тусалж болохыг судлав. Уламжлалт автомат багажнууд санах ойн аюулгүй байдлын алдааг олоход сайн байдаг ч логикийн алдааг олоход тодорхой бус байдал үүсдэг байна.\n\nТэд SQLite, zstd, brotli зэрэг нээлттэй эх сурвалжийн төслүүдийн түүхэн 21 логикийн алдааг ашиглан төрөл бүрийн аргуудыг туршиж үзжээ. Туршилтаар Claude Code зэрэг стандарт агент хэлбэрээр ажиллах энгийн аргууд нь бэрхшээлтэй логикийн алдаануудыг ямар ч анхааруулгагүйгээр илрүүлэхэд хамгийн өндөр үр дүнтэй байсан нь тогтоогдсон байна. Тухайлбал, macOS, eBPF болон Rust хөрвүүлэгчээс шинээр алдаа олоход энэхүү арга тусалжээ.\n\nЭнэхүү судалгаа нь хөгжүүлэгчдэд нарийн төвөгтэй тусгай багаж хэрэгсэлд хөрөнгө оруулахаасаа өмнө LLM суурьтай агент горимуудыг код шалгах процесстоо ашиглаж эхлэх зөвлөмжийг өгч байна. Ингэснээр хүний гараар хийх шалгалтын цар хүрээг өргөжүүлж, бүтээгдэхүүний чанарыг сайжруулах боломжтой юм.",
+   "published": "2026-12-02T17:09:54Z",
+   "added": "2026-12-02T20:30:54Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "4a03429cf8e778f2",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "Small Business Trends",
+   "url": "https://smallbiztrends.com/anthropic-launches-sonnet-5-5-30-faster-and-cheaper-to-run/",
+   "image": "",
+   "title": "Anthropic Launches Sonnet 5.5, 30% Faster and Cheaper to Run",
+   "summary_en": "",
+   "title_mn": "Anthropic Sonnet 5.5 загвараа гаргалаа",
+   "summary_mn": "Anthropic компани 30 хувиар хурдан бөгөөд хямд ажилладаг Sonnet 5.5 загвараа албан ёсоор танилцууллаа.",
+   "body_mn": "Anthropic компани өөрийн шинэ Sonnet 5.5 загвараа зах зээлд гаргаснаа зарлалаа. Энэхүү шинэ хувилбар нь өмнөх загваруудаасаа 30 хувиар хурдан ажиллахын зэрэгцээ ашиглалтын өртөг зардлын хувьд илүү хямд болсон байна.\n\nХөгжүүлэгчид болон бизнесийн хэрэглэгчдэд илүү өндөр хурд, хэмнэлтийг авчирч буй энэхүү шинэчлэл нь AI хэрэгслүүдийг өдөр тутмын болон том хэмжээний төслүүдэд илүү өргөнөөр ашиглах боломжийг олгож байна.",
+   "published": "2026-12-02T19:38:56Z",
+   "added": "2026-12-02T20:30:54Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 5
+  }
  }
 ]
