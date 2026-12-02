@@ -78,5 +78,25 @@
    "ai": "claude:claude-haiku-5-5",
    "score": 5
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "d5b68a0a440c86cd",
+   "subtopic": "css-web",
+   "source": "CSS-Tricks",
+   "source_label": "CSS-Tricks",
+   "url": "https://css-tricks.com/expanded-font-fallbacks/",
+   "image": "https://css-tricks.com/wp-content/uploads/2018/02/system-fonts.jpg",
+   "title": "Expanded Font Fallbacks",
+   "summary_en": "I’m replacing the heading font in a project with a new variable file. Easy enough to register the new font with @font-face right? @font-face { font-family: \"NewFont\"; src: url(\"./fonts/NewFont-Variable.woff2\") format(\"woff2\"); font-display: swap; font-weight: 200 700; } It’s declared on the … Expanded Font Fallbacks originally handwritten and published with love on CSS-Tricks . You should really get the newsletter as well.",
+   "title_mn": "Веб фонт ачаалж чадахгүй үед font-size хэмжээг хэрхэн тохируулах вэ?",
+   "summary_mn": "Шинэ вэб фонт ачаалагдахгүй систем фонт руу шилжих үед үүсдэг хэмжээний зөрүүг @font-face дүрмийн size-adjust ашиглан хэрхэн шийдэх талаар зөвлөв.",
+   "body_mn": "Вэб сайтын толгой хэсэгт шинэ хувьсагч фонт ашиглахад үсгийн хэмжээ систем дэх өгөгдмөл фонтоос ялгаатай болж томрох асуудал гардаг. Хэрэв захиалгат фонт ачаалж чадахгүй болбол хэрэглэгчид хүсээгүй том хэмжээтэй system-ui фонт харагдана.\n\nЭнэ асуудлыг шийдэхийн тулд @font-face ашиглан локал фонтыг өөрийн нэрээр бүртгэж, size-adjust болон бусад шинж чанаруудыг тохируулах замаар фонтуудын харагдах хэмжээг хооронд нь дөхүүлж болно. Ингэснээр хэрэглэгч веб фонт алдсан ч дизайны алдагдалгүйгээр цэвэрхэн харагдах боломж бүрдэнэ.\n\nЭнэхүү арга нь фронтенд хөгжүүлэгчдэд фонтын орлуулалтын үеийн UI/UX алдаанаас зайлсхийхэд тус болохуйц практик зөвлөгөө юм.",
+   "published": "2026-12-02T15:03:43Z",
+   "added": "2026-12-02T15:30:58Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
  }
 ]
