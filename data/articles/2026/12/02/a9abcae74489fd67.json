@@ -1,0 +1,17 @@
+{
+ "id": "a9abcae74489fd67",
+ "subtopic": "ai-devtools",
+ "source": "openai/openai-python",
+ "source_label": "openai/openai-python",
+ "url": "https://github.com/openai/openai-python/releases/tag/v3.62.2",
+ "image": "https://opengraph.githubassets.com/bf7855790aecb136c9d697353ddf9f9635dd288e6c88bcd9bcae9b02ac0e8059/openai/openai-python/releases/tag/v3.62.2",
+ "title": "openai-python v3.62.2",
+ "summary_en": "3.62.2 (2026-12-02) Bug Fixes api: support websockets 17 in the realtime extra ( #4359 ) ( 358c61e )",
+ "title_mn": "openai-python v3.62.2 хувилбар гарлаа",
+ "summary_mn": "openai-python сангийн v3.62.2 шинэ хувилбар гарч, realtime extra дотор websockets 17 дэмжих засвар орлоо.",
+ "body_mn": "OpenAI-ийн албан ёсны Python хөгжүүлэлтийн сан болох openai-python v3.62.2 хувилбараараа албан ёсоор шинэчлэгдлээ. Энэхүү шинэ хувилбарт api болон realtime хэсэгтэй холбоотой чухал алдааг зассан байна.\n\nТодруулбал, хөгжүүлэгчдийн ашигладаг realtime extra хэсэгт websockets 17 хувилбарын дэмжлэгийг нэмжээ. Энэ нь бодит цагийн өгөгдөл солилцох websocket холболтуудыг илүү тогтвортой ашиглахад чухал нөлөөтэй юм.\n\nТөсөлдөө OpenAI-ийн Realtime API ашиглаж буй хөгжүүлэгчид уг засварыг анхаарч, сангаа шинэчлэх шаардлагатай. Шинэчлэлтийн дэлгэрэнгүйг GitHub дахь албан ёсны репозитороос үзэх боломжтой.",
+ "published": "2026-12-02T02:35:18Z",
+ "added": "2026-12-02T03:01:02Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
