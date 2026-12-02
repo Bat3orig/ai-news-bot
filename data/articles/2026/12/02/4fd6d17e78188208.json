@@ -1,0 +1,17 @@
+{
+ "id": "4fd6d17e78188208",
+ "subtopic": "ai-devtools",
+ "source": "GitHub Blog",
+ "source_label": "GitHub Blog",
+ "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+ "image": "https://blog.github.com/media/blog/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/hero.png",
+ "title": "How do you build securely when AI is writing more of the code?",
+ "summary_en": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work.",
+ "title_mn": "AI код бичихэд аюулгүй байдлыг хэрхэн хангах вэ: GitHub-ийн зөвлөмж",
+ "summary_mn": "AI туслах хурдан код бичиж байгаа ч аюулгүй байдлын эрсдэл дагуулж болзошгүй юм. GitHub хөгжүүлэгчдэд локал болон Pull Request түвшний аюулгүй байдлын шалгалтуудыг хэрхэн хослуулахыг тайлбарлав.",
+ "body_mn": "AI код бичих хэрэгслүүд хөгжүүлэлтийн хурдыг эрс сайжруулж байгаа хэдий ч санамсаргүй байдлаар сул тал үүсгэх, нууц мэдээлэл алдах эсвэл байхгүй dependencies санал болгох эрсдэлтэй хэвээр байна. 2026 оны эхний арав гаруй сарын байдлаар GitHub 200 сая гаруй эмзэг байдлыг илрүүлсэн нь өмнөх жилээсээ хоёр дахин өссөн үзүүлэлт юм.\n\nЭнэхүү асуудлыг шийдвэрлэхийн тулд код бичиж байх явцад болон Pull Request үүсгэх үед аюулгүй байдлыг шалгах давхар хамгаалалтыг ашиглах хэрэгтэй. Жишээлбэл, VS Code доторх Copilot Chat болон CLI дээр /security-review командыг ашиглан локал өөрчлөлтүүддээ аюулгүй байдлын шалгалт хийж, SQL injection зэрэг сул талуудыг эрт илрүүлж засварлах боломжтой.\n\nМөн GitHub CodeQL болон AI-д суурилсан сканерууд нь Pull Request хийх явцад кодын чанар болон аюулгүй байдлыг автоматаар шалгадаг. Ингэснээр хөгжүүлэгчид AI-ийн бичсэн кодыг шууд хуулахаас өмнө сайтар хянаж, бүтээгдэхүүнийхээ аюулгүй байдлыг найдвартай хадгалах боломж бүрдэж байна.",
+ "published": "2026-12-02T18:30:34Z",
+ "added": "2026-12-02T19:30:59Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

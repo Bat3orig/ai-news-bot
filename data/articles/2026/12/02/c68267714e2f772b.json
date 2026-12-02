@@ -1,0 +1,17 @@
+{
+ "id": "c68267714e2f772b",
+ "subtopic": "ai-devtools",
+ "source": "GitHub Changelog",
+ "source_label": "GitHub Changelog",
+ "url": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/",
+ "image": "https://blog.github.com/changelog-social/improvements.jpg",
+ "title": "Per-model token breakdown in the AI usage REST API",
+ "summary_en": "You can now get a per-model breakdown of the tokens behind your AI credits from the GitHub REST API. The following AI credit usage endpoints return token counts:",
+ "title_mn": "GitHub REST API нь AI хэрэглээний загвар бүрийн токений задаргааг дэмждэг боллоо",
+ "summary_mn": "GitHub-ийн REST API-д AI кредитийн хэрэглээний токенийг загвар тус бүрээр нь нарийвчлан харах шинэ боломж нэмэгдлээ. Энэ нь админуудад хэрэглээг өөрийн хяналтын самбарт холбох боломж олгож байна.",
+ "body_mn": "GitHub компани хөгжүүлэгчдэд зориулсан AI хэрэглээний REST API-даа загвар тус бүрийн токений задаргааг шалгах боломжийг нэмжээ. Үүний тусламжтайгаар хэрэглэгчид болон байгууллагууд AI кредитийн хэрэглээний тоо хэмжээг үнэ болон хөнгөлөлтийн тохируулгагүйгээр шууд татаж авах боломжтой болж байна.\n\nШинэ талбарууд нь хугацаа, хэрэглэгч, загвар зэрэг өмнөх шүүлтүүрүүдийг бүрэн дэмждэг бөгөөд Enterprise, organization болон хувийн аккаунтийн endpoint-үүдэд ямар нэгэн зөвшөөрлийн өөрчлөлтгүйгээр автоматаар гарч ирнэ. Токений тоо хэмжээ нь голдуу 2026 оны 12-р сарын 1-нээс эхлэн бүртгэгдэж байгаа юм.\n\nЭнэхүү шинэчлэлт нь Copilot Business болон Copilot Enterprise админуудад болон хувийн хэрэглэгчдэд нээлттэй бөгөөд хөгжүүлэгчид тайлан татаж авах шаардлагагүйгээр өөрсдийн хяналтын самбар руу мэдээллээ шууд татах боломжийг олгож буйгаараа ач холбогдолтой юм.",
+ "published": "2026-12-02T18:22:05Z",
+ "added": "2026-12-02T19:30:59Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
