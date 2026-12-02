@@ -1,0 +1,17 @@
+{
+ "id": "84a8bb3744a3d943",
+ "subtopic": "nextjs",
+ "source": "Next.js Blog",
+ "source_label": "Next.js Blog",
+ "url": "https://nextjs.org/blog/native-languages-in-nextjs",
+ "image": "https://h8dxkfmaphn8o0p3.public.blob.vercel-storage.com/static/blog/native-languages-in-nextjs/twitter-card.png",
+ "title": "Native Languages in Next.js",
+ "summary_en": "Next.js 16.5 introduces experimental Go support with route.go, alongside the first phase of rewriting the next start server in Go.",
+ "title_mn": "Next.js 16.5 туршилтын журмаар Go хэлний дэмжлэгийг нэвтрүүллээ",
+ "summary_mn": "Next.js 16.5 нь route.go файлуудыг ашиглан TypeScript дээр суурилсан экосистемд Go хэлний натив backend үйлдэл хийх боломжийг олгож эхэллээ.",
+ "body_mn": "Next.js төсөл нь үндсэн философио өөрчилж, TypeScript/Node.js дээр суурилсан архитектуртаа натив хэлний дэмжлэг нэмж эхэлсэн нь энэхүү шинэчлэлээр харагдаж байна. AI код бичих агент хөгжихийн хэрээр хөгжүүлэгчид өөр хэл рүү шилжихэд гарах саад багассан тул хүнд тооцоолол шаардсан backend ажлыг Go дээр хийх боломжтой болжээ.\n\nexperimental.goRoutes тохиргоог идэвхжүүлснээр app/ хавтас дотор standard net/http багцыг ашиглан route.go файл үүсгэх боломжтой. Туршилтаар Go route нь node дээрх хувилбартай харьцуулахад CPU-ийн ачааллыг 81%-иар бууруулж болох нь тогтоогдсон бөгөөд next build нь үүнийг нэгдсэн Go файл болгон хөрвүүлдэг байна.",
+ "published": "2026-12-02T18:00:01Z",
+ "added": "2026-12-02T17:01:04Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}

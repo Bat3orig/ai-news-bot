@@ -98,5 +98,45 @@
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "76da176a2554d42a",
+   "subtopic": "nextjs",
+   "source": "Next.js Blog",
+   "source_label": "Next.js Blog",
+   "url": "https://nextjs.org/blog/next-16-5",
+   "image": "https://h8dxkfmaphn8o0p3.public.blob.vercel-storage.com/static/blog/next-16-5/twitter-card.png",
+   "title": "Next.js 16.5",
+   "summary_en": "Next.js 16.5 brings faster Turbopack builds, cross-deployment caching, Go Route Handlers, and more.",
+   "title_mn": "Next.js 16.5 хувилбар гарлаа: Turbopack хурдсаж, Go Route Handlers нэмэгдлээ",
+   "summary_mn": "Next.js 16.5 хувилбар нь Turbopack-ийн бүтээх хурдыг сайжруулж, remote cache дахин ашиглах боломжийг олгохын зэрэгцээ Go route дэмжлэгийг туршилтаар нэмжээ.",
+   "body_mn": "Next.js 16.5 шинэ хувилбар нь агент хөгжүүлэлтийн урсгалд зориулж Turbopack-ийн гүйцэтгэлийг эрс сайжруулжээ. Vercel-ийн хяналтын самбарын хөрвүүлэлт хүйтэн эхлэл дээр 4 дахин хурдан болж, санах ойн хэрэглээ мэдэгдэхүйц буурсан байна. Мөн 'use cache: remote' функц нь дахин байршуулалт хийхэдแคш өгөгдлийг хадгалж үлдэх ба энэ нь өгөгдлийн сангийн ачааллыг бууруулна.\n\nЭнэ хувилбараар анх удаа туршилтын хэлбэрээр native Route Handler буюу Go хэл дээр API маршрут бичих боломжийг (route.go) нэвтрүүлсэн нь хөгжүүлэгчдэд TypeScript-ээс гадна өндөр ачаалалтай хэсэгт Go ашиглах боломжийг олгож байна. Мөн Bundle Analyzer-т шинэ боломжууд нэмэгджээ.",
+   "published": "2026-12-02T18:00:00Z",
+   "added": "2026-12-02T17:01:04Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 5
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "84a8bb3744a3d943",
+   "subtopic": "nextjs",
+   "source": "Next.js Blog",
+   "source_label": "Next.js Blog",
+   "url": "https://nextjs.org/blog/native-languages-in-nextjs",
+   "image": "https://h8dxkfmaphn8o0p3.public.blob.vercel-storage.com/static/blog/native-languages-in-nextjs/twitter-card.png",
+   "title": "Native Languages in Next.js",
+   "summary_en": "Next.js 16.5 introduces experimental Go support with route.go, alongside the first phase of rewriting the next start server in Go.",
+   "title_mn": "Next.js 16.5 туршилтын журмаар Go хэлний дэмжлэгийг нэвтрүүллээ",
+   "summary_mn": "Next.js 16.5 нь route.go файлуудыг ашиглан TypeScript дээр суурилсан экосистемд Go хэлний натив backend үйлдэл хийх боломжийг олгож эхэллээ.",
+   "body_mn": "Next.js төсөл нь үндсэн философио өөрчилж, TypeScript/Node.js дээр суурилсан архитектуртаа натив хэлний дэмжлэг нэмж эхэлсэн нь энэхүү шинэчлэлээр харагдаж байна. AI код бичих агент хөгжихийн хэрээр хөгжүүлэгчид өөр хэл рүү шилжихэд гарах саад багассан тул хүнд тооцоолол шаардсан backend ажлыг Go дээр хийх боломжтой болжээ.\n\nexperimental.goRoutes тохиргоог идэвхжүүлснээр app/ хавтас дотор standard net/http багцыг ашиглан route.go файл үүсгэх боломжтой. Туршилтаар Go route нь node дээрх хувилбартай харьцуулахад CPU-ийн ачааллыг 81%-иар бууруулж болох нь тогтоогдсон бөгөөд next build нь үүнийг нэгдсэн Go файл болгон хөрвүүлдэг байна.",
+   "published": "2026-12-02T18:00:01Z",
+   "added": "2026-12-02T17:01:04Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 5
+  }
  }
 ]

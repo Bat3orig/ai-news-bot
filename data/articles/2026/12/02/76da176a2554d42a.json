@@ -1,0 +1,17 @@
+{
+ "id": "76da176a2554d42a",
+ "subtopic": "nextjs",
+ "source": "Next.js Blog",
+ "source_label": "Next.js Blog",
+ "url": "https://nextjs.org/blog/next-16-5",
+ "image": "https://h8dxkfmaphn8o0p3.public.blob.vercel-storage.com/static/blog/next-16-5/twitter-card.png",
+ "title": "Next.js 16.5",
+ "summary_en": "Next.js 16.5 brings faster Turbopack builds, cross-deployment caching, Go Route Handlers, and more.",
+ "title_mn": "Next.js 16.5 хувилбар гарлаа: Turbopack хурдсаж, Go Route Handlers нэмэгдлээ",
+ "summary_mn": "Next.js 16.5 хувилбар нь Turbopack-ийн бүтээх хурдыг сайжруулж, remote cache дахин ашиглах боломжийг олгохын зэрэгцээ Go route дэмжлэгийг туршилтаар нэмжээ.",
+ "body_mn": "Next.js 16.5 шинэ хувилбар нь агент хөгжүүлэлтийн урсгалд зориулж Turbopack-ийн гүйцэтгэлийг эрс сайжруулжээ. Vercel-ийн хяналтын самбарын хөрвүүлэлт хүйтэн эхлэл дээр 4 дахин хурдан болж, санах ойн хэрэглээ мэдэгдэхүйц буурсан байна. Мөн 'use cache: remote' функц нь дахин байршуулалт хийхэдแคш өгөгдлийг хадгалж үлдэх ба энэ нь өгөгдлийн сангийн ачааллыг бууруулна.\n\nЭнэ хувилбараар анх удаа туршилтын хэлбэрээр native Route Handler буюу Go хэл дээр API маршрут бичих боломжийг (route.go) нэвтрүүлсэн нь хөгжүүлэгчдэд TypeScript-ээс гадна өндөр ачаалалтай хэсэгт Go ашиглах боломжийг олгож байна. Мөн Bundle Analyzer-т шинэ боломжууд нэмэгджээ.",
+ "published": "2026-12-02T18:00:00Z",
+ "added": "2026-12-02T17:01:04Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}
