@@ -2,206 +2,6 @@
  {
   "kind": "article",
   "article": {
-   "id": "8bdd99859eedd5b5",
-   "subtopic": "anthropic",
-   "source": "Anthropic (Google News)",
-   "source_label": "Malwarebytes",
-   "url": "https://www.malwarebytes.com/blog/ai/2026/12/can-ai-break-post-quantum-encryption-heres-what-anthropic-found",
-   "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/12/lattice_grid.png",
-   "title": "Can AI break post-quantum encryption? Here’s what Anthropic found",
-   "summary_en": "AI claims to have found a \"galactic\" weakness in future-proof encryption. We explain what that means for you.",
-   "title_mn": "",
-   "summary_mn": "",
-   "body_mn": "",
-   "published": "2026-12-01T13:04:56Z",
-   "added": "2026-12-01T14:01:01Z",
-   "ai": "",
-   "score": null
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "b36479134916d370",
-   "subtopic": "anthropic",
-   "source": "Anthropic (Google News)",
-   "source_label": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024",
-   "title": "AWS is making Anthropic Claude available on-premises for the first time",
-   "summary_en": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
-   "title_mn": "AWS болон Anthropic Claude загварыг дотоод серверт суулгах боломжтой болголоо",
-   "summary_mn": "AWS компани AI Factories болон Bedrock үйлчилгээгээр дамжуулан enterprise хэрэглэгчдэд Claude загварыг өөрийн дата төвдөө ажиллуулах боломжийг олголоо. Nitro v7 техник хангамж нь хэрэглэгчийн өгөгдлийг загвар сургахад ашиглахаас найдвартай хамгаална.",
-   "body_mn": "Amazon Web Services (AWS) компани re:Invent хурлын үеэр enterprise хэрэглэгчид Anthropic-ийн Claude загварыг өөрсдийн дата төв дээр анх удаа шууд байршуулж ашиглах боломжтой болсныг зарлалаа. Энэхүү шинэ шийдэл нь AWS-ийн AI Factories болон Amazon Bedrock үйлчилгээнүүдээр дамжин хэрэгжих аж.\n\nAI Factories үйлчилгээ нь хэрэглэгчдийн өөрийн байранд AWS-ийн бүрэн удирдлагатай дэд бүтцийг ажиллуулах боломж олгодог бөгөөд AWS Trainium чип эсвэл Nvidia GPU-г ашигладаг. Шинэ Nitro v7 техник хангамж нь ажлын ачааллыг тусгаарлаж, хэрэглэгчийн хүсэлт, өгөгдөл болон гаралтыг загвар өгөгдөл болгон цуглуулах, цаашдын загвар сургалтад ашиглахаас бүрэн хамгаалах юм.\n\nЭнэхүү хамтын ажиллагааны үр дүнд өндөр зохицуулалттай, нууцлал өндөр шаарддаг салбарын байгууллагууд Claude загварыг өөрсдийн дотоод сервер дээр аюулгүйгээр ажиллуулах боломж бүрдэж байна. Мөн Claude Managed Agents үйлчилгээгээр дамжуулан AWS дэд бүтцэд агентуудыг удирдах боломжтой боллоо.",
-   "published": "2026-12-01T14:00:00Z",
-   "added": "2026-12-01T14:30:56Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 5
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "e9adf450f66878fe",
-   "subtopic": "vibe-coding",
-   "source": "Flavio Copes",
-   "source_label": "Flavio Copes",
-   "url": "https://flaviocopes.com/gitleaks/",
-   "image": "https://images.flaviocopes.com/gitleaks/og.jpg?v=302779a0",
-   "title": "Scan your repo for leaked secrets with gitleaks before an agent pushes",
-   "summary_en": "Use gitleaks to find API keys in Git history and files, tune it with a config, and block commits and pushes from coding agents with hooks and CI.",
-   "title_mn": "AI агент кодолж байхад түлхүүр алдахаас урьдчилан сэргийлэх нь",
-   "summary_mn": "AI код бичих хэрэгслүүд болон агентууд Git түүхэнд санамсаргүйгээр API түлхүүр эсвэл нууц мэдээлэл үлдээх эрсдэлтэй байдаг. gitleaks хэрэгслийг git commit болон CI/CD урсгалд холбосноор эдгээр нууц мэдээллийг автоматаар илрүүлж зогсоох боломжтой.",
-   "body_mn": "Код бичих агентууд болон AI туслахууд S3 upload тохируулах эсвэл тест хийх явцдаа API түлхүүр, access token зэрэг нууц мэдээллийг код эсвэл .env файл руу санамсаргүйгээр бичиж commit хийх тохиолдол олон гардаг. Нэгэнт git түүхэнд орсон нууц түлхүүрийг дараагийн commit дээр устгасан ч түүхэнд үлддэг нь аюулгүй байдлын томоохон эрсдэл болдог.\n\nOpen source gitleaks хэрэгсэл нь git түүх, диск дээрх файлууд болон stdin-ээр дамжуулан код дахь нууц мэдээллийг сканнердаж илрүүлдэг. Уг хэрэгсэл нь 222 гаруй суурь дүрэм, regex болон entropy буюу санамсаргүй байдлын шинжилгээг ашиглан нууц түлхүүрийг маш хурдан шүүж тогтоодог байна. Мөн base64 зэргээр кодолсон текпийг хүртэл задлан шалгах чадвартай.\n\nХөгжүүлэгчид gitleaks git болон gitleaks protect команд ашиглан git commit, push болон CI урсгалдаа урьдчилан сэргийлэх байдлаар суулгаж өгөх хэрэгтэй. Ингэснээр AI агент кодолж байх явцдаа нууц түлхүүр Git систем рүү алдахаас бүрэн хамгаалагдах юм.",
-   "published": "2026-12-01T14:00:00Z",
-   "added": "2026-12-01T14:30:56Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 5
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "8420fb51ccf13a7d",
-   "subtopic": "ai-devtools",
-   "source": "Hacker News",
-   "source_label": "Hacker News",
-   "url": "https://draftmux.raine.dev/",
-   "image": "https://draftmux.raine.dev/img/social.png",
-   "title": "Show HN: A GUI for polishing the text your coding agent writes",
-   "summary_en": "Article URL: https://draftmux.raine.dev/ Comments URL: https://news.ycombinator.com/item?id=50713581 Points: 107 # Comments: 39",
-   "title_mn": "Draftmux: AI кодын агентуудын бичсэн текфийг сайжруулахад зориулсан GUI багаж",
-   "summary_mn": "Draftmux нь код бичих агент болон хөгжүүлэгчийн хооронд ажиллаж, PR тайлбар, Slack мэдээлэл зэргийг бодит цагийн урьдчилсан харагдацтайгаар засаж сайжруулах зориулалттай редактор юм.",
-   "body_mn": "Draftmux нь Claude Code зэрэг хиймэл оюун ухааны агентуудын үүсгэсэн PR тайлбар, issue болон мессежүүдийг тусгай хэрэглэгчийн интерфейсээр дамжуулан хялбар засварлах боломжийг олгодог шинэ багаж юм. Хөгжүүлэгчид чат хэсгээс салан ангижирч, Markdown хэлбэрээр бичсэн текстийг GitHub, Slack эсвэл энгийн текстаар ямар харагдахыг шууд харах боломжтой.\n\nЭнэхүү хэрэгсэл нь macOS, Linux болон Windows үйлдлийн системүүдийг дэмждэг ба Claude Code болон Pi зэрэг агентуудтай шууд хамтран ажиллах зориулалттай тушаалын мөрийг санал болгодог. Хөгжүүлэгч тодорхой хэсгийг сонгон богиносгох, утгыг сайжруулах хүсэлт өгөх боломжтой бөгөөд агентууд тухайн кодын сессийг бүрэн ойлгож ажилладаг нь ажлын урсгалыг илүү үр дүнтэй болгоно.",
-   "published": "2026-12-01T11:29:50Z",
-   "added": "2026-12-01T15:30:56Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "55d793bb25ab85cd",
-   "subtopic": "packages",
-   "source": "JavaScript Weekly",
-   "source_label": "JavaScript Weekly",
-   "url": "https://javascriptweekly.com/issues/813",
-   "image": "https://res.cloudinary.com/cpress/image/upload/w_1280,e_sharpen:60,q_auto/txkuwxh9dqdpnptfvmlv.jpg",
-   "title": "A month with JavaScript off by default",
-   "summary_en": "#​813 — December 1, 2026 Read on the Web JavaScript Weekly Which JavaScript Table Library Should You Use? — Needing a table for his dataset service, Rufus spun up nine examples to weigh up his options (one as a plain <table> and eight using libraries like AG Grid and TanStack Table ). You can see/play with them all here, as well as see the code and performance results of each when tested with up to 500K rows. Rufus Pollock (DataHub) 💡 Rufus's write-up of the experiment goes into more depth and explains what separated the options beyond merely speed. Free Course: Land a Dev Job in the Age of…",
-   "title_mn": "Node.js 26.14, Vite 8.4 болон JavaScript экосистемийн шинэ мэдээлэл",
-   "summary_mn": "JavaScript Weekly тоймд AWS Lambda-ийн Node.js 26 дэмжлэг, Vite 8.4-ийн шинэ боломжууд болон Hammerspoon 2 хэрэгсэл Lua хэлнээс JavaScript руу шилжсэн тухай мэдээллээ.",
-   "body_mn": "JavaScript Weekly сонин хэвлэлд хөгжүүлэгчдийн анхаарлыг татах олон сонирхолтой шинэчлэлтүүд гарлаа. Тухайлбал, macOS үйлдлийн системийн автоматжуулалтын алдартай Hammerspoon 2 хэрэгсэл нь скрипт бичих хэлээ Lua-аас JavaScript болгон өөрчилсөн байна. Ингэснээр хөгжүүлэгчид өөрсдийн сайн мэдэх хэлээр төрөл бүрийн автоматжуулалт хийх боломжтой болжээ.\n\nҮүний зэрэгцээ AWS Lambda дээр Node.js 26 хувилбар албан ёсоор нэмэгдэж, Temporal API болон бусад шинэ боломжуудыг сервергүй орчинд ашиглах боломжийг бүрдүүлэв. Мөн Vite 8.4 хувилбар гарч, хөгжүүлэгчийн серверт үйлчлэхийг зөвшөөрсөн файлуудын цагаан жагсаалтыг нэмсэн бөгөөд энэ нь дараагийн томоохон хувилбарт үндсэн тохиргоо болох юм.\n\nNode.js экосистемд v26.14.0 болон v24.23.0 LTS хувилбарууд шинэчлэгдэн гарсан байна. Эдгээрт fs.mkstemp() болон subprocess.timedOut функцууд нэмэгдсэнээс гадна тест боловсруулах орчинд зориулсан шинэ туслах хэрэгслүүд оржээ. Эдгээр шинэчлэлтүүд нь өдөр тутмын хөгжүүлэлтийн бүтээмжийг дээшлүүлэхэд чухал ач холбогдолтой юм.",
-   "published": "2026-12-01T00:00:00Z",
-   "added": "2026-12-01T16:30:53Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "0578a492dd719d53",
-   "subtopic": "openai",
-   "source": "OpenAI News",
-   "source_label": "OpenAI News",
-   "url": "https://openai.com/index/openai-aws-reinvent-2026",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/3LqS85T7rW62goNRkfPevN/f46756085ee4c5f743e775af131f55de/openai-and-aws-expand-partnership-at-re-invent-social.png?w=1600&h=900&fit=fill",
-   "title": "OpenAI and AWS expand partnership at re:Invent",
-   "summary_en": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-   "title_mn": "OpenAI болон AWS түншлэлээ өргөтгөж, Bedrock дээр Managed Agents-ийг урьдчилсан хувилбараар гаргалаа",
-   "summary_mn": "OpenAI болон AWS re:Invent дээр түншлэлээ өргөтгөж, Amazon Bedrock дээр Managed Agents for OpenAI-ийг public preview хэлбэрээр нээлээ. Мөн GPT-6 Cyber загварыг эрх бүхий AWS хэрэглэгчдэд нээлттэй болгож, $25 сая хүртэлх AWS кредит санал болгож байна.",
-   "body_mn": "OpenAI болон AWS cyber хамгаалалт, AI-г продакшнд оруулах чиглэлээр түншлэлээ өргөтгөлөө. Амазон Bedrock дээр OpenAI загварууд 6 сарын дотор бусад үйлчилгээ үзүүлэгчдээс хурдан өссөн гэж мэдэгджээ. Мөн ChatGPT Enterprise-ийг AWS Marketplace-ээр худалдан авах боломж бий болсон.\n\nХөгжүүлэгчдэд чухал шинэ зүйлс: Amazon Bedrock Managed Agents for OpenAI нь урт хугацааны ажлын контекстыг хадгалдаг агент бүтээхэд зориулсан public preview хувилбартай. Bedrock дээр Codex-ийг ашиглах боломжтой. GPT-6.2 Cyber удахгүй Bedrock дээр гарна гэж заасан.\n\nЭрх бүхий AWS хэрэглэгчид GPT-6 Cyber-г Daybreak Red-ээр, GPT-6 Sol болон GPT-6 Luna-г Daybreak Blue-ээр ашиглаж, програмынхаа аюулгүй байдлын алдааг шалгах боломжтой. Essential services салбарын эрх бүхий компаниудад Daybreak загваруудад зориулсан $50,000 хүртэлх кредит өгөх бөгөөд нийт $25 сая хүртэлх санал байна. Кредитийн хугацаа 2027 оны 3 дугаар сарын 31 хүртэл үргэлжилнэ.\n\nAWS Continuum нь код дахь сулралыг тухайн хэрэглэгчийн AWS орчны сүлжээ, хандалтын эрхтэй холбож шалгаж, аль сулралыг эхлээд засах ёстойг тодорхойлно. Codex-ээр Daybreak-д холбогдсон хөгжүүлэгч засварыг шууд туршиж болно.",
-   "published": "2026-12-01T16:30:00Z",
-   "added": "2026-12-01T17:01:05Z",
-   "ai": "claude:claude-haiku-5-5",
-   "score": 3
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "8865f1872d6a4d13",
-   "subtopic": "gemini",
-   "source": "Google DeepMind",
-   "source_label": "Google DeepMind",
-   "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-   "image": "https://lh3.googleusercontent.com/ekkQ6Btl85pQ3igeIjWSa4QxXw_zZDmP_UCzT1wPNQvevAb7eyrgl2BEeUK31HvN0ElX1H8kiDADcz26CslS_kvoa3t30JLB9fGhxL3eOk5wQ7pV3g=w1200-h630-n-nu-rw",
-   "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-   "summary_en": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-   "title_mn": "Google Antigravity шинжлэх ухааны уран зохиолын шинэ customizations-ийг нэвтрүүлжээ",
-   "summary_mn": "Google DeepMind Antigravity дээр Scientific Literature plugin-д хоёр шинэ Literature customizations нэмэв. Эдгээр нь судалгааны цаасны мэдээллийг бүтэцлэн авах, ишлэл шалгахад зориулагдсан бөгөөд Paper Finder skill ч шинэчлэгдлээ.",
-   "body_mn": "Google DeepMind шинжлэх ухааны судлаачдад зориулсан Antigravity-д Scientific Literature customizations нэмлээ. Шинэ хоёр customization нь Scientific Literature plugin-ий нэг хэсэг бөгөөд цаас, препринттэй ажиллах skill болон visualizer-уудын багц юм.\n\nЭнэ customization-үүд эх сурвалжийн нотолгоо болон мөшгих чадварт суурилсан. Paper Finder skill нь нээлттэй репозиторуудаас open-access PDF, XML, зураг, нэмэлт материалыг авах программчилсан хайлтын хэлхээг сайжруулж, rate limit-ийг харгалзан ажилладаг.\n\nТайлбарт өгөгдсэнээр агент нь бүтцийн JSON схемийг хэрэглэгчтэй хамтран боловсруулж, олон судалгааны цаасыг параллель subagent-ууд боловсруулна. Гаралтын утга бүр яг текст, хуудас, хүснэгт эсвэл Excel-ийн нүдний байрлалтай хамт буцаж, шалгах боломжтой.\n\nХөгжүүлэгчдэд энэ нь агент-д суурилсан өгөгдөл цуглуулах ажлын урсгалын жишээ болно. Гэхдээ энэ шинэчлэл гол төлөв шинжлэх ухааны судлаачдад зориулагдсан тул ерөнхий программ хөгжүүлэгчдэд шууд нөлөөлөх байдал хязгаарлагдмал.",
-   "published": "2026-12-01T16:58:29Z",
-   "added": "2026-12-01T17:01:05Z",
-   "ai": "claude:claude-haiku-5-5",
-   "score": 3
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "6d6e37f3f558e83b",
-   "subtopic": "vercel-cloud",
-   "source": "Vercel",
-   "source_label": "Vercel",
-   "url": "https://vercel.com/changelog/vercel-egress-firewall-is-available-in-private-beta",
-   "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/4dAWRcmD2pTqfiWxl31WHz/5e63862eda8e0f96423d2f62d64c4fac/Pasted_2026-11-24_at_11.47.24_AM.png",
-   "title": "Vercel Egress Firewall is available in private beta",
-   "summary_en": "Vercel Egress Firewall is now available in private beta, giving teams centralized control over where their applications and AI agents can send data. It lets teams define reusable security policies and enforce them consistently across Vercel Functions and Sandboxes. With Egress Firewall, teams can: Control outbound traffic: Allow or block connections to specific domains and IP addresses to prevent data from reaching unintended destinations. Centralize security policies: Define an egress policy once and apply it across multiple projects and workloads, without configuring networking…",
-   "title_mn": "Vercel Egress Firewallprivate beta хэлбэрээр нээгдлээ",
-   "summary_mn": "Vercel Egress Firewall нь багуудад аппликейшн болон AI агентуудынхаа гадагш илгээх өгөгдлийг төвлөрсөн байдлаар хянах боломжийг олгож байна. Энэ нь аюулгүй байдлын бодлогыг олон төсөл дээр нэгдмэл байдлаар хэрэгжүүлэх боломж өгөх юм.",
-   "body_mn": "Vercel платформоос хөгжүүлэгчдэд зориулсан шинэ боломж болох Vercel Egress Firewall-ийг private beta хэлбэрээр зарлалаа. Энэхүү хэрэгсэл нь багуудад аппликейшн болон AI агентуудын гадагш холбогдох сүлжээний урсгалыг төвлөрсөн байдлаар хянах, хязгаарлах боломжийг олгодог байна.\n\nШинэ боломжийн тусламжтайгаар тодорхой домэйн болон IP хаягууд руу холбогдох холболтыг зөвшөөрөх эсвэл хаах замаар өгөгдөл санаанд ороогүй газруудад алдагдахаас урьдчилан сэргийлнэ. Аюулгүй байдлын бодлогыг нэг удаа тодорхойлоод олон төсөл болон ажлын ачаалал дээр дэд бүтцийн нэмэлт тохиргоо хийхгүйгээр шууд хэрэгжүүлэх боломжтой.\n\nМөн гарч буй холболтуудыг хянах, хаагдсан урсгалыг шалгах, бодлогын өөрчлөлтийг мөрдөх зэрэг аудитын боломжуудтай. Egress Firewall нь Secure Compute үйлчилгээтэй интеграцчилснаар гадагш гарах урсгалыг тусгай зориулалтын сүлжээгээр дамжуулан чиглүүлэх боломжийг бүрдүүлж байна.",
-   "published": "2026-12-01T00:00:00Z",
-   "added": "2026-12-01T17:30:51Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 3
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "11e5e82d02ce3504",
-   "subtopic": "anthropic",
-   "source": "Anthropic (Google News)",
-   "source_label": "Yahoo Tech",
-   "url": "https://tech.yahoo.com/ai/claude/articles/anthropic-ai-finds-theoretical-ways-040105159.html",
-   "image": "https://s.yimg.com/lo/mysterio/api/d79a7c12ec90dc16ffac61c408f289a9caa54565118d2c0722ca379ce6bc8544/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcnn_business_articles_218%2Fe2f7c28839c76bb9e698fe3a0129770f.jpg_up.jpg",
-   "title": "Anthropic’s AI finds theoretical ways to attack data-protecting encryption",
-   "summary_en": "Anthropic announced Monday that it had achieved a mathematical breakthrough with potentially important implications for the future of cybersecurity – but experts say that future is still a way’s off.",
-   "title_mn": "Anthropic-ийн Claude загварууд квант шифрлэлтийг шалгах онолын арга олов",
-   "summary_mn": "Anthropic компани квант тооцоололд тэсвэртэй байхаар бүтээгдсэн криптографийн системд онолын хувьд нөлөөлөхүйц математикийн судалгаа гаргаснаа зарлав. Гэсэн хэдий ч энэ нь одоогийн өдөр тутмын аюулгүй байдалд бодит аюул учруулахгүй гэдгийг мэргэжилтнүүд онцоллоо.",
-   "body_mn": "Anthropic компани кибер аюулгүй байдлын ирээдүйд чухал нөлөө үзүүлж болох математикийн судалгааны үр дүнг танилцууллаа. Тус компанийн шинэ, олон нийтэд дэлгээгүй Claude загварууд нь ирээдүйн квант компьютерийн дайралтаас хамгаалахад зориулагдсан lattice суурилсан криптографийн системд сул тал байгаа эсэхийг судлахад ашиглагдсан байна.\n\nСудалгааны хүрээнд маш хүчирхэг квант компьютер онолын хувьд шифрлэлтийг хэрхэн довтолж болохыг харуулсан математикийн баталгаа болон дөрвөн өгүүлэл нийтэлжээ. Энэхүү ололт нь хиймэл оюун ухаан криптографийн суурь зарчмуудыг сориход хэрхэн тусалж болохыг харуулсан томоохон алхам юм.\n\nГэсэн хэдий ч мэргэжилтнүүд болон бие даасан криптографчдын бүлэг уг халдлага нь бодит байдал дээр маш их тооцооллын хүч шаардах бөгөөд одоо ашиглагдаж буй пост-квант стандартад ямар нэгэн шууд аюул учруулахгүй гэж дүгнэжээ. Anthropic компани өөрсдийн олж илрүүлсэн үр дүнг АНУ-ын засгийн газар болон холбогдох мэргэжилтнүүдэд урьдчилан хуваалцсан байна.",
-   "published": "2026-12-01T04:01:00Z",
-   "added": "2026-12-01T17:30:51Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "2762668a75586848",
-   "subtopic": "anthropic",
-   "source": "Anthropic (Google News)",
-   "source_label": "ExecutiveBiz",
-   "url": "https://www.executivebiz.com/articles/anthropic-claude-mythos-5-2-aws-govcloud",
-   "image": "",
-   "title": "Anthropic Opens Claude Mythos 5.2 to Vetted Government Cyber Teams in AWS GovCloud",
-   "summary_en": "",
-   "title_mn": "Anthropic Claude Mythos 5.2 загвараа AWS GovCloud дахь засгийн газрын багуудад нээлээ",
-   "summary_mn": "Anthropic компани өөрийн Claude Mythos 5.2 загвараа AWS GovCloud орчинд шаардлага хангасан засгийн газрын кибер аюулгүй байдлын багуудад ашиглах боломжтой болгожээ.",
-   "body_mn": "Anthropic компани өөрийн дэвшилтэт Claude Mythos 5.2 загвараа AWS GovCloud орчин дахь тусгайлан шалгагдсан засгийн газрын кибер аюулгүй байдлын багуудад нээж өгсөн байна. Энэхүү алхам нь төрийн байгууллагуудад өндөр түвшний аюулгүй орчинд AI хэрэгслүүдийг ашиглан кибер аюулгүй байдлын сорилтуудыг шийдвэрлэх боломжийг олгох юм.\n\nAWS GovCloud дотор уг загвар байршсанаар засгийн газрын агентлагууд болон аюулгүй байдлын мэргэжилтнүүд өгөгдлийн нууцлалын өндөр шаардлагыг хангасан орчинд ажиллах нөхцөлтэй болж байна. Энэ нь төрийн салбарт хиймэл оюун ухааныг дэвшилтэт түвшинд нэвтрүүлэх чухал алхам болж байна.",
-   "published": "2026-12-01T16:52:21Z",
-   "added": "2026-12-01T17:30:51Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
    "id": "4f8d22f88240f7e4",
    "subtopic": "anthropic",
    "source": "Anthropic (Google News)",
@@ -516,6 +316,26 @@
    "published": "2026-12-01T22:57:00Z",
    "added": "2026-12-01T23:01:10Z",
    "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "d6ac56ac8327fb85",
+   "subtopic": "xai",
+   "source": "xAI (Google News)",
+   "source_label": "MLQ.ai",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNa21MTUJLUjFYb1dnelJSc25qVFpjZW1ycDJKcnlib290WWIyRVZiR29GdGx4YjJ6N1Y5ay14OW5XZy1TTHBrOUlTU0tCMmJGazJ4RlkwRjVSYjViVHZpdnZMSlg3VjhzVk1hQ1NfelZtcEJOeG5TMklRNWFtdEU1bkt2bk5ta2E1OW0zNHpMSnJ1TmI4Ql9SdmRR?oc=5",
+   "image": "",
+   "title": "SpaceX rebrands Cursor as Grok Build and says the rewrite is 3-10x faster",
+   "summary_en": "",
+   "title_mn": "SpaceX компани Cursor-ийг Grok Build болгон өөрчилж, 3-10 дахин хурдассаныг мэдэгдэв",
+   "summary_mn": "SpaceX хөгжүүлэгчдийн дунд алдартай Cursor хэрэгслийг Grok Build болгон шинэчилж, код суурийг дахин бичсэнээр гүйцэтгэл нь 3-10 дахин нэмэгдсэнийг зарлалаа.",
+   "body_mn": "SpaceX өөрсдийн ашиглаж буй код бичих туслах хэрэгсэл Cursor-ийг Grok Build нэрээр дахин шинэчилж буйгаа зарлалаа. Шинэ хувилбарыг дахин бичиж сайжруулснаар ажлын хурд, гүйцэтгэл өмнөхөөсөө 3-аас 10 дахин нэмэгдсэн байна.\n\nЭнэхүү шинэчлэл нь хиймэл оюунд суурилсан код бичих ажлын урсгалыг мэдэгдэхүйц хурдасгаж, хөгжүүлэгчдийн системийн хариу үйлдэл авах хугацааг бууруулахад чиглэгджээ.",
+   "published": "2026-11-30T19:57:10Z",
+   "added": "2026-12-02T00:01:01Z",
+   "ai": "gemini:gemini-3.8-flash",
    "score": 4
   }
  }
