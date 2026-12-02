@@ -258,5 +258,25 @@
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "d50110ded229c1b1",
+   "subtopic": "design-systems",
+   "source": "Figma Blog",
+   "source_label": "Figma Blog",
+   "url": "https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/",
+   "image": "https://cdn.sanity.io/images/599r6htc/regionalized/88e8f17e4688cf012e6797d62355ac99d8d4049c-3264x1836.jpg?w=1200&q=70&fit=max&auto=format",
+   "title": "How we secure Figma’s multiplayer agent platform",
+   "summary_en": "Sandboxing untrusted code is familiar, but giving it authority to act on behalf of a user in a shared file isn’t. Here’s how we isolate and limit agents in Figma Make and the Figma agent.",
+   "title_mn": "Figma agent платформыг хэрхэн хамгаалсан бэ",
+   "summary_mn": "Figma компани Make болон Figma agent-ийн sandbox платформын аюулгүй байдлын архитектураа нээлттэй тайлбарлав. Агентын эрхийг нарийн хязгаарлаж, sandbox-ийн гадна талд баталгаажуулдаг арга барилыг танилцуулсан. Энэ нь олон хэрэглэгчтэй систем дээр AI агент барьдаг хөгжүүлэгчдэд ач холбогдолтой.",
+   "body_mn": "Figma-ийн аюулгүй байдлын инженерийн баг агентууд хэрэглэгчийн өмнөөс хуваалцсан файл дээр үйлдэл хийх эрхтэй байх үед яаж хамгаалалтаа бэхжүүлсэн тухай өгүүлэв. Хамгийн гол зарчим бол least privilege буюу хамгийн бага эрх олгох явдал юм.\n\nКомпани өдөрт олон мянган sandbox ажиллуулдаг бөгөөд үүний тулд Nimbus гэх платформыг бүтээжээ. Агентууд боломжтой бүх credential болон API-г шалгах хандлагатай тул эрхийн хязгаарлалт нь гол шаардлага болсон гэж тэд үзэж байна.\n\nFigJWT гэх гарын үсэгтэй JSON Web Token ашиглан агент хэний өмнөөс ажиллаж байгаа, ямар workload, ямар файлд хандаж болохыг илэрхийлдэг. AI gateway болон бусад үйлчилгээ токеныг хүсэлт бүрт баталгаажуулдаг.\n\nЭхэндээ FigJWT-ийг бүх sandbox хуваалцаж байсан ч хугацаа өнгөрөх тусам өөр хэрэгцээтэй ажлууд ижил өргөн эрхтэй токен ашиглах болсон. Тиймээс баг үйлчилгээнүүдэд аль эрхийг жинхэнэ утгаар ашиглаж байгааг бүртгэж, эрхээ аажмаар нарийсгах стратегийг хэрэгжүүлж байна. Энэ цуврал нийтлэлийн эхний хэсэг нь sandboxing сонголтуудыг харьцуулдаг.",
+   "published": "2026-12-02T22:45:00Z",
+   "added": "2026-12-02T20:01:07Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
  }
 ]
