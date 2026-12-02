@@ -1,0 +1,17 @@
+{
+ "id": "77bcee632b08a10e",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/vercel-mcp-can-now-run-ai-gateway-models",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/1mV0SGMYzgYFHVhjDXUB6E/e90c2254c7e1524f75869498fb6a1a4a/vercel-mcp-ai-gateway-models.png",
+ "title": "Vercel MCP can now run AI Gateway models",
+ "summary_en": "You can now use Vercel MCP to run AI Gateway models directly from your agent. Vercel MCP adds four tools: generate_ai_gateway_text sends a conversation to any AI Gateway text model and returns its reply. generate_ai_gateway_image creates up to 4 images from a text prompt, with size, quality, and output format options. generate_ai_gateway_decision asks a decision model typed questions about one input and returns choices, scores, and boolean probabilities, for classification, routing, verification, and scoring. generate_ai_gateway_extraction uses an extraction model to pull typed field values…",
+ "title_mn": "Vercel MCP ашиглан AI Gateway загваруудыг шууд ажиллуулах боломжтой боллоо",
+ "summary_mn": "Vercel MCP хэрэгсэлд шинэ функцүүд нэмэгдсэнээр агентууд AI Gateway дээрх текст, зураг, шийдвэр гаргах болон дата задлах загваруудыг тусгай API түлхүүргүйгээр шууд ашиглах боломжтой боллоо.",
+ "body_mn": "Vercel MCP нь хөгжүүлэгчдийн агентуудад зориулж AI Gateway загваруудыг шууд ажиллуулах боломжийг олгож эхэллээ. Шинээр нэмэгдсэн хэрэгслүүдийн тусламжтайгаар агентууд AI Gateway-ийн текст загвар руу хүсэлт явуулах, зураг үүсгэх, түүнчлэн шийдвэр гаргах болон дата задлах тусгай загваруудыг ашиглах боломжтой болж байна.\n\nТухайлбал, generate_ai_gateway_text нь ярианы хүсэлт илгээдэг бол generate_ai_gateway_image нь текст сануулгаас дөрөв хүртэлх зураг үүсгэх чадвартай. Мөн generate_ai_gateway_decision болон generate_ai_gateway_extraction хэрэгслүүд нь ангилал хийх, чиглүүлэг тогтоох, баримт бичиг болон зургаас шаардлагатай утгыг шүүж авахад тусална.\n\nЭдгээр хэрэгслүүд нь Vercel MCP-ийн одоогийн нэвтрэх эрхээр баталгааждаг тул тусдаа API түлхүүр шаардахгүй бөгөөд ашиглалт нь танай багийн AI Gateway квотоос хасагдах юм. Хөгжүүлэгчид Claude Code зэрэг AI клиенүүд дээрээ эдгээр хэрэгслийг хялбархан тохируулан ашиглах боломжтой.",
+ "published": "2026-12-02T17:46:00Z",
+ "added": "2026-12-02T18:01:03Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

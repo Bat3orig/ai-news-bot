@@ -1,0 +1,17 @@
+{
+ "id": "b0d95a137bdbb905",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/claude-issued-enterprise-managed-auth-for-vercel-mcp",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/caf79b6dc683d51af7d3d8f2/ff25c34a7a019bd68b3cb8e43771eff9/vercel-mcp-claude-ema-triangle-og.png",
+ "title": "Vercel MCP now supports Claude Enterprise-managed Auth",
+ "summary_en": "Vercel MCP now supports Claude auto-connect via Claude-issued Enterprise-managed Authentication (EMA). Previously, Claude users were required to sign in and authenticate Vercel individually. Now an admin can connect Vercel once for an entire Claude organization, giving eligible members access to Vercel MCP automatically. How it works Once added, confirmed Vercel team members whose primary or verified secondary email matches their Claude account are connected to Vercel MCP automatically in Claude. Claude signs an identity assertion for each member, and Vercel exchanges it for a short-lived…",
+ "title_mn": "Vercel MCP нь Claude Enterprise-уud удирддаг баталгаажуулалтыг дэмждэг боллоо",
+ "summary_mn": "Vercel MCP нь Claude-ийн Enterprise-managed Authentication (EMA) технологиор дамжуулан автоматаар холбогдох боломжтой боллоо. Администраторууд Vercel-ийг бүхэл бүтэн байгууллагын хэмжээнд нэг удаа холбосноор шаардлага хангасан гишүүд автоматаар хандах эрхтэй болно.",
+ "body_mn": "Vercel MCP хэрэгсэл нь одоо Claude-ийн Enterprise-managed Authentication (EMA) буюу байгууллагын удирдлагатай нэвтрэлтийг албан ёсоор дэмждэг болсноо зарлалаა. Өмнө нь хэрэглэгч бүр Vercel-д тус бүрдээ нэвтэрч, баталгаажуулалт хийх шаардлагатай байсан бол одоо администратор хүн багийн хэмжээнд нэг удаа холбосноор зохих эрхтэй гишүүдэд автоматаар эрх үүсэх юм.\n\nЭнэхүү шинэ боломжийн хүрээнд Claude хүн бүрийн хувьд баталгаажуулалтын мэдэгдэл үүсгэж, Vercel түүнийг нь тухайн гишүүний үүрэг, төслийн хандалт болон суулгасан аппын эрхэд нийцсэн богино хугацааны хандалтын токен болгон солилцдог. Токен хугацаа нь дуусахад хэрэглэгчээс дахин нэвтрэхийг шаардалгүйгээр Claude өөрөө шинээр хүсэлт илгээж шинэчилнэ.\n\nБагийнхаа Claude байгууллагад Vercel MCP ашиглах эрх өгөхийн тулд Claude доторх Organization settings болон Connectors хэсэг рүү орож тохируулах боломжтой. Энэ функц нь Claude Team эсвэл Enterprise эрх, мөн Vercel багийн эзэмшигч эсвэл тохиргооны эрхтэй гишүүн байхыг шаардах юм.",
+ "published": "2026-12-01T13:00:00Z",
+ "added": "2026-12-02T18:01:03Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
