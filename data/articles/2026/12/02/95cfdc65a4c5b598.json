@@ -1,0 +1,17 @@
+{
+ "id": "95cfdc65a4c5b598",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/tinygo",
+ "image": "https://opengraph.githubassets.com/1/tinygo-org/tinygo",
+ "title": "A Go compiler for microcontrollers, WebAssembly, and command-line tools",
+ "summary_en": "You've written Go for years, but what happens when you want to run it on a chip the size of your fingernail or ship it as a WebAssembly module? The standard toolchain isn't built for that. TinyGo is a Go compiler designed specifically for the small places—microcontrollers, WebAssembly, and command-l... GitHub Repository: https://github.com/tinygo-org/tinygo",
+ "title_mn": "TinyGo: Микроконтроллер, WebAssembly болон CLI хэрэгслүүдэд зориулсан Go хөрвүүлэгч",
+ "summary_mn": "TinyGo нь микроконтроллер, WebAssembly болон командын мөрийн хэрэгслүүдэд зориулагдсан Go хэлний өөр хувилбарын хөрвүүлэгч юм. Энэ нь LLM болон Go хэлний стандарт сангуудыг ашиглан жижиг төхөөрөмжүүдэд код ажиллуулах боломж олгодог.",
+ "body_mn": "Go хэлийг энгийн серверээс гадна жижиг микроконтроллер эсвэл WebAssembly модуль болгон ажиллуулахад зориулагдсан TinyGo хэмээх хөрвүүлэгч хөгжүүлэгчдийн анхаарлыг татаж байна. Энэ нь Go хэлний стандарт сангуудыг LLM-тэй хослуулан стандарт хөрвүүлэгч дэмждэггүй төхөөрөмжүүдэд код бэлтгэдэг.\n\nАрдуино болон бусад олон төрлийн микроконтроллер хавтангууд дээр ижил Go кодыг ганц тушаалаар flash хийх боломжтойгоос гадна вэбэд зориулсан WASM, WASI модулиудыг хялбархан бүтээдэг. Мөн Go 1.24+ орчны хувьсагчийн синтаксийг бүрэн дэмждэг.\n\nСуулгах болон эхлэх зааврууд нь TinyGo албан ёсны вэбсайт дээр байрлах бөгөөд суулгахад хялбар бөгөөд embedded болон web хөгжүүлэгчдэд маш хэрэгтэй хэрэгсэл юм.",
+ "published": "2026-12-02T08:11:25Z",
+ "added": "2026-12-02T09:31:00Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

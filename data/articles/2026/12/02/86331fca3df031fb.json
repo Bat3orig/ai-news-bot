@@ -1,0 +1,17 @@
+{
+ "id": "86331fca3df031fb",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/deepinfer",
+ "image": "https://opengraph.githubassets.com/1/deepseek-ai/deepinfer",
+ "title": "DeepSeek's production inference framework is now open source",
+ "summary_en": "You've probably wondered how the big labs actually serve their models at scale—not the demo notebooks, but the real thing running behind an API. DeepSeek has answered part of that question by open-sourcing DeepInfer, the high-performance inference framework that powers its large-scale production ser... GitHub Repository: https://github.com/deepseek-ai/deepinfer",
+ "title_mn": "DeepInfer: DeepSeek-ийн өндөр бүтээмжтэй inference хүрээг нээлттэй болголоо",
+ "summary_mn": "DeepSeek компани өөрсдийн production үйлчилгээнд ашигладаг өндөр бүтээмжтэй inference хүрээ болох DeepInfer-ийг нээлттэй эх сурвалж болгон гаргалаа. Энэхүү хувилбар нь DeepSeek-V4.1-Flash моделийг дэмждэг.",
+ "body_mn": "DeepSeek компани томоохон хэмжээний production үйлчилгээндээ ашигладаг өндөр бүтээмжтэй inference хүрээ болох DeepInfer-ийг албан ёсоор нээлттэй эх сурвалж болголоо. Энэхүү эхний хувилбар нь DeepSeek-V4.1-Flash моделийг offline inference хийхэд зориулагдсан байна.\n\nЭнэхүү хүрээ нь FlashMLA, DeepGEMM, DeepEP зэрэг оновчтой kernel-үүд, Attention DP болон MoE EP зэрэг зэрэгцээ ажиллагааны стратегуудыг багтаасан. Мөн NVIDIA SM100 GPU болон Huawei Ascend 950 NPU төхөөрөмжүүдийг дэмждэг.\n\nХөгжүүлэгчид загварын үр дүнг багцын найрлагаас үл хамааран ижил байлгах бач-инвариант inference, асинхрон хуваарьт төлөвлөлт болон бүтэцтэй гаралт (JSON schema, regex) үүсгэх боломжтой юм.",
+ "published": "2026-12-02T08:09:32Z",
+ "added": "2026-12-02T09:31:00Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}

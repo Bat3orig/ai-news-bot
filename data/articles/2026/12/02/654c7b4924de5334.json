@@ -1,0 +1,17 @@
+{
+ "id": "654c7b4924de5334",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/memanto",
+ "image": "https://opengraph.githubassets.com/1/moorcheh-ai/memanto",
+ "title": "A memory agent that settles contradictions and briefs your agents",
+ "summary_en": "If you've wired up more than one agent, you've probably hit the same wall: agent A learns something useful, agent B has no idea, and the whole thing quietly drifts out of sync. Memanto is a memory agent that runs beside your other agents—it remembers what they learn, resolves contradictions, retires... GitHub Repository: https://github.com/moorcheh-ai/memanto",
+ "title_mn": "Memanto: Олон агентын дунд мэдээлэл хуваалцаж, зөрчилдөөнийг шийдвэрлэх санах ойн агент",
+ "summary_mn": "Memanto бол олон AI агентуудын дунд мэдээллийг нэгтгэж, зөрчилдөөнтэй мэдээллийг цэгцэлдэг бие даасан санах ойн давхарга юм. Энэ нь Python багц хэлбэрээр суурилж, Claude Code болон Cursor зэрэг хэрэгслүүдтэй ажилладаг.",
+ "body_mn": "Олон AI агентуудтай ажиллахад нэг агентын сурсан зүйлийг нөгөө нь мэддэггүй эсвэл хоорондоо зөрчилдсөн мэдээлэл үүсдэг асуудлыг шийдвэрлэх Memanto төсөл гарлаа. Энэ бол агентуудын хажууд ажиллаж, тэдний олж авсан мэдлэгийг нэгтгэн дүгнэж, зөрчилдөөнийг шийдвэрлэдэг санах ойн бие даасан давхарга юм.\n\nЭнэхүү Python багцыг pip install memanto тушаалаар суулгах ба Claude Code, Cursor, Codex зэрэг 15 гаруй хэрэгсэлтэй холбогдож ажилладаг. Cloud болон локал орчинд аль алинд нь ажиллах боломжтой бөгөөд санах ойн бичилт хийхэд LLM token шаардахгүйгээрээ маш хэмнэлттэй юм.\n\nМөн DolphinBench болон LongMemEval бенчмаркуудад өндөр үр дүнтэй болохоо харуулсан бөгөөд олон агентын систем хөгжүүлж буй хөгжүүлэгчдэд зайлшгүй хэрэгтэй хэрэгсэл болж байна.",
+ "published": "2026-12-02T08:10:07Z",
+ "added": "2026-12-02T09:31:00Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
