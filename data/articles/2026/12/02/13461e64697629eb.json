@@ -1,0 +1,17 @@
+{
+ "id": "13461e64697629eb",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/vitest-changed/",
+ "image": "https://images.flaviocopes.com/vitest-changed/og.jpg?v=ff0f364f",
+ "title": "Run only the tests your change touches with Vitest --changed",
+ "summary_en": "Use vitest --changed and vitest related to run only the test files affected by your edit, locally, in a pre-commit hook, in CI, and from a coding agent.",
+ "title_mn": "Vitest --changed ашиглан зөвхөн өөрчлөгдсөн тестүүдийг ажиллуулах арга",
+ "summary_mn": "Vitest-ийн --changed болон related командууд нь өөрчилсөн файлаас хамаарах тестүүдийг л ажиллуулдаг. Кодын агент тест ажиллуулах бүрт хурдан хариу өгөх боломжтой. Гүйцэтгэлийн жишээ Vitest 5.1.0 болон Node.js 22 дээр хийгдсэн.",
+ "body_mn": "Кодын агент засвар бүрийн дараа тестийг ажиллуулдаг. Хэрэв бүх тестийг дахин ажиллуулбал хэдэн минут алдагдана. Vitest нь import граф ашиглан өөрчлөгдсөн файлаас хамаарах тест файлуудыг олж, зөвхөн тэдгээрийг ажиллуулж чадна.\n\nГол командууд: vitest --changed --run ажлын хуулбарт git-ээр HEAD-с ялгаатай файлуудыг шалгана. Үүнд staged, staged биш, мөн git-ийн хянаагүй шинэ файлууд багтана. Харин vitest related файлын жагсаалтыг өөрөө заан өгөхөд ажиллана. vitest list --changed --filesOnly нь ажиллуулахгүйгээр аль тестүүд ажиллах бэ гэдгийг харуулна.\n\nVitest нь Vite-ээр тест файл бүрийг боловсруулахдаа import граф бүтээдэг. Жишээ нь price.ts өөрчлөгдвөл шууд импортлодог тестээс гадна receipt.test.ts шиг шууд үнэтэй холбоогүй тест ч ажиллана, учир нь граф дамжин холбогдсон байдаг.\n\nТөлөвлөгөө: скрипт, git hook, CI эсвэл кодын агентад --run горимоор холбож ашиглаарай. Графыг харах бол @vitest/ui суулгаад npx vitest --ui ажиллуулж Module Graph таб-ыг нээнэ үү.",
+ "published": "2026-12-02T14:00:00Z",
+ "added": "2026-12-02T14:30:55Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}
