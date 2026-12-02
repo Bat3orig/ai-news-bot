@@ -1,0 +1,17 @@
+{
+ "id": "612b19b1ec400d0d",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/open-weight-vs-proprietary-models/",
+ "image": "https://images.flaviocopes.com/open-weight-vs-proprietary-models/og.jpg?v=881850c3",
+ "title": "Open-weight vs proprietary models: architecture, benchmarks, and cost tradeoffs",
+ "summary_en": "How to choose between closed APIs, hosted open-weight APIs, and your own GPUs, backed by live streaming tests, license traps, and real monthly GPU math.",
+ "title_mn": "Open-weight болон proprietary AI загваруудыг сонгох таван шалгуур",
+ "summary_mn": "Flavio Copes нь open-weight болон хаалттай AI загваруудын сонголтыг гурван түвшинд хуваан, аппликэйшн бүтээхэд хэрэгтэй таван шийдвэрийг тайлбарлажээ. Зөвхөн API-д тулгуурласан, хостинг үйлчилгээ ашигласан, өөрийн GPU дээр ажиллуулсан гэсэн сонголтууд зардал, хамаарал, нууцлалын хувьд өөр байна.",
+ "body_mn": "Нээлттэй (open-weight) болон хаалттай AI загваруудын тухай маргаан ихэвчлэн хоёр туйлд гацдаг гэж зохиолч тэмдэглэжээ. Нэг тал нь хаалттай API-д хамааралтай болж, зардал өсдөг гэж үзэхэд нөгөө тал нь GPU түрээслэх нь сард мянга мянган доллар зардалтай гэж маргадаг. Гэвч бодит аппликэйшнд ихэвчлэн аль алиных нь дунд сонголт илүү ашигтай байдаг.\n\nЗохиолч загваруудыг гурван түвшинд хуваасан байна. Эхнийх нь хаалттай загварын HTTP API бөгөөд токен тутмаар төлбөр тооцдог. Хоёрдахь нь нээлттэй загварыг Fireworks, Together, OpenRouter зэрэг хостинг үйлчилгээгээр OpenAI-тай нийцтэй API-аар ашиглах арга юм. Хоёрдахь түвшний үнэ хаалттай флагман API-аас 5-15 дахин доогуур байж болох бөгөөд GPU-ийн үйл ажиллагаа хийх шаардлагагүй. Гуравдах нь H100, H200 эсвэл B200 GPU түрээслэж vLLM, SGLang зэргээр өөрийн сүлжээнд ажиллуулах арга юм.\n\nХоёрдахь түвшний нэг сул тал бол адилхан нэртэй загвар хостуудаар өөр өөр байж болно. Жишээ нь 16-bit, FP8 эсвэл 4-bit жингээр ажиллах, chat template-ийн ялгаа зэрэг нь үр дүнд нөлөөлнө. Тиймээс зөвхөн загварын нэр биш, яг тэр хостыг бэхлэн турших хэрэгтэй гэж зохиолч зөвлөжээ.\n\nЛицензийн асуудал мөн чухал. Hugging Face дээр татах боломжтой гэдэг нь бүтээгдэхүүнд ямар ч нөхцөлгүй ашиглаж болно гэсэн үг биш. Qwen3, Mistral-ийн зарим загвар Apache 2.0, DeepSeek V3 ба R1 MIT лицензтэй гэх мэт ялгаатай тул зар мэдээний биш LICENSE файлыг уншихыг зөвлөжээ.",
+ "published": "2026-12-02T08:00:00Z",
+ "added": "2026-12-02T08:31:01Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 3
+}
