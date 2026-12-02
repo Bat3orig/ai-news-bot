@@ -198,5 +198,25 @@
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "12b3bc2b6c3c24ca",
+   "subtopic": "packages",
+   "source": "Frontend Focus",
+   "source_label": "Frontend Focus",
+   "url": "https://frontendfoc.us/issues/769",
+   "image": "https://res.cloudinary.com/cpress/image/upload/w_1280,e_sharpen:60,q_auto/v1796204510/arzsqbcnlwrmcl9tpodk.png",
+   "title": "Why do sites all look the same, and is AI making it worse?",
+   "summary_en": "🚀 Frontend Focus #​769 — December 2, 2026 | Read on the web Creating Bevelled Corners with corner-shape — An informative look at the corner-shape property, already supported in Chromium browsers (and in Firefox 162 Nightly and Safari 27.3 beta), which can unlock some novel UI treatments. An excellent explainer, as always from Josh, complete with demos and snippets. Josh W. Comeau Agents Didn't Clear Your Plate. They Dumped Reviews on It — Your agents write PRs in minutes, then eat your afternoon in review. When did ‘saving time’ start to mean babysitting agents' work? Meticulous verifies…",
+   "title_mn": "Frontend Focus: corner-shape, CSS mixins болон CSS timeline-scope-ийн тухай долоо хоногийн тойм",
+   "summary_mn": "Frontend Focus-ийн #769 дугаарт corner-shape, Chromium-д туршиж буй CSS mixins, timeline-scope болон light-dark() ашиглах анхааруулга багтжээ. Хөгжүүлэгчдэд хамгийн хэрэгтэй CSS шинэчлэлүүд энд байна.",
+   "body_mn": "Frontend Focus-ийн энэ дугаарт вэбийн хөгжүүлэгчдэд ач холбогдолтой хэд хэдэн шинэ боломж, хэрэгсэл тайлбарлагджээ. Гол нь corner-shape багц юм. Энэ шинэ CSS шинж чанар нь Chromium дээр аль хэдийн дэмжигдэж, Firefox 162 Nightly болон Safari 27.3 beta-д ч туршигдаж байна. Үүнээр буланг нь муруйлгасан, гэхдээ шинэ загварын боломжтой UI хэсгүүдийг хялбар бүтээж болно.\n\nМөн Microsoft-ын баг Chromium-д CSS mixins-ийг нэвтрүүлж байгаа бөгөөд @mixin болон @apply-аар давтагдах declaration болон nested дүрмийг, сонголтоор параметртэй байдлаар ашиглах боломжтой. Туршилтын шинж чанарын тугаар идэвхжүүлээд одоо турших боломжтой. Өөр нэг сонирхолтой зүйл бол timeline-scope-оор нэг scroll timeline-ыг хэд хэдэн carousel-д хуваалцаж, JavaScript-гүйгээр анимац хийх арга юм.\n\nМөн light-dark() ашиглахаас өмнө дэмжлэггүй хөтчүүдэд анхдагч өнгө орж магадгүй тул fallback declaration нэмэхийг анхааруулжээ. Агентаар вэбсайт хөгжүүлэх үед гүйцэтгэлийн зардлыг мартах явдал ихэсч байгааг Fast is a Design Decision нийтлэл сануулсан нь ч чухал сэдэв юм.\n\nЭнэ тойм нь шинэ CSS боломжуудыг нэг дор харах сайхан эх сурвалж юм.\n\nЭнэ дугаар нь шинэ стандарт болон туршилтын боломжуудыг хурдан ойлгохад тустай.\n\nФронтенд хөгжүүлэгчид энэ тоймоос шинэ CSS шинж чанаруудыг ажлын төслөөрөө хэрхэн туршихаа төлөвлөж болно.\n\nХэрэглэгчийн туршлага болон гүйцэтгэлийг хамтад нь харах хэрэгцээ ч энэ дугаарт онцлогдсон байна.",
+   "published": "2026-12-02T00:00:00Z",
+   "added": "2026-12-02T18:31:05Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
  }
 ]
