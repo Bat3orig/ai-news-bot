@@ -218,5 +218,65 @@
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 5
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "225d18768581c557",
+   "subtopic": "vibe-coding",
+   "source": "Builder.io Blog",
+   "source_label": "Builder.io Blog",
+   "url": "https://www.builder.io/blog/codex-updates",
+   "image": "https://cdn.builder.io/api/v1/image/assets/YJIGb4i01jvw0SRdL5Bt/e2fc9c79f1a24f7791b2fc318c6d0aea?width=1200",
+   "title": "Every Codex Update From November 2026, Explained",
+   "summary_en": "Codex’s November 2026 updates explained: a codex exec trust change for CI, GPT-6.2 Sol and Astra, Ultrafast on Pro $200, the terminal workspace and more.",
+   "title_mn": "Codex-ийн 2026 оны 11 дүгээр сарын шинэчлэлтүүд",
+   "summary_mn": "Codex CLI болон апп-уудад 11 дүгээр сард гарсан шинэчлэлтүүд, шинэ GPT-6.2 загварууд болон ажлын урсгалын өөрчлөлтийн талаар танилцуулла.",
+   "body_mn": "November сард Codex 9 удаа CLI шинэчлэлт гаргаж, 0.172.0 хувилбарт хүрсэн байна. Хамгийн чухал өөрчлөлтүүдийн нэг бол аюулгүй байдлын үүднээс итгэмжлэгдээгүй төслүүдэд `.codex/config.toml` тохиргоо болон MCP серверүүдийг автоматаар ачаалахгүй байх шийдэл юм. Хэрэв CI скриптүүд эсвэл ажлын явцад тохиргоо шаардлагатай бол `--trust` тугийг ашиглах шаардлагатай болжээ.\n\nМөн OpenAI компани GPT-6.2 Astra болон GPT-6.2 Sol загваруудыг Codex болон API-д нэвтрүүлсэн байна. Astra загвар нь хамгийн төвөгтэй алдааг олж засварлахад зориулагдсан бол Sol нь өдөр тутмын код бичих болон PR шалгахад илүү хэмнэлттэй хувилбар юм. Хөгжүүлэгчид CLI дотроос `/model` командыг ашиглан Эдгээр загваруудыг сонгож ажиллах боломжтой.\n\nХурдны хувьд Fast болон Ultrafast горимууд нэмэгдсэн бөгөөд standard горимоос даруй хэд дахин хурдан ажиллах чадвартай аж. Энэ нь төслийн бүтээмжийг нэмэгдүүлэхэд чухал алхам болж байна.",
+   "published": "2026-12-03T19:00:00Z",
+   "added": "2026-12-03T19:30:59Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 5
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "823e69ecf2484dd9",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "Superpower Daily",
+   "url": "https://superpowerdaily.com/posts/anthropic-shares-sponsored-study-finding-46-7-time-savings-with-claude-code",
+   "image": "https://superpowerdaily.com/api/story-images/cac1916d-5900-4f3c-86f9-f9e1456a93d7",
+   "title": "Anthropic shares sponsored study finding 46.7% time savings with Claude Code",
+   "summary_en": "IDC interviewed engineering leaders at four U.S. organizations. Its dollar estimate values freed capacity—not cash savings—and teams redirected that capacity into more work.",
+   "title_mn": "IDC судалгаа: Claude Code нь хөгжүүлэгчдийн ажлын цагийг 46.7%-иар хэмнэжээ",
+   "summary_mn": "Anthropic компанийн захиалгаар хийсэн IDC-ийн судалгаагаар Claude Code ашигладаг инженерүүд долоо хоногт дунджаар 18.7 цаг хэмнэдэг болохыг тогтоожээ.",
+   "body_mn": "Anthropic компани IDC-д хандан Claude Code хэрэгслийн үр дүнгийн талаар судалгаа хийлгэснээ танилцууллаа. АНУ-ын дөрвөн байгууллагын инженерүүдийн дунд явуулсан уг судалгаагаар хөгжүүлэгчид ажлын цагаа дунджаар 46.7 хувь буюу долоо хоногт 18.7 цагаар хэмнэж байгааг тогтоожээ. Мөн хуучирсан систем шинэчлэх болон migration буюу шилжүүлгийн ажлууд 50 гаруй хувиар хурдассан байна.\n\nИнженерүүд Claude Code хэрэгслийг кодыг автоматжуулах, дибаг хийх, тестлэх зэрэг өдөр тутмын ажилдаа түлхүү ашиглаж байна. Хэмнэсэн цагаа багууд техникийн өр буюу хийгдээгүй үлдсэн ажлуудаа гүйцээхэд зарцуулжээ.\n\nГэсэн хэдий ч энэ нь жижиг хэмжээний, компаниас захиалсан судалгаа тул бүх багуудад ижил үр дүн гарна гэж ойлгож болохгүй юм. Anthropic хөгжүүлэгчдэд өөрсдийн аналитик хяналтын самбарыг ашиглан үр дүнгээ бодит өгөгдөлтэй харьцуулан шалгахыг зөвлөж байна.",
+   "published": "2026-12-03T19:17:10Z",
+   "added": "2026-12-03T19:30:59Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "f614c1ca63d60a55",
+   "subtopic": "kimi",
+   "source": "Kimi (Google News)",
+   "source_label": "MLQ.ai",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOVI4eGFNeHdJeXNLalVkQlNtRGxaZUZpR1Rzd0x5eVlOZFA5QlpBQ041ZGR5OXpYeWVSZ1JBU1ZjZUh5VnJTbjFwaG9pNXVxY3hwSVl0OGtLR0VOZWQ2R2Jhckd3dC1TTFh4YklnajJvTkZyYkEwOGdXWjZDU1pSU2ZXRWFhWVZSdWxyaG1ROEI3enpubm00elFEWTFfdw?oc=5",
+   "image": "",
+   "title": "MiniMax releases M4, a 2.74 trillion-parameter model built to lean less on HBM",
+   "summary_en": "",
+   "title_mn": "MiniMax компани 2.74 их наяд параметртэй M4 загвараа танилцууллаа",
+   "summary_mn": "MiniMax компани HBM санах ойн ачааллыг бууруулахаар оновчлогдсон 2.74 их наяд параметртэй шинэ M4 загвараа гаргажээ.",
+   "body_mn": "MiniMax компани хиймэл оюуны салбарт томоохон алхам хийж, 2.74 их наяд параметртэй M4 загвараа олон нийтэд зарлалаа. Энэхүү загвар нь өндөр хурдны санах ойн (HBM) ачааллыг бууруулах зорилгоор бүтээгдсэнээрээ онцлог юм.\n\nХөгжүүлэгчид болон хиймэл оюуны инженерүүдийн хувьд энэ нь тооцооллын нөөцийг илүү үр дүнтэй ашиглах, моделын цар хүрээг өргөжүүлэх шинэ боломжийг нээж өгч байна. Моделийн техникийн шинэ шийдлүүд нь санах ойн хязгаарлалттай тулгардаг орчин үеийн AI системүүдэд чухал хувь нэмэр оруулах юм.",
+   "published": "2026-12-03T19:23:50Z",
+   "added": "2026-12-03T19:30:59Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 5
+  }
  }
 ]

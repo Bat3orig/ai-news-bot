@@ -1,0 +1,17 @@
+{
+ "id": "225d18768581c557",
+ "subtopic": "vibe-coding",
+ "source": "Builder.io Blog",
+ "source_label": "Builder.io Blog",
+ "url": "https://www.builder.io/blog/codex-updates",
+ "image": "https://cdn.builder.io/api/v1/image/assets/YJIGb4i01jvw0SRdL5Bt/e2fc9c79f1a24f7791b2fc318c6d0aea?width=1200",
+ "title": "Every Codex Update From November 2026, Explained",
+ "summary_en": "Codex’s November 2026 updates explained: a codex exec trust change for CI, GPT-6.2 Sol and Astra, Ultrafast on Pro $200, the terminal workspace and more.",
+ "title_mn": "Codex-ийн 2026 оны 11 дүгээр сарын шинэчлэлтүүд",
+ "summary_mn": "Codex CLI болон апп-уудад 11 дүгээр сард гарсан шинэчлэлтүүд, шинэ GPT-6.2 загварууд болон ажлын урсгалын өөрчлөлтийн талаар танилцуулла.",
+ "body_mn": "November сард Codex 9 удаа CLI шинэчлэлт гаргаж, 0.172.0 хувилбарт хүрсэн байна. Хамгийн чухал өөрчлөлтүүдийн нэг бол аюулгүй байдлын үүднээс итгэмжлэгдээгүй төслүүдэд `.codex/config.toml` тохиргоо болон MCP серверүүдийг автоматаар ачаалахгүй байх шийдэл юм. Хэрэв CI скриптүүд эсвэл ажлын явцад тохиргоо шаардлагатай бол `--trust` тугийг ашиглах шаардлагатай болжээ.\n\nМөн OpenAI компани GPT-6.2 Astra болон GPT-6.2 Sol загваруудыг Codex болон API-д нэвтрүүлсэн байна. Astra загвар нь хамгийн төвөгтэй алдааг олж засварлахад зориулагдсан бол Sol нь өдөр тутмын код бичих болон PR шалгахад илүү хэмнэлттэй хувилбар юм. Хөгжүүлэгчид CLI дотроос `/model` командыг ашиглан Эдгээр загваруудыг сонгож ажиллах боломжтой.\n\nХурдны хувьд Fast болон Ultrafast горимууд нэмэгдсэн бөгөөд standard горимоос даруй хэд дахин хурдан ажиллах чадвартай аж. Энэ нь төслийн бүтээмжийг нэмэгдүүлэхэд чухал алхам болж байна.",
+ "published": "2026-12-03T19:00:00Z",
+ "added": "2026-12-03T19:30:59Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}
