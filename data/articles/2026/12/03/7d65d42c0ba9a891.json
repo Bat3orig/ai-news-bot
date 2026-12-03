@@ -1,0 +1,17 @@
+{
+ "id": "7d65d42c0ba9a891",
+ "subtopic": "css-web",
+ "source": "CSS-Tricks",
+ "source_label": "CSS-Tricks",
+ "url": "https://css-tricks.com/almanac/functions/t/translate3d/",
+ "image": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp",
+ "title": "translate3d()",
+ "summary_en": "The translate3d() transform function moves an element in a three-dimensional space along the x, y, and z axes. translate3d() originally handwritten and published with love on CSS-Tricks . You should really get the newsletter as well.",
+ "title_mn": "CSS translate3d() функц ба 3D орон зайн хөдөлгөөн",
+ "summary_mn": "CSS translate3d() функц нь элементүүдийг X, Y, Z тэнхлэгийн дагуу хөдөлгөж, GPU ускорелир ашиглан анимацийг илүү гөлгөр болгодог.",
+ "body_mn": "CSS-ийн translate3d() transform функц нь элементүүдийг гурван хэмжээст орон зайд X, Y, Z тэнхлэгийн дагуу байрлалыг өөрчлөх боломжийг олгодог бөгөөд гүн мэдрэмж олгох хамгийн сайн арга юм.\n\nЭнэхүү функц нь CSS Transforms Module Level 2 спецификацид тодорхойлогдсон байдаг ба ганц эсвэл хоёр тэнхлэгээр хөдөлгөх үед ч translate3d ашиглах нь хөтөч програмыг GPU дээр элементээ нийлүүлэхэд хүргэж анимацийг илүү жигд болгодог байна. Мөн Z тэнхлэгээр хөдөлгөхдөө эцэг элементийн perspective шинж чанартай хослуулан хэрэглэдэг.\n\nОрчин үеийн хөтөчүүд ухаалаг болсон тул зөвхөн layer тусгаарлахын тулд энэ аргыг хэтрүүлэн хэрэглэх нь санах ой үрэх эрсдэлтэй бөгөөд зөвхөн гүйцэтгэлийн асуудал үүссэн үед ашиглах нь зүйтэй юм.",
+ "published": "2026-12-03T16:26:16Z",
+ "added": "2026-12-03T16:30:55Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}
