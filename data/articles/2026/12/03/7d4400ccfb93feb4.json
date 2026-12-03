@@ -1,0 +1,17 @@
+{
+ "id": "7d4400ccfb93feb4",
+ "subtopic": "ai-devtools",
+ "source": "anthropics/claude-code",
+ "source_label": "anthropics/claude-code",
+ "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+ "image": "https://opengraph.githubassets.com/fa4e0d67fda24d45819616170b6d0b95e26fd73c18220c93383074407332cbae/anthropics/claude-code/releases/tag/v2.1.335",
+ "title": "claude-code v2.1.335",
+ "summary_en": "What's changed Added claude mcp add --web to add a remote MCP server as a claude.ai connector from your terminal, on paid plans Added Tab completion for /model , /effort , /mcp , /advisor , /tui and /color arguments; in these and the /plugin and /config menus, Enter runs what you typed unless you arrow to a row Added click to view: in fullscreen outside VS Code, in a git repository and a window 110 columns or wider, click a file path in a reply or tool row to see the file beside the chat, at the line named Added support for cloud sessions loading the plugins and mods in a repository's…",
+ "title_mn": "claude-code v2.1.335 шинэчлэлт гарлаа",
+ "summary_mn": "Claude Code хэрэгслийн шинэ хувилбарт вэб MCP сервер нэмэх боломж, Tab автоматаар гүйцээх функцүүд болон Linux дээрх сайжруулалтууд оржээ.",
+ "body_mn": "Claude Code хэрэгслийн v2.1.335 хувилбар шинэ боломж болон засваруудтайгаар гарлаа. Энэ удаагийн шинэчлэлтээр терминалаас claude mcp add --web командын тусламжтайгаар алсын MCP серверийг claude.ai холбогч болгон нэмэх боломжтой болжээ.\n\nМөн /model, /effort, /mcp, /advisor, /tui болон /color аргументуудад Tab товчлуураар автоматаар гүйцээх функц нэмэгдсэн байна. Дэлгэц хуваах болон файл харах горимд мөн хэд хэдэн сайжруулалт хийгджээ.\n\nҮүнээс гадна хуучин загваруудад зориулагдсан агент кодыг илрүүлэх /claude-api harness-audit команд болон Linux систем дэх /desktop дэмжлэг нэмэгдсэн байна. Түүнчлэн хуучин хувилбаруудад гарч байсан зарим алдаануудыг зассан бөгөөд хөгжүүлэгчид шинэчлэн суулгах боломжтой.",
+ "published": "2026-12-03T00:17:36Z",
+ "added": "2026-12-03T00:30:53Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
