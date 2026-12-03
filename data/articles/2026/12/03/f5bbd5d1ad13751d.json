@@ -1,0 +1,17 @@
+{
+ "id": "f5bbd5d1ad13751d",
+ "subtopic": "anthropic",
+ "source": "Anthropic (Google News)",
+ "source_label": "AI Magazine",
+ "url": "https://aimagazine.com/news/anthropic-aws-running-claude-on-aws-ai-factories",
+ "image": "https://assets.bizclikmedia.net/1200/63befc95058138796fb0508995e4f842:503cb4299d4cb9db4169ffd113cfc1b7/matt-garman-keynote.jpg.jpg",
+ "title": "Anthropic & AWS: Running Claude on AWS AI Factories",
+ "summary_en": "AWS brings Anthropic’s Claude models – alongside OpenAI’s – directly into customers’ own data centres to meet strict sovereignty and security rules",
+ "title_mn": "Claude-ийг AWS AI Factories-ээр дамжуулан өөрийн дата төвд ажиллуулах боломж нээгдлээ",
+ "summary_mn": "AWS болон Anthropic хамтран Claude загваруудыг анх удаа компаниудын өөрсдийн дата төвд, Amazon Bedrock API-аар ажиллуулах боломжийг зарлалаа. Мөн Claude Managed Agents for Amazon Bedrock урьдчилсан хувилбараар нээгдлээ.",
+ "body_mn": "AWS болон Anthropic хамтын ажиллагаагаа өргөтгөж, Claude загваруудыг AWS AI Factories-ээр дамжуулан байгууллагын өөрсдийн дата төвд байрлуулах боломжтойг мэдэгдлээ. Энэ удаа дүгнэлт хийх (inference) нь дата төвийн дотор явагдах тул хэрэглэгчийн болон гуравдагч талын хувьд мэдээлэл гадагш гарахгүй.\n\nЭнэ загварт хэрэглэгч дата төвийн орон зай, цахилгаанаар хангана, харин AWS Trainium болон NVIDIA GPU-тай тоног төхөөрөмжийг байршуулж, удирдана. Claude-ийг одоо байгаа Amazon Bedrock API-аар дамжуулдаг тул хөгжүүлэгчид хуучин кодоо өөрчлөлтгүйгээр ашиглаж болно. Хэрэглэгчид Claude Opus, Sonnet, Haiku болон Fable загваруудыг, мөн Claude Code болон Claude Cowork зэрэг хэрэгслийг холбох боломжтой гэж мэдэгдсэн.\n\nClaude Managed Agents for Amazon Bedrock одоогоор урьдчилсан хувилбараар гарсан. Энэ нь Anthropic-ийн agent harness-ийг AWS IAM-тай холбож, сессийн санах ойг Bedrock дээр, код болон хэрэгслүүдийг хэрэглэгчийн AWS дансанд ажиллуулдаг. Akbank, Forlex, Petrobras зэрэг салбарын өндөр зохицуулалттай компаниуд эхний хэрэглэгчид болж байна. Мэдээлэлд AWS Nitro v7 ашиглан операторын хандалтыг хязгаарлаж байгаа бөгөөд ингэснээр AWS болон Anthropic хоёулаа хэрэглэгчийн контентод хандах эсвэл сургалтанд ашиглах боломжгүй гэж тайлбарласан.\n\nХөгжүүлэгчдэд энэ нь хуулиар болон аюулгүй байдлын шаардлагаар өгөгдлөө гадагш гаргаж чадахгүй байгаа байгууллагуудад Claude-ийг ашиглах шинэ сонголт юм. Харин on-premises байршуулалтын үнэ, хүртээмж зэрэг дэлгэрэнгүй мэдээлэл текстэд дурдагдаагүй тул төлөвлөхийн өмнө албан ёсны баримтыг шалгах нь зүйтэй.\n\nAWS мөн OpenAI-тай ижил төстэй on-premises хамтын ажиллагааг зарласан болохыг анхаарна уу.\n\nЭнэ мэдээ нь Anthropic-ийн cloud болон enterprise стратегийн чиглэлийг харуулж байна.\n",
+ "published": "2026-12-03T10:07:30Z",
+ "added": "2026-12-03T10:30:55Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}
