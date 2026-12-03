@@ -1,0 +1,17 @@
+{
+ "id": "bb4006feda5e689f",
+ "subtopic": "packages",
+ "source": "Node Weekly",
+ "source_label": "Node Weekly",
+ "url": "https://nodeweekly.com/issues/650",
+ "image": "https://res.cloudinary.com/cpress/image/upload/v1653576619/lgfqinzbdqttwmhvljxb.png",
+ "title": "Why Node's event loop monitor can miss a 3-second stall",
+ "summary_en": "#​650 — December 3, 2026 Read on the Web NestJS Can Now Run Directly on node:http — The modular Nest backend framework has long sat on top of Express by default, but a new adapter lets it run directly on node:http , with the benefit of up to ~50% more requests per second and within reach of plain Fastify. It'll become the default in Nest 13. Kamil Mysliwiec (NestJS) Metrics Workshop: See the Why Behind App Changes — Metric changed? Find out why. Sentry is hosting a live workshop on Dec. 10 on how to instrument Application Metrics (plus traces, logs, and errors) to track the signals that…",
+ "title_mn": "NestJS node:http дээр шууд ажилладаг боллоо болон бусад Node.js мэдээ",
+ "summary_mn": "NestJS фреймворк node:http дээр шууд ажиллаж хурдаа сайжруулах боломжтой болсон бол npm-ийн бүтээгч tar 8 хувилбарыг гаргажээ.",
+ "body_mn": "NestJS багц нь хуучин Express-ийг суурь болгодог байсан бол шинэ адаптерийн тусламжтайгаар node:http дээр шууд ажиллаж, хүсэлт боловсруулах хурдаа 50 хувиар нэмэгдүүлэх боломжтой болсон нь Nest 13 хувилбараас анхдагч байдлаар орох юм.\n\nNode.js экосистемд мөн Node 26.14 болон 24.23 LTS хувилбарууд шинээр гарч fs.mkstemp() функцийг нэмсэн байна. npm-ийн үүсгэн байгуулагч Isaac Schlueter аюулгүй байдлын олон засвар бүхий tar 8 хувилбарыг гаргасан бөгөөд хуучин tar 7 хувилбарт үнэ төлбөргүй дэмжлэг үзүүлэхгүй гэдгээ мэдэгджээ.\n\nҮүнээс гадна Node.js-ийн гол салбар дээр файлын агуулгыг шууд мөр хэлбэрээр татах 'Import Text' боломж Stage 4 түвшинд хүрч баталгаажсан байна. Web scraping хийх зориулалттай Crawlee 4.0 хувилбар мөн гарсныг энэ долоо хоногийн тоймд онцолжээ.",
+ "published": "2026-12-03T00:00:00Z",
+ "added": "2026-12-03T15:01:04Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
