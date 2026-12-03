@@ -1,0 +1,17 @@
+{
+ "id": "0a95b4d6c8fd193f",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/serve-sim",
+ "image": "https://opengraph.githubassets.com/1/evanbacon/serve-sim",
+ "title": "Stream your iOS Simulator to the browser over MJPEG and WebSocket",
+ "summary_en": "You've probably got an iOS Simulator running on your Mac right now, and you're the only person who can see it. Maybe you're working with an agent tool like Codex or Cursor and want it to interact with the app you're building. Or maybe you want to test hosted infrastructure locally before pushing it ... GitHub Repository: https://github.com/evanbacon/serve-sim",
+ "title_mn": "serve-sim: iOS симуляторыг браузер руу шууд дамжуулах хэрэгсэл",
+ "summary_mn": "serve-sim нь macOS дээрх iOS симуляторын дэлгэцийг MJPEG болон WebSocket ашиглан браузер дээр 60 FPS хурдтайгаар шууд дамжуулж үзэх боломж олгодог хэрэгсэл юм.",
+ "body_mn": "Mac дээр iOS симулятор ажиллуулах үед түүнийг зөвхөн хөгжүүлэгч өөрөө харах боломжтой байдаг. Ялангуяа Cursor, Codex зэрэг AI агентуудтай ажиллах эсвэл веб браузер дээр шууд тест хийх шаардлага гарсан үед serve-sim хэрэгсэл маш хэрэгтэй шийдэл болдог.\n\nЭнэхүү багаж нь simctl io ашиглан симуляторын дэлгэцийн бичлэгийг авч, MJPEG урсгал болон WebSocket хяналтын сувгаар браузер дээр React дээр суурилсан интерфейсээр дамжуулдаг. Ямар нэгэн нэмэлт залгаас (plugin) суулгах шаардлагагүй бөгөөд npx serve-sim гэсэн тушаалаар шууд ажиллана.\n\nСимулятор дээрх үйлдлүүдийг браузераас шууд удирдах, хулгана болон клавиатурын командыг дамжуулах боломжтой бөгөөд хөгжүүлэгчдэд автомат тест болон AI агентуудаар дамжуулан апп турших ажлыг ихээхэн хөнгөвчилдөг.",
+ "published": "2026-12-03T01:49:43Z",
+ "added": "2026-12-03T03:00:58Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

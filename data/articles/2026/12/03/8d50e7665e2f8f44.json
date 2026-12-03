@@ -1,0 +1,17 @@
+{
+ "id": "8d50e7665e2f8f44",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/heretic",
+ "image": "https://opengraph.githubassets.com/1/vinay-umrethe/heretic",
+ "title": "Modify LLMs on your own hardware without training",
+ "summary_en": "You've probably run a local model and hit a refusal that made you roll your eyes, or gotten a wall of cheerful filler when you wanted a straight answer. Normally, changing that behavior means training, and training means money and compute you don't have. Heretic takes a different route: it modifies ... GitHub Repository: https://github.com/vinay-umrethe/heretic",
+ "title_mn": "Heretic: Сургалт явуулахгүйгээр өөрийн төхөөрөмж дээр LLM загваруудыг өөрчлөх",
+ "summary_mn": "Heretic нь LLM загваруудын хориг хязгаарлалт, хариу үйлдэлийг дахин сургалт хийлгүйгээр шууд өөрчлөх боломжийг олгодог нээлттэй эх сурвалжтай хэрэгсэл юм.",
+ "body_mn": "Орон нутгийн төхөөрөмж дээрээ ажиллаж буй LLM загварын хориг, хязгаарлалт эсвэл илүү дутуу хариултуудыг өөрчлөхийн тулд ихэвчлэн их хэмжээний тооцоолол, дахин сургалт шаардагддаг. Heretic нь энэ асуудлыг шийдэж, загваруудыг шууд өөрчлөх математик аргуудыг санал болгодог ба ямар ч сургалт шаарддаггүй.\n\nЭнэ хэрэгсэл нь гол төлөв загварын хариу өгөх хэв маягийг удирдах, хориг саад тотгорыг арилгах, шаардлагагүй filler үгсийг багасгах зорилготой. Түүнчлэн bitsandbytes ашиглан on-the-fly 4-bit quantization хийх боломжтой тул шаардагдах VRAM санах ойн хэмжээг эрс бууруулж чаддаг.\n\nPython 3.10+ болон PyTorch 2.6+ орчинд ажиллах ба үндсэн тохиргоогоор нь загварын хязгаарлалтыг шууд арилгах боломжтой. Орон нутгийн төхөөрөмж дээрээ AI загвар туршиж, зан төлөвийг нь өөрчлөх хүсэлтэй хөгжүүлэгчдэд маш хэрэгтэй хэрэгсэл юм.",
+ "published": "2026-12-03T01:47:36Z",
+ "added": "2026-12-03T03:00:58Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

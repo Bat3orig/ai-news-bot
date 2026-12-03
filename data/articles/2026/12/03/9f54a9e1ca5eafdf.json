@@ -1,0 +1,17 @@
+{
+ "id": "9f54a9e1ca5eafdf",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/forma",
+ "image": "https://opengraph.githubassets.com/1/wrong-nebula/forma",
+ "title": "A pure-Rust headless 3D modeling engine for AI agents, ~1.7 MB",
+ "summary_en": "If you've ever tried to get an AI agent to generate 3D models, you've probably run into the same wall: headless Blender. It works, technically, but you're pulling in a 953 MB desktop stack and asking your agent to write brittle `bpy` scripts against integer vertex indices. What if the tooling were a... GitHub Repository: https://github.com/wrong-nebula/forma",
+ "title_mn": "Forma: AI агентуудад зориулсан 1.7 MB хэмжээтэй Rust 3D загварчлалын хөдөлгүүр",
+ "summary_mn": "Forma нь AI агентуудад зориулсан, GPU шаардахгүй, өндөр хурдтай ажилладаг, ердөө 1.7 MB хэмжээтэй цэвэр Rust хэлээр бичигдсэн 3D загварчлалын хөдөлгүүр юм.",
+ "body_mn": "AI агентуудад 3D загвар үүсгэх даалгавар өгөхөд Blender зэрэг хүнд хэрэгслүүдийг ашиглах нь ихээхэн санах ой шаардаж, төвөгтэй байдаг. Forma бол AI агентуудад яг тохируулан бүтээсэн, ердөө 1.7 MB хэмжээтэй, цэвэр Rust хэлээр бичигдсэн хөнгөн жинтэй 3D загварчлалын хөдөлгүүр юм.\n\nЭнэхүү хөдөлгүүр нь CLI, WASM багц болон MCP сервер хэлбэрээр ажилладаг бөгөөд Форма-Пайп декларатив хэлийг ашиглан агентуудад кодоор дамжуулан геометр дүрсүүдийг хооронд нь холбох боломж олгодог. Тоон индексүүдээр бус семантик сонгогч ашигладаг тул AI агентууд алдаа гаргах магадлал эрс багасдаг.\n\nСтандарт Blender-тэй харьцуулахад экспортлох болон ачаалах хурд нь хэдэн дециметр дахин хурдан байдаг ба GPU шаардахгүйгээр дүрслэл гаргах чадвартай. Токен хэмнэж, код боловсруулах чадвараа сайжруулахыг хүссэн хөгжүүлэгчдэд үнэ цэнтэй нээлттэй эх сурвалж юм.",
+ "published": "2026-12-03T01:48:47Z",
+ "added": "2026-12-03T03:00:58Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}

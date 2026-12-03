@@ -1,0 +1,17 @@
+{
+ "id": "496302f7808a3836",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/wsm",
+ "image": "https://opengraph.githubassets.com/1/mxhm11cr/wsm",
+ "title": "Running macOS app windows on Windows, WSL-style",
+ "summary_en": "You've probably used WSL to run Linux tools right alongside your Windows workflow without ever leaving your desktop. So why can't you do the same with macOS apps? That's the question behind WSM, a project that brings macOS applications to your Windows desktop by managing a virtualized macOS runtime ... GitHub Repository: https://github.com/mxhm11cr/wsm",
+ "title_mn": "WSM: Windows дээр macOS аппликейшн ажиллуулах WSL загварын хэрэгсэл",
+ "summary_mn": "Windows Subsystem for macOS (WSM) нь виртуалчилагдсан macOS орчныг ашиглан Mac аппликейшнүүдийг Windows дээр үндсэн цонх хэлбэрээр ажиллуулах боломжийг олгоно.",
+ "body_mn": "Linux хэрэгслүүдийг WSL ашиглан Windows дээр саадгүй ажиллуулдаг шиг macOS аппликейшнуудыг Windows дээр ажиллуулах боломжийг WSM буюу Windows Subsystem for macOS төсөл олгож байна. Энэ нь виртуалчилагдсан macOS орчныг ард талдаа ажиллуулж, дэмжигдсэн аппуудыг өөрийн гэсэн цонх, taskbar дүрс болон санах ой хуваалцах боломжтойгоор гаргаж өгдөг.\n\nЭнэхүү төсөл нь Windows x64 системд зориулсан суулгагчаар ирдэг бөгөөд Apple-аас шууд албан ёсны macOS дискний файлыг татаж авч ажилладаг. Виртуал орчин нь ашиглагдаагүй үедээ түр зогсож (pause), шаардлагатай үед маш хурдан сэргэх чадвартай тул компьютерийн нөөцийг хэмнэдэг.\n\nMetal график хурдасгуур дэмждэг ба хүйтэн ачаалалт дунджаар 47-49 секунд зарцуулдаг байна. Windows үйлдлийн системийг үндсэн хэрэглээгээ болгосон хэдий ч зарим үед macOS апп ашиглах шаардлага гардаг хөгжүүлэгчдэд тохиромжтой шийдэл юм.",
+ "published": "2026-12-03T01:47:59Z",
+ "added": "2026-12-03T03:00:58Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

@@ -1,0 +1,17 @@
+{
+ "id": "82f70a618d4d1986",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/visidata",
+ "image": "https://opengraph.githubassets.com/1/saulpw/visidata",
+ "title": "Explore tabular data in your terminal, no install required",
+ "summary_en": "You've got a CSV sitting on disk, or maybe a SQLite file, or an Excel workbook someone emailed you. You could open it in a spreadsheet app, or write a quick script to peek at it. But what if you just want to look—sort a column, filter some rows, check a frequency table—without the ceremony? VisiData... GitHub Repository: https://github.com/saulpw/visidata",
+ "title_mn": "VisiData: Терминал дээр хүснэгтэн өгөгдөл шууд үзэх хэрэгсэл",
+ "summary_mn": "CSV, SQLite, Excel зэрэг хүснэгтэн өгөгдлийгтерминал дотор хялбар шүүж, харах боломжтой VisiData хэрэгслийг танилцуулж байна. Суулгах шаардлагагүйгээр шууд ажиллуулах боломжтой.",
+ "body_mn": "VisiData нь диск дээрх CSV, SQLite эсвэл Excel файл болон бусад хүснэгтэн өгөгдлийгтерминал дотор шууд нээж, харах боломжийг олгодог интерактив, гар дээр суурилсан интерфейс юм. Энэ нь өгөгдлийг баганаар эрэмбэлэх, шүүх, давтамжийн хүснэгт шалгах зэрэг ажлыг ямар ч илүү үйлдэлгүйгээр хурдан хийхэд зориулагдсан.\n\nЭнэхүү хэрэгсэл нь Python 3.8+ хувилбар дээр бичигдсэн бөгөөд Linux, macOS болон Windows (WSL дамжуулан) дээр ажилладаг. CSV, TSV, JSON, SQLite, XLSX зэрэг олон төрлийн файлыг дэмждэг ба шаардлагатай нэмэлт багцуудыг хялбархан суулгах боломжийг бүрдүүлжээ.\n\nХамгийн гол давуу тал нь pipx болон uv ашиглан ямар нэгэн байнгын суулгац хийхгүйгээр шууд ажиллуулж үзэх боломжтой юм. Тухайлбал, pipx run visidata эсвэл uvx visidata гэсэн тушаалаар шууд туршиж үзэж болно. Терминалаас холгүй ажилладаг хөгжүүлэгчид болон өгөгдлийн инженерүүдэд цаг хэмнэсэн үр дүнтэй хэрэгсэл юм.",
+ "published": "2026-12-03T01:47:08Z",
+ "added": "2026-12-03T03:00:58Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

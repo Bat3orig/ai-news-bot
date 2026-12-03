@@ -1,0 +1,17 @@
+{
+ "id": "453db5a905046b6f",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/fframes",
+ "image": "https://opengraph.githubassets.com/1/dmtrkovalenko/fframes",
+ "title": "Render videos from Rust code with an SVG tree per frame",
+ "summary_en": "If you've ever tried to generate video programmatically, you know the pain: either you write thousands of lines of drawing code by hand, or you lean on a heavy framework that takes forever to render. fframes is a Rust framework that takes a different angle—every frame of your video is just an SVG tr... GitHub Repository: https://github.com/dmtrkovalenko/fframes",
+ "title_mn": "fframes: Rust хэл дээр видео бүтээх хурдан бөгөөд хөнгөн фреймворк",
+ "summary_mn": "fframes нь видеоны кадр бүрийг SVG модоор илэрхийлж, Rust хэл ашиглан өндөр хурдтайгаар видео дүрслэх боломжийг олгодог нээлттэй эх сурвалжтай фреймворк юм.",
+ "body_mn": "Програмчлалын аргаар видео үүсгэхэд ихэвчлэн удаан ажилладаг эсвэл төвөгтэй фреймворкууд шаардагддаг. fframes нь кадр бүрийг функцээс буцах SVG мод хэлбэрээр тодорхойлж, маш хурдан хугацаанд видео render хийх боломжийг олгодог Rust фреймворк юм.\n\nЭнэхүү хэрэгсэл нь svgr! макро ашиглан HTML/SVG бичвэртэй төстэй хялбар дүрслэлийг бий болгодог бөгөөд хөдөлгөөн (animation) үүсгэхэд хугацааны цэг болон transition тохиргоог декларатив хэлбэрээр бичдэг. Гол давуу тал нь AI туслах болон агентуудтай хослуулан ашиглахад маш хурдан бөгөөд хөгжүүлэгчдэд бодит хугацааны урьдчилсан харагдац өгдөг.\n\nRemotion зэрэг хэрэгслүүдтэй харьцуулахад илүү хурдан ажилладаг тул Rust хэл дээр код бичиж видео бүтээх сонирхолтой хөгжүүлэгчдэд тохиромжтой сонголт болж байна.",
+ "published": "2026-12-03T01:49:11Z",
+ "added": "2026-12-03T03:00:58Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
