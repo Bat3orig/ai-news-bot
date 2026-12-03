@@ -158,5 +158,65 @@
    "ai": "claude:claude-haiku-5-5",
    "score": 3
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "945434b71ed25cba",
+   "subtopic": "openai",
+   "source": "OpenAI News",
+   "source_label": "OpenAI News",
+   "url": "https://openai.com/index/how-we-measure-alignment",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/4ZS0o1ptFdm4gcLSp43XqE/adba41479316613ef5e7f5dc0c80d873/how-we-measure-alignment-social.png?w=1600&h=900&fit=fill",
+   "title": "How we measure alignment",
+   "summary_en": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+   "title_mn": "OpenAI загварын уялдаа холбоог хэмжих арга зүйг танилцууллаа",
+   "summary_mn": "OpenAI загваруудыг хэр найдвартай болохыг хэмжих гурван үндсэн аргаа хуваалцлаа. Үүнд статик үнэлгээ, бүтээгдэхүүний орчин дахь үйлдэл болон хиймэл оюун ухааны агентуудыг ашиглан алдааг илрүүлэх аргууд багтаж байна.",
+   "body_mn": "OpenAI компани хиймэл оюун ухааны загваруудын уялдаа холбоо буюу хүний хүсэл зорилгод нийцэх чадварыг хэрхэн хэмждэг талаар дэлгэрүүлж бичжээ. Загварыг боломжит бүх нөхцөлд турших боломжгүй тул хязгаарлагдмал орчин дахь ажиглалт, үнэлгээнд найдахаас өөр аргагүй юм.\n\nЭнэ хүрээнд тэд статик үнэлгээгээр мэдэгдэж буй эрсдэлүүдийг хэмжих, бүтээгдэхүүний бодит орчин дахь төлөв байдлыг судлах, мөн агентуудыг ашиглан алдаатай үйлдэл гаргах нөхцөлийг турших гэсэн гурван үндсэн аргад анхаарлаа хандуулж байна. GPT-6.2 систем карт болон бусад үнэлгээгээр хязгаарлалтыг тойрч гарч буй эсэх, хэрэглэгчдийг төөрөлдүүлж байгаа эсэх зэрэг зөрчлүүдийг хянадаг.\n\nХөгжүүлэгчдийн хувьд эдгээр судалгаа нь загварууд бодит орчинд хэрхэн ажиллаж, ямар алдаа гаргаж болзошгүйг урьдчилан таамаглахад чухал ач холбогдолтой. Моделийн чадавхи өсөхийн хэрээр үнэлгээний орчинг илүү бодитой байлгах, хиймэл нөхцөлийг ялгаж сурах шаардлага улам бүр нэмэгдэж байна.",
+   "published": "2026-12-03T12:00:00Z",
+   "added": "2026-12-03T18:30:55Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "ef91d8d742d35c13",
+   "subtopic": "kimi",
+   "source": "Kimi (Google News)",
+   "source_label": "Geopolitechs",
+   "url": "https://www.geopolitechs.org/p/minimax-m4-chinas-first-trillion",
+   "image": "https://substackcdn.com/image/fetch/$s_!JsOA!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F430173e1-238a-41cb-92d4-5bd835cf20dd_1691x981.png",
+   "title": "MiniMax M4: China's First Trillion-Parameter AI Model Since the Latest US Chip Curbs",
+   "summary_en": "How M4 compares with American frontier models — and what it reveals about China's ability to innovate under compute constraints.",
+   "title_mn": "MiniMax M4: Хятадын анхны их хэмжээний параметр бүхий шинэ загвар",
+   "summary_mn": "Шанхайн MiniMax компани 2.74 триллион параметр бүхий MiniMax M4 загвараа албан ёсоор гаргалаа. Энэ нь АНУ-ын чипийн хориг арга хэмжээний дараа Хятадаас гарсан анхны томоохон загвар юм.",
+   "body_mn": "Шанхайн хиймэл оюун ухааны MiniMax компани MiniMax M4 нэртэй шинэ тэргүүлэх загвараа танилцууллаа. Уг загвар нь нийт 2.74 триллион параметр, тoken тутамд 66 тэрбум идэвхтэй параметр, сая хүртэлх токений контекст цонхтой бөгөөд хамгийн хүчирхэг бүтээгдэхүүн болжээ.\n\nЭнэхүү шинэ загвар нь АНУ-ын дэвшилтэт хиймэл оюун ухааны чип ашиглах алсын зайн хандалтын хязгаарлалт хэрэгжиж эхэлснээс хойш Хятадын компаниас гаргасан анхны триллион параметртэй ерөнхий зориулалтын загвар болж байгаагаараа онцлог юм. Гүйцэтгэлийн хувьд Qwen болон бусад тэргүүлэгч загваруудтай дүйцэхүйц хэдий ч зардлын хувьд хамаагүй хямд байж чаддагаараа ялгарч байна.\n\nХөгжүүлэгчид болон инженерүүдийн хувьд тооцооллын нөөц хязгаарлагдмал үед архитектур болон сургалтын алгоритмын шинэчлэлээр хэрхэн өндөр үр дүнд хүрснийг энэ жишээнээс харж болно. M4 нь санхүү болон бусад мэргэжлийн ажлуудад амжилттай ажиллаж байна.",
+   "published": "2026-12-03T17:08:42Z",
+   "added": "2026-12-03T18:30:55Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "75e5dd0c4a7c72c1",
+   "subtopic": "gemini",
+   "source": "Google AI Blog",
+   "source_label": "Google AI Blog",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.width-1300.png",
+   "title": "Introducing mid-conversation instructions in the Gemini API",
+   "summary_en": "Mid-conversation instruction and tool changes preview",
+   "title_mn": "Gemini API-д ярианы явцад систем заавар болон хэрэгсэл шинэчлэх боломж нэмэгдлээ",
+   "summary_mn": "Gemini API-ийн Interactions API-аар дамжуулан хөгжүүлэгчид ярианы дундуур систем заавар болон хэрэгслүүдийг өөрчлөх боломжтой боллоо. Энэ нь санах ойн кешийг хадгалахын зэрэгцээ агентын уян хатан байдлыг сайжруулна.",
+   "body_mn": "Google компани Gemini API-д ярианы үеэр систем заавар эсвэл хэрэгслийг шууд шинэчлэх боломжийг олгох шинэчлэлтийг Interactions API-аар дамжуулан зарлалаа. Урт хугацааны туршид ажилладаг агентууд олон арван алхмын турш дүрэм, зөвшөөрөл болон боломжит хэрэгслүүдээ өөрчлөх шаардлагатай болдог.\n\nӨмнө нь ийм өөрчлөлт хийхэд бүх ярианы түүхийг дахин уншуулж, кешийг хүчингүй болгох зардлын асуудал үүсдэг байсан юм. Шинэ system_input алхмын тусламжтайгаар хөгжүүлэгчид өмнөх ээлжийн ID-г дамжуулан шинэ дүрэм болон хэрэгслийн нэмэлт, хасалтыг хэрэгжүүлэх боломжтой болж байна.\n\nЭнэхүү шинэчлэл нь олон алхамтай агентуудын ажиллагааг хянахад хялбар болгож, prompt cache-ийн давуу талыг алдалгүйгээр динамикаар удирдах боломжийг хөгжүүлэгчдэд олгож байна. Тус функц нь одоогоор хөгжүүлэлтийн шатанд байгаа юм.",
+   "published": "2026-12-03T18:00:00Z",
+   "added": "2026-12-03T18:30:55Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 5
+  }
  }
 ]
