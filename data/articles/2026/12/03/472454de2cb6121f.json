@@ -1,0 +1,17 @@
+{
+ "id": "472454de2cb6121f",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/vercel-cdn-adds-cache-bypass-rules-for-frameworks",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/L5Eqq2QFPmPEfKLdEfuVf/773e026893ff98b7b0ee7bc1a81f973a/image__83_.png",
+ "title": "Vercel CDN adds cache bypass rules for frameworks",
+ "summary_en": "Frameworks can now add afterCacheBypass rules that serve or bypass a cached page based on headers from the request, the cached response, or both. Bypass rules are set through the Build Output API , which frameworks can use to produce a Vercel deployment with platform features like Vercel Functions, routing, and caching. Vercel checks the rules in order. If a rule matches, Vercel bypasses the cache and invokes the function, and the response is served with x-vercel-cache: BYPASS . If no rule matches, Vercel serves the cached page. Rules apply only to prerendered pages, not API routes or…",
+ "title_mn": "Vercel CDN фреймворкуудад зориулсан кэш тойрч гарах дүрэм нэмлээ",
+ "summary_mn": "Vercel-ийн CDN системд фреймворкууд хүсэлтийн толгой хэсэгт үндэслэн кэшлэгдсэн хуудсыг үйлчлэх эсвэл тойрч гарах afterCacheBypass дүрэм нэмэгдлээ.",
+ "body_mn": "Vercel платформ Build Output API-г ашиглан кэш тойрч гарах afterCacheBypass дүрмийг фреймворкуудад дэмждэг болголоо. Энэхүү шинэчлэлт нь хөгжүүлэгчдэд хүсэлтийн толгой мэдээлэлд үндэслэн хуудсыг кэшээс эсвэл шууд үйлчлэх боломжийг олгож байна.\n\nЭнэ боломжийг хамгийн түрүүнд Next.js фреймворк ашиглаж эхэлсэн бөгөөд Bingbot, Slackbot зэрэг мета өгөгдөл зайлшгүй шаардлагатай роботуудын хүсэлтийн үед шаардлагагүй кэшийг тойрч гарах боломжтой болжээ. Үүний үр дүнд вэб сайтын гүйцэтгэл болон кэшийн оновчлол мэдэгдэхүйц сайжирч байна.",
+ "published": "2026-12-03T18:08:00Z",
+ "added": "2026-12-03T20:30:52Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

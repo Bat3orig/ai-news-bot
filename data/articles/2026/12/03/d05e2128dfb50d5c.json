@@ -1,0 +1,17 @@
+{
+ "id": "d05e2128dfb50d5c",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/blog/ai-sdk-7-1",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/42V6UgULK6LEuEAaNNeJ48/35175635fe3644bc50b09cac2bcc52b9/image.png",
+ "title": "AI SDK 7.1",
+ "summary_en": "Today we are announcing the release of AI SDK 7.1. AI SDK 7 gave you the primitives to build end-to-end production agents and frameworks, and 7.1 adds the controls you need to manage the long-running tasks and loops they run at scale. That includes steering in-flight turns, scaling to large toolsets, recovering from mid-stream errors, and tracing multi-process workflows as a single run. AI SDK 7.1 adds control and durability across 9 categories: Harnesses and tools with five new harness adapters (Cline, Cursor, fx, GitHub Copilot, and Grok Build), mid-turn steering for Codex, and…",
+ "title_mn": "AI SDK 7.1 хувилбар гарлаа: Хөгжүүлэгчдэд зориулсан агентын шинэ удирдлагууд",
+ "summary_mn": "Vercel компани AI SDK 7.1 хувилбарыг гаргаж, олон төрлийн шинэ агент хувиргагчид, ярианы удирдлага болон дуут болон веб хэрэгслүүдийг нэмлээ.",
+ "body_mn": "Vercel компани AI SDK 7.1 хувилбараа албан ёсоор танилцууллаа. Энэхүү шинэ хувилбар нь бүтээгдэхүүний түвшний агентуудыг өргөжүүлэх, урт хугацааны даалгавруудыг удирдахад шаардлагатай хяналтуудыг нэмж өгсөн байна.\n\nШинэ хувилбарт Cline, Cursor, GitHub Copilot, Grok Build зэрэг таван шинэ агент хувиргагч (harness adapter) нэмэгдсэн нь хөгжүүлэгчдэд өөрийн хүссэн хэрэгслээ интеграцийн давхаргаа солихгүйгээр хялбархан солих боломжийг олгож байна. Мөн Codex-д зориулсан ярианы дундуур нь чиглүүлэх (steering) боломж, автомат боловсруулалт болон WebSocket дамжуулалт зэрэг шинэ боломжууд багтжээ.\n\nҮүнээс гадна AI SDK нь сар бүрийн тогтмол хуваарьтай шинэчлэлтийн горимд шилжиж байгаагаа зарлалаа. Сарын эхний далт өдөр бага хэмжээний шинэчлэлтүүд гарах бөгөөд жил бүрийн зургадугаар сардморь хувилбарыг танилцуулж байхаар болжээ.",
+ "published": "2026-12-03T00:00:00Z",
+ "added": "2026-12-03T20:30:52Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}

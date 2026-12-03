@@ -1,0 +1,17 @@
+{
+ "id": "a56779e076a6c40a",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/7f3IG5rYXr2Riyf4NTmNQT/c3a54a4d55c0c3c8601c21a5151acea6/post-quantum-cryptography.png",
+ "title": "Vercel’s response to the NSA guidance on post-quantum cryptography",
+ "summary_en": "On December 2, the NSA issued guidance to accelerate industry-wide movement to post-quantum cryptography. The notice was published in response to recent advances in AI’s mathematical and cryptographic capabilities. U.S. agencies emphasized that there is no immediate, widespread threat today, and Vercel has already deployed protections that follow NSA best practices: Domains hosted on Vercel already follow current TLS best practices using post-quantum cryptography by default Current Vercel runtimes already support post-quantum TLS for outgoing connections Still, preparation for a post-quantum…",
+ "title_mn": "Vercel квантын дараах үеийн криптографийн чиглэлээр АНҮ-ний ҮАХ-ны зааврыг хэрэгжүүлж эхэллээ",
+ "summary_mn": "АНҮ-ний Үндэсний аюулгүй байдлын агентлаг (NSA)-аас гаргасан квантын дараах криптографийн зааврын дагуу Vercel платформ дээрх домэйн болон холболтуудын аюулгүй байдлыг сайжрууллаа.",
+ "body_mn": "Vercel компани NSA-аас квантын дараах криптографи руу шилжих ажлыг хурдасгах зорилгоор гаргасан шинэ зааварчилгаанд хариу үйлдэл үзүүлж, платформ дээрх хамгаалалтын түвшнээ шинэчиллээ.\n\nVercel-ийн байршуулсан домэйнүүд анхдагчаар квантын дараах криптографи ашигласан TLS шилдэг туршлагуудыг аль хэдийн хангаж эхэлсэн байна. Тухайлбал, Chrome, Firefox, Safari зэрэг орчин үеийн хөтөчтэй холбогдох холболтуудад X25519MLKEM768 эрлийз алгоритмыг аль хэдийн нэвтрүүлсэн бөгөөд гарч буй болон ирж буй бүх холболтын аюулгүй байдлыг хангаж байна.\n\nМөн Node.js болон Python ажиллах орчингууд нь квантын дараах шифрт шилжихэд бэлэн болсон бөгөөд хөгжүүлэгчдээс нэмэлт тохиргоо хийх шаардлагагүйгээр автоматаар шинэчлэгдэх юм. Энэ нь хөгжүүлэгчдэд ирээдүйн аюулгүй байдлын эрсдэлээс урьдчилан сэргийлэхэд чухал алхам болж байна.",
+ "published": "2026-12-03T05:00:00Z",
+ "added": "2026-12-03T20:30:52Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

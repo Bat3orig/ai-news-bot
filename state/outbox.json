@@ -298,5 +298,105 @@
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "d05e2128dfb50d5c",
+   "subtopic": "vercel-cloud",
+   "source": "Vercel",
+   "source_label": "Vercel",
+   "url": "https://vercel.com/blog/ai-sdk-7-1",
+   "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/42V6UgULK6LEuEAaNNeJ48/35175635fe3644bc50b09cac2bcc52b9/image.png",
+   "title": "AI SDK 7.1",
+   "summary_en": "Today we are announcing the release of AI SDK 7.1. AI SDK 7 gave you the primitives to build end-to-end production agents and frameworks, and 7.1 adds the controls you need to manage the long-running tasks and loops they run at scale. That includes steering in-flight turns, scaling to large toolsets, recovering from mid-stream errors, and tracing multi-process workflows as a single run. AI SDK 7.1 adds control and durability across 9 categories: Harnesses and tools with five new harness adapters (Cline, Cursor, fx, GitHub Copilot, and Grok Build), mid-turn steering for Codex, and…",
+   "title_mn": "AI SDK 7.1 хувилбар гарлаа: Хөгжүүлэгчдэд зориулсан агентын шинэ удирдлагууд",
+   "summary_mn": "Vercel компани AI SDK 7.1 хувилбарыг гаргаж, олон төрлийн шинэ агент хувиргагчид, ярианы удирдлага болон дуут болон веб хэрэгслүүдийг нэмлээ.",
+   "body_mn": "Vercel компани AI SDK 7.1 хувилбараа албан ёсоор танилцууллаа. Энэхүү шинэ хувилбар нь бүтээгдэхүүний түвшний агентуудыг өргөжүүлэх, урт хугацааны даалгавруудыг удирдахад шаардлагатай хяналтуудыг нэмж өгсөн байна.\n\nШинэ хувилбарт Cline, Cursor, GitHub Copilot, Grok Build зэрэг таван шинэ агент хувиргагч (harness adapter) нэмэгдсэн нь хөгжүүлэгчдэд өөрийн хүссэн хэрэгслээ интеграцийн давхаргаа солихгүйгээр хялбархан солих боломжийг олгож байна. Мөн Codex-д зориулсан ярианы дундуур нь чиглүүлэх (steering) боломж, автомат боловсруулалт болон WebSocket дамжуулалт зэрэг шинэ боломжууд багтжээ.\n\nҮүнээс гадна AI SDK нь сар бүрийн тогтмол хуваарьтай шинэчлэлтийн горимд шилжиж байгаагаа зарлалаа. Сарын эхний далт өдөр бага хэмжээний шинэчлэлтүүд гарах бөгөөд жил бүрийн зургадугаар сардморь хувилбарыг танилцуулж байхаар болжээ.",
+   "published": "2026-12-03T00:00:00Z",
+   "added": "2026-12-03T20:30:52Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 5
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "a56779e076a6c40a",
+   "subtopic": "vercel-cloud",
+   "source": "Vercel",
+   "source_label": "Vercel",
+   "url": "https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography",
+   "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/7f3IG5rYXr2Riyf4NTmNQT/c3a54a4d55c0c3c8601c21a5151acea6/post-quantum-cryptography.png",
+   "title": "Vercel’s response to the NSA guidance on post-quantum cryptography",
+   "summary_en": "On December 2, the NSA issued guidance to accelerate industry-wide movement to post-quantum cryptography. The notice was published in response to recent advances in AI’s mathematical and cryptographic capabilities. U.S. agencies emphasized that there is no immediate, widespread threat today, and Vercel has already deployed protections that follow NSA best practices: Domains hosted on Vercel already follow current TLS best practices using post-quantum cryptography by default Current Vercel runtimes already support post-quantum TLS for outgoing connections Still, preparation for a post-quantum…",
+   "title_mn": "Vercel квантын дараах үеийн криптографийн чиглэлээр АНҮ-ний ҮАХ-ны зааврыг хэрэгжүүлж эхэллээ",
+   "summary_mn": "АНҮ-ний Үндэсний аюулгүй байдлын агентлаг (NSA)-аас гаргасан квантын дараах криптографийн зааврын дагуу Vercel платформ дээрх домэйн болон холболтуудын аюулгүй байдлыг сайжрууллаа.",
+   "body_mn": "Vercel компани NSA-аас квантын дараах криптографи руу шилжих ажлыг хурдасгах зорилгоор гаргасан шинэ зааварчилгаанд хариу үйлдэл үзүүлж, платформ дээрх хамгаалалтын түвшнээ шинэчиллээ.\n\nVercel-ийн байршуулсан домэйнүүд анхдагчаар квантын дараах криптографи ашигласан TLS шилдэг туршлагуудыг аль хэдийн хангаж эхэлсэн байна. Тухайлбал, Chrome, Firefox, Safari зэрэг орчин үеийн хөтөчтэй холбогдох холболтуудад X25519MLKEM768 эрлийз алгоритмыг аль хэдийн нэвтрүүлсэн бөгөөд гарч буй болон ирж буй бүх холболтын аюулгүй байдлыг хангаж байна.\n\nМөн Node.js болон Python ажиллах орчингууд нь квантын дараах шифрт шилжихэд бэлэн болсон бөгөөд хөгжүүлэгчдээс нэмэлт тохиргоо хийх шаардлагагүйгээр автоматаар шинэчлэгдэх юм. Энэ нь хөгжүүлэгчдэд ирээдүйн аюулгүй байдлын эрсдэлээс урьдчилан сэргийлэхэд чухал алхам болж байна.",
+   "published": "2026-12-03T05:00:00Z",
+   "added": "2026-12-03T20:30:52Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "472454de2cb6121f",
+   "subtopic": "vercel-cloud",
+   "source": "Vercel",
+   "source_label": "Vercel",
+   "url": "https://vercel.com/changelog/vercel-cdn-adds-cache-bypass-rules-for-frameworks",
+   "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/L5Eqq2QFPmPEfKLdEfuVf/773e026893ff98b7b0ee7bc1a81f973a/image__83_.png",
+   "title": "Vercel CDN adds cache bypass rules for frameworks",
+   "summary_en": "Frameworks can now add afterCacheBypass rules that serve or bypass a cached page based on headers from the request, the cached response, or both. Bypass rules are set through the Build Output API , which frameworks can use to produce a Vercel deployment with platform features like Vercel Functions, routing, and caching. Vercel checks the rules in order. If a rule matches, Vercel bypasses the cache and invokes the function, and the response is served with x-vercel-cache: BYPASS . If no rule matches, Vercel serves the cached page. Rules apply only to prerendered pages, not API routes or…",
+   "title_mn": "Vercel CDN фреймворкуудад зориулсан кэш тойрч гарах дүрэм нэмлээ",
+   "summary_mn": "Vercel-ийн CDN системд фреймворкууд хүсэлтийн толгой хэсэгт үндэслэн кэшлэгдсэн хуудсыг үйлчлэх эсвэл тойрч гарах afterCacheBypass дүрэм нэмэгдлээ.",
+   "body_mn": "Vercel платформ Build Output API-г ашиглан кэш тойрч гарах afterCacheBypass дүрмийг фреймворкуудад дэмждэг болголоо. Энэхүү шинэчлэлт нь хөгжүүлэгчдэд хүсэлтийн толгой мэдээлэлд үндэслэн хуудсыг кэшээс эсвэл шууд үйлчлэх боломжийг олгож байна.\n\nЭнэ боломжийг хамгийн түрүүнд Next.js фреймворк ашиглаж эхэлсэн бөгөөд Bingbot, Slackbot зэрэг мета өгөгдөл зайлшгүй шаардлагатай роботуудын хүсэлтийн үед шаардлагагүй кэшийг тойрч гарах боломжтой болжээ. Үүний үр дүнд вэб сайтын гүйцэтгэл болон кэшийн оновчлол мэдэгдэхүйц сайжирч байна.",
+   "published": "2026-12-03T18:08:00Z",
+   "added": "2026-12-03T20:30:52Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "8b6dba8ede44a6e5",
+   "subtopic": "ai-devtools",
+   "source": "GitHub Changelog",
+   "source_label": "GitHub Changelog",
+   "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
+   "image": "https://blog.github.com/changelog-social/improvements.jpg",
+   "title": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
+   "summary_en": "You can now connect 17 more services to GitHub Copilot using connectors, which are GitHub-verified MCP servers. The new connectors are available in public preview and join more than 30 services you c…",
+   "title_mn": "GitHub Copilot-д Azure DevOps, Trello болон Cypress холбогч нэмэгдлээ",
+   "summary_mn": "GitHub Copilot хэрэглэгчид Azure DevOps, Cypress Cloud, Trello зэрэг 17 шинэ үйлчилгээг MCP серверүүдээр дамжуулан холбох боломжтой боллоо.",
+   "body_mn": "GitHub Copilot хөгжүүлэгчдэд зориулсан боломжоо өргөжүүлж, 17 шинэ үйлчилгээг холбогч (connectors) хэлбэрээр нэмлээ. Эдгээр нь GitHub-аас баталгаажсан MCP серверүүд бөгөөд өмнөх Slack, Figma, Sentry зэрэг үйлчилгээ дээр нэмэгдэж байна.\n\nШинэ холбогдуудын тусламжтайгаар хөгжүүлэгчид Copilot-оос шууд Azure DevOps даалгавар үүсгэх, эсвэл Cypress Cloud дээр амжилтгүй болсон тестүүдийн шалтгааныг олж засварлах ажлыг нэг сессийн хүрээнд хийх боломжтой болж байна. Эдгээр боломж одоогоор нийтийн урьдчилсан байдлаар (public preview) ажиллаж байна.",
+   "published": "2026-12-03T20:05:47Z",
+   "added": "2026-12-03T20:30:52Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "7f6e5c652d7dde91",
+   "subtopic": "ai-devtools",
+   "source": "anthropics/claude-code",
+   "source_label": "anthropics/claude-code",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+   "image": "https://opengraph.githubassets.com/eac1f31a527850716154d68ee05e610a1a6b0ffe296e28cfd256f725d9a06ebb/anthropics/claude-code/releases/tag/v2.1.336",
+   "title": "claude-code v2.1.336",
+   "summary_en": "What's changed Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console, including hooks already saved in the console Added support for a base URL on Amazon Bedrock, Mantle, Google Cloud's Agent Platform and Microsoft Foundry connections in organizations managed in Anthropic's Enterprise Admin Console Added identity provider sign-in for an Amazon Bedrock proxy in Enterprise Admin Console organizations: run /login , once an admin has registered the /gateway-sign-in/callback address Added rows to /status for…",
+   "title_mn": "claude-code v2.1.336 хувилбар шинэчлэгдэн гарлаа",
+   "summary_mn": "Claude Code хэрэгслийн шинэ v2.1.336 хувилбар гарч, Enterprise удирдлагын хэрэгслүүд, AWS Bedrock холболт болон тушаалын жагсаалтын хайлт сайжирла.",
+   "body_mn": "Claude Code хөгжүүлэлтийн хэрэгсэл v2.1.336 хувилбартай болж шинэчлэгдлээ. Энэхүү хувилбараар Anthropic Enterprise Admin Console-оос удирдах боломжтой байгууллагуудад зориулсан хувийн холболтын суурь URL болон AWS Bedrock, Google Cloud Agent Platform холболтын дэмжлэг нэмэгджээ.\n\nМөн терминал дахь файлын нэрсийг дарж нээх боломжтой болгож, олон мөр бүхий урт diff файлуудыг харуулах явцын хөлдөх алдааг засварласан байна. Үүнээс гадна git үйлдэл удаан явагддаг хавтас дотор агентуудын ажиллах хурдыг оновчилж, plugin шинэчлэх явцыг илүү найдвартай болгожээ.",
+   "published": "2026-12-03T20:16:11Z",
+   "added": "2026-12-03T20:30:52Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 5
+  }
  }
 ]

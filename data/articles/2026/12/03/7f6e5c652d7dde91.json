@@ -1,0 +1,17 @@
+{
+ "id": "7f6e5c652d7dde91",
+ "subtopic": "ai-devtools",
+ "source": "anthropics/claude-code",
+ "source_label": "anthropics/claude-code",
+ "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+ "image": "https://opengraph.githubassets.com/eac1f31a527850716154d68ee05e610a1a6b0ffe296e28cfd256f725d9a06ebb/anthropics/claude-code/releases/tag/v2.1.336",
+ "title": "claude-code v2.1.336",
+ "summary_en": "What's changed Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console, including hooks already saved in the console Added support for a base URL on Amazon Bedrock, Mantle, Google Cloud's Agent Platform and Microsoft Foundry connections in organizations managed in Anthropic's Enterprise Admin Console Added identity provider sign-in for an Amazon Bedrock proxy in Enterprise Admin Console organizations: run /login , once an admin has registered the /gateway-sign-in/callback address Added rows to /status for…",
+ "title_mn": "claude-code v2.1.336 хувилбар шинэчлэгдэн гарлаа",
+ "summary_mn": "Claude Code хэрэгслийн шинэ v2.1.336 хувилбар гарч, Enterprise удирдлагын хэрэгслүүд, AWS Bedrock холболт болон тушаалын жагсаалтын хайлт сайжирла.",
+ "body_mn": "Claude Code хөгжүүлэлтийн хэрэгсэл v2.1.336 хувилбартай болж шинэчлэгдлээ. Энэхүү хувилбараар Anthropic Enterprise Admin Console-оос удирдах боломжтой байгууллагуудад зориулсан хувийн холболтын суурь URL болон AWS Bedrock, Google Cloud Agent Platform холболтын дэмжлэг нэмэгджээ.\n\nМөн терминал дахь файлын нэрсийг дарж нээх боломжтой болгож, олон мөр бүхий урт diff файлуудыг харуулах явцын хөлдөх алдааг засварласан байна. Үүнээс гадна git үйлдэл удаан явагддаг хавтас дотор агентуудын ажиллах хурдыг оновчилж, plugin шинэчлэх явцыг илүү найдвартай болгожээ.",
+ "published": "2026-12-03T20:16:11Z",
+ "added": "2026-12-03T20:30:52Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}
