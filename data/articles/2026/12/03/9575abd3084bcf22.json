@@ -1,0 +1,17 @@
+{
+ "id": "9575abd3084bcf22",
+ "subtopic": "gemini",
+ "source": "Google Developers Blog",
+ "source_label": "Google Developers Blog",
+ "url": "https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/",
+ "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/header_draft_1600x900.2e16d0ba.fill-1200x600.png",
+ "title": "Catch token misuse with Agent Anomaly Detection",
+ "summary_en": "This post introduces the Token Misuse detector in Agent Anomaly Detection, designed to identify runaway AI agent token waste without flagging legitimate power users. It details three common abuse patterns—token spikes, recursive meta-summaries, and infinite loops—and explains how a two-stage statistical and LLM-based analysis pipeline separates intent from total token volume. Evaluation on simulated document-review traffic demonstrated recall increasing from 29% to 76% and precision reaching 98% with zero false positives on heavy, honest workflows.",
+ "title_mn": "Gemini Enterprise Agent Platform-д Token Misuse илrүүлэх боломж нэмэгдл",
+ "summary_mn": "Google компани Gemini Enterprise Agent Platform дээр агентын хүсэлт дэх токенын зүй бус зарцуулалтыг хянах шинэ боломжийг нэвтрүүлжээ. Энэ нь энгийн хэрэглэгч болон хорлонтой эсвэл алдаатай давталт хийж буй хэрэглэгчдийг ялгах зорилготой аж.",
+ "body_mn": "Google компани өөрийн Gemini Enterprise Agent Platform системд Token Misuse буюу токенын зүй бус зарцуулалтыг илрүүлэх хэрэгслийг Private Preview хэлбэрээр нэмлээ. Агент гадны хэрэглэгчидтэй ажиллаж эхлэхэд зарим хэрэглэгчид хязгааргүй асуулт тавьж, эсвэл систем давталттай ажилласнаар төсөв болон квотыг үр ашиггүй шавхах тохиолдол гардаг. Энэ байдал нь ямар нэгэн алдааны код өгдөггүй тул энгийн траффик шиг харагддаг байна.\n\nШинэ илрүүлэгч систем нь зөвхөн токенын тоогоор хэмжихгүйгээр сессийн зан төлөв болон явцыг шинжлэх хоёр үе шаттай pipeline ашигладаг. Эхний ээлжинд хямд өртөгтэй статистик шүүлтүүр ашиглан сессийн траффикийг шалгаж, харин сэжигтэй илэрсэн тохиолдолд Gemini загвар өөрөө бүтэн сессийг нь уншиж шалгадаг байна. Энэ бүхэн дэвсгэрт буюу background горимд, хоёр минутын хоцролттойгоор ажилладаг тул агентын гүйцэтгэл болон хурдад саад учруулахгүй.\n\nХөгжүүлэгчид болон инженерүүдийн хувьд энэхүү хэрэгсэл нь агентын зардлыг хянах, хууль эрх зүй эсвэл баримт бичиг боловсруулах явцад олон токен шаарддаг эрүүл хэрэглэгчдийг хорлонтой хэрэглэгчдээс ялгаж таних боломжийг олгоно. Туршилтаар уг систем нь runaway-token буюу хяналтаас гарсан токенын зарцуулалтыг илрүүлэх өндөр үр дүнтэй болох нь батлагдсан байна.",
+ "published": "2026-12-03T21:30:53Z",
+ "added": "2026-12-03T21:30:53Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

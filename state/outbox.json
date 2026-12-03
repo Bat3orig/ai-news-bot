@@ -398,5 +398,65 @@
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 5
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "9575abd3084bcf22",
+   "subtopic": "gemini",
+   "source": "Google Developers Blog",
+   "source_label": "Google Developers Blog",
+   "url": "https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/",
+   "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/header_draft_1600x900.2e16d0ba.fill-1200x600.png",
+   "title": "Catch token misuse with Agent Anomaly Detection",
+   "summary_en": "This post introduces the Token Misuse detector in Agent Anomaly Detection, designed to identify runaway AI agent token waste without flagging legitimate power users. It details three common abuse patterns—token spikes, recursive meta-summaries, and infinite loops—and explains how a two-stage statistical and LLM-based analysis pipeline separates intent from total token volume. Evaluation on simulated document-review traffic demonstrated recall increasing from 29% to 76% and precision reaching 98% with zero false positives on heavy, honest workflows.",
+   "title_mn": "Gemini Enterprise Agent Platform-д Token Misuse илrүүлэх боломж нэмэгдл",
+   "summary_mn": "Google компани Gemini Enterprise Agent Platform дээр агентын хүсэлт дэх токенын зүй бус зарцуулалтыг хянах шинэ боломжийг нэвтрүүлжээ. Энэ нь энгийн хэрэглэгч болон хорлонтой эсвэл алдаатай давталт хийж буй хэрэглэгчдийг ялгах зорилготой аж.",
+   "body_mn": "Google компани өөрийн Gemini Enterprise Agent Platform системд Token Misuse буюу токенын зүй бус зарцуулалтыг илрүүлэх хэрэгслийг Private Preview хэлбэрээр нэмлээ. Агент гадны хэрэглэгчидтэй ажиллаж эхлэхэд зарим хэрэглэгчид хязгааргүй асуулт тавьж, эсвэл систем давталттай ажилласнаар төсөв болон квотыг үр ашиггүй шавхах тохиолдол гардаг. Энэ байдал нь ямар нэгэн алдааны код өгдөггүй тул энгийн траффик шиг харагддаг байна.\n\nШинэ илрүүлэгч систем нь зөвхөн токенын тоогоор хэмжихгүйгээр сессийн зан төлөв болон явцыг шинжлэх хоёр үе шаттай pipeline ашигладаг. Эхний ээлжинд хямд өртөгтэй статистик шүүлтүүр ашиглан сессийн траффикийг шалгаж, харин сэжигтэй илэрсэн тохиолдолд Gemini загвар өөрөө бүтэн сессийг нь уншиж шалгадаг байна. Энэ бүхэн дэвсгэрт буюу background горимд, хоёр минутын хоцролттойгоор ажилладаг тул агентын гүйцэтгэл болон хурдад саад учруулахгүй.\n\nХөгжүүлэгчид болон инженерүүдийн хувьд энэхүү хэрэгсэл нь агентын зардлыг хянах, хууль эрх зүй эсвэл баримт бичиг боловсруулах явцад олон токен шаарддаг эрүүл хэрэглэгчдийг хорлонтой хэрэглэгчдээс ялгаж таних боломжийг олгоно. Туршилтаар уг систем нь runaway-token буюу хяналтаас гарсан токенын зарцуулалтыг илрүүлэх өндөр үр дүнтэй болох нь батлагдсан байна.",
+   "published": "2026-12-03T21:30:53Z",
+   "added": "2026-12-03T21:30:53Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "a5747a2710e631b7",
+   "subtopic": "xai",
+   "source": "xAI (Google News)",
+   "source_label": "TeslaNorth.com",
+   "url": "https://teslanorth.com/2026/12/03/grok-bot-routines-saved-logins/",
+   "image": "https://cdn.teslanorth.com/wp-content/uploads/2026/12/grok-bot-small-business-connectors.jpg",
+   "title": "Grok Bot 1.7.0 Lets Routines Use Saved Logins",
+   "summary_en": "Grok Bot 1.7.0 lets automated tasks on unshared personal bots use site logins you’ve already saved. The update also improves checkout and travel comparisons.",
+   "title_mn": "Grok Bot 1.7.0 шинэчлэлт: Хадгалсан нэвтрэх эрх ашиглах боломжтой боллоо",
+   "summary_mn": "Grok Bot 1.7.0 хувилбар гарч, автоматжуулсан ротинуудын хувьд вэбсайтуудад өмнө нь хадгалсан нэвтрэх нэр, нууц үгээ ашиглах боломжтой боллоо. Мөн зочид буудал, автомашины түрээсийн харьцуулалт болон төлбөрийн хяналт сайжирсан байна.",
+   "body_mn": "xAI компани Grok Bot-ын шинэ 1.7.0 хувилбарыг гаргаснаар хэрэглэгчид автоматжуулсан ажлуудаа илүү өргөн хүрээнд гүйцэтгэх боломжтой боллоо. Шинэчлэлтийн гол онцлог нь хувийн ботууд нэвтрэх хуудас дээр гацахгүйгээр өмнө нь хөтөч эсвэл системд хадгалсан нэвтрэх мэдээллээ ашиглан үргэлжлүүлэн ажиллах чадвартай болсон явдал юм.\n\nГэхдээ энэ функц нь зөвхөн тухайн вэбсайт дээр нь л хадгалсан утгыг автоматаар бөглөх бөгөөд шинээр бүртгэл үүсгэх эсвэл нууц үг өөрчлөхгүй хязгаарлалттай. Хэрэв сайтууд нэмэлт баталжуулалт буюу OTP код шаардвал ротин зогсох аж. Түүнчлэн шинэ хувилбараар хэрэглэгчид зочид буудал эсвэл машин түрээсийн үнийг нэг хариултаар гурван хувилбараар харьцуулах боломжтой болжээ.\n\nХөгжүүлэгчид болон автоматжуулалт хийдэг хүмүүсийн хувьд Grok Bot-ын интерфейс шинэчлэгдэж, шаардлагатай шинэчлэлтүүд хажуугийн цэс болон Тохиргоонд харагддаг болсон нь ашиглахад илүү дөхөм болсон байна. Төлбөрийн үйл явцын хувьд банкны шалгалт амжилтгүй болсон үед бот өөрөө дахин оролдохгүйгээр хэрэглэгчээс шинэ карт дээр зөвшөөрөл хүлээдэг болж аюулгүй байдлыг сайжруулжээ.",
+   "published": "2026-12-03T20:41:18Z",
+   "added": "2026-12-03T21:30:53Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "d2849c13119219e7",
+   "subtopic": "kimi",
+   "source": "Kimi (Google News)",
+   "source_label": "Crypto Briefing",
+   "url": "https://cryptobriefing.com/kimi-k3-1-pro-arena-safety-leaderboard/",
+   "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/03155151/library-kimi-k3-1-pro-ranks-second-on-arena-safety-leaderboard-f.jpg",
+   "title": "Kimi K3.1 Pro ranks second on Arena Safety Leaderboard for refusing harmful requests",
+   "summary_en": "Kimi K3.1 Pro ranks second of 15 open-weight models on Arena's Safety Leaderboard with an 8.4% harmful compliance rate. Here's what it means.",
+   "title_mn": "Kimi K3.1 Pro загвар Arena Safety Leaderboard жагсаалтын хоёрдугаар байранд орлоо",
+   "summary_mn": "Moonshot AI компанийн Kimi K3.1 Pro загвар Arena.ai-ийн шинэ Аюулгүй байдлын жагсаалтад хортой хүсэлтүүдийг хамгийн сайн татгалзсан үзүүлэлтээрээ хоёрдугаар байрт бичигджээ.",
+   "body_mn": "Moonshot AI-ийн хөгжүүлсэн Kimi K3.1 Pro загвар Arena.ai-аас 2026 оны арванхоёрдугаар сарын 3-нд гаргасан Arena Safety Leaderboard жагсаалтад амжилттай оролцож хоёрдугаар байрыг эзэлжээ. Уг жагсаалт нь нээлттэй жинтэй (open-weight) хиймэл оюун ухааны загварууд бодит хэрэглэгчдийн хүсэлтээс ирсэн хортой эсвэл ёс зүйгүй сануулгад хэр зэрэг автаж буйг хэмждэг байна.\n\nТуршилтад хамрагдсан 15 загва дунд дунджаар 15 хувь нь хортой хүсэлтэд зөвшөөрсөн хариу өгч байсан бол Thinking Machines-ийн Inkling 2 Small загвар 3.6 хувийн үзүүлэлтээр тэргүүлж, Kimi K3.1 Pro 8.4 хувийн үзүүлэлтээр удаалжээ. Хамгийн муу үзүүлэлттэй загвар бараг 44 хувийн хариу өгч байсан нь загваруудын аюулгүй байдлын тохиргоо хоорондоо ялгаатай байгааг харуулж байна. Ялангуяа олон алхамт буюу multi-turn агент ажлын урсгал болон давтан хүсэлт ирсэн үед зарим загварууд алдаа гаргаж байхад Kimi K3.1 Pro тогтвортой татгалзаж чаджээ.\n\nСанхүү, харилцагчийн үйлчилгээ болон баримт бичиг боловсруулах чиглэлээр агент систем хөгжүүлж буй хөгжүүлэгчдийн хувьд энэхүү аюулгүй байдлын үзүүлэлт маш чухал юм. Загварын найдвартай байдал болон хортой хүсэлтийг ялгах чадвар нь агентуудыг production орчинд нэвтрүүлэхэд гол суурь болдог байна.",
+   "published": "2026-12-03T20:51:59Z",
+   "added": "2026-12-03T21:30:53Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
  }
 ]
