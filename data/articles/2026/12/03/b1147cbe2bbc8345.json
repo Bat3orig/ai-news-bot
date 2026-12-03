@@ -1,0 +1,17 @@
+{
+ "id": "b1147cbe2bbc8345",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/three-live-ai-generated-3d/",
+ "image": "https://images.flaviocopes.com/three-live-ai-generated-3d/og.jpg?v=1c382ee7",
+ "title": "Turn AI-generated Three.js into 3D and AR with Google's Three-Live",
+ "summary_en": "Google's Three-Live sandboxes an LLM-written Three.js script and compiles it to glTF and USDZ for the web, Android, and iOS.",
+ "title_mn": "Three-Live: AI-ээр бичсэн Three.js кодыг 3D болон AR болгох Google-ийн нээлттэй сан",
+ "summary_mn": "Google 11-р сарын 3-нд Apache 2.0 лицензтэй Three-Live сангаа Developer Preview хэлбэрээр гаргажээ. Энэ нь LLM-ийн бичсэн Three.js кодыг sandbox-д аюулгүй ажиллуулж, web, Android, iOS дээр рендерлэх боломж олгоно.",
+ "body_mn": "Three-Live нь Three.js API-ийн дэд хэсгийг scene тодорхойлох хэл болгон ашиглаж, скриптийг sandbox дотор ажиллуулаад .glb болон .usdz файл үүсгэдэг. Веб дээр WebGL2 renderer, Android дээр Google Filament, iOS дээр RealityKit ашиглана. Энэ нь LLM-ээс ирсэн үл итгэх кодыг eval хийхгүйгээр ажиллуулах арга юм.\n\nАюулгүй байдлын хувьд веб дээр Web Worker эсвэл opaque-origin iframe ашиглаж, fetch, WebSocket, dynamic import зэрэг сүлжээний функцийг скриптийг ажиллуулахаас өмнө хасдаг. Scene-д 1000 mesh, 100000 vertex хүртэл хязгаартай. Скриптэд зөвхөн THREE болон scene гэсэн хоёр глобал хувьсагч байна.\n\nХөгжүүлэгчид <three-live> элементээр HTML хуудсанд scene-ээ оруулж, backend дээрээс LLM-ийн үүсгэсэн скриптийг script-src-ээр холбож туршиж болно. Анимаци нь 4 секундын glTF loop болж хадгалагддаг тул AR Quick Look болон Scene Viewer дээр хөдөлгөөн хадгалагдана. Анхаарах зүйл: inline скриптэд allow-client-scripts attribute заавал хэрэгтэй.",
+ "published": "2026-12-03T14:00:00Z",
+ "added": "2026-12-03T14:30:54Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}
