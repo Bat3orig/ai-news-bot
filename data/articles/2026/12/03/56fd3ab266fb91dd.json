@@ -1,0 +1,17 @@
+{
+ "id": "56fd3ab266fb91dd",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/rex-vs-herdr/",
+ "image": "https://images.flaviocopes.com/rex-vs-herdr/og.jpg?v=5a419a43",
+ "title": "Rex vs Herdr: comparing two terminal servers for coding agents",
+ "summary_en": "Compare Rex and Herdr for running coding agents: client-server architecture, desktop and mobile apps, OSC 7501 status, session resume, CLI automation, customization, and remote servers.",
+ "title_mn": "Rex ба Herdr: Кодинг агент ажиллуулах терминал серверүүд",
+ "summary_mn": "Хөгжүүлэгчдэд зориулсан Rex болон Herdr терминал серверүүдийн онцлог, архитектур болон кодинг агентуудыг удирдах арга барилыг харьцууллаа.",
+ "body_mn": "Фон цаана ажиллаж кодинг агентууд болон shell сессүүдийг тасрахгүй байлгах зорилготой Rex болон Herdr гэсэн хоёр өөр хэрэгслийн харьцуулалт гарлаа. Superlogical компаниас гаргасан Rex бол libghostty дээр суурилсан, бүх сесс болон цонхнуудыг нэг серверээр дамжуулан удирдах боломжтой ерөнхий зориулалтын терминал юм. Харин Herdr бол OpenRPC схем дээр суурилсан, олон агентыг хооронд нь холбох модуль архитектуртай нээлттэй эх сурвалжтай ажлын талбар юм.\n\nRex нь UUIDv7 ресурс мод хэлбэрээр терминалын блок бүрийг загварчилдаг бөгөөд rex run болон rex capture команд ашиглан скриптээс удирдах боломжийг олгодог. Herdr нь Mac, iOS болон Android дээр ажиллах native аппуудтай бөгөөд хэрэглэгчид өөрийн хэрэгцээнд тааруулан интерфейсийг өөрчлөх боломжийг оэдгээр хэрэгслүүдийг өдөр тутмын кодинг ажилдаа туршиж үзэх боломжтой.\n\nАгентуудтай ажиллах явцад эдгээр хэрэгслүүд нь сессийг хаасан ч ажил тасрахгүй байх давуу талыг өгдөг. Хөгжүүлэгчид өөрсдийн ажлын урсгалд тохируулан аль сервер нь илүү тохиромжтой болохыг туршиж үзэх хэрэгтэй.",
+ "published": "2026-12-03T22:45:00Z",
+ "added": "2026-12-03T23:01:00Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}
