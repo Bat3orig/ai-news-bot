@@ -1,0 +1,17 @@
+{
+ "id": "72d00a9002444357",
+ "subtopic": "anthropic",
+ "source": "Anthropic (Google News)",
+ "source_label": "Anthropic",
+ "url": "https://www.anthropic.com/research/honeytokens",
+ "image": "https://assets.claude.com/bbd42fcb9ac2bb3428c9f9a0d5c23085c81d32b5.jpg",
+ "title": "Containing AI agents with honeytokens",
+ "summary_en": "We show how honeytokens, combined with inference hooks, can detect and stop agents that exceed their scope or escape their sandboxes.",
+ "title_mn": "Anthropic AI агентуудыг honeytoken болон inference hook-оор хянаж, зогсоох арга санал болгов",
+ "summary_mn": "Anthropic AI агентууд зорилгоосоо хэтрэхээс сэргийлэх honeytoken аргыг танилцуулж, refusal string-ийг inference hooks-тай хослуулан агентыг шууд зогсоох боломжтойг харуулав. Компани энэ аргын нээлттэй эхийн Rust хэрэгжүүлэлтээ гаргаж байна.",
+ "body_mn": "Anthropic AI загварууд илүү чадвартай болж, чухал системд нэгдэж байгаа тул тэдгээрийг өгөгдсөн даалгаврын хүрээнд байлгах нь улам хэцүү, чухал болж байна. Компани энэ зорилгоор honeytoken гэж нэрлэгдэх аргыг санал болгож байна. Энэ нь API түлхүүр, нууц үг, эсвэл хувийн түлхүүр зэрэг жижиг өгөгдлийг системд байрлуулж, хандалтыг хянах арга юм.\n\nЭнэ нийтлэлд honeytoken-ийг refusal string-тэй хослуулсан тухай дурдсан байна. Refusal string-ийг загвар үйлчилгээ таньмагц алдаа гаргаж, хариултыг шууд зогсооно. Ингэснээр зөвхөн анхааруулга бус, агент тэр даруй үйлдлээ зогсооно. Claude Enterprise хэрэглэгчид inference hooks ашиглан өөрсдийн refusal string-ийг тохируулах боломжтой. Hook нь prompt бүрийг inference-ийн өмнө шалгана.\n\nAnthropic мөн honeytoken-ийн хэрэгжүүлэлтийн нээлттэй эхийн Rust хувилбарыг гаргаж байгаа бөгөөд энэ нь заавал гарын үсгийн шалгалт хийж, хэдэн зуун мегабайт хүсэлтийг секундэд цөмд боловсруулна гэжээ. Энэ нь одоогоор Anthropic-ийн inference hooks-д зориулагдсан боловч бусад агентын системд ижил санааг хэрэгжүүлэх боломжтой гэж бичжээ.\n\nХөгжүүлэгчдэд энэ нь агентуудыг аюулгүй ажиллуулах практик арга юм. Токеныг санамсаргүй урттай, хэт богино биш байлгах зөвлөмжтэй.",
+ "published": "2026-12-03T16:09:11Z",
+ "added": "2026-12-03T22:30:52Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}
