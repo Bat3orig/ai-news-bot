@@ -1,0 +1,17 @@
+{
+ "id": "cfa0434630675250",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/tool-schemas-stopping-conditions/",
+ "image": "https://images.flaviocopes.com/tool-schemas-stopping-conditions/og.jpg?v=1eea1880",
+ "title": "Tool schemas and stopping conditions for reliable agent loops",
+ "summary_en": "How tight JSON tool schemas cut turns and tokens in half, and the five deterministic stopping conditions every production agent loop needs.",
+ "title_mn": "AI агентуудын найдвартай ажиллагааг хангах хэрэгсэл ба схемүүд",
+ "summary_mn": "AI агент олон алдаа гаргаж шаардлагагүй алхам хийх үед загварын хэмжээг томруулахаас илүүтэйгээр гаднах code harness буюу JSON схемүүдийг сайжруулах нь чухал.",
+ "body_mn": "Хөгжүүлэгчид AI агент ажиллах явцдаа алдаа гаргах эсвэл нэг функцийг дахин дахин дуудаад гацах үед ихэвчлэн илүү том, үнэтэй LLM загвар руу шилжих хандлагатай байдаг. Гэвч энэ нь түр зуурын арга бөгөөд жинхэнэ асуудал нь загварын жин бус, харин түүнийг хүрээлж буй кодын бүтцэд оршдог.\n\nХяналттай туршилтаар хөгжүүлэгчид JSON схем болон strict validation ашигласнаар агент тухайн даалгаврыг гүйцэтгэх явцдаа зарцуулах токений хэмжээ болон алдааны тоог эрс багасгаж болохыг харуулсан байна. Тухайлбал, сул тодорхойлогдсон tool schemas нь агентыг төөрөгдүүлж олон алдаа гаргахад хүргэдэг бол нарийн чанд тодорхойлсон schema болон давталтыг зогсоох нөхцөлүүд (stopping conditions) нь агентыг илүү үр дүнтэй ажиллахад тусалдаг.\n\nАгент нь өөрөө code эсвэл database-тэй шууд ажилладаггүй, харин таны бичсэн harness буюу хүрээ кодоор дамжин харилцдаг. Тиймээс tool calling-ийг энгийн чатын хэлбэр биш, харин хатуу протоколтэй программчлалын хил хязгаар гэж үзэж, алдааг шалгах давхарга болон loop breaker-ийг өөрийн кодонд суулгаж өгөх нь агентын найдвартай байдлыг эрс дээшлүүлнэ.",
+ "published": "2026-12-04T08:00:00Z",
+ "added": "2026-12-04T08:30:50Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

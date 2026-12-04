@@ -1,0 +1,17 @@
+{
+ "id": "882347d01d5430eb",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/self-host-durable-objects/",
+ "image": "https://images.flaviocopes.com/self-host-durable-objects/og.jpg?v=776b6a7c",
+ "title": "Self-hosting Durable Objects with workerd",
+ "summary_en": "Run a cluster of Durable Objects on your own machines with workerd, wrangler.jsonc, Docker, and one S3-compatible bucket.",
+ "title_mn": "Cloudflare-ийн workerd дээр Durable Objects өөрөө байршуулах нь",
+ "summary_mn": "Cloudflare-ийн workerd дээр celld-ийн кластерчлалын санаанууд нэгтгэгдснээр хөгжүүлэгчид өөрсдийн дэд бүтцэд Durable Objects ажиллуулах боломжтой боллоо.",
+ "body_mn": "Cloudflare компани celld төслийн кластерчлалын санаануудыг workerd буюу өөрсдийн 오픈 эх сурвалжтай ажиллах орчин руу нэгтгэснээр хөгжүүлэгчдэд шинэ боломж нээгдлээ. Ингэснээр хөгжүүлэгчид SQLite болон бусад санах ойд суурилсан Durable Objects-ийг docker контейнер дотор олон зангилаатай (multi-node) кластер хэлбэрээр өөрийн сервер дээр амжилттай байршуулж турших боломжтой болж байна.\n\nӨмнө нь хөгжүүлэгчид wrangler.jsonc тохиргоог гараараа бичиж, cluster горимд шилжихэд олон хүндрэлтэй тулгардаг байсан бол одоо workerd болон S3 нийцтэй storage bucket хоорондын хамтын ажиллагаа илүү хялбар болжээ. Жишээлбэл, request бүрт зориулж instance ID үүсгэх, SQLite өгөгдлийн санг ашиглан хүсэлт бүрийг хадгалах боломжтой.\n\nЭнэхүү шинэчлэл нь хөгжүүлэгчдэд үүлэн тооцооллын үйлчилгээнээс хамаарал багатайгаар өөрсдийн серверийн дэд бүтцэд найдвартай кэш болон state management хэрэгслүүдийг босгох боломжийг олгож байгаагаараа маш чухал юм. Та туршиж үзэхдээ workerd болон esbuild-ийг суулгаад өөрийн Durable Object логикийг бичиж кластер үүсгэн ажиллуулах боломжтой.",
+ "published": "2026-12-04T08:00:00Z",
+ "added": "2026-12-04T08:30:50Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
