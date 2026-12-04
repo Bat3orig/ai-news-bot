@@ -1,0 +1,17 @@
+{
+ "id": "9b5375f1d60129c6",
+ "subtopic": "ai-devtools",
+ "source": "GitHub Changelog",
+ "source_label": "GitHub Changelog",
+ "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
+ "image": "https://blog.github.com/media/changelog/copilot-code-review-dependency-scans/header.jpeg",
+ "title": "Copilot code review: Dependency vulnerability and license compliance scans",
+ "summary_en": "Copilot code review can now flag a risky dependency in the pull request that adds it, so you can fix it before you merge. Both scans are in public preview and subject to change.",
+ "title_mn": "GitHub Copilot code review: Эрсдэлтэй хамаарал болон лиценз шалгах",
+ "summary_mn": "GitHub Copilot code review функц нь татах шинэ пакетуудын эмзэг байдал болон лицензийн нийцтэй байдлыг шалгадаг боллоо.",
+ "body_mn": "GitHub Copilot code review хэрэгсэлд таны пулл хүсэлт дэх хамаарал болон багцуудын аюулгүй байдлыг шалгах шинэ боломжууд нэмэгдлээ. Энэхүү публик превью хэлбэрээр гарсан шинэчлэлт нь Copilot Pro, Pro+, Max, Business болон Enterprise хэрэглэгчдэд боломжтой бөгөөд код нэгтгэхээс өмнө эрсдэлийг илрүүлэхэд тусална.\n\nШинэ боломж нь пулл хүсэлт дээр шинэ пакет нэмэх эсвэл шинэчлэх бүрт GitHub Advisory Database мэдээллийн сантай харьцуулан ямар нэгэн эмзэг байдал байгаа эсэхийг шалгана. Хэрэв эрсдэл олдвол хөндлөнгийн зөвлөмжийн ноцтой байдал болон анх засварласан хувилбарын мэдээллийг тайлбар хэсэгт бичиж үлдээнэ. Бага зэргийн ноцтой бус зөвлөмжүүдийг тайлагнахгүй.\n\nҮүнээс гадна, нэмэгдсэн багц бүрийн лицензийг зөвшөөрөгдсөн нээлттэй эх сурвалжийн лицензийн жагсаалттай тулгаж шалгах юм. Эдгээр боломжууд нь анхдагч байдлаар идэвхжээгүй байх бөгөөд тохиргооноос гараар асааж ашиглах боломжтой юм. Хөгжүүлэгчид кодын чанар болон аюулгүй байдлаа автоматжуулсан байдлаар сайжруулахад энэхүү шинэчлэлт чухал ач холбогдолтой.",
+ "published": "2026-12-03T23:47:58Z",
+ "added": "2026-12-04T00:00:58Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

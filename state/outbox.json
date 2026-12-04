@@ -2,206 +2,6 @@
  {
   "kind": "article",
   "article": {
-   "id": "4cb875fa8c036c79",
-   "subtopic": "openai",
-   "source": "OpenAI News",
-   "source_label": "OpenAI News",
-   "url": "https://openai.com/business/customer-stories/intuit",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/2L72uPoBSjK97itM3XrvHr/8c94fd50ce5f79ed125d5791815b46a7/Intuit-NightFalcon-SEO.png?w=1600&h=900&fit=fill",
-   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-   "summary_en": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-   "title_mn": "Intuit болон OpenAI хамтран NightFalcon аюулгүй байдлын системийг бүтээжээ",
-   "summary_mn": "Intuit болон OpenAI хамтран бизнесийн workflow-ийн аюулгүй байдлын алдааг олох NightFalcon системийг хийжээ. Intuit өөрийн хэрэглээнд findings-ийн 87% нь баталгаажсан, засагдсан алдаа байсан гэж мэдээлжээ.",
-   "body_mn": "NightFalcon нь OpenAI-ийн Daybreak Red болон Daybreak Blue-д байдаг загваруудыг ашиглан үйлчилгээ, репозиторыг хамарсан бизнесийн дүрмийн болон эрхийн алдааг шалгадаг AI системтэй. Систем кодын graph бүтээж, агентууд workflow-оор дамжин эрхийн алдаа, баталгаажуулалтын дутагдлыг хайна. Жишээ нь, нэг хүн батлагдсан мөнгөн дүнг өөрчлөх боломжтой эсэхийг илрүүлж чадна.\n\nIntuit-ийн мэдээлснээр системийн илрүүлсэн олдворуудын 87% нь баталгаажсан, засагдсан алдаа байжээ. Үлдсэн хэсэг нь бенинг гэж үнэлэгдсэн. Өндөр зэрэглэлийн олдворуудыг тусдаа агентууд дахин шалгаж, нотолгоо, давтах алхам, засварын санал гаргадаг.\n\nХөгжүүлэгчдэд энэ нь код хурдан бичигдэх тусам аюулгүй байдлын шалгалтыг автоматжуулах хэрэгтэй гэдгийг харуулж байна. Харин системийн дэлгэрэнгүй техникийн нээлттэй баримт одоогоор байхгүй байна.",
-   "published": "2026-12-03T14:00:00Z",
-   "added": "2026-12-03T14:30:54Z",
-   "ai": "claude:claude-haiku-5-5",
-   "score": 3
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "b1147cbe2bbc8345",
-   "subtopic": "vibe-coding",
-   "source": "Flavio Copes",
-   "source_label": "Flavio Copes",
-   "url": "https://flaviocopes.com/three-live-ai-generated-3d/",
-   "image": "https://images.flaviocopes.com/three-live-ai-generated-3d/og.jpg?v=1c382ee7",
-   "title": "Turn AI-generated Three.js into 3D and AR with Google's Three-Live",
-   "summary_en": "Google's Three-Live sandboxes an LLM-written Three.js script and compiles it to glTF and USDZ for the web, Android, and iOS.",
-   "title_mn": "Three-Live: AI-ээр бичсэн Three.js кодыг 3D болон AR болгох Google-ийн нээлттэй сан",
-   "summary_mn": "Google 11-р сарын 3-нд Apache 2.0 лицензтэй Three-Live сангаа Developer Preview хэлбэрээр гаргажээ. Энэ нь LLM-ийн бичсэн Three.js кодыг sandbox-д аюулгүй ажиллуулж, web, Android, iOS дээр рендерлэх боломж олгоно.",
-   "body_mn": "Three-Live нь Three.js API-ийн дэд хэсгийг scene тодорхойлох хэл болгон ашиглаж, скриптийг sandbox дотор ажиллуулаад .glb болон .usdz файл үүсгэдэг. Веб дээр WebGL2 renderer, Android дээр Google Filament, iOS дээр RealityKit ашиглана. Энэ нь LLM-ээс ирсэн үл итгэх кодыг eval хийхгүйгээр ажиллуулах арга юм.\n\nАюулгүй байдлын хувьд веб дээр Web Worker эсвэл opaque-origin iframe ашиглаж, fetch, WebSocket, dynamic import зэрэг сүлжээний функцийг скриптийг ажиллуулахаас өмнө хасдаг. Scene-д 1000 mesh, 100000 vertex хүртэл хязгаартай. Скриптэд зөвхөн THREE болон scene гэсэн хоёр глобал хувьсагч байна.\n\nХөгжүүлэгчид <three-live> элементээр HTML хуудсанд scene-ээ оруулж, backend дээрээс LLM-ийн үүсгэсэн скриптийг script-src-ээр холбож туршиж болно. Анимаци нь 4 секундын glTF loop болж хадгалагддаг тул AR Quick Look болон Scene Viewer дээр хөдөлгөөн хадгалагдана. Анхаарах зүйл: inline скриптэд allow-client-scripts attribute заавал хэрэгтэй.",
-   "published": "2026-12-03T14:00:00Z",
-   "added": "2026-12-03T14:30:54Z",
-   "ai": "claude:claude-haiku-5-5",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "bb4006feda5e689f",
-   "subtopic": "packages",
-   "source": "Node Weekly",
-   "source_label": "Node Weekly",
-   "url": "https://nodeweekly.com/issues/650",
-   "image": "https://res.cloudinary.com/cpress/image/upload/v1653576619/lgfqinzbdqttwmhvljxb.png",
-   "title": "Why Node's event loop monitor can miss a 3-second stall",
-   "summary_en": "#​650 — December 3, 2026 Read on the Web NestJS Can Now Run Directly on node:http — The modular Nest backend framework has long sat on top of Express by default, but a new adapter lets it run directly on node:http , with the benefit of up to ~50% more requests per second and within reach of plain Fastify. It'll become the default in Nest 13. Kamil Mysliwiec (NestJS) Metrics Workshop: See the Why Behind App Changes — Metric changed? Find out why. Sentry is hosting a live workshop on Dec. 10 on how to instrument Application Metrics (plus traces, logs, and errors) to track the signals that…",
-   "title_mn": "NestJS node:http дээр шууд ажилладаг боллоо болон бусад Node.js мэдээ",
-   "summary_mn": "NestJS фреймворк node:http дээр шууд ажиллаж хурдаа сайжруулах боломжтой болсон бол npm-ийн бүтээгч tar 8 хувилбарыг гаргажээ.",
-   "body_mn": "NestJS багц нь хуучин Express-ийг суурь болгодог байсан бол шинэ адаптерийн тусламжтайгаар node:http дээр шууд ажиллаж, хүсэлт боловсруулах хурдаа 50 хувиар нэмэгдүүлэх боломжтой болсон нь Nest 13 хувилбараас анхдагч байдлаар орох юм.\n\nNode.js экосистемд мөн Node 26.14 болон 24.23 LTS хувилбарууд шинээр гарч fs.mkstemp() функцийг нэмсэн байна. npm-ийн үүсгэн байгуулагч Isaac Schlueter аюулгүй байдлын олон засвар бүхий tar 8 хувилбарыг гаргасан бөгөөд хуучин tar 7 хувилбарт үнэ төлбөргүй дэмжлэг үзүүлэхгүй гэдгээ мэдэгджээ.\n\nҮүнээс гадна Node.js-ийн гол салбар дээр файлын агуулгыг шууд мөр хэлбэрээр татах 'Import Text' боломж Stage 4 түвшинд хүрч баталгаажсан байна. Web scraping хийх зориулалттай Crawlee 4.0 хувилбар мөн гарсныг энэ долоо хоногийн тоймд онцолжээ.",
-   "published": "2026-12-03T00:00:00Z",
-   "added": "2026-12-03T15:01:04Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "76f1269c57ad2580",
-   "subtopic": "anthropic",
-   "source": "Anthropic (Google News)",
-   "source_label": "SiliconANGLE",
-   "url": "https://siliconangle.com/2026/12/02/aws-and-anthropic-bring-frontier-ai-to-customers-on-premises-environments/",
-   "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/11/Screenshot-from-2026-11-30-08-38-57.png",
-   "title": "AWS and Anthropic bring frontier AI to customers’ on-premises environments",
-   "summary_en": "AWS and Anthropic bring frontier AI to customers' on-premises environments - SiliconANGLE",
-   "title_mn": "AWS болон Anthropic компаниуд Claude моделиудыг дата төвд суурилуулах боломжтой болголоо",
-   "summary_mn": "AWS re:Invent 2026 арга хэмжээний үеэр AWS болон Anthropic компаниуд Claude моделиудыг харилцагчдын өөрийн дата төвд буюу on-premises орчинд ажиллуулах AWS AI Factories шийдлийг танилцууллаа.",
-   "body_mn": "Amazon Web Services болон Anthropic компаниуд хамтын ажиллагаагаа өргөжүүлж, зохицуулалт өндөртэй салбаруудын хэрэглэгчдэд зориулсан Claude моделиудыг өөрийнх нь физик дата төвд байрлуулан ажиллуулах боломжтой шинэ үйлчилгээг зарлалаа. AWS re:Invent 2026 хурлын үеэр танилцуулсан уг үйлчилгээ нь хэрэглэгчдэд мэдээллийн бүрэн бүтэн байдал, аюулгүй байдлаа хянах боломжийг олгож байна.\n\nШинэ AWS AI Factories шийдлийн тусламжтайгаар компаниуд физик тоног төхөөрөмжөө бэлтгэхэд л хангалттай бөгөөд AWS уг дэд бүтцийг өөрийн үүлэн үйлчилгээний стандарт түвшинд суурилуулан удирдаж өгөх юм. Энэ нь төрийн байгууллага болон санхүүгийн салбарынханд мэдээллээ үүлэн рүү гаргахгүйгээр дотооддоо Claude Code болон Claude Cowork зэрэг хэрэгслүүдийг ашиглах боломжийг олгож байна.\n\nДэд бүтцийн хувьд AWS Nitro v7 технологи дээр суурилсан бөгөөд Zero Operator Access буюу AWS эсвэл Anthropic аль аль нь хэрэглэгчийн мэдээлэлд хандах ямар ч боломжгүйгээр аюулгүй байдлыг хангадаг. Мөн Amazon Bedrock платформоор дамжуулан Claude Managed Agents үйлчилгээний урьдчилсан хувилбарыг гаргасан нь хөгжүүлэгчдэд бие даасан агентуудыг аюулгүй орчинд хөгжүүлэх өргөн боломжийг нээж өгч байна.",
-   "published": "2026-12-02T14:00:00Z",
-   "added": "2026-12-03T15:30:51Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 5
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "812f843a317f58a1",
-   "subtopic": "design-systems",
-   "source": "Figma Blog",
-   "source_label": "Figma Blog",
-   "url": "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/",
-   "image": "https://cdn.sanity.io/images/599r6htc/regionalized/30b894a6f717e394f1d8696836fe89659ebedea3-3264x1836.png?w=1200&q=70&fit=max&auto=format",
-   "title": "How to prevent drift in your design system",
-   "summary_en": "Generated code can look right while losing the connections that make a design system maintainable. Here’s how to make sure your agent is using your components the way it should.",
-   "title_mn": "Дизайн системд агентууд буруу код үүсгэхээс хэрхэн сэргийлэх вэ",
-   "summary_mn": "Figma-ийн MCP сервер нь дизайны шийдвэрийг код бичдэг хэрэгсэлд холбож өгдөг. Гэвч токен болон хэрэглээний дүрмийн контекст байхгүй бол AI агент буруу таамаглал гаргаж, дизайн системээс холдуулдаг.",
-   "body_mn": "Figma-ийн блогт нийтлэгдсэн энэ нийтлэлд генерацлагдсан код зөв харагдсан ч дизайн системийн холбоосоо алдах асуудлыг авч үзсэн байна. Жишээлбэл, үндсэн үйлдэл болон сонгогдсон навигацийн зүйл ижил өнгөтэй байж болох ч тэдгээр нь ирээдүйд тусад нь өөрчлөгдөх боломжтой.\n\nЗохиогч агентыг шинэ инженертэй адилтгаж байна. Агент зөвхөн дизайн системд бичигдсэн зүйлээр ажилладаг бөгөөд баримтжуулаагүй контекстийг тааварлаж, буруу байж болно. Тиймээс токен холбоос, хэрэглээний дүрэм, шалтгаан зэргийг баримтжуулах хэрэгтэй гэж зөвлөсөн.\n\nЗохиогчийн дүрэм: ижил алдаа давтан гарвал дүрэм баримтжуулсан эсэх, агентад хүрсэн эсэх, мөрдсөн эсэхийг шалгах. Хөгжүүлэгчдэд чухал дүгнэлт бол компонент дахин бүтээхээс сэргийлэхийн тулд бүрэлдэхүүн хэсгүүдийн тодорхой лавлагаа өгөх хэрэгтэй.",
-   "published": "2026-12-03T15:46:47Z",
-   "added": "2026-12-03T16:01:03Z",
-   "ai": "claude:claude-haiku-5-5",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "6787b7db3b94e615",
-   "subtopic": "gemini",
-   "source": "Google Developers Blog",
-   "source_label": "Google Developers Blog",
-   "url": "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/",
-   "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/antigravity-eclipse-hero-light-di.2e16d0ba.fill-1200x600.png",
-   "title": "Bringing Google Antigravity to Your Eclipse IDE!",
-   "summary_en": "Google Antigravity is now available on the Eclipse Marketplace, bringing autonomous Gemini-powered AI agents directly into your enterprise Eclipse workspace. The extension integrates with native Eclipse features like the Compare editor and terminal command buffers to support Java, C/C++, and cloud backend workflows. Developers can leverage intelligent agent orchestration and background sandboxes while maintaining strict workspace trust controls and protecting uncommitted changes.",
-   "title_mn": "Google Antigravity Gemini суурьтай агент хэрэгслийг Eclipse IDE-д нэвтрүүллээ",
-   "summary_mn": "Google Antigravity өргөтгөл Eclipse Marketplace-д албан ёсоор нэмэгдэж, Java болон enterprise хөгжүүлэгчдэд бие даасан AI агентуудыг ашиглах боломжийг олголоо.",
-   "body_mn": "Google компани өөрийн Antigravity хиймэл оюун ухааны агент болон Gemini загваруудыг Eclipse IDE орчинд албан ёсоор нэвтрүүлж эхэлснээр өргөтгөл Eclipse Marketplace дээр байршлаа.\n\nЭнэхүү шинэ өргөтгөл нь enterprise түвшний том хэмжээний Java код болон OSGi плагинуудтай ажилладаг сая сая хөгжүүлэгчдэд ажлын орчноо солилгүйгээр хиймэл оюун ухааны тусламж авах боломжийг олгож байна. Хөгжүүлэгчид агентын санал болгож буй өөрчлөлтүүдийг Eclipse-ийн уугуул Compare редактороор шууд харж, зөвшөөрөх эсвэл цуцлах боломжтой.\n\nТүүнчлэн терминалын команд болон алдаануудыг @terminal гэж бичин шууд засвар хийх боломжтой байна. Энэ нь Visual Studio Code, JetBrains зэрэг бусад IDE-үүдийн араас Eclipse хэрэглэгчдэд ч мөн адил дэвшилтэт AI туслахыг авчирч байгаа юм.",
-   "published": "2026-12-03T16:30:55Z",
-   "added": "2026-12-03T16:30:55Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "7d65d42c0ba9a891",
-   "subtopic": "css-web",
-   "source": "CSS-Tricks",
-   "source_label": "CSS-Tricks",
-   "url": "https://css-tricks.com/almanac/functions/t/translate3d/",
-   "image": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp",
-   "title": "translate3d()",
-   "summary_en": "The translate3d() transform function moves an element in a three-dimensional space along the x, y, and z axes. translate3d() originally handwritten and published with love on CSS-Tricks . You should really get the newsletter as well.",
-   "title_mn": "CSS translate3d() функц ба 3D орон зайн хөдөлгөөн",
-   "summary_mn": "CSS translate3d() функц нь элементүүдийг X, Y, Z тэнхлэгийн дагуу хөдөлгөж, GPU ускорелир ашиглан анимацийг илүү гөлгөр болгодог.",
-   "body_mn": "CSS-ийн translate3d() transform функц нь элементүүдийг гурван хэмжээст орон зайд X, Y, Z тэнхлэгийн дагуу байрлалыг өөрчлөх боломжийг олгодог бөгөөд гүн мэдрэмж олгох хамгийн сайн арга юм.\n\nЭнэхүү функц нь CSS Transforms Module Level 2 спецификацид тодорхойлогдсон байдаг ба ганц эсвэл хоёр тэнхлэгээр хөдөлгөх үед ч translate3d ашиглах нь хөтөч програмыг GPU дээр элементээ нийлүүлэхэд хүргэж анимацийг илүү жигд болгодог байна. Мөн Z тэнхлэгээр хөдөлгөхдөө эцэг элементийн perspective шинж чанартай хослуулан хэрэглэдэг.\n\nОрчин үеийн хөтөчүүд ухаалаг болсон тул зөвхөн layer тусгаарлахын тулд энэ аргыг хэтрүүлэн хэрэглэх нь санах ой үрэх эрсдэлтэй бөгөөд зөвхөн гүйцэтгэлийн асуудал үүссэн үед ашиглах нь зүйтэй юм.",
-   "published": "2026-12-03T16:26:16Z",
-   "added": "2026-12-03T16:30:55Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 3
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "c680e21f9a0132f9",
-   "subtopic": "qwen",
-   "source": "Hacker News",
-   "source_label": "Hacker News",
-   "url": "https://ruxytrace.com/research/thought-transfer/",
-   "image": "https://ruxytrace.com/assets/research/thought-transfer/og-thought-transfer.jpg",
-   "title": "Transferring Human Thoughts into Qwen",
-   "summary_en": "Article URL: https://ruxytrace.com/research/thought-transfer/ Comments URL: https://news.ycombinator.com/item?id=50745210 Points: 105 # Comments: 39",
-   "title_mn": "Судалгаа: Qwen2.5-7B нь мэдрэлийн дохиог уншиж, толгойд бодсон өгүүлбэрийг бичиж чаджээ",
-   "summary_mn": "Судлаачид жижиг адаптер ашиглан нийтэд нээлттэй тархины бичлэгийг Qwen2.5-7B загварт холбосон. 100 туршилтын бичлэгээс 21-д нь өгүүлбэр үг үгээр нь таарсан байна. Загвар өөрөө өөрчлөгдөөгүй.",
-   "body_mn": "Ихэвчлэн AI загваруудын хооронд зөвхөн дотоод дохиог дамжуулдаг. Энэ удаад судлаачид нийтэд нээлттэй тархины бичлэгийг жижиг адаптераар Qwen2.5-7B загварт холбож, хүний толгойд дотроо бодсон өгүүлбэрийг буцааж бичүүлжээ.\n\nТуршилтын өгөгдөл нь 2025 оны Cell сэтгүүлийн судалгаанаас авсан бөгөөд хөдөлгөөнгүй болсон сайн дурынхан 50 энгийн үгнээс бүтсэн богино өгүүлбэрийг дотроо уншсан байна. Адаптер нь Qwen-ийн хэмжээний 1 хувиас бага бөгөөд загварын жингүүд хэвээрээ үлдсэн. Тархины дохиог текст болгож хөрвүүлдэггүй.\n\nТөлөв T12 гэх хүний 100 бичлэгээс 21 нь үг үгээр, 23 нь ганц үгээр алдаатай таарчээ. Буруу бичлэг холбоход нэг ч таарал гараагүй нь үр дүнг батлаж байна. Мөн сонголтын даалгаварт 62 хариулт зөв байсан ба буруу бичлэгээр 15 болж буурсан.\n\nЭнэ судалгаа нь мэдрэлийн интерфэйс болон LLM-ийн дотоод төлөвийн талаарх ойлголтыг өргөжүүлж байна. Гэхдээ одоогоор имплант электрод шаарддаг, хүний сайн дурын оролцоотой туршилт бөгөөд бодит хэрэглээнд хараахан ойрхон биш юм.\n\nМөн судлаачид Qwen chain-of-thought ашиглахад илүү сайн ажилладаг болохыг харуулсан. Энэ нь загварын гүнд байгаа мэдээллийг гаднаас текст болгож бичүүлэх нь хариулт гаргахад тусалдаг гэсэн дүгнэлттэй холбоотой.",
-   "published": "2026-12-03T13:20:42Z",
-   "added": "2026-12-03T17:01:02Z",
-   "ai": "claude:claude-haiku-5-5",
-   "score": 3
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "945434b71ed25cba",
-   "subtopic": "openai",
-   "source": "OpenAI News",
-   "source_label": "OpenAI News",
-   "url": "https://openai.com/index/how-we-measure-alignment",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/4ZS0o1ptFdm4gcLSp43XqE/adba41479316613ef5e7f5dc0c80d873/how-we-measure-alignment-social.png?w=1600&h=900&fit=fill",
-   "title": "How we measure alignment",
-   "summary_en": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-   "title_mn": "OpenAI загварын уялдаа холбоог хэмжих арга зүйг танилцууллаа",
-   "summary_mn": "OpenAI загваруудыг хэр найдвартай болохыг хэмжих гурван үндсэн аргаа хуваалцлаа. Үүнд статик үнэлгээ, бүтээгдэхүүний орчин дахь үйлдэл болон хиймэл оюун ухааны агентуудыг ашиглан алдааг илрүүлэх аргууд багтаж байна.",
-   "body_mn": "OpenAI компани хиймэл оюун ухааны загваруудын уялдаа холбоо буюу хүний хүсэл зорилгод нийцэх чадварыг хэрхэн хэмждэг талаар дэлгэрүүлж бичжээ. Загварыг боломжит бүх нөхцөлд турших боломжгүй тул хязгаарлагдмал орчин дахь ажиглалт, үнэлгээнд найдахаас өөр аргагүй юм.\n\nЭнэ хүрээнд тэд статик үнэлгээгээр мэдэгдэж буй эрсдэлүүдийг хэмжих, бүтээгдэхүүний бодит орчин дахь төлөв байдлыг судлах, мөн агентуудыг ашиглан алдаатай үйлдэл гаргах нөхцөлийг турших гэсэн гурван үндсэн аргад анхаарлаа хандуулж байна. GPT-6.2 систем карт болон бусад үнэлгээгээр хязгаарлалтыг тойрч гарч буй эсэх, хэрэглэгчдийг төөрөлдүүлж байгаа эсэх зэрэг зөрчлүүдийг хянадаг.\n\nХөгжүүлэгчдийн хувьд эдгээр судалгаа нь загварууд бодит орчинд хэрхэн ажиллаж, ямар алдаа гаргаж болзошгүйг урьдчилан таамаглахад чухал ач холбогдолтой. Моделийн чадавхи өсөхийн хэрээр үнэлгээний орчинг илүү бодитой байлгах, хиймэл нөхцөлийг ялгаж сурах шаардлага улам бүр нэмэгдэж байна.",
-   "published": "2026-12-03T12:00:00Z",
-   "added": "2026-12-03T18:30:55Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "ef91d8d742d35c13",
-   "subtopic": "kimi",
-   "source": "Kimi (Google News)",
-   "source_label": "Geopolitechs",
-   "url": "https://www.geopolitechs.org/p/minimax-m4-chinas-first-trillion",
-   "image": "https://substackcdn.com/image/fetch/$s_!JsOA!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F430173e1-238a-41cb-92d4-5bd835cf20dd_1691x981.png",
-   "title": "MiniMax M4: China's First Trillion-Parameter AI Model Since the Latest US Chip Curbs",
-   "summary_en": "How M4 compares with American frontier models — and what it reveals about China's ability to innovate under compute constraints.",
-   "title_mn": "MiniMax M4: Хятадын анхны их хэмжээний параметр бүхий шинэ загвар",
-   "summary_mn": "Шанхайн MiniMax компани 2.74 триллион параметр бүхий MiniMax M4 загвараа албан ёсоор гаргалаа. Энэ нь АНУ-ын чипийн хориг арга хэмжээний дараа Хятадаас гарсан анхны томоохон загвар юм.",
-   "body_mn": "Шанхайн хиймэл оюун ухааны MiniMax компани MiniMax M4 нэртэй шинэ тэргүүлэх загвараа танилцууллаа. Уг загвар нь нийт 2.74 триллион параметр, тoken тутамд 66 тэрбум идэвхтэй параметр, сая хүртэлх токений контекст цонхтой бөгөөд хамгийн хүчирхэг бүтээгдэхүүн болжээ.\n\nЭнэхүү шинэ загвар нь АНУ-ын дэвшилтэт хиймэл оюун ухааны чип ашиглах алсын зайн хандалтын хязгаарлалт хэрэгжиж эхэлснээс хойш Хятадын компаниас гаргасан анхны триллион параметртэй ерөнхий зориулалтын загвар болж байгаагаараа онцлог юм. Гүйцэтгэлийн хувьд Qwen болон бусад тэргүүлэгч загваруудтай дүйцэхүйц хэдий ч зардлын хувьд хамаагүй хямд байж чаддагаараа ялгарч байна.\n\nХөгжүүлэгчид болон инженерүүдийн хувьд тооцооллын нөөц хязгаарлагдмал үед архитектур болон сургалтын алгоритмын шинэчлэлээр хэрхэн өндөр үр дүнд хүрснийг энэ жишээнээс харж болно. M4 нь санхүү болон бусад мэргэжлийн ажлуудад амжилттай ажиллаж байна.",
-   "published": "2026-12-03T17:08:42Z",
-   "added": "2026-12-03T18:30:55Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
    "id": "75e5dd0c4a7c72c1",
    "subtopic": "gemini",
    "source": "Google AI Blog",
@@ -517,6 +317,26 @@
    "added": "2026-12-03T23:01:00Z",
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 5
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "9b5375f1d60129c6",
+   "subtopic": "ai-devtools",
+   "source": "GitHub Changelog",
+   "source_label": "GitHub Changelog",
+   "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
+   "image": "https://blog.github.com/media/changelog/copilot-code-review-dependency-scans/header.jpeg",
+   "title": "Copilot code review: Dependency vulnerability and license compliance scans",
+   "summary_en": "Copilot code review can now flag a risky dependency in the pull request that adds it, so you can fix it before you merge. Both scans are in public preview and subject to change.",
+   "title_mn": "GitHub Copilot code review: Эрсдэлтэй хамаарал болон лиценз шалгах",
+   "summary_mn": "GitHub Copilot code review функц нь татах шинэ пакетуудын эмзэг байдал болон лицензийн нийцтэй байдлыг шалгадаг боллоо.",
+   "body_mn": "GitHub Copilot code review хэрэгсэлд таны пулл хүсэлт дэх хамаарал болон багцуудын аюулгүй байдлыг шалгах шинэ боломжууд нэмэгдлээ. Энэхүү публик превью хэлбэрээр гарсан шинэчлэлт нь Copilot Pro, Pro+, Max, Business болон Enterprise хэрэглэгчдэд боломжтой бөгөөд код нэгтгэхээс өмнө эрсдэлийг илрүүлэхэд тусална.\n\nШинэ боломж нь пулл хүсэлт дээр шинэ пакет нэмэх эсвэл шинэчлэх бүрт GitHub Advisory Database мэдээллийн сантай харьцуулан ямар нэгэн эмзэг байдал байгаа эсэхийг шалгана. Хэрэв эрсдэл олдвол хөндлөнгийн зөвлөмжийн ноцтой байдал болон анх засварласан хувилбарын мэдээллийг тайлбар хэсэгт бичиж үлдээнэ. Бага зэргийн ноцтой бус зөвлөмжүүдийг тайлагнахгүй.\n\nҮүнээс гадна, нэмэгдсэн багц бүрийн лицензийг зөвшөөрөгдсөн нээлттэй эх сурвалжийн лицензийн жагсаалттай тулгаж шалгах юм. Эдгээр боломжууд нь анхдагч байдлаар идэвхжээгүй байх бөгөөд тохиргооноос гараар асааж ашиглах боломжтой юм. Хөгжүүлэгчид кодын чанар болон аюулгүй байдлаа автоматжуулсан байдлаар сайжруулахад энэхүү шинэчлэлт чухал ач холбогдолтой.",
+   "published": "2026-12-03T23:47:58Z",
+   "added": "2026-12-04T00:00:58Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
   }
  }
 ]
