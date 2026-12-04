@@ -1,0 +1,17 @@
+{
+ "id": "44b6db2e449db5a2",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/vercel-sandbox-now-supports-arm",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/4zT7wKDM2BkVVRkd5UTVaa/b74ced6826cde19a62c1b5d40cc32fc0/og-arm-chip-preview-v1.png",
+ "title": "Vercel Sandbox now supports Arm®",
+ "summary_en": "Vercel Sandbox now supports arm64 in public beta in the iad1 region. You can use linux/arm64 container images without cross-building for amd64 , or run Arm-based binaries directly. Pass architecture: \"arm64\" when creating a sandbox. The default stays amd64 for compatibility. The universal , node , python , and ubuntu Vercel Managed Images now include arm64 builds. To use your own image, build it for linux/arm64 and push it to Vercel Container Registry . Update your Sandbox SDK or CLI to the latest version. Read the architecture documentation to create your first arm64 sandbox. Read more",
+ "title_mn": "Vercel Sandbox оodoо Arm архитектурыг дэмжиж эхэллээ",
+ "summary_mn": "Vercel Sandbox нь arm64 контейнерийн дүрслэлийг дэмждэг болсноор хөгжүүлэгчид x86 рүү хөрвүүлэхгүйгээр Arm дээр суурилсан бинар файлуудыг шууд ажиллуулах боломжтой боллоо.",
+ "body_mn": "Vercel Sandbox үйлчилгээ одоо iad1 бүсэд arm64 архитектурыг ойтийн туршилт буюу public beta хэлбэрээр дэмжиж эхэлснээ зарлалаа. Ингэснээр хөгжүүлэгчид amd64 руу хөндлөнгөөс хөрвүүлэлт хийх шаардлагагүйгээр linux/arm64 контейнерийн дүрслэлийг ашиглах эсвэл Arm дээр суурилсан бинар файлуудыг шууд ажиллуулах боломжтой болж байна.\n\nСанбокс үүсгэх явцдаа architecture: \"arm64\" гэсэн тохиргоог дамжуулан ашиглах боломжтой бөгөөд нийцтэй байдлыг хангах үүднээс үндсэн тохиргоо нь amd64 хэвээр үлдэх юм. Уг шинэ боломж нь Vercel-ийн node, python, ubuntu болон universal Managed Images хувилбаруудад бүрэн нэмэгдсэн байна.\n\nЭнэхүү шинэчлэл нь хөгжүүлэгчдэд илүү олон төрлийн архитектур дээр сервергүй орчны болон контейнерийн ажлуудаа хурдан бөгөөд үр дүнтэй турших боломжийг олгож байгаагаараа чухал ач холбогдолтой юм. Хөгжүүлэгчид Sandbox SDK эсвэл CLI хэрэгслээ хамгийн сүүлийн үеийн хувилбар болгон шинэчилж туршиж үзэх боломжтой.",
+ "published": "2026-12-04T00:00:00Z",
+ "added": "2026-12-04T22:31:02Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}
