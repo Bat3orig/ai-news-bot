@@ -78,5 +78,45 @@
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 5
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "ffb2cf49aadd70c9",
+   "subtopic": "vercel-cloud",
+   "source": "Vercel",
+   "source_label": "Vercel",
+   "url": "https://vercel.com/changelog/vercel-cli-supports-oidc-token-exchange",
+   "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/2jm9WkLKY3nxBVl3DeLh3Q/5d09c982785e61a57564ed6db207536c/vercel-cli-supports-oidc-token-exchange.png",
+   "title": "Vercel CLI supports OIDC token exchange",
+   "summary_en": "You can now exchange OIDC tokens from trusted workloads, including GitHub workflows , for short-lived Vercel CLI access tokens. This is known as Workload Identity Federation (WIF), and it's a more secure alternative to long-lived Personal Access Tokens (PATs). Your team's OIDC policies control what these tokens can do, not a specific team member or their role, and each token grants only what its policy allows. We recommend migrating CI/CD workflows from PATs to OIDC. Some CLI commands still require a user token. Get started by adding a Vercel CLI policy under Settings → Build and Deployment…",
+   "title_mn": "Vercel CLI найдвартай OIDC токен солилцоог дэмждэг боллоо",
+   "summary_mn": "Vercel CLI нь GitHub Actions зэрэг найдвартай CI/CD процессуудаас богино хугацааны хандалтын токен авах OIDC токен солилцооны боломжийг (Workload Identity Federation) нэвтрүүллээ.",
+   "body_mn": "Vercel компани CLI хэрэгсэлдээ Workload Identity Federation (WIF) стандарт бүхий OIDC токен солилцоог дэмжих шинэ боломжийг нэмлээ. Хөгжүүлэгчид одоо GitHub Actions зэрэг итгэмжлэгдсэн автоматжуулалтын орчноос Vercel CLI-ийн түр зуурын хандалтын токеныг солилцон авах боломжтой болж байна.\n\nЭнэхүү шинэчлэл нь урт хугацаанд хүчинтэй байдаг Personal Access Token (PAT)-ийг орлох аюулгүй хувилбар юм. Токены эрх болон хамрах хүрээг тодорхой хэрэглэгчийн эрхээр бус, багийн тохируулсан OIDC дүрмээр нарийн хязгаарлах боломжтой болж байгаа нь төслийн аюулгүй байдлыг эрс дээшлүүлнэ.\n\nVercel-ийн зүгээс нийт багуудыг CI/CD ажлын урсгалуудаа PAT-аас OIDC руу шилжүүлэхийг зөвлөж байна. Шинэ тохиргоог Settings хэсгийн OIDC Policies цэсээс эсвэл `vercel oidc-policies` командыг ашиглан хийх боломжтой.",
+   "published": "2026-12-04T14:50:00Z",
+   "added": "2026-12-04T15:00:57Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "920e67a78388432d",
+   "subtopic": "css-web",
+   "source": "CSS-Tricks",
+   "source_label": "CSS-Tricks",
+   "url": "https://css-tricks.com/css-text-overflow-strings/",
+   "image": "https://css-tricks.com/wp-content/uploads/2018/04/ellipses-brackets.jpg",
+   "title": "Strings in text-overflow: A Win for Truncated Text",
+   "summary_en": "What does text-overflow: <string> do, exactly? Well, text-overflow: ellipsis adds an ellipsis (…) to the end of the line box, replacing however many characters it takes up. Strings in text-overflow:<string> A Win for Truncated Text</string> originally handwritten and published with love on CSS-Tricks . You should really get the newsletter as well.",
+   "title_mn": "CSS text-overflow тохиргоонд дурын тэмдэгт ашиглах боломжтой боллоо",
+   "summary_mn": "Chrome 157 болон Safari 27.3 хувилбарууд text-overflow: <string> шинж чанарыг нэвтрүүлснээр текстийг таслахдаа зөвхөн гурван цэгээр хязгаарлагдахгүй дурын тэмдэгт ашиглах боломж Baseline түвшинд хүрэхээр боллоо.",
+   "body_mn": "Хөтөч үйлдвэрлэгчид CSS-ийн урт удаан хүлээгдсэн text-overflow: <string> боломжийг бүрэн нэвтрүүлж эхэллээ. Уг боломж нь Firefox хөтөчид бүр 2011 онд нэвтэрч байсан бол саяхан Chrome 157 болон Safari 27.3 Beta хувилбаруудад нэмэгдсэнээр удахгүй бүх хөтөч дээр тогтвортой ажиллах Baseline статустай болохоор байна.\n\nӨмнө нь хөгжүүлэгчид текстийг хэтрэх үед зөвхөн ellipsis буюу гурван цэг (...) эсвэл clip ашиглан тасалдаг байсан. Харин одоо text-overflow: \"—\" эсвэл \"[...]\" зэрэг дурын тэмдэгт ашиглан текстийн учир холбогдлыг тодорхой харуулах боломж бүрдлээ. Жишээлбэл ишлэл текстийг таслах үед дөрвөлжин хаалттай гурван цэг тавих нь редакцийн сонголтыг илэрхийлэхэд тохиромжтой.\n\nЭнэхүү тохиргоо нь нэг мөртэй текстийн хувьд (white-space: nowrap болон overflow-ийн visible-ээс өөр утгатай) ажилладаг. Түүнчлэн текстийг ямар ч тэмдэгт үлдээлгүй цэвэрхэн таслахын тулд хоосон тэмдэгт мөр (text-overflow: \"\") зааж өгөх боломжтой болсон нь CSS-ийн өдөр тутмын хөгжүүлэлтэд чухал давуу тал олгож байна.",
+   "published": "2026-12-04T14:58:11Z",
+   "added": "2026-12-04T15:00:57Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 4
+  }
  }
 ]

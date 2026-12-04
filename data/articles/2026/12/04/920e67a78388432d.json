@@ -1,0 +1,17 @@
+{
+ "id": "920e67a78388432d",
+ "subtopic": "css-web",
+ "source": "CSS-Tricks",
+ "source_label": "CSS-Tricks",
+ "url": "https://css-tricks.com/css-text-overflow-strings/",
+ "image": "https://css-tricks.com/wp-content/uploads/2018/04/ellipses-brackets.jpg",
+ "title": "Strings in text-overflow: A Win for Truncated Text",
+ "summary_en": "What does text-overflow: <string> do, exactly? Well, text-overflow: ellipsis adds an ellipsis (…) to the end of the line box, replacing however many characters it takes up. Strings in text-overflow:<string> A Win for Truncated Text</string> originally handwritten and published with love on CSS-Tricks . You should really get the newsletter as well.",
+ "title_mn": "CSS text-overflow тохиргоонд дурын тэмдэгт ашиглах боломжтой боллоо",
+ "summary_mn": "Chrome 157 болон Safari 27.3 хувилбарууд text-overflow: <string> шинж чанарыг нэвтрүүлснээр текстийг таслахдаа зөвхөн гурван цэгээр хязгаарлагдахгүй дурын тэмдэгт ашиглах боломж Baseline түвшинд хүрэхээр боллоо.",
+ "body_mn": "Хөтөч үйлдвэрлэгчид CSS-ийн урт удаан хүлээгдсэн text-overflow: <string> боломжийг бүрэн нэвтрүүлж эхэллээ. Уг боломж нь Firefox хөтөчид бүр 2011 онд нэвтэрч байсан бол саяхан Chrome 157 болон Safari 27.3 Beta хувилбаруудад нэмэгдсэнээр удахгүй бүх хөтөч дээр тогтвортой ажиллах Baseline статустай болохоор байна.\n\nӨмнө нь хөгжүүлэгчид текстийг хэтрэх үед зөвхөн ellipsis буюу гурван цэг (...) эсвэл clip ашиглан тасалдаг байсан. Харин одоо text-overflow: \"—\" эсвэл \"[...]\" зэрэг дурын тэмдэгт ашиглан текстийн учир холбогдлыг тодорхой харуулах боломж бүрдлээ. Жишээлбэл ишлэл текстийг таслах үед дөрвөлжин хаалттай гурван цэг тавих нь редакцийн сонголтыг илэрхийлэхэд тохиромжтой.\n\nЭнэхүү тохиргоо нь нэг мөртэй текстийн хувьд (white-space: nowrap болон overflow-ийн visible-ээс өөр утгатай) ажилладаг. Түүнчлэн текстийг ямар ч тэмдэгт үлдээлгүй цэвэрхэн таслахын тулд хоосон тэмдэгт мөр (text-overflow: \"\") зааж өгөх боломжтой болсон нь CSS-ийн өдөр тутмын хөгжүүлэлтэд чухал давуу тал олгож байна.",
+ "published": "2026-12-04T14:58:11Z",
+ "added": "2026-12-04T15:00:57Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

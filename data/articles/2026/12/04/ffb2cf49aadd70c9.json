@@ -1,0 +1,17 @@
+{
+ "id": "ffb2cf49aadd70c9",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/vercel-cli-supports-oidc-token-exchange",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/2jm9WkLKY3nxBVl3DeLh3Q/5d09c982785e61a57564ed6db207536c/vercel-cli-supports-oidc-token-exchange.png",
+ "title": "Vercel CLI supports OIDC token exchange",
+ "summary_en": "You can now exchange OIDC tokens from trusted workloads, including GitHub workflows , for short-lived Vercel CLI access tokens. This is known as Workload Identity Federation (WIF), and it's a more secure alternative to long-lived Personal Access Tokens (PATs). Your team's OIDC policies control what these tokens can do, not a specific team member or their role, and each token grants only what its policy allows. We recommend migrating CI/CD workflows from PATs to OIDC. Some CLI commands still require a user token. Get started by adding a Vercel CLI policy under Settings → Build and Deployment…",
+ "title_mn": "Vercel CLI найдвартай OIDC токен солилцоог дэмждэг боллоо",
+ "summary_mn": "Vercel CLI нь GitHub Actions зэрэг найдвартай CI/CD процессуудаас богино хугацааны хандалтын токен авах OIDC токен солилцооны боломжийг (Workload Identity Federation) нэвтрүүллээ.",
+ "body_mn": "Vercel компани CLI хэрэгсэлдээ Workload Identity Federation (WIF) стандарт бүхий OIDC токен солилцоог дэмжих шинэ боломжийг нэмлээ. Хөгжүүлэгчид одоо GitHub Actions зэрэг итгэмжлэгдсэн автоматжуулалтын орчноос Vercel CLI-ийн түр зуурын хандалтын токеныг солилцон авах боломжтой болж байна.\n\nЭнэхүү шинэчлэл нь урт хугацаанд хүчинтэй байдаг Personal Access Token (PAT)-ийг орлох аюулгүй хувилбар юм. Токены эрх болон хамрах хүрээг тодорхой хэрэглэгчийн эрхээр бус, багийн тохируулсан OIDC дүрмээр нарийн хязгаарлах боломжтой болж байгаа нь төслийн аюулгүй байдлыг эрс дээшлүүлнэ.\n\nVercel-ийн зүгээс нийт багуудыг CI/CD ажлын урсгалуудаа PAT-аас OIDC руу шилжүүлэхийг зөвлөж байна. Шинэ тохиргоог Settings хэсгийн OIDC Policies цэсээс эсвэл `vercel oidc-policies` командыг ашиглан хийх боломжтой.",
+ "published": "2026-12-04T14:50:00Z",
+ "added": "2026-12-04T15:00:57Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 3
+}
