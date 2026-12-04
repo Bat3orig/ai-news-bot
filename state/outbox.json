@@ -18,5 +18,25 @@
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 5
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "2de95274da713df3",
+   "subtopic": "motion",
+   "source": "Motion Blog",
+   "source_label": "Motion Blog",
+   "url": "https://motion.dev/magazine/surprising-findings-of-motion-performance-lab",
+   "image": "https://motion.dev/images/magazine/performance-lab-og.png",
+   "title": "The surprising findings of Motion Performance Lab",
+   "summary_en": "Hardware acceleration is treated as the holy grail of web animation performance. And with good reason! Stick to transform, opacity, clipPath and filter, and your animations will (probably) run smoothly, even if your CPU is busy with other work. Motion's hybrid engine combines the browser's accelerated animation APIs with its own fast JavaScript driver. Using the former's GPU performance where possible but never limiting you to its capabilities. We spend good kilobytes on this being core to our library (not a setting or separate import) because the performance benefits are so clear. Read the…",
+   "title_mn": "Motion Performance Lab: CSS анимаци заримдаа JavaScript-ээс удаан байдаг",
+   "summary_mn": "Motion-ийн шинэ Performance Lab туршилтууд GPU дээр ажилладаг анимаци үргэлж хурдан гэсэн ойлголтыг эргэлзээтэй болгож байна. Туршилтаар элемент нэмэгдэх тусам CSS анимаци унаж, JavaScript анимаци 120fps хэвээр байв.",
+   "body_mn": "Motion-ий хөгжүүлэгчид web анимацийн гүйцэтгэлийг хэмжих зорилгоор Motion Performance Lab-ыг бүтээжээ. Энэ нь өндөр болон бага хүчин чадалтай төхөөрөмжүүд дээр автоматаар benchmark ажиллуулж, шинэ branch бүрийн гүйцэтгэлийн регрессийг илрүүлдэг. Статистикийн баталгаатай дүгнэлт гаргахын тулд ML болон статистикийн мэргэжилтэн баазын утгыг тогтоож, хэлбэлзлийг тооцдог.\n\nТуршилтын гол дүгнэлт бол transform болон opacity-ээр хийсэн анимаци GPU дээр ажилладаг тул CPU ачаалалтай үед ч тогтвортой байдаг. Гэхдээ border-radius шиг шинэ paint шаарддаг шинж чанарыг анимаци хийвэл, элемент олширч байхад CSS анимаци мэдэгдэхүйц унадаг. Харин JavaScript анимаци төхөөрөмжийн дээд 120fps хурдыг хадгалсан байна.\n\nМain thread дээр frame бүрт 25ms ачаалал нэмэхэд CSS анимаци тогтвортой хэвээр үлдсэн бол JavaScript анимаци 40fps-ээс доош унасан. Motion 15 хувилбарт Performance Lab-ын анхны үр дүн болох adaptive acceleration нэмэгдсэн нь олон төхөөрөмж дээр анимацийг тогтвортой болгодог.\n\nХөгжүүлэгчдэд энэ нь \"hardware acceleration үргэлж хурдан\" гэсэн ойлголтыг шалгах шаардлагатай гэсэн үг юм. Анимацийн гүйцэтгэлийг төхөөрөмж дээр нь хэмжиж, зөвхөн GPU-д ээлтэй property-г ашиглах нь зүйтэй.",
+   "published": "2026-12-04T00:00:00Z",
+   "added": "2026-12-04T14:00:58Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
  }
 ]
