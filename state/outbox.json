@@ -178,5 +178,25 @@
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "b7577709e644017b",
+   "subtopic": "ai-devtools",
+   "source": "GitHub Changelog",
+   "source_label": "GitHub Changelog",
+   "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
+   "image": "https://blog.github.com/media/changelog/github-copilot-in-visual-studio-code-november-2026-releases/social.jpg",
+   "title": "GitHub Copilot in VS Code, November 2026 releases",
+   "summary_en": "This changelog highlights key updates from VS Code v1.145, v1.146, v1.147, and v1.148, shipped throughout November 2026.",
+   "title_mn": "GitHub Copilot VS Code 1.145–1.148: Browser Use, Inbox горим, chat windows нэмэгдлээ",
+   "summary_mn": "VS Code-ийн 2026 оны 11-р сарын v1.145–v1.148 хувилбарууд Copilot агентад зориулсан Browser Use урьдчилан харах горим, Inbox горим, тусдаа chat цонхуудыг авчирлаа. Remote орчин дахь HTML файлыг локал руу хуулалгүйгээр нээх боломж бас нэмэгдсэн.",
+   "body_mn": "GitHub Changelog-д нийтлэгдсэн мэдээнд VS Code-ийн v1.145, v1.146, v1.147 болон v1.148 хувилбарууд 2026 оны 11-р сарын турш гарсан гэж тэмдэглэжээ. Эдгээр хувилбарууд агентууд хөтөч болон алсын орчинтой хэрхэн ажилладагийг өргөжүүлж, зэрэгцээ ажлуудыг удирдахад илүү хялбар болгожээ.\n\nBrowser Use нь одоогоор урьдчилан харах (preview) шатанд байгаа бөгөөд Copilot-д өөрийн анхдагч Chrome эсвэл Edge хөтөчтэй шууд харилцах боломж олгоно. Жишээ нь агентаас аппликейшний навигацийг шалгуулах эсвэл дэлгэцийн зураг авах зэрэг ажлыг хийлгэж болно. Үүнийг идэвхжүүлэхийн тулд GitHub Copilot browser extension суулгаж, PATH дээр Node.js 22 эсвэл түүнээс дээш хувилбар байх ёстой. Мөн chat.agentHost.browserUse.enabled тохиргоог асааж, VS Code-оо дахин эхлүүлнэ.\n\nAlсын хөгжүүлэлтийн хувьд integrated browser нь SSH, WSL болон Dev Containers дээр ажиллаж буй аппликейшнийг урьдчилан харах боломжтой боллоо. workbench.browser.enableRemoteProxy тохиргоог идэвхжүүлснээр remote HTML файлыг нээх боломжтой.\n\nAgents цонх нь олон төсөл, орчны agent сессүүдийг нэг дор харуулдаг болсон. Inbox горим нь имэйлийн хайрцаг шиг шаардлагатай сессүүдийг дээд талд гаргаж өгнө. Acknowledge, Put on Hold, Snooze зэрэг товчлуурууд мөн нэмэгджээ. Энэ горим туршилтын шатанд байгаа бөгөөд sessions.list.inboxEnabled тохиргоогоор асаана.\n\nМөн chat цонхнууд урьдчилан харах шатанд гарсан нь chat-уудыг тусдаа цонхонд нээж, засварлагч болон терминалтай зэрэгцүүлэн ажиллах боломжийг олгоно. Энэ нь олон зэрэгцээ агент ажиллуулдаг хөгжүүлэгчдэд ашигтай шинэчлэл юм.",
+   "published": "2026-12-04T20:53:47Z",
+   "added": "2026-12-04T21:31:03Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
  }
 ]
