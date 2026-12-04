@@ -38,5 +38,45 @@
    "ai": "claude:claude-haiku-5-5",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "918c864a428b7de0",
+   "subtopic": "packages",
+   "source": "React Status",
+   "source_label": "React Status",
+   "url": "https://react.statuscode.com/issues/500",
+   "image": "https://res.cloudinary.com/cpress/image/upload/w_1280,e_sharpen:60,q_auto/yguevje2aouasnynhj81.jpg",
+   "title": "Next.js 16.5 and Storybook 11",
+   "summary_en": "#​500 — December 4, 2026 Read on the Web React Status 500! Next.js 16.5: Faster Builds and Caches That Survive Deploys — Turbopack's cold compiles are up to 4x faster and use much less memory, and deploying no longer wipes your 'use cache: remote' cache unless the code behind it changed. There's also a DevTools timeline showing where slow requests spend their time and, experimentally, support for route handlers written in Go (with other languages likely to follow). Next.js Team 💡 There's an extra reason to upgrade, as a patch for eight high severity issues is due on December 15 on the 16.5…",
+   "title_mn": "Next.js 16.5 болон Storybook 11 шинэчлэгдлээ",
+   "summary_mn": "Next.js 16.5 хувилбар Turbopack-ийн хурдыг сайжруулж, Storybook 11 код бичих агентуудад зориулсан шинэ боломжуудтай боллоо. Мөн React ecosystem-д олон сонирхолтой сангууд гарлаа.",
+   "body_mn": "Next.js 16.5 хувилбар албан ёсоор гарч, Turbopack-ийн хурд болон санах ойн ашиглалтыг эрс сайжруулав. Шинэ хувилбарт кэш хадгалах боломж болон DevTools хугацааны хяналтын самбар нэмэгджээ. Мөн энэ сарын 15-нд аюулгүй байдлын засвар гарах тул хөгжүүлэгчид шинэчлэх шаардлагатай.\n\nStorybook 11 нь кодын агентуудтай илүү сайн ажиллахад чиглэж, компонент шалгах, тест бичих чадвартай боллоо. Төрөл аюулгүй (type-safe) түүхүүдийг үүсгэх нь одоо санал болгож буй үндсэн арга юм.\n\nReact экосистемд гарсан бусад сонирхолтой шинэчлэлтүүдээс дурдвал, NitroUI нь React-ийг mobile UI thread дээр шууд ажиллуулж, native layer-тэй шууд холбогддог болсон байна. Түүнчлэн shadcn/ui CLI нь шинэ UI SDK суурь дээр ажиллах боломжтой боллоо.",
+   "published": "2026-12-04T00:00:00Z",
+   "added": "2026-12-04T14:30:51Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "98097fcca23123d6",
+   "subtopic": "vibe-coding",
+   "source": "Flavio Copes",
+   "source_label": "Flavio Copes",
+   "url": "https://flaviocopes.com/gemini-omni-1-2-flash/",
+   "image": "https://images.flaviocopes.com/gemini-omni-1-2-flash/og.jpg?v=ca7c04f8",
+   "title": "Generate 15-second videos with Gemini Omni 1.2 Flash",
+   "summary_en": "Gemini Omni 1.2 Flash generates 15-second clips with audio on the Gemini API through the Interactions API, cheaper than Omni 1.1.",
+   "title_mn": "Gemini Omni 1.2 Flash ашиглан 15 секундийн видео үүсгэх боломжтой боллоо",
+   "summary_mn": "Google компани Gemini Omni 1.2 Flash загварыг гаргалаа. Энэ загвар нь native аудио бүхий 15 секунд хүртэлх видеог API ашиглан үүсгэх боломжийг олгож байна.",
+   "body_mn": "Google саяхан Gemini Omni 1.2 Flash загварыг албан ёсоор гаргасан бөгөөд Gemini API-римээр дамжуулан ашиглах боломжтой боллоо. Өмнөх Omni 1.1 хувилбар нь 10 секундийн клип үүсгэдэг байсан бол шинэ хувилбар 15 секунд хүртэлх видеог native аудио хамт гаргах чадвартай болжээ. Видео гаралтын өртөг өмнөхөөсөө ойролцоогоор 30%-иар хямдарсан байна.\n\nХөгжүүлэгчид gemini-omni-1.2-flash загварын ID-г ашиглан interactions API руу хүсэлт илгээх юм. Энэ нь төлбөртэй API түлхүүр шаардах бөгөөд үнэгүй эрх байхгүй. Хүсэлт явуулахдаа Python эсвэл REST API ашиглаж, base64 MP4 дата болон URI хэлбэрээр татаж авах боломжтой.\n\nТогтмол хугацаа болон чанарыг хадгалахын тулд хүсэлтийн response_format дотор duration болон aspect_ratio параметрээ тохируулахыг зөвлөж байна. Өмнөх interaction ID-г ашиглан видеог дахин шинэчлэхгүйгээр засварлах боломжтой нь агентуудын ажлыг хөнгөвчилж байна.",
+   "published": "2026-12-04T14:00:00Z",
+   "added": "2026-12-04T14:30:51Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 5
+  }
  }
 ]

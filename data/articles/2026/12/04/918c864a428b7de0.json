@@ -1,0 +1,17 @@
+{
+ "id": "918c864a428b7de0",
+ "subtopic": "packages",
+ "source": "React Status",
+ "source_label": "React Status",
+ "url": "https://react.statuscode.com/issues/500",
+ "image": "https://res.cloudinary.com/cpress/image/upload/w_1280,e_sharpen:60,q_auto/yguevje2aouasnynhj81.jpg",
+ "title": "Next.js 16.5 and Storybook 11",
+ "summary_en": "#​500 — December 4, 2026 Read on the Web React Status 500! Next.js 16.5: Faster Builds and Caches That Survive Deploys — Turbopack's cold compiles are up to 4x faster and use much less memory, and deploying no longer wipes your 'use cache: remote' cache unless the code behind it changed. There's also a DevTools timeline showing where slow requests spend their time and, experimentally, support for route handlers written in Go (with other languages likely to follow). Next.js Team 💡 There's an extra reason to upgrade, as a patch for eight high severity issues is due on December 15 on the 16.5…",
+ "title_mn": "Next.js 16.5 болон Storybook 11 шинэчлэгдлээ",
+ "summary_mn": "Next.js 16.5 хувилбар Turbopack-ийн хурдыг сайжруулж, Storybook 11 код бичих агентуудад зориулсан шинэ боломжуудтай боллоо. Мөн React ecosystem-д олон сонирхолтой сангууд гарлаа.",
+ "body_mn": "Next.js 16.5 хувилбар албан ёсоор гарч, Turbopack-ийн хурд болон санах ойн ашиглалтыг эрс сайжруулав. Шинэ хувилбарт кэш хадгалах боломж болон DevTools хугацааны хяналтын самбар нэмэгджээ. Мөн энэ сарын 15-нд аюулгүй байдлын засвар гарах тул хөгжүүлэгчид шинэчлэх шаардлагатай.\n\nStorybook 11 нь кодын агентуудтай илүү сайн ажиллахад чиглэж, компонент шалгах, тест бичих чадвартай боллоо. Төрөл аюулгүй (type-safe) түүхүүдийг үүсгэх нь одоо санал болгож буй үндсэн арга юм.\n\nReact экосистемд гарсан бусад сонирхолтой шинэчлэлтүүдээс дурдвал, NitroUI нь React-ийг mobile UI thread дээр шууд ажиллуулж, native layer-тэй шууд холбогддог болсон байна. Түүнчлэн shadcn/ui CLI нь шинэ UI SDK суурь дээр ажиллах боломжтой боллоо.",
+ "published": "2026-12-04T00:00:00Z",
+ "added": "2026-12-04T14:30:51Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

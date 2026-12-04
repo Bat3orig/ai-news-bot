@@ -1,0 +1,17 @@
+{
+ "id": "98097fcca23123d6",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/gemini-omni-1-2-flash/",
+ "image": "https://images.flaviocopes.com/gemini-omni-1-2-flash/og.jpg?v=ca7c04f8",
+ "title": "Generate 15-second videos with Gemini Omni 1.2 Flash",
+ "summary_en": "Gemini Omni 1.2 Flash generates 15-second clips with audio on the Gemini API through the Interactions API, cheaper than Omni 1.1.",
+ "title_mn": "Gemini Omni 1.2 Flash ашиглан 15 секундийн видео үүсгэх боломжтой боллоо",
+ "summary_mn": "Google компани Gemini Omni 1.2 Flash загварыг гаргалаа. Энэ загвар нь native аудио бүхий 15 секунд хүртэлх видеог API ашиглан үүсгэх боломжийг олгож байна.",
+ "body_mn": "Google саяхан Gemini Omni 1.2 Flash загварыг албан ёсоор гаргасан бөгөөд Gemini API-римээр дамжуулан ашиглах боломжтой боллоо. Өмнөх Omni 1.1 хувилбар нь 10 секундийн клип үүсгэдэг байсан бол шинэ хувилбар 15 секунд хүртэлх видеог native аудио хамт гаргах чадвартай болжээ. Видео гаралтын өртөг өмнөхөөсөө ойролцоогоор 30%-иар хямдарсан байна.\n\nХөгжүүлэгчид gemini-omni-1.2-flash загварын ID-г ашиглан interactions API руу хүсэлт илгээх юм. Энэ нь төлбөртэй API түлхүүр шаардах бөгөөд үнэгүй эрх байхгүй. Хүсэлт явуулахдаа Python эсвэл REST API ашиглаж, base64 MP4 дата болон URI хэлбэрээр татаж авах боломжтой.\n\nТогтмол хугацаа болон чанарыг хадгалахын тулд хүсэлтийн response_format дотор duration болон aspect_ratio параметрээ тохируулахыг зөвлөж байна. Өмнөх interaction ID-г ашиглан видеог дахин шинэчлэхгүйгээр засварлах боломжтой нь агентуудын ажлыг хөнгөвчилж байна.",
+ "published": "2026-12-04T14:00:00Z",
+ "added": "2026-12-04T14:30:51Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}
