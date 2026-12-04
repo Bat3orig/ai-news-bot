@@ -138,5 +138,25 @@
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "2ac67904078aa54f",
+   "subtopic": "packages",
+   "source": "Hacker News",
+   "source_label": "Hacker News",
+   "url": "https://github.com/weavon/weavon",
+   "image": "https://repository-images.githubusercontent.com/1451867290/d2d871be-bef1-495f-94f7-130ad88cc27c",
+   "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+   "summary_en": "Hi HN, I built Weavon, a drop-in Pandoc 3.13 replacement written in safe Rust. Pandoc ships as a 195 MB binary, and producing PDFs usually requires installing gigabytes of TeX Live. Weavon is a single 9.3 MB stripped binary on macOS ARM64 with no runtime dependencies beyond libSystem. It supports all 52 Pandoc 3.13 input formats and 77 output formats, including Lua 5.4.8, LPeg, citeproc, and 194 syntax highlighting languages. Across 65,937 Pandoc 3.13 baseline tests, Weavon matches 65,891 units, or 99.93%, and the remaining 46 differ on purpose. On 1 MB benchmarks on Apple Silicon, it runs…",
+   "title_mn": "Weavon: Rust хэл дээр бичигдсэн, Pandoc-оос 15-50 дахин хурдан баримт хөрвүүлэгч",
+   "summary_mn": "Rust дээр бүтээгдсэн Weavon төсөл нь Pandoc 3.13-тай 99.93% нийцтэй ажилладаг, хэмжээ нь ердөө 9.3 MB бөгөөд 15-50 дахин хурдан хөрвүүлэлт хийх чадвартай.",
+   "body_mn": "Баримт бичиг боловсруулах салбарт олон жил стандарт болсон Pandoc хэрэгслийг бүрэн орлох Weavon нэртэй шинэ нээлттэй эх бүхий төсөл гарлаа. Rust хэл дээр бичигдсэн уг хэрэгсэл нь 9.26 MB хэмжээтэй ганц хоёртын (binary) файл хэлбэрээр түгээгдэж байгаа бөгөөд 1 MB хэмжээтэй өгөгдөл дээр Pandoc 3.13-аас 15-50 дахин хурдан ажиллаж байна.\n\nWeavon нь Markdown, HTML, Word, LaTeX зэрэг төрөл бүрийн форматыг хооронд нь хөрвүүлэх чадвартай бөгөөд Pandoc-ийн 65,937 суурь тестүүдийн 99.93 хувийг амжилттай давсан байна. Мөн TeX суулгах шаардлагагүйгээр өөртөө агуулагдсан дотоод хөдөлгүүрийн тусламжтайгаар PDF файлыг шууд үүсгэдэг нь давуу талтай юм.\n\nХөгжүүлэгчид өөрсдийн одоогийн скрипт болон CI/CD дамжлагыг өөрчлөхгүйгээр --as-pandoc тохиргоог ашиглан Weavon-ийг шууд Pandoc-ийн оронд ашиглах боломжтой. уг хэрэгсэл нь macOS, Linux, Windows үйлдлийн системүүд болон Docker, GitHub Actions дээр хялбар сууж ажиллана.",
+   "published": "2026-12-04T16:03:19Z",
+   "added": "2026-12-04T20:00:57Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 4
+  }
  }
 ]
