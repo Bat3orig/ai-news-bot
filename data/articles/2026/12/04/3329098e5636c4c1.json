@@ -1,0 +1,17 @@
+{
+ "id": "3329098e5636c4c1",
+ "subtopic": "ai-devtools",
+ "source": "GitHub Changelog",
+ "source_label": "GitHub Changelog",
+ "url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/",
+ "image": "https://blog.github.com/changelog-social/improvements.jpg",
+ "title": "Copilot usage metrics API adds user pull request activity",
+ "summary_en": "The user-level 1-day and 28-day reports in the Copilot usage metrics API now include pull request activity for enterprises and organizations. Each user row includes a pull_requests object showing how…",
+ "title_mn": "GitHub Copilot хэрэглээний метрик API нь хэрэглэгчийн PR үйл ажиллагааг нэмл",
+ "summary_mn": "GitHub Copilot хэрэглээний метрик API-ийн хэрэглэгчийн түвшний тайланд pull request үйл ажиллагаа нэмэгдлээ. Ингэснээр хөгжүүлэгчид баг болон хувь хүмүүсийн бүтээмж, Copilot-ын тусламжтай хийсэн ажлыг нарийвчлан харьцуулах боломжтой боллоо.",
+ "body_mn": "GitHub Copilot хэрэглээний метрик API нь enterprise болон байгууллагын түвшний 1 болон 28 хоногийн тайландаа pull request (PR) үйл ажиллагааны мэдээллийг албан ёсоор нэмлээ. Хэрэглэгчийн мөр бүр тухайн хэрэглэгчийн үүсгэсэн, хянасан, нийлүүлсэн PR-уудын тоо болон тэдгээрийн хэдэн хувь нь Copilot cloud agent болон code review ашигласныг харуулсан pull_requests объектыг агуулж байна.\n\nӨмнө нь PR-ийн метрикүүд зөвхөн байгууллага болон репозиторын ерөнхий тайланд л боломжтой байсан юм. Шинэ боломжийн тусламжтайгаар хувь хэрэглэгч болон багуудын PR дамжуулах чадвар, Copilot-ын тусламжтай гүйцэтгэсэн ажлыг тусдаа API дуудлагуудыг нэгтгэлгүйгээр шууд харьцуулах боломжтой болж байна.\n\nЭнэхүү шинэчлэл нь байгууллагуудад AI хэрэгслүүдийнхээ үр өгөөжийг илүү нарийвчлан хэмжих, хөгжүүлэгчдийн ажлын явцыг хянах боломжийг олгож байгаагаараа чухал юм. Дэлгэрэнгүй мэдээлэл болон эхлүүлэх зааврыг GitHub REST API баримт бидрлээс үзэх боломжтой.",
+ "published": "2026-12-04T22:38:42Z",
+ "added": "2026-12-04T23:00:58Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
