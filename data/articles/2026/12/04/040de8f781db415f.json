@@ -1,0 +1,17 @@
+{
+ "id": "040de8f781db415f",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/oh-my-bash",
+ "image": "https://opengraph.githubassets.com/1/ohmybash/oh-my-bash",
+ "title": "Bash config framework with plugins and over a hundred themes",
+ "summary_en": "You've probably spent years accumulating a `.bashrc` file that's equal parts muscle memory and mystery. There's a random alias in there from 2014, some exports you're afraid to touch, and a prompt that's been the same shade of gray forever. Oh My Bash is a community-driven framework that takes over ... GitHub Repository: https://github.com/ohmybash/oh-my-bash",
+ "title_mn": "Oh My Bash: plugin болон зуу гаруй theme-тэй bash тохиргооны framework",
+ "summary_mn": "Oh My Bash нь bash тохиргоог удирдах нээлттэй эхийн framework юм. .bashrc дотор plugins жагсаалт болон OSH_THEME-ээр тохируулна. Нөхцөлт plugin ачаалах боломжтой, зуу гаруй theme байдаг.",
+ "body_mn": "Олон жилийн .bashrc файл нь хэн ч бүрэн ойлгодоггүй болдог. Oh My Bash нь энэ тохиргоог бүтэцтэй удирдах, plugin-уудыг нэрээр нь идэвхжүүлэх боломж олгодог macOS болон Linux-д тохиромжтой framework юм.\n\nPlugin-ууд plugins санд байрладаг бөгөөд plugins=(git bundler osx rake ruby) гэж жагсаалтад нэр нэмэхэд л ажиллана. Онцлог нь нөхцөлт ачаалалт юм. README-д жишээ байдлаар SSH_TTY байвал tmux-autoattach plugin-ийг ачаалах тохиргоо өгсөн. Мөн 100 гаруй theme байдаг бөгөөд ихэнхэд нь screenshot байна.\n\nSuulgah скрипт .bashrc-ийг шинэчлэхийн өмнө хуучин файлыг .bashrc.omb-TIMESTAMP хэлбэрээр хадгалдаг. Суулгахын өмнө ~/.bash_profile нь .bashrc-ийг source хийж байгаа эсэхийг шалгах хэрэгтэй. Unix төст систем, curl эсвэл wget, git шаардлагатай.",
+ "published": "2026-12-04T01:49:05Z",
+ "added": "2026-12-04T03:01:00Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 3
+}

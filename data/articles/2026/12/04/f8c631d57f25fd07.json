@@ -1,0 +1,17 @@
+{
+ "id": "f8c631d57f25fd07",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/freehand",
+ "image": "https://opengraph.githubassets.com/1/microsoft/freehand",
+ "title": "An agent harness that leaves the decisions to the model",
+ "summary_en": "Most agent harnesses are control freaks. They decide what tools you get, when context gets trimmed, and how the loop should run—then hand the model a narrow lane to operate in. Freehand asks a different question: what happens if you just get out of the way and let a capable model manage its own runt... GitHub Repository: https://github.com/microsoft/freehand",
+ "title_mn": "Freehand: загвар өөрөө шийдвэр гаргадаг агент harness",
+ "summary_mn": "Microsoft-ын Freehand нь agent harness бөгөөд загварт зөвхөн богино runtime тайлбар, нэг bash tool, контекстийн удирдлагыг өгдөг. Benchmark-ийн дагуу олон харьцуулалтаар хамгийн өндөр оноо, хамгийн бага өртөгтэй гарсан. Python 3.10+ пакет, MIT лицензтэй, alpha шатанд.",
+ "body_mn": "Ихэнх agent harness нь олон tool, нарийн оркестрацийг загварт тулгадаг. Freehand нь эсрэгээр загвараа өөрийн runtime-ыг удирдахыг зөвшөөрнө гэсэн санааг туршиж байна. Харьцуулалтад загварт 200 орчим үгийн runtime тайлбар, нэг bash tool, контекстийн удирдлага л өгдөг.\n\nТөслийн README-д Codex, Claude Code, Gemini CLI, OpenCode, Pi болон DeepSeek Harness-тай таван benchmark, гурван загварын бүлгээр харьцуулсан үр дүн дурдсан. Freehand нь бүх тохиолдолд хамгийн өндөр оноо, хамгийн бага өртөг гаргасан гэж байна. Дундаж оноо 63.2%, даалгаврын дундаж өртөг $3.23, дундаж хугацаа 31.7 минут гэж тайлагнасан. Эдгээр тоо нь тухайн туршилтын орчинд хамаарна.\n\nFreehand нь Python-ийн freehand-ai багц хэлбэрээр PyPI-д байрлаж, CLI болон вэб интерфэйстэй. MIT лицензтэй боловч alpha шатанд байна. Анхдагчаар sandbox байхгүй тул командууд таны эрхээр шууд ажиллана гэдгийг README анхааруулсан. Хүлээгдэж буй шинэ загваруудтай ажиллахад сонирхолтой туршилт болж байна.",
+ "published": "2026-12-04T01:47:49Z",
+ "added": "2026-12-04T03:01:00Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}

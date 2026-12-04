@@ -1,0 +1,17 @@
+{
+ "id": "dda549cbbd1ff80d",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/faker",
+ "image": "https://opengraph.githubassets.com/1/joke2k/faker",
+ "title": "Faker generates fake data for bootstrapping databases, XML documents, and stress tests",
+ "summary_en": "You need to populate a database with a hundred users before you can even start testing that new feature. Or maybe you're building an XML export and need realistic-looking records to check the formatting. Either way, you're about to spend the next twenty minutes typing out \"John Doe\" and \"123 Main St... GitHub Repository: https://github.com/joke2k/faker",
+ "title_mn": "Faker: тестэд зориулсан хуурамч өгөгдөл үүсгэдэг Python сан",
+ "summary_mn": "Faker нь өгөгдлийн сан, XML баримт болон stress тестэд зориулан бодит мэт харагдах хуурамч өгөгдөл үүсгэдэг Python сан юм. Нэр, хаяг, текст зэрэг олон төрлийн provider-тэй, pytest fixture-тэй. Python 3-т суурилсан, Python 2-г 4.0.0-ээс дэмжихээ больсон.",
+ "body_mn": "Өгөгдлийн санд зуу дахь хэрэглэгч оруулах эсвэл XML экспортыг шалгах хэрэгтэй үед гараар \"John Doe\" гэх мэт утга бичих нь цаг их алддаг ажил. Faker нь Python багц бөгөөд faker.Faker() дээрээс fake.name(), fake.address(), fake.text() гэх мэт дуудлагаар дахин дахин өөр санамсаргүй өгөгдөл буцаадаг.\n\nӨгөгдөл нь provider гэж нэрлэгдэх багцуудаас гардаг. Нэр, хаяг, lorem ipsum зэрэг provider-үүд суурь багцад багтсан бөгөөд fake.add_provider() аргаар нэмэлтээр ачаалж болно. Мөн pytest плагин байдаг тул тестийн функцийн аргументад faker гэж бичээд шууд ашиглах боломжтой. Локаль дэмжлэгтэй: Faker('it_IT') гэх мэтээр тохируулж болох бөгөөд тохирох provider байхгүй бол en_US руу буцдаг.\n\nAnalyseСурах тал: хуучин fake-factory нэрээр явсан төсөл одоо Faker нэрээр хөгжиж байна. 5.0.0-ээс хойш Python 3.8 ба түүнээс дээш хувилбарыг дэмждэг. Хуучин Python 2 дээр ажиллах шаардлагатай бол 3.0.1 хувилбарыг ашиглах боломжтой. Энэ нь өгөгдлийн сан бэлтгэх, тест бичих, production өгөгдлийг нууцлахад ээлтэй хэрэгсэл юм.",
+ "published": "2026-12-04T01:46:48Z",
+ "added": "2026-12-04T03:01:00Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}
