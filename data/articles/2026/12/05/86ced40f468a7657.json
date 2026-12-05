@@ -1,0 +1,17 @@
+{
+ "id": "86ced40f468a7657",
+ "subtopic": "anthropic",
+ "source": "Anthropic (Google News)",
+ "source_label": "AI Weekly",
+ "url": "https://aiweekly.co/alerts/anthropic-pushes-back-on-openais-loss-based-pacing-metric",
+ "image": "https://aiweekly.co/sites/default/files/og-cards/alert-26225-7cd24285ea.png",
+ "title": "Anthropic pushes back on OpenAI's loss-based pacing metric",
+ "summary_en": "Pretraining loss alone cannot pace the AI frontier, Anthropic Chief Science Officer Jared Kaplan argues in a post on the company's research site…",
+ "title_mn": "Anthropic загварын хөгжлийг зөвхөн сургалтын алдагдлаар хэмжихийг шүүмжлэв",
+ "summary_mn": "Anthropic-ийн Jared Kaplan OpenAI-ийн санал болгосон сургалтын алдагдлын (loss) хэмжүүр нь RL-ээр бий болсон бодит чадварын өсөлтийг илэрхийлж чадахгүйг судалгааны өгөгдлөөр баталлаа.",
+ "body_mn": "Anthropic компанийн судалгаа хариуцсан захирал Jared Kaplan өнгөрсөн сард OpenAI-ийн санал болгосон сургалтын өмнөх алдагдлаар (pretraining loss) хиймэл оюуны хөгжлийн хурдыг хязгаарлах арга барилыг эрс шүүмжиллээ. Түүний үзэж буйгаар reinforcement learning (RL) шат нь загварын алдагдлын хэмжээг бараг өөрчлөхгүйгээр чадавхыг эрс өсгөдөг тул уг үзүүлэлт бодит ахицыг бүрэн халхалж байна.\n\nҮүний нотолгоо болгож OpenAI-ийн загваруудыг дурдсан байна: o1-ээс o3 руу шилжихэд сургалтын алдагдал ердөө 0.902 болж бага зэрэг буурсан ч чадварын индекс (AECI) 142.5-аас 149 болж огцом өссөн. Anthropic-ийн өөрийн Claude 3.5, 3.6 болон 3.7 Sonnet загварууд ч ижил сургалтын алдагдалтай мөртлөө гүйцэтгэлийн хувьд 130-аас 140 болж эрс ялгарч байгааг судалгааны графикаар үзүүлжээ.\n\nМөн сургалтын алдагдлыг зохиомлоор өөрчлөх техникийн боломжууд байдаг төдийгүй сургалтын алдагдалд хязгаар тавих нь лабораториудыг шууд RL рүү хүч түрэхэд хүргэнэ гэж санууллаа. Kaplan-ийн зүгээс дан ганц сургалтын алдагдал эсвэл тооцооллын хүчийг (FLOPs) хэмжих биш, харин сургалтын дараах гүйцэтгэлийн бодит чадвар болон хяналтаас бултах тестийг нэгдсэн стандарт болгох санал дэвшүүлэв.",
+ "published": "2026-12-04T21:33:24Z",
+ "added": "2026-12-05T00:01:04Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

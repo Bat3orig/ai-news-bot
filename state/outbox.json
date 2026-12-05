@@ -2,206 +2,6 @@
  {
   "kind": "article",
   "article": {
-   "id": "9f0147f2f2b6ecad",
-   "subtopic": "anthropic",
-   "source": "Anthropic (Google News)",
-   "source_label": "Neowin",
-   "url": "https://www.neowin.net/news/enterprises-can-now-run-anthropics-claude-inside-their-own-data-centers/",
-   "image": "",
-   "title": "Enterprises can now run Anthropic's Claude inside their own data centers",
-   "summary_en": "",
-   "title_mn": "Anthropic-ын Claude загварыг байгууллагууд өөрийн дата төвдөө ажиллуулах боломжтой боллоо",
-   "summary_mn": "Аж ахуйн нэгж, байгууллагууд Anthropic компанийн Claude загварыг өөрсдийн дотоод дата төв дээр байршуулж ажиллуулах боломжтой болсон тухай мэдээллээ. Энэ нь өгөгдлийн аюулгүй байдал, нууцлалыг хангахад чухал алхам юм.",
-   "body_mn": "Anthropic компани байгууллагын хэрэглэгчдэд зориулсан шинэ боломжийг зарлаж, Claude загварыг компаниуд өөрсдийн дата төвд шууд байрлуулан ашиглах боломжтой болсныг мэдээллээ. Энэхүү шийдэл нь мэдээллийн аюулгүй байдал, нууцлалын өндөр шаардлага тавьдаг санхүү, эрүүл мэнд болон төрийн байгууллагуудад өөрсдийн дэд бүтцэд хиймэл оюуныг аюулгүй ашиглах нөхцөлийг бүрдүүлж байна.\n\nХөгжүүлэгчид болон систем админуудын хувьд уг боломж нь үүлэн тооцооллын үйлчилгээнээс хамааралгүйгээр өөрийн дотоод сервер дээр LLM загваруудыг удирдах, API болон дотоод системүүдтэйгээ нягт уялдаатайгаар нэгтгэх боломжийг олгож байгаагаараа чухал ач холбогдолтой юм.",
-   "published": "2026-12-02T19:44:02Z",
-   "added": "2026-12-04T13:30:55Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 5
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "2de95274da713df3",
-   "subtopic": "motion",
-   "source": "Motion Blog",
-   "source_label": "Motion Blog",
-   "url": "https://motion.dev/magazine/surprising-findings-of-motion-performance-lab",
-   "image": "https://motion.dev/images/magazine/performance-lab-og.png",
-   "title": "The surprising findings of Motion Performance Lab",
-   "summary_en": "Hardware acceleration is treated as the holy grail of web animation performance. And with good reason! Stick to transform, opacity, clipPath and filter, and your animations will (probably) run smoothly, even if your CPU is busy with other work. Motion's hybrid engine combines the browser's accelerated animation APIs with its own fast JavaScript driver. Using the former's GPU performance where possible but never limiting you to its capabilities. We spend good kilobytes on this being core to our library (not a setting or separate import) because the performance benefits are so clear. Read the…",
-   "title_mn": "Motion Performance Lab: CSS анимаци заримдаа JavaScript-ээс удаан байдаг",
-   "summary_mn": "Motion-ийн шинэ Performance Lab туршилтууд GPU дээр ажилладаг анимаци үргэлж хурдан гэсэн ойлголтыг эргэлзээтэй болгож байна. Туршилтаар элемент нэмэгдэх тусам CSS анимаци унаж, JavaScript анимаци 120fps хэвээр байв.",
-   "body_mn": "Motion-ий хөгжүүлэгчид web анимацийн гүйцэтгэлийг хэмжих зорилгоор Motion Performance Lab-ыг бүтээжээ. Энэ нь өндөр болон бага хүчин чадалтай төхөөрөмжүүд дээр автоматаар benchmark ажиллуулж, шинэ branch бүрийн гүйцэтгэлийн регрессийг илрүүлдэг. Статистикийн баталгаатай дүгнэлт гаргахын тулд ML болон статистикийн мэргэжилтэн баазын утгыг тогтоож, хэлбэлзлийг тооцдог.\n\nТуршилтын гол дүгнэлт бол transform болон opacity-ээр хийсэн анимаци GPU дээр ажилладаг тул CPU ачаалалтай үед ч тогтвортой байдаг. Гэхдээ border-radius шиг шинэ paint шаарддаг шинж чанарыг анимаци хийвэл, элемент олширч байхад CSS анимаци мэдэгдэхүйц унадаг. Харин JavaScript анимаци төхөөрөмжийн дээд 120fps хурдыг хадгалсан байна.\n\nМain thread дээр frame бүрт 25ms ачаалал нэмэхэд CSS анимаци тогтвортой хэвээр үлдсэн бол JavaScript анимаци 40fps-ээс доош унасан. Motion 15 хувилбарт Performance Lab-ын анхны үр дүн болох adaptive acceleration нэмэгдсэн нь олон төхөөрөмж дээр анимацийг тогтвортой болгодог.\n\nХөгжүүлэгчдэд энэ нь \"hardware acceleration үргэлж хурдан\" гэсэн ойлголтыг шалгах шаардлагатай гэсэн үг юм. Анимацийн гүйцэтгэлийг төхөөрөмж дээр нь хэмжиж, зөвхөн GPU-д ээлтэй property-г ашиглах нь зүйтэй.",
-   "published": "2026-12-04T00:00:00Z",
-   "added": "2026-12-04T14:00:58Z",
-   "ai": "claude:claude-haiku-5-5",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "918c864a428b7de0",
-   "subtopic": "packages",
-   "source": "React Status",
-   "source_label": "React Status",
-   "url": "https://react.statuscode.com/issues/500",
-   "image": "https://res.cloudinary.com/cpress/image/upload/w_1280,e_sharpen:60,q_auto/yguevje2aouasnynhj81.jpg",
-   "title": "Next.js 16.5 and Storybook 11",
-   "summary_en": "#​500 — December 4, 2026 Read on the Web React Status 500! Next.js 16.5: Faster Builds and Caches That Survive Deploys — Turbopack's cold compiles are up to 4x faster and use much less memory, and deploying no longer wipes your 'use cache: remote' cache unless the code behind it changed. There's also a DevTools timeline showing where slow requests spend their time and, experimentally, support for route handlers written in Go (with other languages likely to follow). Next.js Team 💡 There's an extra reason to upgrade, as a patch for eight high severity issues is due on December 15 on the 16.5…",
-   "title_mn": "Next.js 16.5 болон Storybook 11 шинэчлэгдлээ",
-   "summary_mn": "Next.js 16.5 хувилбар Turbopack-ийн хурдыг сайжруулж, Storybook 11 код бичих агентуудад зориулсан шинэ боломжуудтай боллоо. Мөн React ecosystem-д олон сонирхолтой сангууд гарлаа.",
-   "body_mn": "Next.js 16.5 хувилбар албан ёсоор гарч, Turbopack-ийн хурд болон санах ойн ашиглалтыг эрс сайжруулав. Шинэ хувилбарт кэш хадгалах боломж болон DevTools хугацааны хяналтын самбар нэмэгджээ. Мөн энэ сарын 15-нд аюулгүй байдлын засвар гарах тул хөгжүүлэгчид шинэчлэх шаардлагатай.\n\nStorybook 11 нь кодын агентуудтай илүү сайн ажиллахад чиглэж, компонент шалгах, тест бичих чадвартай боллоо. Төрөл аюулгүй (type-safe) түүхүүдийг үүсгэх нь одоо санал болгож буй үндсэн арга юм.\n\nReact экосистемд гарсан бусад сонирхолтой шинэчлэлтүүдээс дурдвал, NitroUI нь React-ийг mobile UI thread дээр шууд ажиллуулж, native layer-тэй шууд холбогддог болсон байна. Түүнчлэн shadcn/ui CLI нь шинэ UI SDK суурь дээр ажиллах боломжтой боллоо.",
-   "published": "2026-12-04T00:00:00Z",
-   "added": "2026-12-04T14:30:51Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "98097fcca23123d6",
-   "subtopic": "vibe-coding",
-   "source": "Flavio Copes",
-   "source_label": "Flavio Copes",
-   "url": "https://flaviocopes.com/gemini-omni-1-2-flash/",
-   "image": "https://images.flaviocopes.com/gemini-omni-1-2-flash/og.jpg?v=ca7c04f8",
-   "title": "Generate 15-second videos with Gemini Omni 1.2 Flash",
-   "summary_en": "Gemini Omni 1.2 Flash generates 15-second clips with audio on the Gemini API through the Interactions API, cheaper than Omni 1.1.",
-   "title_mn": "Gemini Omni 1.2 Flash ашиглан 15 секундийн видео үүсгэх боломжтой боллоо",
-   "summary_mn": "Google компани Gemini Omni 1.2 Flash загварыг гаргалаа. Энэ загвар нь native аудио бүхий 15 секунд хүртэлх видеог API ашиглан үүсгэх боломжийг олгож байна.",
-   "body_mn": "Google саяхан Gemini Omni 1.2 Flash загварыг албан ёсоор гаргасан бөгөөд Gemini API-римээр дамжуулан ашиглах боломжтой боллоо. Өмнөх Omni 1.1 хувилбар нь 10 секундийн клип үүсгэдэг байсан бол шинэ хувилбар 15 секунд хүртэлх видеог native аудио хамт гаргах чадвартай болжээ. Видео гаралтын өртөг өмнөхөөсөө ойролцоогоор 30%-иар хямдарсан байна.\n\nХөгжүүлэгчид gemini-omni-1.2-flash загварын ID-г ашиглан interactions API руу хүсэлт илгээх юм. Энэ нь төлбөртэй API түлхүүр шаардах бөгөөд үнэгүй эрх байхгүй. Хүсэлт явуулахдаа Python эсвэл REST API ашиглаж, base64 MP4 дата болон URI хэлбэрээр татаж авах боломжтой.\n\nТогтмол хугацаа болон чанарыг хадгалахын тулд хүсэлтийн response_format дотор duration болон aspect_ratio параметрээ тохируулахыг зөвлөж байна. Өмнөх interaction ID-г ашиглан видеог дахин шинэчлэхгүйгээр засварлах боломжтой нь агентуудын ажлыг хөнгөвчилж байна.",
-   "published": "2026-12-04T14:00:00Z",
-   "added": "2026-12-04T14:30:51Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 5
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "ffb2cf49aadd70c9",
-   "subtopic": "vercel-cloud",
-   "source": "Vercel",
-   "source_label": "Vercel",
-   "url": "https://vercel.com/changelog/vercel-cli-supports-oidc-token-exchange",
-   "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/2jm9WkLKY3nxBVl3DeLh3Q/5d09c982785e61a57564ed6db207536c/vercel-cli-supports-oidc-token-exchange.png",
-   "title": "Vercel CLI supports OIDC token exchange",
-   "summary_en": "You can now exchange OIDC tokens from trusted workloads, including GitHub workflows , for short-lived Vercel CLI access tokens. This is known as Workload Identity Federation (WIF), and it's a more secure alternative to long-lived Personal Access Tokens (PATs). Your team's OIDC policies control what these tokens can do, not a specific team member or their role, and each token grants only what its policy allows. We recommend migrating CI/CD workflows from PATs to OIDC. Some CLI commands still require a user token. Get started by adding a Vercel CLI policy under Settings → Build and Deployment…",
-   "title_mn": "Vercel CLI найдвартай OIDC токен солилцоог дэмждэг боллоо",
-   "summary_mn": "Vercel CLI нь GitHub Actions зэрэг найдвартай CI/CD процессуудаас богино хугацааны хандалтын токен авах OIDC токен солилцооны боломжийг (Workload Identity Federation) нэвтрүүллээ.",
-   "body_mn": "Vercel компани CLI хэрэгсэлдээ Workload Identity Federation (WIF) стандарт бүхий OIDC токен солилцоог дэмжих шинэ боломжийг нэмлээ. Хөгжүүлэгчид одоо GitHub Actions зэрэг итгэмжлэгдсэн автоматжуулалтын орчноос Vercel CLI-ийн түр зуурын хандалтын токеныг солилцон авах боломжтой болж байна.\n\nЭнэхүү шинэчлэл нь урт хугацаанд хүчинтэй байдаг Personal Access Token (PAT)-ийг орлох аюулгүй хувилбар юм. Токены эрх болон хамрах хүрээг тодорхой хэрэглэгчийн эрхээр бус, багийн тохируулсан OIDC дүрмээр нарийн хязгаарлах боломжтой болж байгаа нь төслийн аюулгүй байдлыг эрс дээшлүүлнэ.\n\nVercel-ийн зүгээс нийт багуудыг CI/CD ажлын урсгалуудаа PAT-аас OIDC руу шилжүүлэхийг зөвлөж байна. Шинэ тохиргоог Settings хэсгийн OIDC Policies цэсээс эсвэл `vercel oidc-policies` командыг ашиглан хийх боломжтой.",
-   "published": "2026-12-04T14:50:00Z",
-   "added": "2026-12-04T15:00:57Z",
-   "ai": "gemini:gemini-3.8-flash",
-   "score": 3
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "920e67a78388432d",
-   "subtopic": "css-web",
-   "source": "CSS-Tricks",
-   "source_label": "CSS-Tricks",
-   "url": "https://css-tricks.com/css-text-overflow-strings/",
-   "image": "https://css-tricks.com/wp-content/uploads/2018/04/ellipses-brackets.jpg",
-   "title": "Strings in text-overflow: A Win for Truncated Text",
-   "summary_en": "What does text-overflow: <string> do, exactly? Well, text-overflow: ellipsis adds an ellipsis (…) to the end of the line box, replacing however many characters it takes up. Strings in text-overflow:<string> A Win for Truncated Text</string> originally handwritten and published with love on CSS-Tricks . You should really get the newsletter as well.",
-   "title_mn": "CSS text-overflow тохиргоонд дурын тэмдэгт ашиглах боломжтой боллоо",
-   "summary_mn": "Chrome 157 болон Safari 27.3 хувилбарууд text-overflow: <string> шинж чанарыг нэвтрүүлснээр текстийг таслахдаа зөвхөн гурван цэгээр хязгаарлагдахгүй дурын тэмдэгт ашиглах боломж Baseline түвшинд хүрэхээр боллоо.",
-   "body_mn": "Хөтөч үйлдвэрлэгчид CSS-ийн урт удаан хүлээгдсэн text-overflow: <string> боломжийг бүрэн нэвтрүүлж эхэллээ. Уг боломж нь Firefox хөтөчид бүр 2011 онд нэвтэрч байсан бол саяхан Chrome 157 болон Safari 27.3 Beta хувилбаруудад нэмэгдсэнээр удахгүй бүх хөтөч дээр тогтвортой ажиллах Baseline статустай болохоор байна.\n\nӨмнө нь хөгжүүлэгчид текстийг хэтрэх үед зөвхөн ellipsis буюу гурван цэг (...) эсвэл clip ашиглан тасалдаг байсан. Харин одоо text-overflow: \"—\" эсвэл \"[...]\" зэрэг дурын тэмдэгт ашиглан текстийн учир холбогдлыг тодорхой харуулах боломж бүрдлээ. Жишээлбэл ишлэл текстийг таслах үед дөрвөлжин хаалттай гурван цэг тавих нь редакцийн сонголтыг илэрхийлэхэд тохиромжтой.\n\nЭнэхүү тохиргоо нь нэг мөртэй текстийн хувьд (white-space: nowrap болон overflow-ийн visible-ээс өөр утгатай) ажилладаг. Түүнчлэн текстийг ямар ч тэмдэгт үлдээлгүй цэвэрхэн таслахын тулд хоосон тэмдэгт мөр (text-overflow: \"\") зааж өгөх боломжтой болсон нь CSS-ийн өдөр тутмын хөгжүүлэлтэд чухал давуу тал олгож байна.",
-   "published": "2026-12-04T14:58:11Z",
-   "added": "2026-12-04T15:00:57Z",
-   "ai": "gemini:gemini-3.8-flash",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "c747784f6e9bcd37",
-   "subtopic": "qwen",
-   "source": "Qwen (Google News)",
-   "source_label": "Crypto Briefing",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBKdWxnMEQ0NHdkdU12aFNzZTJaSlJRRWhXZWhWY0N2U1FPNkdhQjNwWU90WTNQTERkSTdQWmt2ZzYwRGhIOTJtbGVRMFdCYVotSk5VVG92MnIxVjFaWWtkZ3hKaGZEMnFFN0NKY0MyY2VRa0d4OXJZU21R?oc=5",
-   "image": "",
-   "title": "Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model",
-   "summary_en": "",
-   "title_mn": "Alibaba-гийн Qwen3.8-27B загвар Hugging Face дээр хамгийн олон лайк авсан загвар болов",
-   "summary_mn": "Alibaba компанийн бүтээсэн Qwen3.8-27B загвар нь Hugging Face платформ дээр хамгийн олон хэрэглэгчдийн ташаалыг хүлээж, хамгийн их лайк авсан загвараар тодорчээ.",
-   "body_mn": "Alibaba компанийн нээлттэй эх үүсвэртэй Qwen цувралын Qwen3.8-27B загвар нь Hugging Face платформ дээр хөгжүүлэгчид болон хэрэглэгчдийн дунд хамгийн өндөр үнэлгээ авч, хамгийн олон лайктай загвараар тэргүүллээ. Энэ нь open-weight буюу нээлттэй жинтэй загваруудын зах зээлд Alibaba-гийн байр суурь улам бэхжиж байгааг харуулж байна.\n\nХөгжүүлэгчид болон AI судлаачдын хувьд Qwen загварууд нь гүйцэтгэл сайтай, өргөн хүрээний даалгаврыг гүйцэтгэх чадвартай тул орон нутгийн болон серверийн орчинд өргөнөөр ашиглагдах болсон. Энэхүү амжилт нь open-source хиймэл оюун ухааны экосистемд хөгжүүлэгчдийн зүгээс ямар загваруудад илүүтэйг тодорхойлж байна.",
-   "published": "2026-12-04T17:19:43Z",
-   "added": "2026-12-04T17:30:53Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "2ac67904078aa54f",
-   "subtopic": "packages",
-   "source": "Hacker News",
-   "source_label": "Hacker News",
-   "url": "https://github.com/weavon/weavon",
-   "image": "https://repository-images.githubusercontent.com/1451867290/d2d871be-bef1-495f-94f7-130ad88cc27c",
-   "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
-   "summary_en": "Hi HN, I built Weavon, a drop-in Pandoc 3.13 replacement written in safe Rust. Pandoc ships as a 195 MB binary, and producing PDFs usually requires installing gigabytes of TeX Live. Weavon is a single 9.3 MB stripped binary on macOS ARM64 with no runtime dependencies beyond libSystem. It supports all 52 Pandoc 3.13 input formats and 77 output formats, including Lua 5.4.8, LPeg, citeproc, and 194 syntax highlighting languages. Across 65,937 Pandoc 3.13 baseline tests, Weavon matches 65,891 units, or 99.93%, and the remaining 46 differ on purpose. On 1 MB benchmarks on Apple Silicon, it runs…",
-   "title_mn": "Weavon: Rust хэл дээр бичигдсэн, Pandoc-оос 15-50 дахин хурдан баримт хөрвүүлэгч",
-   "summary_mn": "Rust дээр бүтээгдсэн Weavon төсөл нь Pandoc 3.13-тай 99.93% нийцтэй ажилладаг, хэмжээ нь ердөө 9.3 MB бөгөөд 15-50 дахин хурдан хөрвүүлэлт хийх чадвартай.",
-   "body_mn": "Баримт бичиг боловсруулах салбарт олон жил стандарт болсон Pandoc хэрэгслийг бүрэн орлох Weavon нэртэй шинэ нээлттэй эх бүхий төсөл гарлаа. Rust хэл дээр бичигдсэн уг хэрэгсэл нь 9.26 MB хэмжээтэй ганц хоёртын (binary) файл хэлбэрээр түгээгдэж байгаа бөгөөд 1 MB хэмжээтэй өгөгдөл дээр Pandoc 3.13-аас 15-50 дахин хурдан ажиллаж байна.\n\nWeavon нь Markdown, HTML, Word, LaTeX зэрэг төрөл бүрийн форматыг хооронд нь хөрвүүлэх чадвартай бөгөөд Pandoc-ийн 65,937 суурь тестүүдийн 99.93 хувийг амжилттай давсан байна. Мөн TeX суулгах шаардлагагүйгээр өөртөө агуулагдсан дотоод хөдөлгүүрийн тусламжтайгаар PDF файлыг шууд үүсгэдэг нь давуу талтай юм.\n\nХөгжүүлэгчид өөрсдийн одоогийн скрипт болон CI/CD дамжлагыг өөрчлөхгүйгээр --as-pandoc тохиргоог ашиглан Weavon-ийг шууд Pandoc-ийн оронд ашиглах боломжтой. уг хэрэгсэл нь macOS, Linux, Windows үйлдлийн системүүд болон Docker, GitHub Actions дээр хялбар сууж ажиллана.",
-   "published": "2026-12-04T16:03:19Z",
-   "added": "2026-12-04T20:00:57Z",
-   "ai": "gemini:gemini-3.8-flash",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "a7a76d1cf828ac4b",
-   "subtopic": "anthropic",
-   "source": "Anthropic (Google News)",
-   "source_label": "Unite.AI",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYjhMeWUzZlJBYllmdEE5UFBrWmVoSjlzZzZyS0U1WGE0N3JZamxpN1V2aWV5M3d0bDFSV2x0dkVnTWtvRUVOcXlYbE0yenFTN1BFd180YkxJQlVFdkx4YjFQOTZkNEFhRFFFb0FBX2UxdEZmRW9yVnJvOWxXRXhJSm5CWURsOTda?oc=5",
-   "image": "",
-   "title": "Anthropic Adds Pre-Storage File Checks to Claude Enterprise",
-   "summary_en": "",
-   "title_mn": "Anthropic компани Claude Enterprise хувилбартаа файлаа хадгалахаас өмнө шалгах функц нэмлээ",
-   "summary_mn": "Claude Enterprise хэрэглэгчид файлуудыг системийн санах ойд хадгалахаас өмнө автомат байдлаар урьдчилан шалгах боломжтой боллоо.",
-   "body_mn": "Anthropic компани байгууллагын хэрэглэгчдэд зориулсан Claude Enterprise платфорстоо файл хадгалахын өмнөх шалгалтын шинэ функц нэмсэн байна. Энэ нь байгууллагын аюулгүй байдлыг сайжруулах зорилготой юм.\n\nШинэ боломжийн тусламжтайгаар системд байршуулж буй файлуудыг аюулгүй байдлын үүднээс урьдчилан шүүж, болзошгүй эрсдэлээс сэргийлэх боломж бүрдэж байна. Байгууллагын түвшинд Claude ашигладаг хөгжүүлэгчид болон мэдээллийн аюулгүй байдлын багуудад энэхүү шинэчлэлт чухал ач холбогдолтой юм.",
-   "published": "2026-12-04T20:05:03Z",
-   "added": "2026-12-04T20:30:49Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "b7577709e644017b",
-   "subtopic": "ai-devtools",
-   "source": "GitHub Changelog",
-   "source_label": "GitHub Changelog",
-   "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
-   "image": "https://blog.github.com/media/changelog/github-copilot-in-visual-studio-code-november-2026-releases/social.jpg",
-   "title": "GitHub Copilot in VS Code, November 2026 releases",
-   "summary_en": "This changelog highlights key updates from VS Code v1.145, v1.146, v1.147, and v1.148, shipped throughout November 2026.",
-   "title_mn": "GitHub Copilot VS Code 1.145–1.148: Browser Use, Inbox горим, chat windows нэмэгдлээ",
-   "summary_mn": "VS Code-ийн 2026 оны 11-р сарын v1.145–v1.148 хувилбарууд Copilot агентад зориулсан Browser Use урьдчилан харах горим, Inbox горим, тусдаа chat цонхуудыг авчирлаа. Remote орчин дахь HTML файлыг локал руу хуулалгүйгээр нээх боломж бас нэмэгдсэн.",
-   "body_mn": "GitHub Changelog-д нийтлэгдсэн мэдээнд VS Code-ийн v1.145, v1.146, v1.147 болон v1.148 хувилбарууд 2026 оны 11-р сарын турш гарсан гэж тэмдэглэжээ. Эдгээр хувилбарууд агентууд хөтөч болон алсын орчинтой хэрхэн ажилладагийг өргөжүүлж, зэрэгцээ ажлуудыг удирдахад илүү хялбар болгожээ.\n\nBrowser Use нь одоогоор урьдчилан харах (preview) шатанд байгаа бөгөөд Copilot-д өөрийн анхдагч Chrome эсвэл Edge хөтөчтэй шууд харилцах боломж олгоно. Жишээ нь агентаас аппликейшний навигацийг шалгуулах эсвэл дэлгэцийн зураг авах зэрэг ажлыг хийлгэж болно. Үүнийг идэвхжүүлэхийн тулд GitHub Copilot browser extension суулгаж, PATH дээр Node.js 22 эсвэл түүнээс дээш хувилбар байх ёстой. Мөн chat.agentHost.browserUse.enabled тохиргоог асааж, VS Code-оо дахин эхлүүлнэ.\n\nAlсын хөгжүүлэлтийн хувьд integrated browser нь SSH, WSL болон Dev Containers дээр ажиллаж буй аппликейшнийг урьдчилан харах боломжтой боллоо. workbench.browser.enableRemoteProxy тохиргоог идэвхжүүлснээр remote HTML файлыг нээх боломжтой.\n\nAgents цонх нь олон төсөл, орчны agent сессүүдийг нэг дор харуулдаг болсон. Inbox горим нь имэйлийн хайрцаг шиг шаардлагатай сессүүдийг дээд талд гаргаж өгнө. Acknowledge, Put on Hold, Snooze зэрэг товчлуурууд мөн нэмэгджээ. Энэ горим туршилтын шатанд байгаа бөгөөд sessions.list.inboxEnabled тохиргоогоор асаана.\n\nМөн chat цонхнууд урьдчилан харах шатанд гарсан нь chat-уудыг тусдаа цонхонд нээж, засварлагч болон терминалтай зэрэгцүүлэн ажиллах боломжийг олгоно. Энэ нь олон зэрэгцээ агент ажиллуулдаг хөгжүүлэгчдэд ашигтай шинэчлэл юм.",
-   "published": "2026-12-04T20:53:47Z",
-   "added": "2026-12-04T21:31:03Z",
-   "ai": "claude:claude-haiku-5-5",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
    "id": "44b6db2e449db5a2",
    "subtopic": "vercel-cloud",
    "source": "Vercel",
@@ -256,6 +56,26 @@
    "published": "2026-12-04T22:38:42Z",
    "added": "2026-12-04T23:00:58Z",
    "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "86ced40f468a7657",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "AI Weekly",
+   "url": "https://aiweekly.co/alerts/anthropic-pushes-back-on-openais-loss-based-pacing-metric",
+   "image": "https://aiweekly.co/sites/default/files/og-cards/alert-26225-7cd24285ea.png",
+   "title": "Anthropic pushes back on OpenAI's loss-based pacing metric",
+   "summary_en": "Pretraining loss alone cannot pace the AI frontier, Anthropic Chief Science Officer Jared Kaplan argues in a post on the company's research site…",
+   "title_mn": "Anthropic загварын хөгжлийг зөвхөн сургалтын алдагдлаар хэмжихийг шүүмжлэв",
+   "summary_mn": "Anthropic-ийн Jared Kaplan OpenAI-ийн санал болгосон сургалтын алдагдлын (loss) хэмжүүр нь RL-ээр бий болсон бодит чадварын өсөлтийг илэрхийлж чадахгүйг судалгааны өгөгдлөөр баталлаа.",
+   "body_mn": "Anthropic компанийн судалгаа хариуцсан захирал Jared Kaplan өнгөрсөн сард OpenAI-ийн санал болгосон сургалтын өмнөх алдагдлаар (pretraining loss) хиймэл оюуны хөгжлийн хурдыг хязгаарлах арга барилыг эрс шүүмжиллээ. Түүний үзэж буйгаар reinforcement learning (RL) шат нь загварын алдагдлын хэмжээг бараг өөрчлөхгүйгээр чадавхыг эрс өсгөдөг тул уг үзүүлэлт бодит ахицыг бүрэн халхалж байна.\n\nҮүний нотолгоо болгож OpenAI-ийн загваруудыг дурдсан байна: o1-ээс o3 руу шилжихэд сургалтын алдагдал ердөө 0.902 болж бага зэрэг буурсан ч чадварын индекс (AECI) 142.5-аас 149 болж огцом өссөн. Anthropic-ийн өөрийн Claude 3.5, 3.6 болон 3.7 Sonnet загварууд ч ижил сургалтын алдагдалтай мөртлөө гүйцэтгэлийн хувьд 130-аас 140 болж эрс ялгарч байгааг судалгааны графикаар үзүүлжээ.\n\nМөн сургалтын алдагдлыг зохиомлоор өөрчлөх техникийн боломжууд байдаг төдийгүй сургалтын алдагдалд хязгаар тавих нь лабораториудыг шууд RL рүү хүч түрэхэд хүргэнэ гэж санууллаа. Kaplan-ийн зүгээс дан ганц сургалтын алдагдал эсвэл тооцооллын хүчийг (FLOPs) хэмжих биш, харин сургалтын дараах гүйцэтгэлийн бодит чадвар болон хяналтаас бултах тестийг нэгдсэн стандарт болгох санал дэвшүүлэв.",
+   "published": "2026-12-04T21:33:24Z",
+   "added": "2026-12-05T00:01:04Z",
+   "ai": "gemini:gemini-3.8-flash",
    "score": 4
   }
  }
