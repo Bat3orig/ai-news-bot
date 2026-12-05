@@ -1,0 +1,17 @@
+{
+ "id": "572e1a53987f3364",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/openui",
+ "image": "https://opengraph.githubassets.com/1/thesysdev/openui",
+ "title": "A streaming-first language for model-generated UI, with React, Vue, Svelte, and Angular runtimes",
+ "summary_en": "You've probably built something where a model generates a response, and then you spend the next few hours parsing that response, mapping it to components, and praying the JSON doesn't break halfway through the stream. OpenUI is an attempt to fix that at the source: a compact, streaming-first languag... GitHub Repository: https://github.com/thesysdev/openui",
+ "title_mn": "OpenUI: Загвар хэлбэрт үүсгэсэн UI-г стриминг хэлбэрээр харуулах React, Vue, Svelte, Angular framework",
+ "summary_mn": "OpenUI нь AI загварын гаралтыг JSON-ийн оронд OpenUI Lang хэмээх стриминг-д зориулсан хэл ашиглан UI болгон шууд харуулдаг нээлттэй эхийн framework юм. React, Vue, Svelte, Angular-д зориулсан runtime-уудтай бөгөөд README-д JSON-оос 67% хүртэл бага token ашигладаг гэжээ.",
+ "body_mn": "OpenUI бол AI загвараас UI үүсгэхэд зориулсан framework юм. Ердийн аргаар загвараас JSON гаргаж, дараа нь компонент руу хөрвүүлдэг бол OpenUI загварт шууд OpenUI Lang гаргуулж, renderer нь token ирэх тусам UI-г шат дараатай харуулдаг. Framework-гүй core дээр суурилсан React, Vue, Svelte, Angular runtime-ууд бий. React дээр диаграмм, маягт, хүснэгт, layout зэрэг бэлэн компонентын сан болон chat интерфейс багтсан.\n\nREADME-д OpenUI Lang нь JSON-оос 67% хүртэл бага token ашигладаг гэжээ. Ачаалал ихтэй системд энэ нь өртөг болон хариултын хугацааг бууруулах ач холбогдолтой. Мөн системийн prompt-ыг таны ашиглах компонентын сангаас автоматаар үүсгэдэг тул prompt болон renderer хоорондоо зөрөхөөс сэргийлнэ.\n\nCLI-аар эхлэх төслийг хурдан үүсгэж, streaming, бэлэн UI, OpenUI Lang дэмжлэгийг нэг дор авах боломжтой. Playground болон docs бий, MIT лицензтэй. Chat болон copilot маягийн интерфейс хөгжүүлэгчдэд сонирхолтой хэрэгсэл юм.",
+ "published": "2026-12-05T01:47:50Z",
+ "added": "2026-12-05T03:01:03Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}

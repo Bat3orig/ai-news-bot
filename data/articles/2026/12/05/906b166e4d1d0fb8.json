@@ -1,0 +1,17 @@
+{
+ "id": "906b166e4d1d0fb8",
+ "subtopic": "ai-devtools",
+ "source": "openai/openai-python",
+ "source_label": "openai/openai-python",
+ "url": "https://github.com/openai/openai-python/releases/tag/v3.64.0",
+ "image": "https://opengraph.githubassets.com/5df4bf996fadd8f2e749096271a28f89fa686da0973e905215ca30e541217a63/openai/openai-python/releases/tag/v3.64.0",
+ "title": "openai-python v3.64.0",
+ "summary_en": "3.64.0 (2026-12-05) ⚠ BREAKING CHANGES api: Type checkers can flag direct provider.region access even for bucket-only callers. At runtime, reading it on a custom endpoint raises AttributeError . Check provider.type != \"custom_endpoint\" first. ( #4374 ) Features api: add memory and history to beta agents ( #4372 ) ( cc52701 ) api: add model and token category to organization costs ( #4365 ) ( 43b6ff6 ) api: add project API key status filters ( #4371 ) ( 7adbcba ) api: support custom HTTPS providers for external storage ( #4374 ) ( dfed070 ) Bug Fixes streaming: omit payloads from invalid…",
+ "title_mn": "openai-python v3.64.0: Дараагийн хувилбарт breaking өөрчлөлт, шинэ memory болон cost боломжүүд",
+ "summary_mn": "openai-python v3.64.0 хувилбар нь provider.region-д хандах хэсэгт breaking өөрчлөлт оруулсан. Мөн beta agent-д memory болон history, organization cost-д model болон token category, custom HTTPS storage provider нэмжээ.",
+ "body_mn": "OpenAI-ийн Python SDK-ийн 3.64.0 хувилбар 2026 оны 12-р сарын 5-нд гарсан. Анхаарах гол зүйл бол ⚠ breaking change юм. provider.region талбарт шууд хандах нь bucket-only хэрэглэгчдэд ч type checker-т алдаа гаргах боломжтой. Custom endpoint дээр ажиллуулбал runtime дээр AttributeError гарна. Иймд эхлээд provider.type нь custom_endpoint биш эсэхийг шалгах хэрэгтэй гэж зөвлөсөн.\n\nШинэ боломжуудад beta agent-д memory болон history нэмэгдсэн (#4372), organization costs-д model болон token category талбар орсон (#4365), project API key-ийн статусын шүүлтүүр (#4371), мөн custom HTTPS provider-оор external storage ашиглах боломж (#4374) багтжээ. Bug fix-д streaming-д invalid delta алдааны үед payload-ыг гаргахгүй болгосон (#4375) гэж бичсэн.\n\nSDK-г ашигладаг хөгжүүлэгчид region-д хандах кодоо шалгаж, шинэчлэхээс өмнө тестээр баталгаажуулах нь зүйтэй.",
+ "published": "2026-12-05T02:59:33Z",
+ "added": "2026-12-05T03:01:03Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}

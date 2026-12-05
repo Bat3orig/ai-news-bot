@@ -1,0 +1,17 @@
+{
+ "id": "6ecf8ef8d12419b9",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/nginx-ultimate-bad-bot-blocker",
+ "image": "https://opengraph.githubassets.com/1/mitchellkrogza/nginx-ultimate-bad-bot-blocker",
+ "title": "Blocking 699 bad user-agents and 7,116 spam referrers at the Nginx level",
+ "summary_en": "You've probably seen them in your access logs: requests from user agents that don't make sense, referrers pointing to sites you'd never want associated with your domain, and bots hammering your server looking for vulnerabilities. You can block these one at a time as you spot them, or you can deal wi... GitHub Repository: https://github.com/mitchellkrogza/nginx-ultimate-bad-bot-blocker",
+ "title_mn": "Nginx Ultimate Bad Bot Blocker: 699 муу user-agent болон 7116 spam referrer-ийг блоклох",
+ "summary_mn": "Nginx Ultimate Bad Bot Blocker нь муу user-agent, spam referrer, хуурамч Googlebot-уудыг Nginx түвшинд хаах тогтмол шинэчлэгддэг blocklist болон тохиргооны төсөл юм. V4.2026.12.6287 хувилбарт 699 user-agent, 7116 referrer, 218 хуурамч Googlebot багтсан.",
+ "body_mn": "Nginx Ultimate Bad Bot Blocker бол Nginx-ийн тохиргооны файл болон blocklist-ийн багц юм. Энэ нь муу user-agent, spam referrer, хуурамч Googlebot-уудыг хүсэлт аппликейшн рүү хүрэхээс өмнө Nginx түвшинд хаадаг. Хамгийн сүүлийн хувилбарт 699 bad user agent, 7116 bad referrer, 218 fake Googlebot бүртгэгдсэн байна. Мөн anti-DDOS, rate limiting, bad IP blocker, WordPress theme detector-ийн хэсгүүд багтана. Apache-д зориулсан хувилбар ч байна.\n\nЭнэ нь серверийн түвшний хамгаалалт тул ачаалал бага, аюулгүй байдлын давхарга нэмэгдэнэ. Гэхдээ blocklist нь хэн муу гэдгийг өөр хэн нэгний тодорхойлолтоор хязгаардаг тул хуурамч эерэг үр дагавар гарч болзошгүй. README-д Definition of Bad Bots хэсгийг эхлээд уншихыг зөвлөжээ. Production дээр суулгахаас өмнө staging дээр туршиж үзэх нь зүйтэй.\n\nMIT лицензтэй бөгөөд тогтмол шинэчлэгддэг. Nginx сервер, ялангуяа WordPress ажиллуулдаг админуудад хэрэгтэй.",
+ "published": "2026-12-05T01:49:05Z",
+ "added": "2026-12-05T03:01:03Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 3
+}

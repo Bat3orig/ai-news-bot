@@ -1,0 +1,17 @@
+{
+ "id": "3740d38d4d0b5988",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/strata",
+ "image": "https://opengraph.githubassets.com/1/niko1221/strata",
+ "title": "Run Qwen, Hy4, and other large models locally with Strata",
+ "summary_en": "You've probably got a decent GPU sitting in your machine doing nothing most of the day, and you've probably also noticed that every interesting model wants to run behind someone else's API. Strata is an open-source project that tries to close that gap—it's a desktop app for running large models loca... GitHub Repository: https://github.com/niko1221/strata",
+ "title_mn": "Strata: Qwen болон бусад том загваруудыг өөрийн компьютер дээр ажиллуулах desktop апп",
+ "summary_mn": "Strata нь чат, код, зургийн ажлыг орон нутагт ажиллуулах MIT лицензтэй нээлттэй эхийн desktop апп юм. Загваруудыг санах ойн хэмжээнд тохирсон бэлэн pack хэлбэрээр санал болгодог бөгөөд бүртгэл шаардахгүй.",
+ "body_mn": "Strata бол том AI загваруудыг өөрийн компьютер дээр ажиллуулах зориулалттай нээлттэй эхийн desktop апп юм. README-д чат, код болон зургийн ажлыг орон нутгаар гүйцэтгэдэг, бүртгэл, үүлэн хамаарал шаардахгүй гэж тодорхойлсон. Хэрэглэгч desktop апп-аар ашиглаж болно, эсвэл дуртай код бичих хэрэгслүүддээ холбож болно.\n\nГол онцлог нь загварыг санах ойн хэмжээнд тохирсон pack хэлбэрээр хүргэдэг явдал юм. Жишээлбэл, Qwen4-35B-A3B загварын Strata Compact нь 12 GiB карт, Balanced нь 24 GiB, Ultra нь 32 GiB карт дээр зориулагдсан байна. Pack бүр 6 GiB видеокарт эсвэл 16 GiB Mac дээр эхэлдэг гэж заасан. Hy4-Flash загваруудын SQ-64, SQ-96, SQ-128 pack-ууд системийн RAM-ын хэмжээгээр нэрлэгдсэн байна.\n\nХөгжүүлэгчдэд энэ нь GGUF квантизацийг өөрөө тохируулах шаардлагагүй болгодог боловч бүх загвар, pack-ийн гүйцэтгэлийн бенчмарк README-д тодорхой харагдаагүй тул туршиж үзэх нь зүйтэй.",
+ "published": "2026-12-05T01:48:12Z",
+ "added": "2026-12-05T03:01:03Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 3
+}
