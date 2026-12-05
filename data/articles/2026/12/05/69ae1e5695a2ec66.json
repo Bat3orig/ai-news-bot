@@ -1,0 +1,17 @@
+{
+ "id": "69ae1e5695a2ec66",
+ "subtopic": "ai-devtools",
+ "source": "Hacker News",
+ "source_label": "Hacker News",
+ "url": "https://github.com/openai/mcpfs",
+ "image": "https://opengraph.githubassets.com/dc3ea9c6a3e4bca1c3604d00c07ef87613046a7de2eb7b0d680803fffbac8d37/openai/mcpfs",
+ "title": "OpenAI mcpfs: MCP Filesystem Tools",
+ "summary_en": "Article URL: https://github.com/openai/mcpfs Comments URL: https://news.ycombinator.com/item?id=50773105 Points: 102 # Comments: 51",
+ "title_mn": "OpenAI нээлттэй эхийн mcpfs төслийг танилцууллаа: MCP серверийг файл систем болгон холбох хэрэгсэл",
+ "summary_mn": "OpenAI-аас Model Context Protocol (MCP) серверүүдийг Linux FUSE болон virtio-fs ашиглан унших горимтой файл систем болгон холбох mcpfs хэрэгслийг танилцуулав. Ингэснээр MCP хэрэгслүүдийг энгийн Unix тушаалаар ажиллуулах боломжтой болно.",
+ "body_mn": "OpenAI нэг болон түүнээс дээш MCP (Model Context Protocol) серверүүдийг Linux дээр файл систем хэлбэрээр mount хийх боломжтой mcpfs нээлттэй эхийн туршилтын хэрэгслийг танилцууллаа. Энэхүү хэрэгсэл нь MCP серверүүдийн өгөгдөл, ур чадвар болон туслах хэрэгслүүдийг зөвхөн унших эрхтэй (read-only) систем болгон харуулдаг.\n\nХөгжүүлэгчид Linux FUSE ашиглан локал системдээ шууд холбох юм уу vhost-user virtio-fs протоколоор виртуал машин (VM) руу сервэрлэх боломжтой. Холбогдсон тус бүрийн хэрэгслийг энгийн Bash эсвэл shell тушаалаар нэрлэсэн параметр болон JSON оролттойгоор шууд дуудан ажиллуулж болно.\n\nТөслийг Rust хэл дээр бичсэн бөгөөд mcpfs-fusefs, mcpfs-virtiofs, mcpfs гэсэн гурван binary файлаас бүрдэнэ. Серверүүдийг залгах үед нэрсийн давхцлаас сэргийлэн автоматаар namespace угтвар залгадаг бөгөөд аюулгүй байдлын үүднээс HTTP bearer token-ийг зөвхөн HTTPS холболтоор дамжуулах шаардлагатай. Одоогоор энэ нь үйлдвэрлэлийн түвшинд бус туршилтын демо түвшинд байгааг анхааруулжээ.",
+ "published": "2026-12-05T13:06:08Z",
+ "added": "2026-12-05T22:00:57Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}
