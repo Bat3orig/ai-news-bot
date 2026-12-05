@@ -1,0 +1,17 @@
+{
+ "id": "697f7cc401c3495a",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/macos-ssh-post-quantum/",
+ "image": "https://images.flaviocopes.com/macos-ssh-post-quantum/og.jpg?v=4050ee6f",
+ "title": "Your Mac's SSH skips post-quantum key exchange: the one-line fix",
+ "summary_en": "macOS ships an OpenSSH config that forces plain elliptic-curve key exchange first. One line in ~/.ssh/config turns post-quantum key exchange back on.",
+ "title_mn": "Mac-ийн SSH post-quantum түлхүүр солилцоог нэг мөрөөр идэвхжүүлэх нь",
+ "summary_mn": "macOS-ийн системийн crypto.conf нь ecdh-sha2-nistp256-г эхэнд байрлуулдаг тул OpenSSH 10 ч post-quantum солилцоог алгасдаг. ~/.ssh/config-д нэг мөр нэмж энэ асуудлыг засах боломжтой. Гарын авлага нь шалгах аргыг мөн тайлбарлана.",
+ "body_mn": "Flavio Copes macOS дээрх SSH холболт post-quantum түлхүүр солилцоо ашиглахгүй байгааг анхаарууллаа. OpenSSH 10 суулгасан ч Apple-ийн /etc/ssh/crypto.conf файл нь ecdh-sha2-nistp256 алгоритмыг жагсаалтын эхэнд тавьдаг. Тиймээс серверт post-quantum дэмжлэг байсан ч Mac талаас классик алгоритм сонгогдоно.\n\nАсуудлын гол шалтгаан нь \"harvest now, decrypt later\" гэж нэрлэгддэг эрсдэл юм. Холболтын түлхүүр солилцоо quantum-safe биш бол одоо бичигдсэн encrypted SSH урсгалыг ирээдүйд тайлах боломжтой. Тиймээс түлхүүр солилцоо хамгийн түрүүнд шинэчлэгдэх ёстой.\n\nМлкем768x25519-sha256 болон sntrup761x25519-sha512 нь post-quantum алгоритмыг X25519-тэй хослуулсан hybrid арга юм. Зохиогч ~/.ssh/config-д KexAlgorithms-ийг тохируулах нэг мөрийн засварыг танилцуулж, ssh -vv эсвэл GitHub дээр туршиж шалгах аргыг өгсөн.\n\nХөгжүүлэгчдэд энэ нь Git болон VPS-д хамаарах аюулгүй байдлын энгийн тохиргоо юм. Шинэ сервер дээр хэдэн минут зарцуулахад л хангалттай.",
+ "published": "2026-12-05T11:00:00Z",
+ "added": "2026-12-05T15:00:53Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}

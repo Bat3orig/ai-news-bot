@@ -18,5 +18,65 @@
    "ai": "gemini:gemini-3.8-flash",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "b2341e29a315ba51",
+   "subtopic": "vibe-coding",
+   "source": "Flavio Copes",
+   "source_label": "Flavio Copes",
+   "url": "https://flaviocopes.com/gemini-notebooks/",
+   "image": "https://images.flaviocopes.com/gemini-notebooks/og.jpg?v=f8b62169",
+   "title": "A deep dive into Gemini Notebooks",
+   "summary_en": "A complete hands-on guide to Gemini Notebooks across gemini.google.com and notebook.google.com: sources, auto-labeling, Fast Research, surgical checkbox scoping, passage citations, all 8 Studio formats, sharing locks, and real workflows.",
+   "title_mn": "Gemini Notebooks: NotebookLM-ийг Gemini аппд хэрхэн ашиглах вэ",
+   "summary_mn": "Google-ийн Gemini Notebooks нь notebook.google.com болон gemini.google.com-д хоёр өөр интерфэйстэй боловч нэг notebook-ийг хуваалцдаг. Эх сурвалжаа өгөөд Gemini-г зөвхөн тэдгээр дээр тулгуурлуулах боломжтой. Туршилтын гарын авлага нь хэрэгцээтэй тохиргоо, хязгаарыг тайлбарлана.",
+   "body_mn": "Flavio Copes Gemini Notebooks-ийг хоёр газарт ашиглах арга, хязгаарыг туршсан тайлан нийтлэв. Notebook.google.com нь өмнө NotebookLM гэж нэрлэгддэг байсан бөгөөд 2026 оны 7-р сард нэрээ өөрчилсөн. Харин gemini.google.com-ийн зүүн талын цэсэнд Notebooks хэсэг нэмэгдсэн нь ижил notebook-уудтай холбогдоно.\n\nЭнгийн чат нь загварын ерөнхий мэдлэг болон вэб хайлтад тулгуурладаг бол Notebook нь таны өгсөн PDF, вэб хуудас, Google Docs, YouTube транскрипт, аудио файлуудаас хариулт гаргана. Ингэснээр загвар гадны таамаглал нэмэх эрсдэл багасна. Зохиогч 4 техникийн нийтлэлээс нэг notebook үүсгэж, Fast Research, эшлэл, Audio Overview, Mind Map, Flashcards зэрэг Studio гаралтуудыг туршсан.\n\nАнхаарах зүйл нь нууцлал. Notebook-д оруулсан эх файлуудыг Google-ийн генератив загваруудыг сургахад шbirbaар ашиглахгүй. Харин gemini.google.com дээрх чатын мессежүүд Keep Activity тохиргооноос хамаарна. Хэрэглэгч энэ хоёрыг ялган ойлгох хэрэгтэй.\n\nХөгжүүлэгчдэд энэ нь техникийн баримт бичиг, API docs, нийтлэлүүдээс асуулт асуух, кодын тайлбар бэлтгэх ажилд хэрэгтэй. Эхлээд жижиг notebook үүсгээд, өөрийн баримтаар эшлэлтэй хариулт авч үзэхийг зөвлөж байна.",
+   "published": "2026-12-05T09:00:00Z",
+   "added": "2026-12-05T15:00:53Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "697f7cc401c3495a",
+   "subtopic": "vibe-coding",
+   "source": "Flavio Copes",
+   "source_label": "Flavio Copes",
+   "url": "https://flaviocopes.com/macos-ssh-post-quantum/",
+   "image": "https://images.flaviocopes.com/macos-ssh-post-quantum/og.jpg?v=4050ee6f",
+   "title": "Your Mac's SSH skips post-quantum key exchange: the one-line fix",
+   "summary_en": "macOS ships an OpenSSH config that forces plain elliptic-curve key exchange first. One line in ~/.ssh/config turns post-quantum key exchange back on.",
+   "title_mn": "Mac-ийн SSH post-quantum түлхүүр солилцоог нэг мөрөөр идэвхжүүлэх нь",
+   "summary_mn": "macOS-ийн системийн crypto.conf нь ecdh-sha2-nistp256-г эхэнд байрлуулдаг тул OpenSSH 10 ч post-quantum солилцоог алгасдаг. ~/.ssh/config-д нэг мөр нэмж энэ асуудлыг засах боломжтой. Гарын авлага нь шалгах аргыг мөн тайлбарлана.",
+   "body_mn": "Flavio Copes macOS дээрх SSH холболт post-quantum түлхүүр солилцоо ашиглахгүй байгааг анхаарууллаа. OpenSSH 10 суулгасан ч Apple-ийн /etc/ssh/crypto.conf файл нь ecdh-sha2-nistp256 алгоритмыг жагсаалтын эхэнд тавьдаг. Тиймээс серверт post-quantum дэмжлэг байсан ч Mac талаас классик алгоритм сонгогдоно.\n\nАсуудлын гол шалтгаан нь \"harvest now, decrypt later\" гэж нэрлэгддэг эрсдэл юм. Холболтын түлхүүр солилцоо quantum-safe биш бол одоо бичигдсэн encrypted SSH урсгалыг ирээдүйд тайлах боломжтой. Тиймээс түлхүүр солилцоо хамгийн түрүүнд шинэчлэгдэх ёстой.\n\nМлкем768x25519-sha256 болон sntrup761x25519-sha512 нь post-quantum алгоритмыг X25519-тэй хослуулсан hybrid арга юм. Зохиогч ~/.ssh/config-д KexAlgorithms-ийг тохируулах нэг мөрийн засварыг танилцуулж, ssh -vv эсвэл GitHub дээр туршиж шалгах аргыг өгсөн.\n\nХөгжүүлэгчдэд энэ нь Git болон VPS-д хамаарах аюулгүй байдлын энгийн тохиргоо юм. Шинэ сервер дээр хэдэн минут зарцуулахад л хангалттай.",
+   "published": "2026-12-05T11:00:00Z",
+   "added": "2026-12-05T15:00:53Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "b5b085dc9846ab6c",
+   "subtopic": "vibe-coding",
+   "source": "Flavio Copes",
+   "source_label": "Flavio Copes",
+   "url": "https://flaviocopes.com/google-ai-ultra-gpus/",
+   "image": "https://images.flaviocopes.com/google-ai-ultra-gpus/og.jpg?v=baf8aa3f",
+   "title": "Running cloud GPUs with Google AI Ultra",
+   "summary_en": "Google AI Ultra bundles 2,000 monthly Colab compute units plus $40 or $100 in Google Cloud credits. What GPUs you can run, the 24-hour session catch, and how to drive them from your terminal.",
+   "title_mn": "Google AI Ultra-ийн Colab GPU эрх: 96 GB Blackwell хэдэн өдөр ажиллах вэ",
+   "summary_mn": "Google AI Ultra нь 2,000 Colab compute unit болон тусдаа Google Cloud кредит өгдөг. Migel Tissera-ийн тооцоогоор RTX PRO 6000 GPU 9-10 өдөр тасралтгүй ажиллаж болно. Гарын авлага нь тооцооны арга болон анхаарах хязгаарыг тайлбарлана.",
+   "body_mn": "Flavio Copes Google AI Ultra-ийн GPU эрхийг шалгахаар Migel Tissera-ийн X дээрх мэдээллийг шалгалаа. Тэрээр 96 GB Blackwell GPU дээр 27B BF16 загварыг 262K контекстээр ажиллуулж, зургаан минут тутамд нэг compute unit зарцуулсан тухай тайлагнасан.\n\nUltra нь хоёр тусдаа кредит пултай. Нэгдүгээрт, Ultra 5x (99.99 доллар/сар) ба Ultra 20x (199.99 доллар/сар) хоёулаа сард 2,000 Colab compute unit өгдөг. Хоёрдугаарт, Google Developer Program-ын дамжуулан сард 40 эсвэл 100 долларын Google Cloud кредит олгоно. Энэ кредит Compute Engine, Cloud Run GPU, Vertex AI, Gemini API зэрэгт хэрэглэгдэнэ.\n\nColab нь GPU-г compute unit-оор цагийн үнээр тооцдог. Зохиогчийн тооцоолол: 10 CU/цаг бол 2,000 unit нь 200 цаг буюу 8.3 хоног болно. Харин 8.5-9 CU/цагаар 9-10 хоног болж, Migel-ийн тооцоотой таарч байна. Гэхдээ \"тасралтгүй\" гэдэг нь бодит хязгаар дээр тулгуурладаг тул тохиргооны хязгаарыг сайтар уншиж байх хэрэгтэй.\n\n96 GB VRAM нь 27B-32B загварыг BF16-аар бүтэн ажиллуулах, 70B+ загварыг 4 эсвэл 8 битээр квантлахад хангалттай. vLLM эсвэл Ollama-тай хослуулбал SSH-ээр хувийн OpenAI-тай төстэй API ажиллуулж болно. Хөгжүүлэгчдэд энэ нь локал GPU-гүй үед туршилт хийх боломжтой хямд арга юм.",
+   "published": "2026-12-05T14:00:00Z",
+   "added": "2026-12-05T15:00:53Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
  }
 ]

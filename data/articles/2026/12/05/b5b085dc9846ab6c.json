@@ -1,0 +1,17 @@
+{
+ "id": "b5b085dc9846ab6c",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/google-ai-ultra-gpus/",
+ "image": "https://images.flaviocopes.com/google-ai-ultra-gpus/og.jpg?v=baf8aa3f",
+ "title": "Running cloud GPUs with Google AI Ultra",
+ "summary_en": "Google AI Ultra bundles 2,000 monthly Colab compute units plus $40 or $100 in Google Cloud credits. What GPUs you can run, the 24-hour session catch, and how to drive them from your terminal.",
+ "title_mn": "Google AI Ultra-ийн Colab GPU эрх: 96 GB Blackwell хэдэн өдөр ажиллах вэ",
+ "summary_mn": "Google AI Ultra нь 2,000 Colab compute unit болон тусдаа Google Cloud кредит өгдөг. Migel Tissera-ийн тооцоогоор RTX PRO 6000 GPU 9-10 өдөр тасралтгүй ажиллаж болно. Гарын авлага нь тооцооны арга болон анхаарах хязгаарыг тайлбарлана.",
+ "body_mn": "Flavio Copes Google AI Ultra-ийн GPU эрхийг шалгахаар Migel Tissera-ийн X дээрх мэдээллийг шалгалаа. Тэрээр 96 GB Blackwell GPU дээр 27B BF16 загварыг 262K контекстээр ажиллуулж, зургаан минут тутамд нэг compute unit зарцуулсан тухай тайлагнасан.\n\nUltra нь хоёр тусдаа кредит пултай. Нэгдүгээрт, Ultra 5x (99.99 доллар/сар) ба Ultra 20x (199.99 доллар/сар) хоёулаа сард 2,000 Colab compute unit өгдөг. Хоёрдугаарт, Google Developer Program-ын дамжуулан сард 40 эсвэл 100 долларын Google Cloud кредит олгоно. Энэ кредит Compute Engine, Cloud Run GPU, Vertex AI, Gemini API зэрэгт хэрэглэгдэнэ.\n\nColab нь GPU-г compute unit-оор цагийн үнээр тооцдог. Зохиогчийн тооцоолол: 10 CU/цаг бол 2,000 unit нь 200 цаг буюу 8.3 хоног болно. Харин 8.5-9 CU/цагаар 9-10 хоног болж, Migel-ийн тооцоотой таарч байна. Гэхдээ \"тасралтгүй\" гэдэг нь бодит хязгаар дээр тулгуурладаг тул тохиргооны хязгаарыг сайтар уншиж байх хэрэгтэй.\n\n96 GB VRAM нь 27B-32B загварыг BF16-аар бүтэн ажиллуулах, 70B+ загварыг 4 эсвэл 8 битээр квантлахад хангалттай. vLLM эсвэл Ollama-тай хослуулбал SSH-ээр хувийн OpenAI-тай төстэй API ажиллуулж болно. Хөгжүүлэгчдэд энэ нь локал GPU-гүй үед туршилт хийх боломжтой хямд арга юм.",
+ "published": "2026-12-05T14:00:00Z",
+ "added": "2026-12-05T15:00:53Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}
