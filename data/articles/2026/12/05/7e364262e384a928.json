@@ -1,0 +1,17 @@
+{
+ "id": "7e364262e384a928",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/vercel-drives-now-supports-named-snapshots",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/4yCs79JWHzZqjiZ2njzxI/162c26a083ba9e823778bf57e3d22c64/image__86_.png",
+ "title": "Vercel Drives now supports named snapshots",
+ "summary_en": "You can now create named snapshots of a Vercel Drive . Each one is a read-only copy of the drive's contents at the moment you create it. Later writes to the drive don't change it. You can mount the snapshot in multiple sandboxes at once, or fork it into a new writable drive to continue from that point. Until now, a drive snapshot lasted only as long as the sandbox that mounted it. drive.snapshot() still works that way. With Vercel CLI 68.3.0 or later, run: Update @vercel/drives and @vercel/sandbox for TypeScript, or vercel-drives and vercel-sandbox for Python, then run: Each named snapshot…",
+ "title_mn": "Vercel Drives нэртэй snapshot хийх боломжтой боллоо",
+ "summary_mn": "Vercel Drives дээр өгөгдлийг хүссэн үедээ нэртэй snapshot болгон хадгалж, олон sandbox-д зэрэг унших эсвэл шинэ drive болгон салгах боломжтой боллоо. Энэ боломж CLI болон TypeScript, Python SDK-д нэмэгдсэн байна.",
+ "body_mn": "Vercel тавцан Vercel Drives бүтээгдэхүүндээ зориулан нэртэй snapshot (named snapshots) үүсгэх дэмжлэгийг нэвтрүүллээ. Энэ нь тухайн үеийн драйвын агуулгыг зөвхөн унших боломжтой хуулбар болгон хадгалдаг бөгөөд цаашдын өөрчлөлтүүд түүнд нөлөөлөхгүй.\n\nУг snapshot-ийг хэд хэдэн sandbox-д нэгэн зэрэг унших төлөвт холбох эсвэл түүнээс салаалж шинэ бичигдэх драйв (fork) үүсгэн ашиглах боломжтой. Өмнө нь драйвын snapshot зөвхөн түүнийг холбосон sandbox-ийн ажиллах хугацаанд л хадгалагддаг байсан юм.\n\nХөгжүүлэгчид үүнийг Vercel CLI болон шинэчлэгдсэн TypeScript (@vercel/drives, @vercel/sandbox), Python (vercel-drives, vercel-sandbox) SDK-уудаар ашиглаж болно. Snapshot бүр ашигласан хэмжээгээрээ драйв санах ой гэж тооцогдон төлбөр авах бөгөөд Hobby, Pro, Enterprise зэрэг бүх багцад нээлттэй болжээ.",
+ "published": "2026-12-04T20:00:00Z",
+ "added": "2026-12-05T00:30:47Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}
