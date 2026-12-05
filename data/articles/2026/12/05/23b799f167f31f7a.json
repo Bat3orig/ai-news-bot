@@ -1,0 +1,17 @@
+{
+ "id": "23b799f167f31f7a",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/mcp-vs-direct-api/",
+ "image": "https://images.flaviocopes.com/mcp-vs-direct-api/og.jpg?v=82709a9a",
+ "title": "MCP vs direct API integrations (and CLIs): when each one wins",
+ "summary_en": "Compare direct HTTP APIs, local CLIs, and MCP servers with real latency and token benchmarks, auth and versioning tradeoffs, and a practical decision guide.",
+ "title_mn": "MCP vs шууд API ба CLI: AI агентаа гадаад системтэй хэрхэн холбох вэ?",
+ "summary_mn": "AI агентыг гадаад системүүдтэй холбоход MCP протокол, шууд API дуудлага эсвэл CLI сонгохын инженерийн ялгаа, токен зарцуулалт болон хурдны хэмжилтийн дүнг нийтэлжээ.",
+ "body_mn": "AI агент бүтээхэд гадаад системтэй холбох гурван гол сонголт бий: шууд HTTP API дуудах, CLI команд ажиллуулах эсвэл MCP сервер ашиглах. Олон хөгжүүлэгчид MCP-г автоматаар сонгож эхэлсэн ч зарим тохиолдолд нүсэр сервер нь контекст цонхны гуравны нэгийг дангаараа эзлэх сул талтай байдаг тул инженерчлэлийн хувьд зөв харьцуулалт хийх нь чухал юм.\n\nХэрэв та өөрийн аппликэйшн дотор ганцхан AI агент ажиллуулж байгаа бол (M=1) MCP-ийн нэмэлт протокол, JSON-RPC дамжуулалт хэрэггүй. Учир нь таны бэкэнд шууд өгөгдлийн сан, дотоод үйлчилгээнүүдийнхээ API-тай харьцах нь latency багатай, токен бага зарцуулдаг бөгөөд код удирдах шат дамжлагыг хэмнэдэг.\n\nХарин Claude Code, Cursor, Codex зэрэг олон төрлийн AI хэрэгсэл (M > 1) нэгэн зэрэг танай өгөгдөл, хэрэгслүүдийг дуудах шаардлагатай үед л MCP-ийн M+N давуу тал бүрэн гарч ирнэ. Иймд өөрийн систем доторх энгийн холболтод шууд typed функц бүхий API ашиглаж, өөр өөр агент, редакторуудын дунд хуваалцах хэрэгслүүддээ л MCP нэвтрүүлэхийг зөвлөж байна.",
+ "published": "2026-12-05T08:00:00Z",
+ "added": "2026-12-05T08:31:00Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}
