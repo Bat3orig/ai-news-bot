@@ -1,0 +1,17 @@
+{
+ "id": "824e07efc4672f1b",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/qwen4-35b-a3b/",
+ "image": "https://images.flaviocopes.com/qwen4-35b-a3b/og.jpg?v=cc9dee09",
+ "title": "A deep dive into Qwen4-35B-A3B",
+ "summary_en": "Run Alibaba's Qwen4-35B-A3B locally on an Apple silicon Mac with Ollama, test its real speed, memory, coding, vision, and tool calls, and see how its hybrid 1M-context architecture and SSD n-gram table work.",
+ "title_mn": "Qwen4-35B-A3B загварыг дотоод орчинд ашиглах нь",
+ "summary_mn": "Alibaba-гийн гаргасан Qwen4-35B-A3B загварыг Ollama ашиглан локал Mac дээрээ хэрхэн ажиллуулж, код бичих болон бусад сорилуудад туршсан тухай дэлгэрэнгүй.",
+ "body_mn": "Alibaba компани Qwen4-35B-A3B загварыг гаргаснаар хөгжүүлэгчид өөрсдийн компьютер дээрээ өндөр хүчин чадалтай AI загварыг ашиглах боломжтой болсон юм. Энэхүү загвар нь 35 тэрбум параметр бүхий MoE архитектуртай бөгөөд токенийн тоогоор ердөө 3 тэрбум орчим нь идэвхждэг байна.\n\nApple Silicon дээр Ollama ашиглан энэхүү загварыг татаж ажиллуулахад 48 GB санах ойтой Mac Pro дээр ердөө 24 GB санах ой шаардаж, секундэд 60-77 токен боловсруулах хурдыг үзүүлжээ. Энэ нь локал орчинд хурдан бөгөөд чанартай код бичих, логик алдаа шалгах зэрэг ажлуудад маш үр дүнтэй хувилбар болж байна.\n\nХөгжүүлэгчид Ollama v0.40.21 болон түүнээс дээш хувилбарыг суулган ollama pull qwen4 команчаар татаж авч ашиглах боломжтой. Мөн num_ctx: 8192 тохиргоог ашиглан JavaScript кодын алдаа шалгах болон бусад нарийн төвөгтэй даалгавруудыг локал орчинд амжилттай гүйцэтгэх боломжтой юм.",
+ "published": "2026-12-05T18:00:00Z",
+ "added": "2026-12-05T20:00:52Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}
