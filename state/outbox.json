@@ -98,5 +98,25 @@
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "5e5cb79e8bcd0874",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "TestingCatalog AI News",
+   "url": "https://www.testingcatalog.com/anthropic-tests-new-opus-next-and-sonnet-next-checkpoints/",
+   "image": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/12/HYt8flGa8AAaHvI.jpeg",
+   "title": "Anthropic tests new Opus Next and Sonnet Next checkpoints",
+   "summary_en": "Anthropic rolled out newer Opus Next and Sonnet Next checkpoints to testers, while a new chart shows an internal model scoring 186.3 against Fable 5.2.",
+   "title_mn": "Anthropic шинэ Opus Next болон Sonnet Next хувилбаруудаа нууцаар туршиж эхэлжээ",
+   "summary_mn": "Anthropic-ийн дараагийн үеийн Claude загварууд stealth горимд туршигдаж байгаа бөгөөд Opus Next болон Sonnet Next хувилбарууд өмнөх загваруудаасаа илүү өндөр гүйцэтгэл, токен хэмнэлт үзүүлж байна. Шинэ Sonnet хувилбар нь 10,000 гаруй мөр кодоос бүрдэх цогц төслийг амжилттай үүсгэсэн байна.",
+   "body_mn": "Anthropic дараагийн үеийн Claude загварууд буюу хэрэглэгчдийн нэрлэж буйгаар Opus 5.6 болон Sonnet 5.6 хувилбаруудаа stealth горимд цөөн тооны хэрэглэгчдэд туршиж эхэлсэн байна. Туршигчдын мэдээлснээр шинэ Opus Next хувилбар нь өмнөх загваруудаасаа токен ашиглалтын хувьд хавьгүй үр дүнтэй болсон бөгөөд бүтээлч даалгавар, 3D дүрслэл дээр өндөр ур чадвар харуулж байна.\n\nТүүнчлэн Sonnet Next загвар нь кодын төсөл дээр онцгой сайн ажиллаж буйг туршигчид онцолжээ. Тухайлбал, шинэ Sonnet нь өөрийн WebGPU рендерэр бүхий 59 файл, 10,000 гаруй мөр код бүхий цогц бүтцийг үүсгэж чадсан бөгөөд 3D болон vision даалгавруудад Opus 5.5-аас ч хурдан, илүү үр дүнтэй ажиллаж байна.\n\nЭдгээр загварын туршилт одоогоор хязгаарлагдмал хүрээнд өдөр бүр сэлгэгдэн хийгдэж байна. Anthropic-ийн дотоод чадамжийн индекс дээрх онооны өсөлтөөс харахад эдгээр шинэ загварууд албан ёсоор 12-р сарын сүүл эсвэл 1-р сарын эхээр олон нийтэд танилцуулагдах магадлалтай байна.",
+   "published": "2026-12-05T14:30:26Z",
+   "added": "2026-12-05T17:00:54Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 4
+  }
  }
 ]
