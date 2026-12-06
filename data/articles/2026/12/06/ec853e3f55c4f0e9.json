@@ -1,0 +1,17 @@
+{
+ "id": "ec853e3f55c4f0e9",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/wacrm",
+ "image": "https://opengraph.githubassets.com/1/arnasdon/wacrm",
+ "title": "Self-hosted WhatsApp CRM on the official Business API, MIT-licensed",
+ "summary_en": "If you've ever looked at per-seat pricing for a hosted WhatsApp CRM and quietly closed the tab, you're not alone. The math gets ugly fast once you add a few agents, and even when you pay, your customer conversations live on someone else's servers. wacrm takes a different approach: it's an MIT-licens... GitHub Repository: https://github.com/arnasdon/wacrm",
+ "title_mn": "wacrm: WhatsApp Business API дээр суурилсан self-hosted CRM",
+ "summary_mn": "wacrm нь WhatsApp Business API болон Next.js, Supabase дээр бүтээгдсэн, өөрөө байршуулах боломжтой MIT лицензтэй харилцагчийн удирдлагын систем юм.",
+ "body_mn": "WhatsApp платформоор дамжуулан үйлчлүүлэгчидтэйгээ харилцдаг багуудад зориулсан wacrm нь үүлэн суурьтай үйлчилгээний төлбөрөөс зайлсхийж, өөрийн сервер дээр бүрэн хяналттай ажиллуулах боломжийг олгодог open-source CRM систем юм. Энэ нь Next.js 16 болон Supabase (Postgres) дээр суурилсан байна.\n\nСистем нь олон агент нэг дугаараар харилцах боломжтой shared inbox, Kanban борлуулалтын шугам, автоматжуулалтын модуль зэргийг багтаасан. Түүнчлэн OpenAI эсвэл Anthropic-ийн түлхүүрийг ашиглан хиймэл оюун ухааны тусламжаар хариу өгөх функцтэй бөгөөд хэрэглэгчийн өгөгдөл гуравдагч талын сервер рүү явахгүйгээр өөрийн мэдээллийн санд хадгалагддаг.\n\nКомпаниуд хэрэглэгчийн харилцаагаа үүлэн үйлчилгээний сар тутмын өндөр төлбөргүйгээр, өөрсдийн дэд бүтцэд найдвартай удирдах зорилгоор энэхүү системийг ашиглах бүрэн боломжтой.",
+ "published": "2026-12-06T05:52:46Z",
+ "added": "2026-12-06T07:00:52Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

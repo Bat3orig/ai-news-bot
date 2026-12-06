@@ -1,0 +1,17 @@
+{
+ "id": "302b56fc34ac1dc3",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/mountpoint-s3",
+ "image": "https://opengraph.githubassets.com/1/awslabs/mountpoint-s3",
+ "title": "Mount Amazon S3 buckets as a local file system for high read throughput",
+ "summary_en": "You've got terabytes of data sitting in Amazon S3, and your application wants to read it like it's just a bunch of files on disk. Downloading everything first feels wasteful, and rewriting your code to speak the S3 API feels like a chore. Mountpoint for Amazon S3, an open-source project from AWS Lab... GitHub Repository: https://github.com/awslabs/mountpoint-s3",
+ "title_mn": "Mountpoint for Amazon S3: S3 санах ойг локал файлын систем болгох нь",
+ "summary_mn": "AWS Labs-аас гаргасан Mountpoint for Amazon S3 нь S3 санах ойн хуටлтуудыг локал файлын систем байдлаар холбож, стандарт файлын үйлдлүүдээр өндөр хурдаар унших боломжийг олгодог.",
+ "body_mn": "Amazon S3 дээрх асар их хэмжээний өгөгдлийг локал диск дээрх файл шиг шууд уншиж ашиглах шаардлагатай үед өгөгдлийг бүтнээр нь татаж авах нь ихээхэн нөөц шаарддаг. AWS Labs-ын хөгжүүлж буй Mountpoint for Amazon S3 нь энэхүү асуудлыг шийдвэрлэж, S3 сторейжийг локал файлын систем хэлбэрээр холбох боломжийг олгодог open-source үйлчлүүлэгч юм.\n\nЭнэхүү хэрэгсэл нь өгөгдлийг өндөр хурдаар унших шаардлагатай дата боловсруулалт болон аналитик аппликейшнүүдэд зориулагдсан. Стандарт open болон read үйлдлүүдийг S3 API руу автоматаар хөрвүүлдэг тул хөгжүүлэгчид кодоо өөрчлөх шаардлагагүйгээр S3 санах ойтой ажиллах боломжтой болно.\n\nГэсэн хэдий ч энэ нь бүрэн POSIX файлын систем биш бөгөөд файл доторх өгөгдлийг шууд засварлахад (in-place edits) зориулагдаагүй болохыг төслийн баримт бичигт онцолжээ. Linux болон Ubuntu системүүдэд хялбархан суулгаж ашиглах боломжтой уг хэрэгсэл нь дата инженерүүдэд чухал нэмэлт юм.",
+ "published": "2026-12-06T05:53:54Z",
+ "added": "2026-12-06T07:00:52Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

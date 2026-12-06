@@ -1,0 +1,17 @@
+{
+ "id": "732ebed28637cd9e",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/unlimited-svg",
+ "image": "https://opengraph.githubassets.com/1/baidu/unlimited-svg",
+ "title": "Redrawing any image as editable SVG with 0.5B active parameters",
+ "summary_en": "You've probably tried getting a model to reproduce an image as SVG and watched it choke somewhere past a few thousand tokens—or cough up shapes that look nothing like what you fed it. Vectorizing a complex image is one of those tasks that sounds simple until you see the token counts. Baidu's [Unlimi... GitHub Repository: https://github.com/baidu/unlimited-svg",
+ "title_mn": "Unlimited-SVG: Зураг боловсруулах болон векторжуулах open-source загвар",
+ "summary_mn": "Baidu компани дурын зургийг засварлаж болох SVG формат руу хувиргадаг 0.5 тэрбум идэвхтэй параметр бүхий Unlimited-SVG загварыг гаргажээ. Энэ нь DeepSeek-OCR дээр суурилж, их хэмжээний визуал өгөгдлийг шахаж ажилладаг юм.",
+ "body_mn": "Хиймэл оюун ухааны загваруудаар зургийг SVG формат руу хөрвүүлэхэд олон мянган токен шаардагдаж удааширдаг асуудлыг шийдвэрлэх зорилгоор Baidu компани Unlimited-SVG төслийг бүтээжээ. Тус загвар нь ердөө 0.5 тэрбум идэвхтэй параметр ашиглан дурын зургийг бүрэн засварлах боломжтой вектор зураг болгон хувиргадаг байна.\n\nЭнэхүү төсөл нь оролт болон гаралт гэсэн хоёр талаас нь токений хэмжээг эрс багасгасан онцлогтой. Тухайлбал, DeepEncoder технологийн тусламжтайгаар 2048x2048 нягтралтай зургийг ердөө 1024 визуал токен болгон шахаж, нарийн деталь болон координатын мэдээллийг хадгалдаг. Ингэснээр загвар удаашрахгүйгээр бодит хугацаанд SVG код үүсгэх боломжтой болж байна.\n\nХөгжүүлэгчид уг загварыг орон нутгийн төхөөрөмж дээрээ ажиллуулах боломжтой бөгөөд Hugging Face дээр baidu/Unlimited-SVG нэртэйгээр байршжээ. Зургийн төрлөөс шалтгаалан температур тохируулах зааварчилгааг дагаснаар диаграмм болон гэрэл зургийг өндөр нарийвчлалтайгаар хөрвүүлэх боломж бүрддэг.\n\nПрограм хангамжийн инженерүүд болон дизайны автоматжуулалт хийдэг хүмүүст энэхүү хэрэгсэл нь API үйлчилгээнээс хамааралгүйгээр их хэмжээний зургийг векторжуулах үр дүнтэй шийдэл болж байна.",
+ "published": "2026-12-06T05:50:24Z",
+ "added": "2026-12-06T07:00:52Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
