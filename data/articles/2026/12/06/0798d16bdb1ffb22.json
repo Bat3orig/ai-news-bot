@@ -1,0 +1,17 @@
+{
+ "id": "0798d16bdb1ffb22",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/tui/",
+ "image": "https://images.flaviocopes.com/tui/og.jpg?v=4e3911ea",
+ "title": "How to build native TypeScript terminal apps with tui",
+ "summary_en": "Build fast terminal interfaces in TypeScript with Vercel Labs' tui, test them without a terminal, wire up one-line MCP control, and compile to native binaries with scriptc.",
+ "title_mn": "TypeScript-ээр терминал апп бүтээх tui болон scriptc хэрэгслүүд",
+ "summary_mn": "Vercel Labs-аас Node.js-д зориулсан ямар ч хамааратгүй tui TypeScript сан болон scriptc компиляторыг гаргалаа. Энэ нь кодоо шууд native бинар файл болгож хөрвүүлэхээс гадна AI агент руу холбох MCP дэмжлэгтэй.",
+ "body_mn": "Vercel Labs-ын бүтээсэн tui сан нь ямар нэгэн нэмэлт хамааралгүйгээр шууд TypeScript ашиглан терминал программ бүтээх боломжийг олгож байна. Энэ нь React-ийн виртуал DOM-ийг дуурайхын оронд шууд зурах модель ашиглан дэлгэцийг маш хурдан бөгөөд үр ашигтайгаар ачаалдаг юм.\n\nХөгжүүлэгчид tui болон scriptc-г ашиглан өөрийн TypeScript файлуудыг Node.js болон V8 хөдөлгүүргүйгээр хэдхэн мегабайт хэмжээтэй native бинар файл болгон хөрвүүлэх боломжтой. Мөн run аппликейшнд ганцхан мөр код нэмэхэд л таны терминал программ AI агентуудад зориулсан MCP сервер болж хувирна.\n\nЭнэхүү хэрэгсэл нь Node.js 24 болон түүнээс дээш хувилбар дээр шууд ажиллах ба spring анимация, инлайн сануулга, хэсэгчилсэн тест зэрэг боломжуудыг өгдөг. Терминал апп хөгжүүлж буй хөгжүүлэгчдэд энэхүү хэрэгсэл нь ажлаа хөнгөвчилж, AI агентуудтай шууд холбогдох шинэ боломжийг нээж өгч байна.",
+ "published": "2026-12-06T07:00:00Z",
+ "added": "2026-12-06T07:30:46Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}
