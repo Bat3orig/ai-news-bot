@@ -1,0 +1,17 @@
+{
+ "id": "e990b4643504807c",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/openbot-antigravity/",
+ "image": "https://images.flaviocopes.com/openbot-antigravity/og.jpg?v=ce0f2b35",
+ "title": "How to run Google Antigravity inside OpenBot safely",
+ "summary_en": "Set up OpenBot with Google Antigravity over ACP without breaking Google's Terms of Service, switch unattended routines to a Gemini API key, and trigger agents from openbot-cli or webhooks.",
+ "title_mn": "OpenBot дээр Google Antigravity-г дүрэм зөрчихгүйгээр хэрхэн аюулгүй ажиллуулах вэ",
+ "summary_mn": "Google Antigravity-г OpenBot-той холбож ашиглахдаа дансаа хаалгахгүй байх тохиргооны заавар гарлаа. Google-ийн үйлчилгээний нөхцөлийн дагуу ACP протокол болон албан ёсны agy CLI-г ашиглан macOS дээр хэрхэн тохируулахыг тайлбарлажээ.",
+ "body_mn": "OpenBot нь хөгжүүлэгчдэд Codex, Claude Code, Google Antigravity зэрэг хэрэгслүүдийг өөрийн ажлын талбар, тусдаа хөтөч, санах ойтой байнгын туслах агент болгон ажиллуулах боломж олгодог локал апп юм. Гэвч Google AI төлбөртэй багцаа гуравдагч системтэй холбох үед хэрэглэгчийн эрх хаагдах эрсдэлээс хэрхэн сэргийлэх нь чухал асуудал болдог.\n\nGoogle-ийн шинэчлэгдсэн нөхцөлөөр албан ёсны agy CLI-г өөрчлөлтгүйгээр Agent Client Protocol (ACP) ашиглан удирдах эсвэл agy -p горимоор дэд агент болгон дуудахыг зөвшөөрдөг. Харин OAuth токеныг нь сугалан авч Google-ийн дотоод endpoint-ууд руу шууд хандах, эсвэл хувийн эрхээ дундаа хуваалцаж прокси үүсгэхийг хатуу хориглодог бөгөөд OpenBot-ийн antigravity интеграц нь эдгээр заагийг нарийн баримталж ажилладаг байна.\n\nХөгжүүлэгчид macOS дээр OpenBot-ийг суулгасны дараа ~/.local/bin/agy замд байгаа agy binary-тайгаа холбох эсвэл OpenBot дотроос санал болгож буй хувилбарыг шууд татаж авах боломжтой. Үүний дараа ACP authenticate дуудлагаар Google бүртгэлээрээ нэвтэрснээр Gemini 4 Neon зэрэг багцынхаа шилдэг моделиудыг дансаа эрсдэлд оруулахгүйгээр ашиглаж эхлэх боломжтой.",
+ "published": "2026-12-06T09:20:00Z",
+ "added": "2026-12-06T09:30:47Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}
