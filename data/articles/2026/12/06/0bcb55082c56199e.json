@@ -1,0 +1,17 @@
+{
+ "id": "0bcb55082c56199e",
+ "subtopic": "gh-python",
+ "source": "GitHub Trending Python",
+ "source_label": "GitHub Trending Python",
+ "url": "https://github.com/jundot/omlx",
+ "image": "https://opengraph.githubassets.com/b28aee590ed77972e237af68b9e805a68803c78da02f8800535b3fb9283d2355/jundot/omlx",
+ "title": "jundot/omlx",
+ "summary_en": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar https://omlx.ai oMLX LLM inference, optimized for your Mac Continuous batching and tiered KV caching, managed directly from your menu bar. junkim.dot@gmail.com · https://omlx.ai/me Install · Quickstart · Features · Models · CLI Configuration · Benchmarks · oMLX.ai English · 中文 · 한국어 · 日本語 · Italiano Every LLM server I tried made me choose between convenience and control. I wanted to pin everyday models in memory, auto-swap heavier ones on demand, set context limits - and manage it…",
+ "title_mn": "jundot/omlx: Mac хэрэглэгчдэд зориулсан оновчтой LLM inference сервер болон менежер",
+ "summary_mn": "oMLX нь Apple Silicon Mac компьютер дээр LLM загваруудыг ажиллуулахад зориулагдсан, цэсний мөрөөс шууд удирддаг inference сервер юм. Энэ нь тасралтгүй багцлалт болон KV кэшийг санах ой болон SSD хооронд хуваарилан хадгалах замаар локал загваруудын хурдыг эрс сайжруулдаг.",
+ "body_mn": "oMLX бол хөгжүүлэгчдэд зориулж локал орчинд хиймэл оюун ухааны загваруудыг үр дүнтэй ажиллуулах зорилготой шинэ хэрэгсэл юм. Энэ нь өдөр тутмын загваруудыг санах ойд тогтмол байрлуулж, шаардлагатай үед хүнд загваруудыг автоматаар солих боломжийг олгодог бөгөөд бүх удирдлагыг macOS-ийн цэсний мөрөөс хийдэг.\n\nУг хэрэгслийн гол давуу тал нь KV кэшийг халуун санах ой болон хүйтэн SSD түвшинд хадгалдаг явдал юм. Ингэснээр ярианы үеэр контекст өөрчлөгдсөн ч өмнөх бүх кэш хадгалагдаж үлдэх бөгөөд Claude Code зэрэг хэрэгслүүдээр дамжуулан код бичихэд локал LLM-ийг бодит утгаар нь ашиглах боломж бүрддэг.\n\nmacOS 15.0 болон Apple Silicon (M1-M5) төхөөрөмжүүдийг дэмждэг бөгөөд OpenAI-тэй нийцтэй API endpoint болон вэб хяналтын самбарыг санал болгодог. Python болон Homebrew ашиглан хялбархан суулгаж ашиглах боломжтой.",
+ "published": "2026-12-06T11:30:47Z",
+ "added": "2026-12-06T11:30:47Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}

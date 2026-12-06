@@ -1,0 +1,17 @@
+{
+ "id": "dd029b010a71aadf",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/deadbolt/",
+ "image": "https://images.flaviocopes.com/deadbolt/og.jpg?v=cb8c0f99",
+ "title": "How to use Deadbolt, a peer-to-peer password manager in Rust",
+ "summary_en": "Install Anomaly's Deadbolt on macOS or Linux, pair devices over iroh with no cloud account, run commands with brokered secrets, send one-time links, and connect AI agents over MCP.",
+ "title_mn": "Rust хэл дээр бичигдсэн peer-to-peer Deadbolt нууц үгийн менежөрийг хэрхэн ашиглах вэ",
+ "summary_mn": "Anomaly багийн хөгжүүлж буй Deadbolt нь төв сервергүйгээр iroh протокол ашиглан төхөөрөмжүүдийг хооронд нь шууд холбодог нээлттэй эх сурвалжтай нууц үгийн менежер юм. Энэхүү хэрэгсэл нь нууц үгийн сан болон API түлхүүрүүдийг терминалаас удирдах боломжийг олгодог.",
+ "body_mn": "Ихэнх нууц үгийн менежерүүд хэрэглэгчдийн өгөгдлийг сервер дээрээ хадгалдаг бол Rust хэл дээр бичигдсэн Deadbolt нь төв сервергүйгээр шууд төхөөрөмж хооронд синк хийх боломжийг олгодог. Энэ нь MIT лицензтэй бөгөөд iroh протокол ашиглан ажилладаг.\n\nСуулгахын тулд terminal дээр DEADBOLT_CHANNEL=dev гэж тохируулан суулгах скриптийг ажиллуулах бөгөөд Apple Silicon Mac дээр Apple Secure Enclave-тай холбогдох deadbolt болон deadbolt-enclave хоёр бинар файл суурилдаг. Одоогоор альфа шатандаа яваа ч CLI болон нууц үг солилцох архитектур нь хөгжүүлэгчдийн анхаарлыг татаж байна.\n\nАнх удаа ашиглахдаа 'deadbolt init' командаар профайл үүсгэж, локал нууц үг оноох ба гарч ирсэн 24 үг бүхий recovery kit-ийг хадгалж үлдэх ёстой. Ингэснээр ямар нэгэн клоуд серверт найдахгүйгээр төхөөрөмжүүд хоорондоо найдвартай мэдээллээ солилцох боломж бүрдэнэ.",
+ "published": "2026-12-06T11:00:00Z",
+ "added": "2026-12-06T11:30:47Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
