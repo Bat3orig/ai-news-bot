@@ -1,0 +1,17 @@
+{
+ "id": "f467429bcf4bd658",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/v",
+ "image": "https://opengraph.githubassets.com/1/vlang/v",
+ "title": "V compiles itself in under a second and has no null",
+ "summary_en": "You've probably spent more time waiting for a compiler than you'd like to admit. Maybe you've also spent an afternoon tracking down a null pointer exception that shouldn't have been possible in the first place. V is a programming language built around the idea that both of those problems are avoidab... GitHub Repository: https://github.com/vlang/v",
+ "title_mn": "V програмчлалын хэл: Секундэд 110 мянгаас дээш мөр компиляц хийдэг хэл",
+ "summary_mn": "V нь статик төрөлжүүлэлттэй, Null утгагүй, секундэд өөрийгөө компиляц хийх чадвартай шинэ програмчлалын хэл юм. Уг төсөл нь хөгжүүлэгчдэд хурдан бөгөөд аюулгүй байдлыг санал болгодог.",
+ "body_mn": "V хэл нь програм хангамжийн хөгжүүлэлтийн явцыг хурдасгах зорилгоор бүтээгдсэн бөгөөд секундэд 110 мянгаас дээш мөр код боловсруулах хүчин чадалтай. Гол backend нь хүнд уншигдахуйц C хэл рүү хөрвөдөг тул C-тэй дүйцэхүйц өндөр гүйцэтгэлтэй ажилладаг.\n\nТус хэлэнд Null утга, глобал хувьсагч байхгүй ба үндсэн тохиргоогоороо өөрчлөгддөггүй (immutable) байхаар шийдэгдсэн нь олон төрлийн алдаанаас сэргийлдэг. Мөн UI номын сан, график, ORM, вэб фреймворк болон REPL зэрэг хэрэгслүүдийг багцдаа шууд агуулддаг.\n\nСанах ойн менежментийн хувьд үндсэн garbage collection-оос гадна гараар удирдах, arena allocation сонголтуудыг дэмждэг. Хөгжүүлэгчид хурдан үр дүн гаргах, build хийх хүлээлтгүйгээр код бичих боломжийг олгодог энэхүү хэлийг GitHub дээрээс үзэж турших боломжтой.",
+ "published": "2026-12-06T04:51:50Z",
+ "added": "2026-12-06T06:01:06Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

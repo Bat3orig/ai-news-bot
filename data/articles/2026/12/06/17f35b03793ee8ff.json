@@ -1,0 +1,17 @@
+{
+ "id": "17f35b03793ee8ff",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/security-audit-skill",
+ "image": "https://opengraph.githubassets.com/1/cloudflare/security-audit-skill",
+ "title": "A coding-agent skill that runs six-phase security audits",
+ "summary_en": "You've probably pointed an AI agent at a codebase and asked it to find security issues. It comes back with a confident list, half of which are wrong, and you have no way to tell which half. The problem isn't that the agent can't read code—it's that \"find vulnerabilities\" isn't a workflow. Cloudflare... GitHub Repository: https://github.com/cloudflare/security-audit-skill",
+ "title_mn": "Cloudflare security-audit-skill: Хиймэл оюун ухааны агентад зориулсан аудит хэрэгсэл",
+ "summary_mn": "Cloudflare-ийн гаргасан энэхүү кодинг агентын ур чадвар нь програм хангамжийн кодыг зургаан үе шаттайгаар аюулгүй байдлын аудит хийхэд зориулагдсан зааварчилгаа юм.",
+ "body_mn": "Хиймэл оюун ухааны агентууд кодыг шалгах явцад худал эерэг үр дүн (false positive) гаргах нь элбэг байдаг. Security-audit-skill нь агентуудад reconnaissance, coverage-led hunting, candidate validation зэрэг зургаан үе шаттайгаар нарийвчилсан аудит хийх тогтолцоог олгодог.\n\nАгент нь олсон олдвор бүрээ нягталж, үгүйсгэх оролдлого хийсний үндсэн дээр баталгаажуулдаг. Санах ойн аюулгүй байдал, LLM болон вэб протоколын эмзэг байдлуудыг илрүүлэх тусгай удирдамж бүхий prompt-уудыг агуулдаг.\n\nЭнэхүү хэрэгсэл нь код дахь аюулгүй байдлын асуудлыг хөгжүүлэгчийн оролцоотойгоор илүү бодитойгоор шалгах боломжийг бүрдүүлдэг.",
+ "published": "2026-12-06T04:54:55Z",
+ "added": "2026-12-06T06:01:06Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

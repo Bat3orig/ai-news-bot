@@ -1,0 +1,17 @@
+{
+ "id": "fafac6d5bde18c4f",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/llm-gateway",
+ "image": "https://opengraph.githubassets.com/1/mnfst/llm-gateway",
+ "title": "One OpenAI-compatible endpoint for your API keys, subscriptions, and local models",
+ "summary_en": "If you've built anything with LLMs lately, you know the drill: one API key for OpenAI, another for Anthropic, a subscription login for something else, and maybe a local model running on your own machine. Each one has its own client, its own quirks, its own way of doing things. Wouldn't it be nice if... GitHub Repository: https://github.com/mnfst/llm-gateway",
+ "title_mn": "Manifest LLM Gateway: Хиймэл оюун ухааны загваруудыг нэгтгэгч хэрэгсэл",
+ "summary_mn": "Manifest LLM Gateway нь төрөл бүрийн API түлхүүр, захиалга болон локал загваруудыг OpenAI-тай нийцтэй ганцхан төгсгөл цэгт холбох нээлттэй эх сурвалжтай шлюз юм.",
+ "body_mn": "Хөгжүүлэгчид олон төрлийн LLM үйлчилгээ ашиглах үед API тус бүртэй ажиллах шаардлагатай болдог. Manifest LLM Gateway нь энэ асуудлыг шийдэж, бүх загваруудыг OpenAI API-ийн стандартын дагуу нэгтгэн удирдах боломжийг олгодог.\n\nЭнэхүү шлюз нь алдаа болон амжилттай хүсэлтүүдийн бүрэн лог хөтлөх, төсөв хянах, лимит тогтоох, нэг загвар алдаа өгөхөд өөр загвар руу автоматаар шилжих (fallback) зэрэг үйлдлийн чухал боломжуудыг агуулдаг.\n\nRender, Railway, AWS, GCP болон Docker орчинд хялбархан байршуулах боломжтой тул хиймэл оюун ухааны аппликейшн хөгжүүлж буй багуудад зориулагдсан уян хатан шийдэл юм.",
+ "published": "2026-12-06T04:54:14Z",
+ "added": "2026-12-06T06:01:06Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

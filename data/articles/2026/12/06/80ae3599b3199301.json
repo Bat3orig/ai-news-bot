@@ -1,0 +1,17 @@
+{
+ "id": "80ae3599b3199301",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/argus",
+ "image": "https://opengraph.githubassets.com/1/ray-lea/argus",
+ "title": "用 Rust 和 GPUI 重写的 Windows 任务管理器，界面按刷新率流畅刷新",
+ "summary_en": "You open Task Manager, and something feels off. The numbers stutter, the charts jump in chunky steps, and the whole thing looks like it was designed a decade ago (because it was). If you've ever wondered why a tool that watches your system can't manage to render smoothly itself, you're not alone. Ar... GitHub Repository: https://github.com/ray-lea/argus",
+ "title_mn": "Argus: Rust болон GPUI ашиглан бүтээсэн Windows Task Manager",
+ "summary_mn": "Argus нь Windows системд зориулсан, Rust хэл болон GPUI ашиглан бүтээсэн орчин үеийн, хурдан бөгөөд дэлгэцийн шинэчлэлтийн хурдаар ажилладаг task manager юм.",
+ "body_mn": "Windows үйлдлийн системийн үндсэн Task Manager-ийг орлох зорилготой Argus нь GPUI Kit компонентуудыг ашиглан график болон диаграмуудыг дэлгэцийн refresh rate-тэй уялдаг байдлаар дүрсэлдэг. Ингэснээр графикууд тасралтгүй, жигд хөдөлдөг.\n\nПроцесс болон гүйцэтгэлийн үзүүлэлтүүдийг процессорын цөм тус бүрээр, температур, цахилгаан зарцуулалттай нь нарийвчлан харуулдаг. Мөн түүхийн (history) хэсэг нь өнгөрсөн хугацааны систем дээр хамгийн их ачаалал үүсгэсэн процессуудыг шүүж харах боломжийг олгодог.\n\nWindows 10 болон 11 системүүдийг x64, ARM64 архитектуртай дэмждэг ба хөгжүүлэгчид веб хөтөч дээрээс шууд туршиж үзэх боломжтой.",
+ "published": "2026-12-06T04:53:33Z",
+ "added": "2026-12-06T06:01:06Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}
