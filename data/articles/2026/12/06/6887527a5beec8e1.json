@@ -1,0 +1,17 @@
+{
+ "id": "6887527a5beec8e1",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/gemini-dynamic-tool-retrieval/",
+ "image": "https://images.flaviocopes.com/gemini-dynamic-tool-retrieval/og.jpg?v=52d2c8c8",
+ "title": "How to load agent tools on demand with the Gemini API",
+ "summary_en": "When an agent has dozens of tools, sending every JSON schema on every turn burns tokens. Here's how Gemini's built-in tool_search and client-side Decisions API filtering work, tested across 50 real tools.",
+ "title_mn": "Gemini API-д tool_search ашиглан агент хэрэгслүүдийг шаардлагатай үед ачаалах арга",
+ "summary_mn": "Gemini API-ийн шинэ tool_search болон dynamic tool retrieval боломж нь 50 гаруй хэрэгсэлтэй агентуудын token зарцуулалтыг 74-86% хүртэл бууруулж байна.",
+ "body_mn": "Агентад олон арван хэрэгсэл, MCP сервер холбоход эргэлт бүрд бүх JSON schema-г илгээх нь хэдэн мянган оролтын токен үрж, зөв хэрэгсэл сонгоход саад болдог. Google компани Gemini Interactions API (v1beta)-д tool_search буюу Dynamic Tool Retrieval функцийг нэмснээр хэрэгслүүдийн бүтэн тодорхойлолтыг зөвхөн шаардлагатай үед нь ачаалах боломжтой боллоо.\n\nТестээр 50 хэрэгсэлтэй сан дээр серверийн tool_search ашиглахад нийт оролтын токен 13,277-оос 3,499 болж 74%-иар буурч, гүйцэтгэл 4.5 секундээр хурдассан байна. Харин gemini-decision-1 ашигласан клиент талын хайлт эхний эргэлтийн токеныг 98%-иар танасан бөгөөд хойшлуулсан (deferred) schema-нуудад зөвхөн дуудагдсан үед л төлбөр тооцогддог давуу талтай.\n\nҮүнийг ашиглахын тулд google-genai SDK-ийн 3.2+ хувилбарыг суулган, хэрэгслүүд дээр { type: 'tool_search' } нэмж, байнга ашигладаггүй функцүүддээ defer_loading: true тохируулахад хангалттай. Мөн алсын MCP серверүүдийн бүх хэрэгслийг defer_loading тохиргоогоор нэг дор хойшлуулах боломжтой тул томоохон AI агент хөгжүүлэгчид шууд туршиж үзэх нь зүйтэй.",
+ "published": "2026-12-06T09:00:00Z",
+ "added": "2026-12-06T10:00:56Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 5
+}
