@@ -1,0 +1,17 @@
+{
+ "id": "c5f45d20fbaedbbd",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/one-model-for-everything/",
+ "image": "https://images.flaviocopes.com/one-model-for-everything/og.jpg?v=d4fb2b5b",
+ "title": "Splitting a coding task across models cost me more than using one",
+ "summary_en": "After Fable 5.2 everyone splits coding work across big and small models to save money. I measured it on two real tasks, and one model was cheaper each time.",
+ "title_mn": "Код бичих ажлыг өөр өөр модельд хуваах нь яагаад илүү үнэтэй тусдаг вэ?",
+ "summary_mn": "Ажлыг олон модельд хувааж гүйцэтгүүлэх нь зарим тохиолдолд нэг хүчирхэг модель ашигласнаас 16-40%-иар илүү өртөгтэй болохыг туршилтаар тогтоожээ.",
+ "body_mn": "Anthropic компани Claude Fable 5.2 загварыг гаргасны дараа хөгжүүлэгчид аль ажлыг аль модельд даалгах вэ гэдэг дээр анхаарч эхэлсэн юм. Гэсэн хэдий ч энгийн болон цогц ажлуудыг хослуулан хувааж ашиглах нь зарим тохиолдолд Fable дангаараа бүх ажлыг хийснээс 16-аас 40 хувиар илүү үнэтэй тусч байгааг хэмжилтүүд харуулжээ.\n\nAPI болон багц төлбөрийн үнийн зөрүү нь моделийн сонголтод чухал нөлөө үзүүлдэг. Жишээлбэл, Claude Code дээр дэд агентуудыг (subagents) харьцангуй хямд модель дээр ажиллуулж, харин үндсэн шийдвэрийг том модельд даалгах нь зардлыг хэмнэх гол арга юм. Гэвч бүх ажлыг салгаж олон модель дамжуулах нь token-ийн зарцуулалтыг нэмэгдүүлж болзошгүй.\n\nAnthropic-ийн зөвлөмжөөр бол шууд хамгийн хүчирхэг модель руу үсрэхийн орондeffort (хичээл зүтгэл) түвшнийг өөрчлөх нь илүү үр дүнтэй. Мөн хайлт хийх, тест ажиллуулах зэрэг механик ажлуудыг жижиг дэд агентуудад даалгаж, үндсэн кодыг гол модельд үлдээх нь хамгийн оновчтой ажлын урсгал болдог байна.",
+ "published": "2026-12-06T14:00:00Z",
+ "added": "2026-12-06T14:30:51Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}
