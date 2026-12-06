@@ -78,5 +78,25 @@
    "ai": "gemini:gemini-3.8-flash",
    "score": 3
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "fa3232306dddcad3",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "www.theangryoptimist.org",
+   "url": "https://www.theangryoptimist.org/p/ai-found-security-flaws-in-chrome",
+   "image": "https://substackcdn.com/image/fetch/$s_!aW44!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe3e14601-890e-4a2e-b4b4-394e1ab3f129_1456x1040.jpeg",
+   "title": "🔐 AI found security flaws in Chrome, Safari and Windows that are now fixed",
+   "summary_en": "Chaining security flaws together used to take specialist teams. Now AI can do it.",
+   "title_mn": "Anthropic-ийн AI загвар Chrome, Safari болон Windows-ийн аюулгүй байдлын эмзэг байдлуудыг илрүүлжээ",
+   "summary_mn": "Anthropic компанийн Frontier Red Team судалгааны баг Claude загварыг ашиглан Chrome, Safari, Android, Windows болон Linux үйлдлийн системүүдээс нийт 62 ноцтой эмзэг байдлыг илрүүлж, засуулжээ. Загвар нь хэд хэдэн алдааг хооронд нь холбож бодит халдлага үүсгэх чадвартай болохоо харуулсан байна.",
+   "body_mn": "Anthropic компани өөрийн Claude загварын судалгааны хувилбарыг ашиглан дэлхий даяар сая сая хэрэглэгчдийн ашигладаг вэб хөтөч болон үйлдлийн системүүдийн аюулгүй байдлыг шалгажээ. Туршилтын явцад Chrome хөтөчөөс 4 алдааг хооронд нь холбож sandbox орчноос гарах боломжтой критикал түвшний 62 эмзэг байдлыг илрүүлж Google компанид мэдэгдсэн байна. Эдгээр бүх алдааг Chrome 156 болон бусад холбогдох шинэчлэлтүүдээр зассан юм.\n\nМөн Apple болон Android системүүдэд мөн адил судалгаа хийж, Safari болон Pixel 9 төхөөрөмж дээрх хамгаалалтын давхаргуудыг алгасах замаар хэрэглэгчийн хувийн мэдээлэлд хандах боломжтойг тогтоожээ. Windows систем дээр HTTP/3 протоколтой холбоотой сүлжээний траффикийг гацаах алдаа илрүүлсэн бөгөөд эдгээр бүх эмзэг байдлыг холбогдох компаниудад урьдчилан мэдээлж засвар хийлгэсэн байна.\n\nЭнэхүү ололт нь хиймэл оюун ухаан кодыг шалгах, аюулгүй байдлын эмзэг цэгүүдийг олж илрүүлэх тал дээр хэр өндөр хүчин чадалтай болсныг харуулж буй чухал жишээ юм. Хөгжүүлэгчид болон аюулгүй байдлын инженерүүдийн хувьд AI хэрэгслүүдийг кодын чанар, аюулгүй байдлыг шалгахад хэрхэн үр дүнтэй ашиглаж болохыг уг тайлан тодорхой харуулж байна.",
+   "published": "2026-12-06T18:01:51Z",
+   "added": "2026-12-06T22:30:49Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
  }
 ]
