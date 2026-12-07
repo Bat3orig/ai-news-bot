@@ -1,0 +1,17 @@
+{
+ "id": "7bc2dbff956f7a1e",
+ "subtopic": "tauri",
+ "source": "Tauri Blog",
+ "source_label": "Tauri Blog",
+ "url": "https://v2.tauri.app/blog/tauri-2.13/",
+ "image": "https://v2.tauri.app/og.png?v=1",
+ "title": "Announcing Tauri 2.13",
+ "summary_en": "The Tauri team is happy to announce the 2.13 release.",
+ "title_mn": "Tauri 2.13 гарч, Android, Linux болон мобайл плагины шинэ боломжууд нэмэгдлээ",
+ "summary_mn": "Tauri 2.13 хувилбарт gtk3-rs болон glib-ийн хамаарлыг шинэчлэн, Iterator-ийн аюултай хэрэгжүүлэлттэй холбоотой сулралыг засжээ. Мөн Android дээр шинэ ActivityRequested үйл явдал, pacman багц, мобайл плагинд webview-ээр дамжуулан команд ажиллуулах API нэмэгдсэн. MSRV хувилбарыг 1.92 болгож өндөрлөлөө.",
+ "body_mn": "Tauri-ийн шинэ 2.13 хувилбар gtk3-rs сангийн дахин засвар үйлчилгээтэй болсны дараа gtk болон glib хамаарлыг шинэчилж, glib::VariantStrIter дээрх Iterator болон DoubleEndedIterator хэрэгжүүлэлтийн аюулгүй байдлын асуудлыг засч залруулсан гэж зарлажээ. Үүний хамт хамгийн бага дэмжигдэх Rust хувилбар (MSRV) 1.92 болж нэмэгдсэн байна.\n\nAndroid талд RunEvent::ActivityRequested үйл явдал нэмэгдэж, цонхонд хавсаргаагүй activity үүсэх үед хөгжүүлэгч activity_id-г WebviewWindowBuilder-т дамжуулан цонхыг холбох боломжтой боллоо. Мөн app > androidTauriProtocolHostname тохиргоогоор апп-ыг https://<hostname> хаягаар үйлчлүүлж, нууц үгийн автоматаар бөглөх үйлчилгээтэй Digital Asset Links-ээр холбох боломжтой болжээ.\n\nBundle талд Arch Linux-д зориулсан pacman төрөл нэмэгдсэн нь .tar.gz архив, PKGBUILD болон .SRCINFO файл үүсгэж, AUR-д нийтлэхэд бэлэн болгодог. Мобайл плагинууд Invoke.presentingViewController() болон Plugin.presentingActivity(invoke) функцээр UI харуулах боломжтой болсон. Энэ нь Tauri дээр native интерфэйстэй апп хөгжүүлэгчдэд чухал ач холбогдолтой өөрчлөлт юм.",
+ "published": "2026-12-07T00:00:00Z",
+ "added": "2026-12-07T15:01:03Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}
