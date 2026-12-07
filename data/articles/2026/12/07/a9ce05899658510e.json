@@ -1,0 +1,17 @@
+{
+ "id": "a9ce05899658510e",
+ "subtopic": "ai-devtools",
+ "source": "anthropics/claude-code",
+ "source_label": "anthropics/claude-code",
+ "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+ "image": "https://opengraph.githubassets.com/3d021634f4ce7775d050717559e65cb1fa8d3a563abc9e113a28a3d4dc4d0e2f/anthropics/claude-code/releases/tag/v2.1.339",
+ "title": "claude-code v2.1.339",
+ "summary_en": "What's changed Added Haiku 5.5 to /model on Bedrock, Vertex and Foundry Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login or continue in a copy Added a \"don't ask again\" choice to the \"This session belongs to another account\" dialog, and CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1 to turn the dialog off ( #113656 ) Added Remote Control, /background and /fork to Code Mode Added View live output to running commands in Remote Control sessions Added a warning that auto mode's built-in safety check…",
+ "title_mn": "claude-code v2.1.339 хувилбар гарлаа",
+ "summary_mn": "Claude Code хэрэгслийн шинэ хувилбарт Haiku 5.5 загварыг Bedrock, Vertex болон Foundry платформуудад нэмж, Remote Control болон бусад олон шинэ боломжуудыг нэмжээ.",
+ "body_mn": "Claude Code хэрэгслийн шинэ v2.1.339 хувилбар албан ёсоор гарч, хөгжүүлэгчдэд зориулсан олон шинэ боломж, сайжруулалтуудыг авчирлаа. Энэхүү шинэчлэлтээр Haiku 5.5 загварыг /model команд руу Bedrock, Vertex, Foundry орчноор дамжуулан ашиглах боломжтой болголоо.\n\nМөн Code горимд Remote Control, /background болон /fork командуудыг нэмсэн бөгөөд Code Mode-ийн алсын удирдлагын сесс дэх шууд гаралт (live output) харах боломжтой болсон. Хэрэглэгчийн аккаунт болон сессийн аюулгүй байдлыг хангах үүднээс терминал дээрх сануулга болон харилцах цонхны тохиргоонуудыг сайжруулжээ.\n\nХөгжүүлэгчдийн анхаарах бас нэг зүйл бол авто горимын аюулгүй байдлын шалгалт дуусаж байгаатай холбоотой анхааруулгуудыг нэмсэн явдал юм. Түүнчлэн Git worktree, файл засварлах яв дахь алдаанууд, мөн Linux болон Windows орчин дахь төрөл бүрийн команд ажиллах явцын гажиг засваруудыг хийсэн байна.",
+ "published": "2026-12-07T21:23:46Z",
+ "added": "2026-12-07T21:30:49Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}
