@@ -118,5 +118,25 @@
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "c788c208b203d40c",
+   "subtopic": "design-systems",
+   "source": "Hacker News",
+   "source_label": "Hacker News",
+   "url": "https://www.materia-ui.com/",
+   "image": "https://materia-ui.com/og.png",
+   "title": "Materia-UI: A Final Fantasy VII UI component library",
+   "summary_en": "Article URL: https://www.materia-ui.com/ Comments URL: https://news.ycombinator.com/item?id=50795676 Points: 197 # Comments: 33",
+   "title_mn": "Materia-UI: Final Fantasy VII-ийн UI компонентын сан",
+   "summary_mn": "Materia-UI нь Final Fantasy VII тоглоомын интерфэйсээс сэдэвлэсэн 45 React компонент, 6 цонхны өнгөний загвар, Web Audio цэсний дууны эффектүүдтэй UI компонентын сан юм. Hacker News дээр 197 оноо авч, 33 сэтгэгдэл татсан байна.",
+   "body_mn": "Materia-UI бол Final Fantasy VII тоглоомын дизайнаас санаа авсан React UI компонентын сан юм. Санд пикселийн нарийвчлалтай 45 компонент, 6 сонгодог цонхны өнгөний загвар, мөн Web Audio API-р ажилладаг цэсний дууны эффект (SFX) багтсан гэж төслийн танилцуулгад дурджээ.\n\nEnglish-ээр Hacker News дээр нийтлэгдсэн энэ төсөл 197 оноо, 33 сэтгэгдэл авсан нь хөгжүүлэгчдийн анхаарлыг татсаныг харуулж байна. Текстэд суулгах хэрэгслийн дэлгэрэнгүй баримт, суулгах заавар, лиценз зэрэг мэдээлэл тусгагдаагүй тул тэдгээрийг өөрөө шалгах шаардлагатай.\n\nХэрэв та тоглоомын мэдрэмжтэй вэб интерфэйс эсвэл ретро стильтэй дэлгэц бүтээх хэрэгцээтэй бол энэ сан сонирхолтой сонголт болж магадгүй. Харин бизнесийн системд зориулсан ерөнхий зориулалтын дизайн системийн орлуулагч биш гэдгийг санах нь зүйтэй.",
+   "published": "2026-12-07T14:32:15Z",
+   "added": "2026-12-07T16:00:57Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 3
+  }
  }
 ]
