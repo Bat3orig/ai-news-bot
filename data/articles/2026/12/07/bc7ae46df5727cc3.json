@@ -1,0 +1,17 @@
+{
+ "id": "bc7ae46df5727cc3",
+ "subtopic": "ai-devtools",
+ "source": "openai/openai-python",
+ "source_label": "openai/openai-python",
+ "url": "https://github.com/openai/openai-python/releases/tag/v3.66.0",
+ "image": "https://opengraph.githubassets.com/f0f16ea0a9a533625c735f37a4e7bfa7d5a9714356cd8117afa2a17bd4313cb9/openai/openai-python/releases/tag/v3.66.0",
+ "title": "openai-python v3.66.0",
+ "summary_en": "3.66.0 (2026-12-07) Features api: add moderation options to image edits ( #4380 ) ( 22bb481 ) api: add subagent token usage ( #4373 ) ( 1dc6f02 ) api: support cyber access programs on agent sessions ( #4378 ) ( 05bd7a3 ) websockets: add opt-in SDK errors on connect ( #4386 ) ( 5dd0459 ) Chores deps-dev: bump the python-maintenance group with 2 updates ( #4381 ) ( a165b8a ) deps-dev: update Pydantic v2 to 2.14.4 and preserve v1 coverage ( #4382 ) ( 7806bfb ) deps: bump the codeql group with 2 updates ( #4383 ) ( 3b41851 )",
+ "title_mn": "openai-python v3.66.0 хувилбар гарлаа",
+ "summary_mn": "OpenAI Python саⱽлалын шинэ хувилбарт зураг засварлахад модерацийн тохиргоо нэмж, дэд агентын токен ашиглалт болон кибер хандалтын хөтөлбөрүүдийг дэмждэг боллоо.",
+ "body_mn": "OpenAI Python хөгжүүлэгчийн сангийн v3.66.0 шинэ хувилбар албан ёсоор гарлаа. Энэхүү шинэчлэлтээр зураг засварлах функцэд модерацийн тохиргоог нэмсэн бөгөөд дэд агентуудын токен ашиглалтыг хянах боломжтой болжээ.\n\nМөн агентын сессүүдэд кибер хандалтын хөтөлбөрүүдийг дэмжих функц нэмэгдэж, WebSocket холболтын үед SDK алдааг өөрөө сонгож харуулах боломжтой болсон байна. Хөгжүүлэгчдэд зориулсан хөгжүүлэлтийн сангуудыг шинэчилж, Pydantic v2-ыг 2.14.4 хувилбар хүртэл сайжруулжээ.\n\nЭнэхүү шинэчлэлт нь AI агент хөгжүүлж буй болон OpenAI API ашиглан дэвшилтэт систем бүтээж буй хөгжүүлэгчдэд хяналт тавих, аюулгүй байдлыг сайжруулахад чухал ач холбогдолтой юм.",
+ "published": "2026-12-07T20:09:43Z",
+ "added": "2026-12-07T20:30:51Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
