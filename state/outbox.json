@@ -138,5 +138,25 @@
    "ai": "claude:claude-haiku-5-5",
    "score": 3
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "0878c67fefca5ad7",
+   "subtopic": "vibe-coding",
+   "source": "Flavio Copes",
+   "source_label": "Flavio Copes",
+   "url": "https://flaviocopes.com/prune-agents-md/",
+   "image": "https://images.flaviocopes.com/prune-agents-md/og.jpg?v=ddde9463",
+   "title": "How to prune AGENTS.md and test whether it actually helps",
+   "summary_en": "I audited 86 KB of agent instructions in a real repo, moved enforceable rules into tests, and ran 18 blinded runs comparing full, trimmed, and minimal docs.",
+   "title_mn": "AGENTS.md файлаа цэвэрлэж, агент үнэхээр тусалж байгаа эсэхийг туршиж үзэх арга",
+   "summary_mn": "Flavio Copes бootcamp.dev төслийнхөө AGENTS.md болон бусад Markdown заавруудыг шалгаж, механик дүрмүүдийг тест болгон хөрвүүлжээ. Туршилтаар 2.7 KB-ийн гарын авлага 319 байттай AGENTS.md-аас 7 оноогоор муу дүн үзүүлсэн.",
+   "body_mn": "Coding agent-ийн репо бүр цаг хугацаа өнгөрөх тусам AGENTS.md эсвэл CLAUDE.md файлд дүрэм нэмэгдэж, эцэст нь хэдэн арван килобайт болдог. Flavio Copes өөрийн бодит production репо дээр энэ асуудлыг шинжилж, аль мөр нь агентад тусалж, аль нь харин үр дүнг муутгаж байгааг туршсан юм. Төсөл нь Astro, Tailwind, Convex болон Paddle Billing дээр суурилсан bootcamp.dev сайт байв.\n\nТэрээр эхлээд 9 Markdown файл (нийт 86 297 байт, 1 657 мөр) олж, мөр бүрийг шалгасан. Баримт бичгүүд кодтой зөрчилдөж байсан нь тогтоогдсон: жишээлбэл PADDLE-MIGRATION.md хуучирсан billing ID-уудыг жагсаасан байв. Дараа нь скриптээр шалгаж болох дүрмүүдийг package.json-д \"test\" скрипт нэмж, scripts/repo-invariants.test.mjs файлд шилжүүлсэн. Энэ нь хэдэн зуун миллисекундэд ажилладаг шалгалт болсон.\n\nДараа нь гурван адилхан кодтой, зөвхөн Markdown-оор ялгаатай commit бэлтгэж, хоёр бодит даалгаврыг нэг чанарын жишгээр үнэлжээ. Үр дүнд хамгийн бага AGENTS.md хамгийн сайн ажилласан нь илүү том гарын авлагыг давсан байна. Нэг буруу ойлгомжтой өгүүлбэр агентыг бүх гурван удаагийн backend даалгаварт алдаа гаргахад хүргэсэн.\n\nХөгжүүлэгчид үүнээс авах гол зүйл: дүрмээ текстээр биш, тестээр баталгаажуулах, мөн AGENTS.md-ээ цөөхөн, тодорхой байлгах нь илүү үр дүнтэй юм. Өөрийн репо дээрээ ижил аудит хийж үзэх боломжтой.",
+   "published": "2026-12-07T16:00:00Z",
+   "added": "2026-12-07T16:30:49Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
  }
 ]
