@@ -1,0 +1,17 @@
+{
+ "id": "3aa32745f514d339",
+ "subtopic": "gh-python",
+ "source": "GitHub Trending Python",
+ "source_label": "GitHub Trending Python",
+ "url": "https://github.com/BitterSecurity/Decepticon",
+ "image": "https://opengraph.githubassets.com/5381b3c4fe76ff89ffe43cd95be63cb71f52122502a9a9a7247c7e4fb88fd1eb/BitterSecurity/Decepticon",
+ "title": "BitterSecurity/Decepticon",
+ "summary_en": "Autonomous Hacking Agent for Red Team https://decepticon.red Decepticon — Autonomous Red Team Agent Project status: Decepticon is being fully ported to Rust. A desktop app for Windows, Linux, and macOS is in preparation. The current OSS CLI/TUI remains available for local use with Docker Compose. \"Another AI hacker? Let us guess — it runs nmap and writes a report.\" Open-source CLI demo Install These commands install the current OSS release. The launcher starts the services on your machine with Docker Compose and opens the terminal CLI. Prerequisites : Docker and Docker Compose v2. Supported…",
+ "title_mn": "BitterSecurity/Decepticon: Бие даасан Red Team агентийн хэрэгсэл",
+ "summary_mn": "Decepticon бол бодит халдлагын гинжин хэлхээг гүйцэтгэхэд зориулагдсан бие даасан Red Team агент юм. Python болон Docker дээр суурилсан уг төсөл одоо Rust хэл рүү бүрэн шилжиж байна.",
+ "body_mn": "BitterSecurity/Decepticon нь хиймэл оюун ухаанд суурилсан кибер аюулгүй байдлын салбарт зориулагдсан бие даасан Red Team агент бөгөөд зөвхөн энгийн тайлан гаргахын оронд тагнуул, ашиглалт, эрх өсгөх зэрэг бодит халдлагын үе шатуудыг автоматаар гүйцэтгэдэг.\n\nЭнэхүү хэрэгсэл нь LiteLLM, PostgreSQL, Neo4j, LangGraph зэрэг үндсэн үйлчилгээг Docker Compose ашиглан локал орчинд ажиллуулдаг бөгөөд хэрэглэгчдэд зориулсан CLI болон TUI интерфейсийг санал болгодог. Мөн Python хэл дээр бичигдсэн client SDK-г ашиглан хөгжүүлэгчид өөрсдийн агент болон оркестратор дээрээ нэгтгэх боломжтой.\n\nТөслийн баг одоо уг кодыг Rust хэл рүү бүрэн шилжүүлж байгаа бөгөөд Windows, Linux, macOS үйлдлийн системд зориулсан десктоп аппликейшн бүтээхээр бэлтгэж байна. Кибер аюулгүй байдлын чиглэлээр ажилладаг хөгжүүлэгчид болон автомат халдлагын туршилт хийх сонирхолтой судлаачдад нэн тохиромжтой хэрэгсэл юм.",
+ "published": "2026-12-07T10:00:56Z",
+ "added": "2026-12-07T10:00:56Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
