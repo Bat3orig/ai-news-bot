@@ -298,5 +298,65 @@
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 5
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "393fd7b12e9b6c64",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "JD Supra",
+   "url": "https://www.jdsupra.com/legalnews/anthropic-s-ai-safety-dilemma-can-it-5148502/",
+   "image": "",
+   "title": "Anthropic’s AI Safety Dilemma: Can It Slow Down and Stay Ahead? | EDRM - Electronic Discovery Reference Model",
+   "summary_en": "",
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-07T21:28:54Z",
+   "added": "2026-12-07T22:00:59Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "f8df4974576ae451",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "explainx.ai",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZ2dXTy0zWVg4TU9xYlloa3d1c1VDYlVQbjRZaTAxajRVeVVOaWtjMlIyS2tlNXNTVV93UGhyZDJkWk5fWFMzYjB4V05aSE5CZ1hLOUxvR1FNR0lPaGpxMTFQQ3AxelJFYzU0SXNsazNFMnB5NjZkUVhYUWpZS2owaWFOaHByajRYam5aeFRJLXBwTTFjQzJUOXN5eUY2RG9vUWg2a0F6a2lhX2JfMk04OUt0VnFzTmFFcDhacQ?oc=5",
+   "image": "",
+   "title": "Anthropic Randomized Trial: Claude Code Gave Social Scientists 14% More Projects, Not More Papers",
+   "summary_en": "",
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-07T21:41:02Z",
+   "added": "2026-12-07T22:00:59Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "8968235e411dff2d",
+   "subtopic": "vibe-coding",
+   "source": "Simon Willison",
+   "source_label": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+   "image": "https://img.youtube.com/vi/Zru_YHvgCFM/maxresdefault.jpg",
+   "title": "A web app for running live transcription through Cohere Transcribe 2",
+   "summary_en": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new models score well on the Hugging Face OpenASR leaderboard . The full model is 4.32GB while the Nano model is just 933MB. Cohere are running a live demo here . I read about the new models on my phone this morning, and since I have Claude Code Remote Control configured I kicked off a remote session…",
+   "title_mn": "Claude Opus 5.5-аар Cohere Transcribe 2 дээр бодит цагийн яриа таних вэб апп хийв",
+   "summary_mn": "Cohere Transcribe 2 загваруудад зориулсан вэб апп Claude Opus 5.5-ийн туслалцаатайгаар бүтээгдсэн. Загвар өөрөө бодит цагийн таних горимгүй боловч богино зогсолтыг илрүүлж, аудиог давтан боловсруулах аргаар үүнийг шийдсэн. Кодыг simonw/cohere-transcribe-ui дээрээс үзэж болно.",
+   "body_mn": "Cohere Transcribe 2 нь Apache 2.0 лицензтэй хоёр загвартай: том загвар (4.32GB) болон nano загвар (933MB). Сайтар илтгэгч Simon Willison эдгээрт зориулсан вэб апп бүтээхдээ Claude Opus 5.5-аас тусламж авсан. Тэрээр загвар суулгах, ажиллуулах аргыг утаснаасаа Claude Code Remote Control ашиглан MacBook дээрх сессээр удирдсан байна.\n\nАппын гол онцлог бол бодит цагийн горим юм. Загвар шууд стриминг дэмждэггүй тул Claude аудиогоос богино зогсолтыг илрүүлж, эхлэлээс тэр зогсолт хүртэлх хэсгийг боловсруулдаг. Дараа нь клипийг 20 секунд хүртэл урт болох тусам дахин боловсруулдаг. Энэ аргаар өмнөх таамаглал буруу байсан бол үгийг шинэчилдэг, жишээ нь \"ocean\" үгийг \"oceonography\" болгож засдаг.\n\nЭнэ нь хөгжүүлэгчдэд практик үлгэр юм. Аудио дээр суурилсан апп-ыг загварын дэмжлэггүйгээр ч бодит цагт ажиллуулах боломжтойг харуулж байна. Та код, аргачлалыг simonw/cohere-transcribe-ui репозиторид шалгаж, өөрийн төсөлдөө туршиж үзэж болно. Upload болон микрофоны бичлэгээр хоёр загвар тус тусад нь эсвэл хамтад нь ажиллуулах боломжтой.",
+   "published": "2026-12-07T21:46:56Z",
+   "added": "2026-12-07T22:00:59Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
  }
 ]
