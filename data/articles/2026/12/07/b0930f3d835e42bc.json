@@ -1,0 +1,17 @@
+{
+ "id": "b0930f3d835e42bc",
+ "subtopic": "kimi",
+ "source": "Kimi (Google News)",
+ "source_label": "CEO Economy",
+ "url": "https://ceoeconomy.com/article/amazon-ergo-open-weights-model-bedrock-trainium",
+ "image": "https://ceoeconomy.com/og-default.png",
+ "title": "Amazon releases Ergo, a 1.1-trillion-parameter open-weight model priced at $1 per million input tokens",
+ "summary_en": "Amazon's first in-house open-weight model targets coding and long-running agent work. It runs on Bedrock or on a company's own servers, and it gives AWS a cheap, chip-backed alternative to the closed models it also resells.",
+ "title_mn": "Amazon Ergo: 1.1 их наяд параметртэй, нээлттэй жинтэй шинэ загвар гаргалаа",
+ "summary_mn": "Amazon анх удаа дотооддоо хөгжүүлсэн Ergo нээлттэй жинтэй загварыг гаргалаа. Ергогийн 1.1 их наяд параметр, 1 сая токений контекст, Bedrock дээрх үнэ нь 1 сая input токенд $1 байна.",
+ "body_mn": "Amazon December 1-нд AWS re:Invent хурлаараа Ergo нэртэй өөрийн анхны нээлттэй жинтэй AI загвараа танилцуулсан. Загвар нь 1.1 их наяд параметртэй бөгөөд код бичих болон урт хугацаанд ажилладаг agent даалгавруудад зориулагдсан. Mixture-of-experts архитектуртай тул токен бүрт ойролцоогоор 55 тэрбум параметр идэвхтэй ажилладаг.\n\nЗагварын контекст цонх нь 1 сая токен, дээд гаралт нь 128,000 токен байна. Зөвхөн текстийг боловсруулна. Жинг Hugging Face-ээс татаж авах боломжтой бөгөөд Amazon Ergo Open-Weights License-ээр тараагдана. Хэрэглэгчид загварыг ажиллуулах, тохируулах, өөрчлөх, дахин тараах болон арилжааны бүтээгдэхүүнд ашиглах эрхтэй боловч хэрэглээний бодлогод захирагдана. SGLang эсвэл vLLM-ээр өөрийн серверт ажиллуулж болно.\n\nBedrock дээр үнэ нь 1 сая input токенд $1, output токенд $3, cached input токенд $0.03 байна. Amazon Trainium3 чип дээр секундэд 400-аас дээш output токен гаргана гэж мэдэгдсэн. Амазоны дотоод программ хангамжийн инженерийн тестэд нэг даалгаварт дунджаар 14.3 минут, $1.41 зарцуулдаг гэжээ. Лицензийн хувьд бүрэн нээлттэй эх код биш: сургалтын өгөдөл болон кодыг нийтлээгүй бөгөөд жилийн орлого 20 сая доллараас давсан загвар-үйлчилгээ үзүүлэгчид тусдаа гэрээ хийх шаардлагатай.\n\nГүйцэтгэлийн тал дээр зарим үр дүн холимог байна. Amazon өөрийн FMR-Bench тестийг тооцсон тул үнэлгээг бие даасан байдлаар харах хэрэгтэй. Artificial Analysis-ийн үнэлгээгээр Ergo 38 оноотой, Kimi K3.1 Pro 46.6 оноотой байгаа бөгөөд Ergo нээлттэй загваруудын дээд хэсэгт багтжээ.",
+ "published": "2026-12-07T11:59:47Z",
+ "added": "2026-12-07T12:00:58Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 5
+}
