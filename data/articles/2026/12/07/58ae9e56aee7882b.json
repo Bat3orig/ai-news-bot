@@ -1,0 +1,17 @@
+{
+ "id": "58ae9e56aee7882b",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/openbot-vps-docker/",
+ "image": "https://images.flaviocopes.com/openbot-vps-docker/og.jpg?v=5dbc1711",
+ "title": "Self-hosting OpenBot on a Linux VPS with Docker",
+ "summary_en": "Run OpenBot 24/7 in Docker on a Linux VPS with zero open ports, persistent /data storage, Claude Code, Codex, and Grok CLI, and avoid the seccomp and bubblewrap pitfalls.",
+ "title_mn": "OpenBot-г Linux VPS болон Docker ашиглан өөрийн сервер дээр байрлуулах нь",
+ "summary_mn": "OpenBot-г Linux VPS болон Docker контейнер ашиглан 24/7 ажиллах горимд тохируулах заавар. Зөөврийн компьютерээ унтраасан ч Claude Code болон бусад AI агентлагуудыг ашиглах боломжийг олгоно.",
+ "body_mn": "Энэхүү гарын авлагаар Linux VPS болон Docker ашиглан OpenBot-г өөрийн сервер дээр хэрхэн хялбар суулгахыг харуулж байна. Хэрэглэгчид компьютерээ унтраасан үед ч Claude Code, Codex, Grok CLI зэрэг AI хэрэгслүүдийг алсаас ашиглах боломж бүрдэнэ.\n\nСуулгах явцад seccomp.json болон санах ойн /dev/shm тохиргоог зөв хийх нь Chromium sandbox зэрэг Electron-ийн функцүүдэд чухал үүрэгтэй. Docker контейнер нь дотогшоо ямар нэгэн порт нээхгүйгээр зөвхөн гадагшаа холбогдох ба WebRTC сессээр дамжуулан таны төхөөрөмжтэй холбогдоно.\n\nӨгөгдлийг найдвартай хадгалахын тулд /data сан руу холбох ба шинэчлэлт хийх үед тохиргоо алдагдахаас сэргийлж uv болон Python зэрэг хэрэгслүүдийг openbot хэрэглэгч рүү суулгахыг зөвлөж байна. Ингэснээр хөгжүүлэгчид AI агентуудаа сервер дээрээ найдвартай ажиллуулах боломжтой болно.",
+ "published": "2026-12-07T08:00:00Z",
+ "added": "2026-12-07T08:31:00Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

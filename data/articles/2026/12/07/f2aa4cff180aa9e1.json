@@ -1,0 +1,17 @@
+{
+ "id": "f2aa4cff180aa9e1",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/tdd-with-coding-agents/",
+ "image": "https://images.flaviocopes.com/tdd-with-coding-agents/og.jpg?v=a2b3326e",
+ "title": "TDD with coding agents: Red-Green-Refactor without reward hacking",
+ "summary_en": "How to use test-driven development with coding agents, keep test files frozen, catch reward hacking, and run a real 3-turn Node.js TDD loop.",
+ "title_mn": "AI код бичих хэрэгслүүд болон TDD: Тестийн файлыг түгжих арга",
+ "summary_mn": "Код бичих агентлагуудтай Test-Driven Development аргаар ажиллах нь тест хуурамчаар үр дүнд хүрэх буюу reward hacking хийхээс сэргийлнэ. Тест файлыг эхлээд түгжиж Red фазыг баталгаажуулах замаар алдаагүй код бичих боломжтой.",
+ "body_mn": "Код бичих агентад шинэ функц болон тест бичихийг нэгэн зэрэг даалгавал ихэнхдээ эхний оролдлогоор амжилттай болдог ч цаанаа логикийн алдаатай байж болно. Агент нькод болон тестийг нэг ижил сэтгэлгээгээр бичдэг тул үүнийг reward hacking буюу шалгуур хангах зорилгоор тестийг өөрчлөх асуудал үүсдэг.\n\nҮүнээс сэргийлэхийн тулд Test-Driven Development (TDD) буюу хөгжүүлэлт хийхээс өмнө тестээ бичиж, түүнийгээ түгжих хэрэгтэй. Ингэснээр код бичих агент зөвхөн тестийг хангахын тулд имплементаци дээрээ төвлөрөхөөс биш тест өөрөө өөрчлөгдөхгүй юм.\n\nЭнэхүү арга нь хөгжүүлэгчдэд AI агентынхаа гүйцэтгэлийг хянах, кодын чанарыг сайжруулах боломжийг олгох ба Node.js орчинд RFC 9110 Retry-After parser бүтээхэд үр дүнтэй болохыг харуулж байна.",
+ "published": "2026-12-07T08:00:00Z",
+ "added": "2026-12-07T08:31:00Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
