@@ -78,5 +78,45 @@
    "ai": "claude:claude-haiku-5-5",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "ccfa0ad077c179c9",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "TechRepublic",
+   "url": "https://www.techrepublic.com/article/news-claude-usage-credits-expiration-12-months/",
+   "image": "",
+   "title": "Claude Usage Credits Now Expire After 12 Months: What to Know",
+   "summary_en": "",
+   "title_mn": "Claude ашиглалтын эрх 12 сарын дараа хүчингүй болдог боллоо",
+   "summary_mn": "Claude үйлчилгээний ашиглалтын кредитийн хугацаа 12 сар болж өөрчлөгдсөн тухай мэдээллээ.",
+   "body_mn": "Anthropic компани Claude хэрэглэгчдийн ашиглалтын кредитийн хүчинтэй хугацааг 12 сар байхаар шинэчлэлээ. Энэхүү өөрчлөлт нь Claude ашигладаг болон API эрхээр дамжуулан төсөл хөгжүүлж буй хөгжүүлэгчид болон компаниудад санхүүгийн төлөвлөлт болон кредит зарцуулалтандаа анхаарах шаардлагыг бий болгож байна.\n\nХөгжүүлэгчид болон багууд өөрсдийн ашиглаагүй үлдсэн кредитийн хугацааг сайтар хянаж, төсвийн хуваарилалтаа оновчтой хийх хэрэгтэй юм. Энэхүү бодлогын өөрчлөлт нь тодорхой хугацаанд хуримтлагдсан эрхээ алдахгүйн тулд хэрэглээгээ тогтмол хянахад тусална.",
+   "published": "2026-12-07T15:49:57Z",
+   "added": "2026-12-07T15:58:19Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 5
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "b76c4c931c8fd43f",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "The Paypers",
+   "url": "https://thepaypers.com/fraud-and-fincrime/news/reco-extends-claude-security-with-anthropic-verified-connector",
+   "image": "https://assets.thepaypers.com/news%20team/431%20article%20reco%20fraud.jpg",
+   "title": "Reco adds Anthropic-verified connector for Claude agent security",
+   "summary_en": "Reco's connector lets security teams query agent risk data in Claude, while its Compliance API link maps Claude agents.",
+   "title_mn": "Reco компани Claude агентын аюулгүй байдлыг хангах холбогчийг гаргалаа",
+   "summary_mn": "Reco-ийн баталгаажсан холбогч нь Claude агент болон аюулгүй байдлын өгөгдлийг нэгтгэн удирдах боломжийг олгож байна.",
+   "body_mn": "Агент аюулгүй байдлын Reco компани Claude-д зориулсан шинэ холбогчийг Claude Directory-д нэмж, албан ёсоор баталгаажууллаа. Энэхүү интеграци нь байгууллагын аюулгүй байдлын багуудад Claude хэрэглэгчид, агент, зөвшөөрөл болон үйл ажиллагааг Compliance API-ийн тусламжтайгаар хянах боломжийг олгож байна.\n\nУг холбогч нь Reco Graph болон Claude-ийн орчныг хооронд нь холбож, хэрэглэгчийн эрх болон аюулгүй байдлын зөрчлийг бодит цаг хугацаанд шалгах боломжийг олгодог. Хөгжүүлэгчид болон аюулгүй байдлын инженерүүд Claude Directory дэх энэхүү хэрэгслийг ашиглан хиймэл оюун ухааны агентуудынхаа хандах эрхийг илүү нарийвчлан удирдах боломжтой боллоо.",
+   "published": "2026-12-07T15:53:18Z",
+   "added": "2026-12-07T15:58:19Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
  }
 ]
