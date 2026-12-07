@@ -1,0 +1,17 @@
+{
+ "id": "bfb02061effd3d93",
+ "subtopic": "ai-devtools",
+ "source": "GitHub Blog",
+ "source_label": "GitHub Blog",
+ "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+ "image": "https://blog.github.com/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/header.png",
+ "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+ "summary_en": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index.",
+ "title_mn": "GitHub Copilot Fusion: Artificial Analysis-ийн кодын агентуудын жагсаалтад нэгдүгээрт орлоо",
+ "summary_mn": "GitHub Copilot Fusion нь агентийн кодчлолын даалгавар бүрийн эргэлт бүрт загвар, ажлын урсгал болон reasoning түвшинг автоматаар сонгодог шинэ функц юм. Artificial Analysis Coding Agent Index-д Copilot Fusion Max нэгдүгээрт орж, Claude Code-ийн Opus 5.5 (max)-ийн зардлын гуравны нэг орчим зардалтай байна.",
+ "body_mn": "GitHub Copilot Fusion нь агентийн кодчлолын нэг даалгаварт yüzлөн удаа загвар дуудалт хийгддэгийг nazaran бүх дуудалтад хамгийн хүчтэй загвар ашиглах шаардлагагүй гэсэн санаан дээр суурилдаг. Систем эхний эргэлт бүрт даалгаврын шаардлагыг үнэлж, ажлын урсгал болон үүрэг бүрт загвар, reasoning effort-ийг сонгоно.\n\nArtificial Analysis Coding Agent Index-д Copilot Fusion Max нэгдүгээр байранд орсон бөгөөд энэ нь Claude Code-д Claude Opus 5.5 (max) ашигласантай харьцуулахад зардлын хэмжээгээр ойролцоогоор гуравны нэг байна. Terminal-Bench 4.1 дээр Fusion Max 71.2% шийдвэрлэх хувьтай гарсан нь Opus 5.5 болон Fable 5.2-оос 5.4 хувиар илүү юм. Зардлын хувьд Fable 5.2-оос 88%, Opus 5.5-аас 57% хямд байна.\n\nFusion нь түвшин сонгох боломжтой: Standard нь энгийн засвар, асуулт, хурдан засварт, High нь ихэнх функц хөгжүүлэлт болон дебаггинтэд, Max нь том refactor, миграц зэрэг урт, олон алхамтай ажилд зориулагдсан. Бүх түвшинд систем эргэлт бүрт дахин үнэлдэг тул амар алхмууд хямд хэвээр байна.\n\nГол ач холбогдол нь prompt cache юм. Олон загвартай системд загвар солигдох бүрт урт харилцааг дахин боловсруулдаг тул зардал нэмэгддэг. Copilot багийн телеметрээс харахад нэг загварын ижил эргэлтийн ердөө арав орчим хувь нь бүрэн cache hit-тэй эхэлжээ. Үүнийг сайжруулахын тулд тэд зөвхөн сүүлийн мессеж биш харилцааны контекстэд үндэслэн чиглүүлдэг болсон бөгөөд энэ нь Copilot CLI дээр хэрэглэгчийн солилцооны хувийг 10.5%-иар бууруулжээ.\n\nХөгжүүлэгчдэд энэ нь олон загвартай агентийн системийг өөрийн бүтээгдэхүүнд хэрхэн зохион байгуулах талаар практик жишээ болж өгч байна.",
+ "published": "2026-12-07T16:54:29Z",
+ "added": "2026-12-07T17:30:50Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}
