@@ -1,0 +1,17 @@
+{
+ "id": "ed1489c8631c87b3",
+ "subtopic": "openai",
+ "source": "OpenAI News",
+ "source_label": "OpenAI News",
+ "url": "https://openai.com/index/vulnerability-response-with-ai",
+ "image": "https://images.ctfassets.net/kftzwdyauwt9/3CVU88rLjMFTtBOWozIHvQ/1b46d9532542cbe2c7d68a33cef7df8c/vulnerability-response-with-ai-social.png?w=1600&h=900&fit=fill",
+ "title": "Scaling a coordinated response to critical vulnerabilities",
+ "summary_en": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+ "title_mn": "OpenAI болон Security судлагчид .NET дээрх чуڪр эмзэгдлийг илрүүлжээ",
+ "summary_mn": "OpenAI болон Searchlight Cyber-ийн судлагчид Codex загваруудыг ашиглан .NET болон Windows систем дэх NemesIIS ноцтой эмзэгдлийг илрүүлж, Microsoft-д мэдээллээ.",
+ "body_mn": "Хиймэл оюуны тусламжтайгаар програм хангамжийн олон жилийн турш нуугдаж байсан эмзэгдлүүдийг илрүүлэх явдал эрчимжиж байна. Саяхан Searchlight Cyber-ийн судлагч Адам Куес Codex болон OpenAI-ийн Daybreak загваруудыг ашиглан .NET болон Windows орчинд орших ноцтой эмзэгдлийг олжээ. NemesIIS гэж нэрлэгдсэн уг эмзэгдэл нь Microsoft Exchange Server болон SharePoint Server-ийн хамтран ашигладаг программ хангамж дахь логик алдаанаас үүдэлтэй юм.\n\nЭнэхүү судалгааны явцад OpenAI-ийн Codex загвар нь хоёр бүтээгдэхүүний бинар кодыг шинжлэх, өөр өөр хувилбаруудын ажиллагааг харьцуулахад ихээхэн тус болжээ. Туршилтаар Exchange сервер дээр халдагч нэвтрэх эрхгүйгээр код ажиллуулах (RCE) боломжтой байсан бол SharePoint сервер дээр тодорхой эрх шаардлагатай байжээ. Судлагчид энэхүү олдвороо Microsoft болон АНУ-ын CISA байгууллагад албан ёсоор мэдээлсэн байна.\n\nПрограм хангамж хөгжүүлэгчид болон аюулгүй байдлын багуудын хувьд AI хэрэгслүүд иймэрхүү олон сая мөр код бүхий системийг шинжлэхэд зайлшгүй шаардлагатай болж байна. Албан ёсны шинэчлэлт (patch) гарах хүртэл түр хамгаалалтын аргуудыг боловсруулахад Codex болон бусад загварууд аюулгүй байдлыг хангахад чухал үүрэг гүйцэтгэж байна.",
+ "published": "2026-12-08T18:00:00Z",
+ "added": "2026-12-08T21:30:49Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
