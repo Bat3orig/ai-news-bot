@@ -398,5 +398,25 @@
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "e3f13fb6528d7ffd",
+   "subtopic": "vercel-cloud",
+   "source": "Vercel",
+   "source_label": "Vercel",
+   "url": "https://vercel.com/changelog/vercel-toolbar-now-supports-custom-commands",
+   "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/4i0RIiPGD0CsqJpvNOhYWQ/c26b1801502218e34bf220da4467b6d3/custom-commands-in-the-vercel-toolbar.png",
+   "title": "Vercel Toolbar now supports custom commands",
+   "summary_en": "You can now add custom commands to the Vercel Toolbar . Custom commands are links and actions that you define in code and run from the Toolbar Menu. They are for tasks specific to your team, like jumping from a page to its CMS entry or autofilling a form. Commands are visible only to your team's members. Site visitors and external collaborators don't see them. Add the @vercel/toolbar package and define a command with the useCommand hook from @vercel/toolbar/react or use createCommand from @vercel/toolbar/commands outside React. See the custom commands documentation for more information. Read…",
+   "title_mn": "Vercel Toolbar хөгжүүлэгчийн тусгай команд үүсгэх боломжтой боллоо",
+   "summary_mn": "Vercel Toolbar-т өөрийн төслийн хэрэгцээнд нийцсэн тусгай коммандуудыг код дотроо тодорхойлон ажиллуулах боломж нэмэгдлээ. Энэ нь багийн гишүүдэд CMS рүү шууд шилжих, форм автоматаар бөглөх зэрэг үйлдлийг хурдасгана.",
+   "body_mn": "Vercel платформын Toolbar хэрэгсэлд хөгжүүлэгчид өөрсдийн үйлдлийг тодорхойлох custom commands дэмжлэг нэмэгдлээ. Хөгжүүлэгчид код дотроо хүссэн линк, үйлдлүүдийг холбож өгөөд Toolbar цэснээс шууд ажиллуулах боломжтой болж байна.\n\nЭдгээр тусгай коммандууд нь зөвхөн төслийн багийн гишүүдэд харагдах бөгөөд сайтын энгийн зочид эсвэл гаднын хэрэглэгчдэд харагдахгүй. Жишээлбэл, тухайн хуудсаас түүний CMS дээрх засварлах хэсэг рүү шууд шисгрэх, туршилтын форм автоматаар бөглөх, эсвэл тухайн хуудсыг localhost болон production орчинд зэрэгцүүлэн нээх зэрэг ажлын явцыг хөнгөвчлөх зорилгоор ашиглаж болно.\n\nҮүнийг төсөлдөө ашиглахын тулд @vercel/toolbar багцыг суулган React дээр useCommand хук, эсвэл бусад орчинд createCommand функцийг дуудан тохируулахад хангалттай.",
+   "published": "2026-12-08T16:25:00Z",
+   "added": "2026-12-08T22:01:02Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 3
+  }
  }
 ]
