@@ -1,0 +1,17 @@
+{
+ "id": "9e6f7ab6e37b1df1",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/property-based-table-driven-tests/",
+ "image": "https://images.flaviocopes.com/property-based-table-driven-tests/og.jpg?v=3ce4bc50",
+ "title": "Property-based and table-driven tests for AI-generated code",
+ "summary_en": "Why hand-written unit tests miss AI code bugs, how table-driven matrices and fast-check shrinking catch edge cases fast, and how to combine both.",
+ "title_mn": "AI-ийн бичсэн код дахь далд алдааг property-based тестээр илрүүлэх нь",
+ "summary_mn": "Coding agent-уудын бичсэн кодын хэсгүүд энгийн unit тестүүдийг давдаг ч бодит хэрэглээний үед алдаа гаргадаг. Table-driven болон property-based тестүүдийг хослуулан хэрэглэснээр агентуудын орхигдуулдаг захын тохиолдлуудыг автоматаар шалгах боломжтой.",
+ "body_mn": "Coding agent ашиглан код бичүүлэхэд үр дүн нь маш хурдан гараад зогсохгүй енгийн unit тестүүдийг төвөггүй давдаг. Гэвч тухайн кодыг бодит хэрэглээнд оруулахад давхар хашилт, мөрийн шилжилт эсвэл мөнгөн дүнгийн тойруулалтын үед өгөгдөл алдагдах зэрэг далд алдаанууд гарч ирдэг. Энгийн unit тестүүд нь агентын сэтгэлгээний онцлогтой давхцаж, зөвхөн тодорхой хэдэн оролтыг шалгаад үлддэг.\n\nЭнэ асуудлыг шийдвэрлэхийн тулд table-driven болон property-based тестүүдийг хослуулан ашиглах хэрэгтэй. Жишээ нь, fast-check сан ашиглан CSV кодер болон мөнгөн дүн хуваарилах функцүүдэд олон мянган санамсаргүй оролт өгч шалгахад агентын анзаараагүй алдаанууд хэдхэн миллисекундэд илэрсэн байна. Ийм механизмаар шалгах нь кодын чанарыг эрс сайжруулдаг.\n\nХөгжүүлэгч та бүхэн агентаар код бичүүлэхдээ зөвхөн гараар бичсэн unit тестэд найдахгүйгээр, олон төрлийн оролтын утгыг автоматаар үүсгэж шалгадаг property-based тестүүдийг ашиглаж хэвшээрэй. Энэ нь агентад бодит алдааны мессеж өгч, алдаагаа өөрөө засах боломжийг олгохын зэрэгцээ кодын бат бөх чанарыг хангана.",
+ "published": "2026-12-08T08:00:00Z",
+ "added": "2026-12-08T08:30:47Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
