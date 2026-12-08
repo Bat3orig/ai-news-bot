@@ -1,0 +1,17 @@
+{
+ "id": "f61f020409da4e50",
+ "subtopic": "gemini",
+ "source": "Google Developers Blog",
+ "source_label": "Google Developers Blog",
+ "url": "https://developers.googleblog.com/on-device-structured-decisions-in-google-ai-edge-gallery/",
+ "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/hero_gallery_decision_api_meta_v2.2e16d0ba.fill-1200x600.png",
+ "title": "On-device structured decisions in Google AI Edge Gallery",
+ "summary_en": "Discover how to run single-pass, on-device structured decisions (Boolean, Choice, and Score) in milliseconds using ML Kit and MediaPipe Tasks. Explore real-time AI Dino Run and Photo Check interactive showcases in Google AI Edge Gallery to evaluate decisions offline without per-token cloud costs. Build fast, calibrated local AI logic into your Android, iOS, web, and desktop applications today.",
+ "title_mn": "Google AI Edge Gallery дээр төхөөрөмж дээрх бүтэцтэй шийдвэр гаргах боломж нэмэгдлээ",
+ "summary_mn": "Google AI Edge Gallery-д Boolean, Choice, Score хэлбэрийн бүтэцтэй шийдвэрүүдийг төхөөрөмж дээр, интернетгүйгээр ажиллуулах боломж нэмэгдлээ. ML Kit GenAI Decisions API (alpha) болон MediaPipe Tasks-ээр Android, iOS, веб, Python, Flutter дээр хэрэгжүүлэх боломжтой.",
+ "body_mn": "Google Developers блогт нийтэлсэн мэдээнд хөгжүүлэгчид төхөөрөмж дээр бүтэцтэй шийдвэр гаргах шинэ аргыг танилцуулжээ. Энэ арга нь текстийг токен токроор декодлохын оронд урьдчилан тодорхойлсон сонголтуудыг нэг удаагийн дамжуулалтаар үнэлдэг. Ингэснээр шийдвэр милли секундэд, офлайнаар, нэг токенд ногдох үнэгүйгээр гарна.\n\nЭнэ хувилбар хоёр стекийг хамруулна. Android дээр ML Kit GenAI Decisions API (одоогоор alpha) ашиглагдах бөгөөд Android AICore нь төхөөрөмжийн Gemini Nano загварыг удирдана. Android-ээс бусад платформд MediaPipe Decision Maker task нь LiteRT-ээр GPU болон NPU хурдатгалтай ажиллаж, токенжуулалт, оролтын боловсруулалт, сонголтын кэш, temperature калибровкыг нэгтгэсэн API санал болгоно.\n\nGoogle AI Edge Gallery-ийн шинэ Decision Lab хэсэгт AI Dino Run тоглоом (60 FPS, дөрвөн үйлдлийг нэг дамжуулалтаар үнэлдэг) болон Photo Check (паспортын зураг гэх мэт визуал шаардлагыг орон нутагт шалгана) жишээнүүд байна. Video Moment Finder-т ч Decisions API-г нэмж, EmbeddingGemma 2 видео векторууд дээр үйлдлийн хайлтыг сайжруулжээ.\n\nХөгжүүлэгчдэд энэ нь интерактив тоглоом, UI удирдлагын цикл, хувийн зургийг үүлэнд илгээхгүйгээр шалгах төрлийн апп-д шууд хэрэгтэй. Нээлттэй эхийн reference implementation GitHub дээр байгаа бөгөөд хэрэгжүүлэлтийн жишээг үзэж болно.",
+ "published": "2026-12-08T19:00:56Z",
+ "added": "2026-12-08T19:00:56Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}
