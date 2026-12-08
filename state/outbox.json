@@ -138,5 +138,65 @@
    "ai": "claude:claude-haiku-5-5",
    "score": 5
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "16eff82eabb1ebec",
+   "subtopic": "gemini",
+   "source": "Google Developers Blog",
+   "source_label": "Google Developers Blog",
+   "url": "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/",
+   "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/banner-1600x900_2.2e16d0ba.fill-1200x600.png",
+   "title": "Securing machine-to-machine access to Gemini Enterprise agents",
+   "summary_en": "This post explains how to secure machine-to-machine access to Gemini Enterprise agents using a two-layer Cloud IAM architecture to enforce least-privilege isolation. It outlines three keyless authentication patterns—Direct Google Identity, Direct Workload Identity Federation (WIF), and WIF with Service Account impersonation—allowing developers to restrict programmatic callers without relying on static keys. Practical code samples and verification scripts are available via the companion GitHub repository.",
+   "title_mn": "Gemini Enterprise агентуудыг машин-машин хандалтаас хамгаалах гурван арга",
+   "summary_mn": "Google Cloud нь Gemini Enterprise дээрх агентуудад автомат workload-оос хандахад хэрэглэх найдвартай аргуудыг танилцуулав. Агентын хандалтыг Restricted горимд тохируулж, per-agent Cloud IAM бодлого болон keyless identity ашиглана. Companion GitHub репозитори дээр гурван загвар шалгах боломжтой.",
+   "body_mn": "Байгууллагын AI ихэвчлэн хүн чатын цонхонд ажиллахаас эхэлдэг. Харин агентууд IT тасалбар, CI/CD дамжуулалт, Cloud Run сервис, өөр клауд дээрх orchestrator агентуудаас автоматаар дуудагдах болоход аюулгүй байдлын асуулт шууд гарч ирдэг. Нэг Gemini Enterprise апп дотор IT, Finance, HR, Legal зэрэг мэргэжлийн агентууд хамт байдаг тул нэг машин дуудлага бусад агентэд хүрэх эрсдэлтэй.\n\nGemini Enterprise UI нь агент тус бүрт машин identity-д эрх олгох боломжийг одоогоор шууд өгдөггүй. Тиймээс хөгжүүлэгчид бүх хэрэглэгчид нээлттэй болгох, төслийн өргөн эрх олгох эсвэл static Service Account түлхүүр экспортлох зэрэг эрсдэлтэй товчлолд хандах нь элбэг. Зохиогчид эдгээрийн оронд хоёр давхар шалгалттай загварыг санал болгож байна. Нэгдүгээрт, мэдрэмжтэй агентын sharing scope-г Restricted болгоно. Хоёрдугаарт, агент тус бүрийн IAM бодлогод тусгайлан machine caller нэмнэ.\n\nЗохиогч гурван загварыг танилцуулсан. Cloud Run, GKE эсвэл Cloud Workflows дээрх сервис dedicated Service Account ашиглаж, JSON түлхүүргүйгээр богино настай токен авна. Workload Identity Federation нь AWS, GitHub Actions, Microsoft Entra ID зэрэг Google Cloud-ийн гадуурх орчинд OIDC эсвэл AWS итгэмжлэлээр шууд нэвтрэх боломжийг олгодог. Энэ нь хөгжүүлэгчид урт хугацааны нууц түлхүүр хадгалах шаардлагыг бууруулна. Хандалтын бодлогыг зөв тохируулснаар IT агент руу дуудлага амжилттай, харин Finance агент руу 403 алдаатай буцна.",
+   "published": "2026-12-08T17:30:54Z",
+   "added": "2026-12-08T17:30:54Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "7a9e27f64eb3af40",
+   "subtopic": "packages",
+   "source": "JavaScript Weekly",
+   "source_label": "JavaScript Weekly",
+   "url": "https://javascriptweekly.com/issues/814",
+   "image": "https://res.cloudinary.com/cpress/image/upload/w_1280,e_sharpen:60,q_auto/mgntacsqqjhaqkoegd7v.jpg",
+   "title": "Why ESLint isn't being rewritten in Rust",
+   "summary_en": "#​814 — December 8, 2026 Read on the Web JavaScript Weekly Why Not Rewrite ESLint in Rust? — As far back as 2021, people have written about Rust being used to 'replace' JavaScript tools , and ESLint's creator keeps getting asked why it hasn't followed suit. He explains that ESLint's plugin ecosystem, its volunteer team, and other things matter more. Nicholas C. Zakas 💡 Nicholas also shares ESLint's modernization plan including built-in TypeScript, an async core, and rules that span multiple files. ChatGPT Can Now React to Your MCP Server's Events — MCP Events lets ChatGPT subscribe to events…",
+   "title_mn": "ESLint-ийг Rust руу шилжүүлэхгүй; TypeScript 7.1 RC, Next.js 16.5, Hono 5.0 гарлаа",
+   "summary_mn": "JavaScript Weekly-ийн энэ дугаарт TypeScript 7.1 RC, Next.js 16.5, Hono 5.0, vlt 1.9 зэрэг багаж хэрэгслүүдийн шинэчлэл багтжээ. ESLint-ийн зохиогч яагаад Rust руу шилжихгүй байгаагаа тайлбарласан. Hono 5.0-д breaking change байгаа тул миграцийн заавартай.",
+   "body_mn": "Энэ долоо хоногийн JavaScript Weekly дугаарт хамгийн их анхаарал татсан зүйл бол TypeScript 7.1 RC юм. Энэ хувилбар 7.0-тэй харьцуулахад төрлийн шалгалтыг 2.2 дахин хурдан хийдэг бөгөөд хөтөч дотор ажиллах туршилтын WASM компайлертай. Next.js 16.5 нь Turbopack-ийн хүйтэн эхлэлийн build-ийг мэдэгдэхүйц хурдасгасан ба туршилтын горимд route handler-ийг Go хэлээр бичих боломжийг нэмсэн.\n\nHono 5.0 нь олон runtime дээр ажилладаг хөнгөн web framework-ийн шинэ мажор хувилбар юм. Энэ хувилбар ESM-only болж, хэмжээ бараг хагасаар буурсан. Мөн agent-first хандлагаар шинэ багаж болон skill нэмсэн. Breaking change байгаа тул шилжилтийн гарын авлага хавсаргасан байна. vlt 1.9 нь npm-тэй нийцтэй package manager-т staged publishing нэмжээ.\n\nESLint-ийн зохиогч Nicholas Rust руу шилжүүлэх асуултанд хариулахдаа plugin экосистем, сайн дурын багийн нөөц зэрэг шийдвэрлэх хүчин зүйлсийг онцолжээ. Түүний орчин үеийн шинэчлэлийн төлөвлөгөөнд built-in TypeScript, async core, олон файлд хамаарах дүрмүүд багтана. Хөгжүүлэгчдэд ESLint-ийн ирээдүйн чиглэлийг ойлгоход чухал мэдээлэл юм. Мөн Storybook 11, Motion 15, Rolldown 1.4, SvelteKit 3.5 зэрэг шинэ хувилбарууд дурдагдсан.",
+   "published": "2026-12-08T00:00:00Z",
+   "added": "2026-12-08T17:30:54Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "ea38053f6105ce83",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/article/meta-takes-on-openai-and-anthropic-with-a-smarter-cheaper-muse-ember-170710701.html",
+   "image": "https://s.yimg.com/lo/mysterio/api/2f790f674cf776df08e2d83f543242f18fec5f7af9a5f14984c2abc94c932303/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F5c24cd64-cb1f-4ed9-99da-c4c51db0b266",
+   "title": "Meta takes on OpenAI and Anthropic with a smarter, cheaper Muse Ember",
+   "summary_en": "Meta (META) released a more capable version of its smallest AI model on Tuesday and cut the price by 30%, stepping up competition with OpenAI and Anthropic (ANT) for developers building AI agents.",
+   "title_mn": "Meta Muse Ember 1.1 загвар илүү ухаалаг, 30% хямд боллоо",
+   "summary_mn": "Meta өөрийн хамгийн жижиг AI загварын шинэ хувилбар Muse Ember 1.1-ийг гаргаж, үнээ 30%-иар бууруулжээ. Загвар нь Artificial Analysis Intelligence Index-д 41 оноо авч, Anthropic-ийн Claude Haiku-ээс өндөр гарсан байна. Хөгжүүлэгчид үнэгүй туршиж болно.",
+   "body_mn": "Meta өнгөрсөн мангарын үед өөрийн хамгийн жижиг AI загварын илүү чадвартай хувилбар Muse Ember 1.1-ийг танилцуулав. Энэ нь сарын өмнө гарсан анхны Ember загварын дараагийн алхам бөгөөд Anthropic-ийн Claude Haiku болон OpenAI-ийн GPT-6 Luna загваруудтай өрсөлдөх зорилготой юм.\n\nMeta-ийн нийтэлсэн тооцоогоор шинэ загвар Artificial Analysis Intelligence Index-д 41 оноо авсан бол анхны загвар 36 оноо авч байжээ. Харьцуулахад Haiku 37, Luna 28 оноо авсан байна. Мөн тестүүд дээрх нэг даалгаврын өртөг about $0.14-ээс $0.08 болж буурсан гэж Meta тооцжээ.\n\nЗагварыг Meta-ийн кодын агент Muse Code, Meta-ийн developer API, мөн Google Cloud, OpenCode зэрэг платформууд дээр ашиглах боломжтой. 12-р сарын 15 хүртэл үнэгүй бөгөөд дараа нь оролтын сая токенд $0.07, гаралтын сая токенд $0.35 үнэ тогтоогдоно. Урт prompt-ийн нэмэлт хураамжийг мөн цуцалжээ.\n\nХөгжүүлэгчдэд энэ нь AI агент бүтээхэд хямд, хурдан сонголт болж чадах юм. Харин загварын бодит чанарыг өөрийн ажлын ачаалалд туршиж үзэх нь зүйтэй.",
+   "published": "2026-12-08T17:07:10Z",
+   "added": "2026-12-08T17:30:54Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
  }
 ]

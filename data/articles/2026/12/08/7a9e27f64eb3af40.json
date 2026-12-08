@@ -1,0 +1,17 @@
+{
+ "id": "7a9e27f64eb3af40",
+ "subtopic": "packages",
+ "source": "JavaScript Weekly",
+ "source_label": "JavaScript Weekly",
+ "url": "https://javascriptweekly.com/issues/814",
+ "image": "https://res.cloudinary.com/cpress/image/upload/w_1280,e_sharpen:60,q_auto/mgntacsqqjhaqkoegd7v.jpg",
+ "title": "Why ESLint isn't being rewritten in Rust",
+ "summary_en": "#​814 — December 8, 2026 Read on the Web JavaScript Weekly Why Not Rewrite ESLint in Rust? — As far back as 2021, people have written about Rust being used to 'replace' JavaScript tools , and ESLint's creator keeps getting asked why it hasn't followed suit. He explains that ESLint's plugin ecosystem, its volunteer team, and other things matter more. Nicholas C. Zakas 💡 Nicholas also shares ESLint's modernization plan including built-in TypeScript, an async core, and rules that span multiple files. ChatGPT Can Now React to Your MCP Server's Events — MCP Events lets ChatGPT subscribe to events…",
+ "title_mn": "ESLint-ийг Rust руу шилжүүлэхгүй; TypeScript 7.1 RC, Next.js 16.5, Hono 5.0 гарлаа",
+ "summary_mn": "JavaScript Weekly-ийн энэ дугаарт TypeScript 7.1 RC, Next.js 16.5, Hono 5.0, vlt 1.9 зэрэг багаж хэрэгслүүдийн шинэчлэл багтжээ. ESLint-ийн зохиогч яагаад Rust руу шилжихгүй байгаагаа тайлбарласан. Hono 5.0-д breaking change байгаа тул миграцийн заавартай.",
+ "body_mn": "Энэ долоо хоногийн JavaScript Weekly дугаарт хамгийн их анхаарал татсан зүйл бол TypeScript 7.1 RC юм. Энэ хувилбар 7.0-тэй харьцуулахад төрлийн шалгалтыг 2.2 дахин хурдан хийдэг бөгөөд хөтөч дотор ажиллах туршилтын WASM компайлертай. Next.js 16.5 нь Turbopack-ийн хүйтэн эхлэлийн build-ийг мэдэгдэхүйц хурдасгасан ба туршилтын горимд route handler-ийг Go хэлээр бичих боломжийг нэмсэн.\n\nHono 5.0 нь олон runtime дээр ажилладаг хөнгөн web framework-ийн шинэ мажор хувилбар юм. Энэ хувилбар ESM-only болж, хэмжээ бараг хагасаар буурсан. Мөн agent-first хандлагаар шинэ багаж болон skill нэмсэн. Breaking change байгаа тул шилжилтийн гарын авлага хавсаргасан байна. vlt 1.9 нь npm-тэй нийцтэй package manager-т staged publishing нэмжээ.\n\nESLint-ийн зохиогч Nicholas Rust руу шилжүүлэх асуултанд хариулахдаа plugin экосистем, сайн дурын багийн нөөц зэрэг шийдвэрлэх хүчин зүйлсийг онцолжээ. Түүний орчин үеийн шинэчлэлийн төлөвлөгөөнд built-in TypeScript, async core, олон файлд хамаарах дүрмүүд багтана. Хөгжүүлэгчдэд ESLint-ийн ирээдүйн чиглэлийг ойлгоход чухал мэдээлэл юм. Мөн Storybook 11, Motion 15, Rolldown 1.4, SvelteKit 3.5 зэрэг шинэ хувилбарууд дурдагдсан.",
+ "published": "2026-12-08T00:00:00Z",
+ "added": "2026-12-08T17:30:54Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}

@@ -1,0 +1,17 @@
+{
+ "id": "16eff82eabb1ebec",
+ "subtopic": "gemini",
+ "source": "Google Developers Blog",
+ "source_label": "Google Developers Blog",
+ "url": "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/",
+ "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/banner-1600x900_2.2e16d0ba.fill-1200x600.png",
+ "title": "Securing machine-to-machine access to Gemini Enterprise agents",
+ "summary_en": "This post explains how to secure machine-to-machine access to Gemini Enterprise agents using a two-layer Cloud IAM architecture to enforce least-privilege isolation. It outlines three keyless authentication patterns—Direct Google Identity, Direct Workload Identity Federation (WIF), and WIF with Service Account impersonation—allowing developers to restrict programmatic callers without relying on static keys. Practical code samples and verification scripts are available via the companion GitHub repository.",
+ "title_mn": "Gemini Enterprise агентуудыг машин-машин хандалтаас хамгаалах гурван арга",
+ "summary_mn": "Google Cloud нь Gemini Enterprise дээрх агентуудад автомат workload-оос хандахад хэрэглэх найдвартай аргуудыг танилцуулав. Агентын хандалтыг Restricted горимд тохируулж, per-agent Cloud IAM бодлого болон keyless identity ашиглана. Companion GitHub репозитори дээр гурван загвар шалгах боломжтой.",
+ "body_mn": "Байгууллагын AI ихэвчлэн хүн чатын цонхонд ажиллахаас эхэлдэг. Харин агентууд IT тасалбар, CI/CD дамжуулалт, Cloud Run сервис, өөр клауд дээрх orchestrator агентуудаас автоматаар дуудагдах болоход аюулгүй байдлын асуулт шууд гарч ирдэг. Нэг Gemini Enterprise апп дотор IT, Finance, HR, Legal зэрэг мэргэжлийн агентууд хамт байдаг тул нэг машин дуудлага бусад агентэд хүрэх эрсдэлтэй.\n\nGemini Enterprise UI нь агент тус бүрт машин identity-д эрх олгох боломжийг одоогоор шууд өгдөггүй. Тиймээс хөгжүүлэгчид бүх хэрэглэгчид нээлттэй болгох, төслийн өргөн эрх олгох эсвэл static Service Account түлхүүр экспортлох зэрэг эрсдэлтэй товчлолд хандах нь элбэг. Зохиогчид эдгээрийн оронд хоёр давхар шалгалттай загварыг санал болгож байна. Нэгдүгээрт, мэдрэмжтэй агентын sharing scope-г Restricted болгоно. Хоёрдугаарт, агент тус бүрийн IAM бодлогод тусгайлан machine caller нэмнэ.\n\nЗохиогч гурван загварыг танилцуулсан. Cloud Run, GKE эсвэл Cloud Workflows дээрх сервис dedicated Service Account ашиглаж, JSON түлхүүргүйгээр богино настай токен авна. Workload Identity Federation нь AWS, GitHub Actions, Microsoft Entra ID зэрэг Google Cloud-ийн гадуурх орчинд OIDC эсвэл AWS итгэмжлэлээр шууд нэвтрэх боломжийг олгодог. Энэ нь хөгжүүлэгчид урт хугацааны нууц түлхүүр хадгалах шаардлагыг бууруулна. Хандалтын бодлогыг зөв тохируулснаар IT агент руу дуудлага амжилттай, харин Finance агент руу 403 алдаатай буцна.",
+ "published": "2026-12-08T17:30:54Z",
+ "added": "2026-12-08T17:30:54Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}
