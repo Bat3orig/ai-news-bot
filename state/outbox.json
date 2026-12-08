@@ -298,5 +298,65 @@
    "ai": "claude:claude-haiku-5-5",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "0922c37109337755",
+   "subtopic": "qwen",
+   "source": "Hacker News",
+   "source_label": "Hacker News",
+   "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+   "image": "https://blog.klabbet.com/wp-content/uploads/2021/11/logo-grue.png?w=200",
+   "title": "Local LLM Development is here?",
+   "summary_en": "Article URL: https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/ Comments URL: https://news.ycombinator.com/item?id=50806994 Points: 108 # Comments: 149",
+   "title_mn": "Локал LLM хөгжүүлэлт: Qwen4 загварыг Copilot болон GPT-тэй харьцуулсан нь",
+   "summary_mn": "Хөгжүүлэгч Qwen4 35B загварыг өөрийн компьютерт локал байдлаар туршиж, VS Code дотор Copilot-ийн үүлэн загваруудтай хурд, чанарын хувьд харьцуулжээ.",
+   "body_mn": "Хөгжүүлэгчид сүүлийн үед үүлэн дээр суурилсан Claude, Copilot зэрэг үйлчилгээнүүдээс татгалзаж, хиймэл оюун ухааныг өөрийн локал машин дээр ажиллуулахыг илүүд үзэх болсон. Энэ хүрээнд шинээр гарсан 35 тэрбум параметр бүхий Qwen4 35B A3B локал загварыг туршиж үзсэн байна. Туршилтаар Qwen4 загвар төлөвлөгөө гаргах болон код бичих явцдаа хурдны хувьд GPT-тэй дүйцүйцэхүйц байсан ч хөгжүүлэгчийн санааг гүйцэд тааж олох, сул орон зайг нөхөх тал дээр арай илүү засвар шаардаж байжээ.\n\nЗардлын хувьд сард 200-500 ам доллар төлөхийн оронд локал загвар ашиглах нь хөгжүүлэгчдэд санхүүгийн хувьд илүү ашигтай хувилбар болохыг харуулж байна. Гэсэн хэдий ч шаардлагыг маш тодорхой бичихгүй бол локал загварууд нь код бичих явцад илүү олон удаа залруулга хийх шаардлага үүсгэдэг байна. Энэ нь хиймэл оюун ухааныг ажлын урсгалдаа нэгтгэхэд анхаарах ёстой нэг чухал хүчин зүйл юм.",
+   "published": "2026-12-08T11:43:29Z",
+   "added": "2026-12-08T19:30:49Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "c19fe061f0a62810",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "The New Stack",
+   "url": "https://thenewstack.io/anthropic-claude-harness-audit/",
+   "image": "",
+   "title": "Anthropic cut over 80% of Claude Code’s system prompt without a measurable drop on coding tests",
+   "summary_en": "",
+   "title_mn": "Anthropic компани Claude Code-ийн системийн промптыг 80 хувиар багасгажээ",
+   "summary_mn": "Anthropic компани Claude Code хэрэгслийнхээ системийн промптын хэмжээг 80 гаруй хувиар бууруулсан ч код бичих тестүүдийн үр дүн буурсангүй.",
+   "body_mn": "Anthropic компани өөрийн хөгжүүлэгчдэд зориулсан Claude Code хэрэгслийнхээ суурь системийн промптын хэмжээг 80 хувиас илүү хэмжээгээр багасгасан байна. Сонирхолтой нь энэхүү өөрчлөлтийг хийсний дараа код бичих тестүүдийн үр дүнд ямар нэгэн мэдэгдэхүйц бууралт ажиглагдаагүй ажээ.\n\nЭнэ нь хиймэл оюун ухааны загваруудын үндсэн зааварчилгааг оновчтой болгох замаар илүү үр ашигтай ажиллах боломжтойг харуулж байна. Хөгжүүлэгчдийн хувьд промптын хэмжээ багасах нь хариу өгөх хугацааг түргэсгэх болон зардлыг бууруулахад чухал ач холбогдолтой юм.",
+   "published": "2026-12-08T15:50:57Z",
+   "added": "2026-12-08T19:30:49Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "5d319eab7d091bfc",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "Crypto Briefing",
+   "url": "https://cryptobriefing.com/anthropic-expands-safeguards-claude-opus-fable-mythos/",
+   "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/08134948/library-anthropic-expands-safeguards-on-claude-opus-5-5-fable-5-.jpg",
+   "title": "Anthropic expands safeguards on Claude Opus 5.5, Fable 5.2, and Mythos 5.2",
+   "summary_en": "Anthropic expanded safeguards on Claude Opus 5.5, Fable 5.2, and Mythos 5.2 to block misuse of research targeting cryptographic algorithms.",
+   "title_mn": "Anthropic компани Fable 5.2, Mythos 5.2 болон Opus 5.5 загваруудын хамгаалалтыг өргөжүүлэв",
+   "summary_mn": "Anthropic компани криптографийн алгоритмыг эвдэхээс сэргийлэх шинэ хамгаалалт болон дата хуулбарлахаас сэргийлэх anti-distillation технологи нэвтрүүлжээ.",
+   "body_mn": "Anthropic компани Claude Opus 5.5, Fable 5.2 болон Mythos 5.2 загваруудынхаа аюулгүй байдлын хамгаалалтыг албан ёсоор өргөжүүллээ. Энэхүү шинэчлэлт нь өндөр эрсдэлтэй математикийн судалгааг дэлхийн дэд бүтцийн шифрлэлт эвдэхэд ашиглахаас урьдчилан сэргийлэх зорилготой юм.\n\nТус компани Fable 5.2 загвартаа дата хуулбарлах буюу distillation процессийн үеийн мэдээлэл алдагдлыг 90-99 хувиар бууруулах anti-distillation техникийг нэмсэн байна. Мөн хамгаалалтын систем нь кодыг эмзэг байдалд шалгах зэрэг хамгаалалтын багийн ажилд саад болохгүйгээр зөвхөн хортой зорилготой математикийн судалгааг хаах юм.",
+   "published": "2026-12-08T18:49:56Z",
+   "added": "2026-12-08T19:30:49Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
  }
 ]
