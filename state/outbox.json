@@ -418,5 +418,25 @@
    "ai": "gemini:gemini-3.8-flash",
    "score": 3
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "88d7d703246dab3e",
+   "subtopic": "ai-devtools",
+   "source": "anthropics/claude-code",
+   "source_label": "anthropics/claude-code",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+   "image": "https://opengraph.githubassets.com/2dd9a837df24ae4751eac8dfcb37990f972e3a0ad722103c3e3e425e389202a8/anthropics/claude-code/releases/tag/v2.1.340",
+   "title": "claude-code v2.1.340",
+   "summary_en": "What's changed Added lockedEffortLevel to managed settings, so admins can lock the effort level for their organization Added Google sign-in in /login for organizations that use Vertex AI and are managed in Anthropic's Enterprise Admin Console; it's used instead of your own gcloud credentials Added warnings when a plugin that your organization set up can't be installed, and when claude -p can't save its transcript Gateway: Added managed.require_loaded_settings , which refuses requests from people whose Claude Code hasn't loaded your organization's settings Gateway: Added sign-ins, and each…",
+   "title_mn": "claude-code v2.1.340 хувилбар гарлаа",
+   "summary_mn": "Claude Code хэрэгслийн v2.1.340 шинэ хувилбар гарч, удирдлагын тохиргоо, Google нэвтрэлт болон олон тооны алдаа засалт хийгджээ.",
+   "body_mn": "Энэхүү шинэ хувилбарт админуудад зориулсан effort level түгжих боломж, Vertex AI ашигладаг байгууллагуудад зориулсан Google sign-in нэвтрэлтийг Enterprise Admin Console дээр нэмсэн байна. Мөн Claude Desktop-ын дэмжлэгээ зогсоох тохиргоонуудад анхааруулга өгч эхэлжээ.\n\nLinux контейнер дээр crash үүсдэг байсан асуудал, git хариу өгөхгүй байх үед гаудаг гацалт болон Code Mode ажиллах явцын олон алдааг зассан байна. Томоохон шинэ боломжуудаас гадна тогтвортой байдлыг сайжруулсан засварууд багтжээ.\n\nХөгжүүлэгчид Claude Code ашиглах явцад гардаг зарим хүлээлт болон интерфейсийн гацалтууд шийдэгдсэнийг анхаарч шинэчлэх шаардлагатай.",
+   "published": "2026-12-08T22:05:51Z",
+   "added": "2026-12-08T22:30:58Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 3
+  }
  }
 ]
