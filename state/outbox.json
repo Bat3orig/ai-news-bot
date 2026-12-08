@@ -358,5 +358,25 @@
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "62aef143aeef0917",
+   "subtopic": "vibe-coding",
+   "source": "Flavio Copes",
+   "source_label": "Flavio Copes",
+   "url": "https://flaviocopes.com/nano-banana-3/",
+   "image": "https://images.flaviocopes.com/nano-banana-3/og.jpg?v=837e20c4",
+   "title": "How to use Nano Banana 3",
+   "summary_en": "What Google's Nano Banana 3 actually does and every way to use it, from the Gemini app, Flow, Search, and Google Pics to the Gemini API, layered SVGs, transparent PNGs, and 8K upscaling.",
+   "title_mn": "Nano Banana 3-ыг хэрхэн ашиглах вэ: зураг засварлах шинэ боломжууд",
+   "summary_mn": "Google Nano Banana 3 загварыг 12-р сарын 8-нд гаргасан. Загвар нь объектыг тусад нь засварлах, давхарга болгон задлах, тунгалаг PNG болон SVG гаргах, 8K хүртэл томруулах боломжтой. API-аар хэрхэн холбохыг харуулав.",
+   "body_mn": "Google 12-р сарын 8-нд Nano Banana 3 зургийн загварыг гаргасан. Өмнөх хувилбаруудаас ялгарах гол зүйл нь зургийн дотор байгаа объектуудыг тусад нь ойлгож, засварлах чадвар юм. Хэрэглэгч нэг объектыг сонгож, зургийг давхарга болгон задалж, тунгалаг PNG болон давхаргатай SVG экспортлох боломжтой. Мөн 8K хүртэл томруулж болно.\n\nNano Banana 3 нь өмнөх загварын боломжуудаа хадгалсан: 14 хүртэл reference зураг, Google хайлтын grounding, thinking түвшин, өргөн харьцаа зэргийг дэмжинэ. Бүх зураг SynthID тэмдэг болон C2PA Content Credentials-тай байна.\n\nЗагварыг Gemini app, Google Flow, Google Pics болон Docs, Slides, Drive-д холбогдсон хэлбэрээр ашиглах боломжтой. Хөгжүүлэгчид gemini-nano-banana-3 загварыг Gemini Interactions API болон gemini-api CLI-аар туршиж болно. Жишээ нь тунгалаг PNG үүсгэх, HEX өнгөөр олон удаа засах, постерыг 4 давхаргад задлах, SVG экспортлох, 2K upscale хийх зэрэг. Эдгээр ажлыг өөрийн төсөлдөө туршиж үзэх нь зүйтэй.",
+   "published": "2026-12-08T19:30:00Z",
+   "added": "2026-12-08T20:00:59Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
  }
 ]
