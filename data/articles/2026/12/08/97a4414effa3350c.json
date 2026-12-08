@@ -1,0 +1,17 @@
+{
+ "id": "97a4414effa3350c",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/cursor-talk-to-figma-mcp",
+ "image": "https://opengraph.githubassets.com/1/grab/cursor-talk-to-figma-mcp",
+ "title": "An MCP server that lets Cursor read and modify your Figma designs",
+ "summary_en": "You've probably had this experience: you're deep in Cursor, building out a UI, and you need to check a spacing value or update a text label in your Figma file. So you switch tabs, hunt through layers, make the change, then switch back. Multiply that by a dozen times an hour and it adds up. Talk to F... GitHub Repository: https://github.com/grab/cursor-talk-to-figma-mcp",
+ "title_mn": "talk-to-figma-mcp: Cursor-оос Figma дизайныг уншиж, засах MCP сервер",
+ "summary_mn": "Grab компанийн нээлттэй эхийн төсөл бол Cursor болон Claude Code-д Figma файлтай шууд холбогдож дизайныг унших, өөрчлөх боломж олгодог MCP сервер юм. TypeScript-ээр бичигдсэн бөгөөд WebSocket сервер ба Figma плагинаас бүрдэнэ.",
+ "body_mn": "Talk to Figma MCP бол Grab компанийн нээлттэй эхийн төсөл бөгөөд AI агент, тухайлбал Cursor эсвэл Claude Code-д Figma дизайнтай программ хангамжийн хэлбэрээр холбогдох боломжийг олгоно. Энэ нь Model Context Protocol дээр суурилсан.\n\nТөслийн архитектур гурван хэсгээс бүрдэнэ: src/talk_to_figma_mcp/ дахь TypeScript MCP сервер, Figma дотор ажилладаг src/cursor_mcp_plugin/ плагин, мөн мессежийг дамжуулах src/socket.ts WebSocket сервер. Плагин тодорхой channel-д нэгдэж, дараа нь Cursor MCP хэрэгслүүдээр дамжуулан дизайныг удирдана.\n\nОнцлог функцүүд: get_document_info, get_selection, read_my_design зэрэг баримт болон сонголтын хэрэгслүүд, мөн текстийг бөөнөөр солих, component instance-ын override-ийг олон объект руу нэг командаар тараах боломж орно. Суулгахдаа bun setup командаар MCP серверийг Cursor төсөлд автоматаар суулгана.\n\nДизайнерын ажлыг кодтой шууд холбох энэ төсөл UI хөгжүүлэгчдэд ашигтай. Windows + WSL орчинд зориулсан заавар ч байна.",
+ "published": "2026-12-08T01:47:28Z",
+ "added": "2026-12-08T03:01:03Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}

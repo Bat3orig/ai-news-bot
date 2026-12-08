@@ -1,0 +1,17 @@
+{
+ "id": "933b04953e481cd1",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/magnitude",
+ "image": "https://opengraph.githubassets.com/1/magnitudedev/magnitude",
+ "title": "Open source inference engine that spreads models across GPU, RAM, and SSD",
+ "summary_en": "You've probably looked at the specs for a big open model, done the math on VRAM, and quietly closed the tab. Most inference setups assume you've got a datacenter card sitting in your desktop. Magnitude takes a different angle: it's an open source inference engine that spreads models across your GPU,... GitHub Repository: https://github.com/magnitudedev/magnitude",
+ "title_mn": "Magnitude: Загвараа GPU, RAM, SSD-д хуваарилах нээлттэй эхийн inference хөдөлгүүр",
+ "summary_mn": "Magnitude бол загварын жинг GPU, RAM, SSD дээр хуваан ажиллуулдаг Apache 2.0 лицензтэй нээлттэй эхийн inference хөдөлгүүр юм. Apple Silicon, NVIDIA, AMD, Intel болон CPU дээр ажиллана. Pi, OpenCode, Codex зэрэг агентуудтай нэг товшилтоор холбогдоно.",
+ "body_mn": "Magnitude бол загварыг компьютерын GPU, RAM, SSD санах ойн түвшинд хуваарилан ажиллуулдаг нээлттэй эхийн inference хөдөлгүүр юм. Загвар бүхэлдээ VRAM-д багтах шаардлагагүй, мөн туршлагатай хүний хувьд гаднах тохиргоо хэрэггүй гэж зохиогчид бичжээ.\n\nХөдөлгүүр нь Apple Silicon, NVIDIA, AMD, Intel болон зөвхөн CPU дээр ажиллана. Загвар бүрт зориулж гарны кернелийг тухайн техник хангамжид тохируулан эмхэтгэдэг. Олон агентын хэрэглээнд зориулсан shared prefix cache болон уян KV санах ой дэмжинэ. Apache 2.0 лицензтэй, токений төлбөргүй.\n\nREADME-д бенчмарк график байгаа ч текст таслагдсан тул хурдны тоонуудыг баталгаажуулж чадахгүй. Иймд тоон үзүүлэлтээ репозиторийн баримтаас шалгах хэрэгтэй.\n\nЛокал загвар ажиллуулах хөгжүүлэгчдэд сонирхолтой төсөл юм.",
+ "published": "2026-12-08T01:49:28Z",
+ "added": "2026-12-08T03:01:03Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}

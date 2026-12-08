@@ -1,0 +1,17 @@
+{
+ "id": "0ba7cb377772e48f",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/fastdup",
+ "image": "https://opengraph.githubassets.com/1/visual-layer/fastdup",
+ "title": "Open-source tool for cleaning and curating image and video datasets",
+ "summary_en": "If you've ever trained a model on a folder of images you scraped together, you know the sinking feeling of discovering that half of them are duplicates, near-duplicates, or just plain broken. You end up writing ad-hoc scripts to hash files, eyeball thumbnails, and manually delete junk—and it still t... GitHub Repository: https://github.com/visual-layer/fastdup",
+ "title_mn": "fastdup: зураг болон видео датасетийг цэвэрлэх нээлттэй эхийн Python сан",
+ "summary_mn": "Fastdup бол зураг болон видео датасетээс давхардал, эвдэрсэн файлуудыг олж, цэвэрлэх Python сан юм. pip-ээр суулгаж, macOS, Linux, Windows (WSL2) дээр ажилладаг. Лиценз нь CC BY-NC-ND 4.0.",
+ "body_mn": "Fastdup бол зураг болон видео датасетийг том хэмжээгээр шинжилж, давхардсан, ойролцоо давхардсан болон эвдэрсэн файлуудыг олж өгдөг нээлттэй эхийн Python сан юм. Python 3.9-3.12 дэмжиж, pip-ээр PyPI-аас суулгана.\n\nТөслийг XGBoost, Apache TVM, Turi Create-ийг бүтээсэн Danny Bickson, Carlos Guestrin, Amir Alush нар хөгжүүлсэн гэж репозиторид дурдсан байна. Видео датасетийг дэмжсэн нь бусад хэрэгслээс ялгаатай тал юм.\n\nАнхаар: лиценз нь CC BY-NC-ND 4.0 тул арилжааны зорилгоор ашиглахад хязгаарлалттай. Текстэд дурдсан баримт бичиг болон жишээ командын дэлгэрэнгүй мэдээлэл дутуу байна.\n\nМэдээлэл боловсруулалтын ажлыг хурдасгах энэ сан ML инженер болон судлаачдад хэрэгтэй.",
+ "published": "2026-12-08T01:47:51Z",
+ "added": "2026-12-08T03:01:03Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 3
+}

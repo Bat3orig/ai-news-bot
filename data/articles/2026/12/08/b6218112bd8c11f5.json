@@ -1,0 +1,17 @@
+{
+ "id": "b6218112bd8c11f5",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/icm-architect",
+ "image": "https://opengraph.githubassets.com/1/rindig/icm-architect",
+ "title": "Agent skills that design folder structure as agent architecture",
+ "summary_en": "You've probably built a multi-agent system at some point and then spent an afternoon trying to figure out why step four keeps failing. You dig through logs, trace handoffs, and eventually realize the state that mattered lived in a variable nobody thought to write down. What if the orchestration code... GitHub Repository: https://github.com/rindig/icm-architect",
+ "title_mn": "icm-architect: Агентын ажлын орчныг хавтасны бүтцээр загварчлах skill",
+ "summary_mn": "icm-architect бол Codex, Claude Code, Cursor зэрэг агентууд уншдаг SKILL.md форматтай skill бөгөөд процессыг тэмдэглэгээтэй хавтас, markdown файлуудаар зохион байгуулна. Оркестрацийн код шаардахгүй гэж зохиогчид тайлбарлана.",
+ "body_mn": "icm-architect бол Agent Skills форматаар бүтээгдсэн skill бөгөөд SKILL.md-ийг уншдаг аливаа агент дээр ажиллана. Codex, Gemini CLI, Claude Code, Cursor, GitHub Copilot зэрэг нь энд багтана. Энэ нь ICM (Interpretable Context Methodology) аргачлалыг хэрэгжүүлдэг.\n\nГол санаа: оркестрацийн кодын оронд бүтэц. Дугаарласан хавтаснууд дарааллыг, хавтасны шат нь контекстын хамрахыг, markdown файлууд төлвийг хадгална. Нэг агент зөв файлуудыг уншиж олон агентын фреймворкийн ажлыг хийж чадна гэж тайлбарлана.\n\nГорим хоёр: Build шинэ ажлын орчныг бүтээх, Restructure одоо байгаа хавтас эсвэл репозиторыг шинэчлэх. Гурван үндсэн элемент: sequence, shelf, catalog. Шалгалт бүр алхмын төгсгөлд байрлана. Walk test нь агент санах ойгүйгээр файлаас л ойлгож чадах эсэхийг шалгана.\n\nЭнэ нь агентын ажлын урсгалыг бүтцээр тодорхойлох сонирхолтой арга боловч нийтээр хэрэглэгдсэн стандарт болоогүй тул оноо дунд зэрэг.",
+ "published": "2026-12-08T01:49:04Z",
+ "added": "2026-12-08T03:01:03Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 3
+}

@@ -1,0 +1,17 @@
+{
+ "id": "ead56c377925e12e",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/basalt",
+ "image": "https://opengraph.githubassets.com/1/jesdga95/basalt",
+ "title": "Local LLM inference on Blackwell, with experts spilling into RAM",
+ "summary_en": "You've got a Blackwell GPU and a hankering to run a serious large language model locally—except the model's weights don't come close to fitting in VRAM. Most local inference stacks tell you to buy more GPU or shrink the model. Basalt takes a third path: keep what fits on the card, spill the rest int... GitHub Repository: https://github.com/jesdga95/basalt",
+ "title_mn": "Basalt: Blackwell GPU дээр MoE загваруудыг RAM руу хуваан ажиллуулах inference хөдөлгүүр",
+ "summary_mn": "Basalt бол NVIDIA Blackwell дээр зориулсан, MoE загварын экспертүүдийг VRAM-аас RAM руу хуваах локал LLM хөдөлгүүр юм. OpenAI болон Anthropic API-тай нийцдэг бөгөөд CUDA 13 шаардана.",
+ "body_mn": "Basalt бол NVIDIA Blackwell архитектурт тусгайлан зориулсан локал LLM inference хөдөлгүүр юм. Загварын жингийн нэг хэсгийг GPU дээр, үлдсэн MoE экспертүүдийг системийн RAM-д байрлуулж, олон GPU-г дэмжинэ.\n\nСервер нь OpenAI болон Anthropic API форматыг дэмждэг тул одоо байгаа клиентээ өөрчлөлтгүйгээр холбож болно. Веб UI, benchmark болон бусад туслах binary-ууд багтана. Qwen, DeepSeek, Gemma, GLM зэрэг олон загварыг дэмжинэ.\n\nШаардлага: compute capability 12.0 (Blackwell), CUDA 13, Linux x86-64 эсвэл Windows 10 1903+, мөн DGX Spark зэрэг GB10 төхөөрөмж. Урьдчилан бүтээсэн Linux архив нь glibc 2.38 шаардах тул Ubuntu 22.04 дээр эх кодоос эмхэтгэх хэрэгтэй.\n\nТөслийг Blackwell эзэмшигчид болон локал загвар ажиллуулах хөгжүүлэгчид сонирхож болно.",
+ "published": "2026-12-08T01:50:19Z",
+ "added": "2026-12-08T03:01:03Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}
