@@ -1,0 +1,17 @@
+{
+ "id": "8b35a98de89e805f",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/t3-code-mcp-gateway/",
+ "image": "https://images.flaviocopes.com/t3-code-mcp-gateway/og.jpg?v=f942a1f1",
+ "title": "How to share MCP tools across coding agents with T3 Code and Executor",
+ "summary_en": "Connect Executor once inside T3 Code's MCP Gateway so Codex, Antigravity, and other harnesses share the same tools with a fixed schema size.",
+ "title_mn": "MCP хэрэгслүүдийг T3 Code болон Executor ашиглан нэгтгэх нь",
+ "summary_mn": "Олон агентуудад MCP серверүүдийг тус бүрд нь тохируулахын оронд T3 Code-ийн шинэ MCP Gateway болон Executor ашиглан холболтоо төвлөрүүлж болно.",
+ "body_mn": "Хэрэв та олон төрлийн хиймэл оюун ухааны кодын агент ашигладаг бол бүх серверт MCP тохиргоог давхар хийх нь төвөгтэй байдаг. Энэ асуудлыг шийдэх цэвэрхэн шийдэл бол T3 Code-ийн MCP Gateway болон Executor хослуулан ашиглах арга юм.\n\nT3 Code-д шинээр нэмэгдсэн Labs дахь MCP Gateway-г идэвхжүүлж, executor mcp руу заасан stdio сервер нэмэхэд хангалттай. Executor нь таны бүх интеграци, итгэмжлэлүүдийг нэг дор хадгалж, T3 Code тэрхүү нэгдсэн холболтыг Claude, Codex, Antigravity зэрэг бусад агентуудад түгээдэг.\n\nЭнэхүү тохиргоог хийснээр өөрийн хэрэгцээт Astro Docs, Cloudflare Docs эсвэл Context7 зэрэг серверүүдийг нэг каталогт нэгтгэж болно. Нууц үг шаардсан хувийн үйлчилгээ болон API түлхүүрүүд агентын транскрипт рүү оролгүйгээр Executor дотор найдвартай хадгалагдана.\n\nТөслийн хөгжүүлэлтийн явцад олон агент ашигладаг хөгжүүлэгчдэд энэхүү арга нь тохиргооны ажлыг эрс хөнгөвчилж, бүх хэрэгслээ нэг цэгээс удирдах боломжийг олгоно.",
+ "published": "2026-12-08T11:00:00Z",
+ "added": "2026-12-08T16:07:46Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}

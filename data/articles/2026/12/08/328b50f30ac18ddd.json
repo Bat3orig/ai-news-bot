@@ -1,0 +1,17 @@
+{
+ "id": "328b50f30ac18ddd",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/github-agentic-workflows/",
+ "image": "https://images.flaviocopes.com/github-agentic-workflows/og.jpg?v=9d9c8a08",
+ "title": "GitHub Agentic Workflows: run AI agents in GitHub Actions with a Markdown file",
+ "summary_en": "Hands-on guide to GitHub Agentic Workflows, now GA: write a Markdown workflow, compile it with gh aw, and let a coding agent triage issues safely.",
+ "title_mn": "GitHub Agentic Workflows: Markdown файлаар хиймэл оюун ухааны агент ажиллуулах",
+ "summary_mn": "GitHub Agentic Workflows нь GitHub Actions дотор Markdown файлаар дамжуулан AI агент ажиллуулах боломжийг олгож байна.",
+ "body_mn": "Шинээр ирсэн issue-г уншиж, шошго сонгох эсвэл дутуу мэдээлэл нэхэх ажлыг хиймэл оюун ухааны агентаар хийлгэх боломжтой боллоо. GitHub Next-ийн нээлттэй эх сурвалж бүхий уг төсөл нь CLI ашиглан Markdown файлыг энгийн Actions workflow болгон хөрвүүлдэг.\n\nУг агентыг GitHub Copilot, Claude Code, OpenAI Codex, Google Gemini зэрэг хөдөлгүүрүүдээр ажиллуулах боломжтой. .github/workflows/ дотор .md файл үүсгэж үндсэн зааврыг бичих бөгөөд `gh aw compile` команчаар шаардлагатай .lock.yml файлыг үүсгэнэ.\n\nАгент нь өгөгдмөлөөр зөвхөн унших эрхтэй, хамгаалагдсан контейнерт ажиллана. Өөрчлөлт хийх болон сэтгэгдэл бичих үйлдлийг тусдаа аюулгүй гарц шалгасны үндсэн дээр гүйцэтгэдэг нь аюулгүй байдлыг хангана.\n\nХөгжүүлэгчид үүнийг ашиглан issue ялгах, CI алдаа шинжлэх, баримт би шинэчлэх зэрэг давтагдсан ажлуудаа автоматжуулах өргөн боломж нээгдэж байна.",
+ "published": "2026-12-08T14:00:00Z",
+ "added": "2026-12-08T16:07:46Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}

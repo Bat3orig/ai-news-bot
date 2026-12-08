@@ -1,0 +1,17 @@
+{
+ "id": "3bcc41e6bdcc7a05",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/how-i-test-ai-models/",
+ "image": "https://images.flaviocopes.com/how-i-test-ai-models/og.jpg?v=66b9c207",
+ "title": "How I test AI models and coding agents on my own work",
+ "summary_en": "My 6 canonical tasks for comparing AI models and coding CLIs on real site and Mac app work, with automated graders, live browser demos, and the scoreboard.",
+ "title_mn": "Өөрийн төслүүд дээр AI загварууд болон кодын агентуудыг турших арга",
+ "summary_mn": "Олон нийтийн лидерборд бодит хөгжүүлэлтэд ямар загвар тохирохыг харуулж чадахгүй тул өөрийн бүтээсэн tasks-ууд дээр турших хэрэгтэй.",
+ "body_mn": "Хиймэл оюун ухааны ерөнхий лидербордууд нь шилдэг загваруудыг харуулдаг ч өдөр тутмын редакторын ажилд яг аль нь дээр вэ гэдгийг шууд хэлж өгдөггүй. Тиймээс бодит хөгжүүлэлтийн даалгавартай model-bench нэртэй хувийн тестүүдийг ашиглах нь илүү үр дүнтэй.\n\nЭнэхүү аргачлалаар загваруудыг bugfix, UI бүтээх, олон пост шошголох, voice rewrite хийх зэрэг бодит ажлуудаар шалгаж, хугацаа, токен зарцуулалт болон зардлыг нарийн хэмжих боломжтой. Жишээлбэл, Swift package дээрх шалгууруудад загварууд хэр хурдан ажиллаж, diff үүсгэж байгааг харьцуулж болно.\n\nАвтоматжуулсан шалгуур бий болгосноор загваруудын сул тал болон бодит хурдыг vendor-уудын маркетингийн материалгүйгээр мэдэх боломж бүрдэнэ. Хөгжүүлэгчид өөрийн төсөлд тохирох хамгийн үр дүнтэй AI агентыг сонгохдоо энэ мэт бодит туршилтуудад тулгуурлах хэрэгтэй.",
+ "published": "2026-12-08T16:00:00Z",
+ "added": "2026-12-08T16:07:46Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}
