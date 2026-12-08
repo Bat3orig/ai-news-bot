@@ -1,0 +1,17 @@
+{
+ "id": "d46568efd6912170",
+ "subtopic": "gemini",
+ "source": "Google Developers Blog",
+ "source_label": "Google Developers Blog",
+ "url": "https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2/",
+ "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Gemini_Generated_Image_kgiwiakgiw.2e16d0ba.fill-1200x600.jpg",
+ "title": "Bringing Health AI to the Edge with MedGemma 2",
+ "summary_en": "MedGemma 2 E4B is now available for Google AI Edge, enabling developers to run multimodal, tool-enabled health AI models 100% offline with mixed-precision INT4 quantization (~4–5 GB active RAM). Developers can quickly prototype using pre-converted .litertlm checkpoints via LiteRT-LM or fine-tune and convert custom weights across mobile, desktop, and web environments. Additionally, a new Biosafety Docs Demo showcases on-device RAG using EmbeddingGemma 2 for verifiable, line-level document citations.",
+ "title_mn": "Google эрүүл мэндийн MedGemma 2 загварыг төхөөрөмж дээр офлайн ажиллуулах боломжтой болголоо",
+ "summary_mn": "Google компани Gemma 4 дээр суурилсан MedGemma 2 E4B загварыг зарлаж, төхөөрөмж дээр 100% офлайн ажиллуулах LiteRT-LM дэмжлэгийг нэвтрүүллээ. Энэхүү 4/8-бит квантчилсан загвар нь 4-5 ГБ санах ойд багтан ажиллах боломжтой.",
+ "body_mn": "Google компани эрүүл мэндийн салбарт зориулсан MedGemma 2 загвараа танилцуулж, түүний E4B хувилбарыг Google AI Edge платформоор дамжуулан гар утас, зөөврийн компьютер дээр шууд офлайн ажиллуулах боломжтой болгосноо зарлалаа. Өмнөх MedGemma загвар 10 сая гаруй удаа татагдсан бөгөөд шинэ загвар нь Gemma 4 дээр суурилан олон шатлалт, хэрэгсэл дуудах чадвартай эрүүл мэндийн AI урсгалыг бий болгоход зориулагджээ.\n\nPost-Training Quantization (PTQ) холимог нарийвчлалыг (4/8 бит) ашигласнаар MedGemma 2 E4B нь 4-5 ГБ шуурхай санах ойд ажиллана. Энэ нь 8 ГБ болон түүнээс дээш багтаамжтай GPU эсвэл 12 ГБ-аас дээш системийн санах ойтой ухаалаг утас, зөөврийн компьютер дээр интернэт холболтгүй орчинд эмнэлгийн лавлах баримт бичгийг local RAG хэлбэрээр боловсруулах боломж олгож байна.\n\nХөгжүүлэгчид Hugging Face дээрх .litertlm багцыг ашиглан Android (Kotlin), iOS (Swift), Desktop (Python, C++) болон Web (WASM) платформ дээр төхөөрөмжийн CPU, GPU хурдасгуурыг ашиглан нэвтрүүлэх боломжтой. Мөн LiteRT-LM CLI (litert-lm run болон litert-lm serve) ашиглан OpenAI-тэй нийцтэй endpoint үүсгэж хурдан турших боломжийг бүрдүүлжээ.",
+ "published": "2026-12-08T18:30:49Z",
+ "added": "2026-12-08T18:30:49Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 5
+}

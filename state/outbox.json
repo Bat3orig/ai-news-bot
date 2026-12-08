@@ -198,5 +198,85 @@
    "ai": "claude:claude-haiku-5-5",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "d46568efd6912170",
+   "subtopic": "gemini",
+   "source": "Google Developers Blog",
+   "source_label": "Google Developers Blog",
+   "url": "https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2/",
+   "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Gemini_Generated_Image_kgiwiakgiw.2e16d0ba.fill-1200x600.jpg",
+   "title": "Bringing Health AI to the Edge with MedGemma 2",
+   "summary_en": "MedGemma 2 E4B is now available for Google AI Edge, enabling developers to run multimodal, tool-enabled health AI models 100% offline with mixed-precision INT4 quantization (~4–5 GB active RAM). Developers can quickly prototype using pre-converted .litertlm checkpoints via LiteRT-LM or fine-tune and convert custom weights across mobile, desktop, and web environments. Additionally, a new Biosafety Docs Demo showcases on-device RAG using EmbeddingGemma 2 for verifiable, line-level document citations.",
+   "title_mn": "Google эрүүл мэндийн MedGemma 2 загварыг төхөөрөмж дээр офлайн ажиллуулах боломжтой болголоо",
+   "summary_mn": "Google компани Gemma 4 дээр суурилсан MedGemma 2 E4B загварыг зарлаж, төхөөрөмж дээр 100% офлайн ажиллуулах LiteRT-LM дэмжлэгийг нэвтрүүллээ. Энэхүү 4/8-бит квантчилсан загвар нь 4-5 ГБ санах ойд багтан ажиллах боломжтой.",
+   "body_mn": "Google компани эрүүл мэндийн салбарт зориулсан MedGemma 2 загвараа танилцуулж, түүний E4B хувилбарыг Google AI Edge платформоор дамжуулан гар утас, зөөврийн компьютер дээр шууд офлайн ажиллуулах боломжтой болгосноо зарлалаа. Өмнөх MedGemma загвар 10 сая гаруй удаа татагдсан бөгөөд шинэ загвар нь Gemma 4 дээр суурилан олон шатлалт, хэрэгсэл дуудах чадвартай эрүүл мэндийн AI урсгалыг бий болгоход зориулагджээ.\n\nPost-Training Quantization (PTQ) холимог нарийвчлалыг (4/8 бит) ашигласнаар MedGemma 2 E4B нь 4-5 ГБ шуурхай санах ойд ажиллана. Энэ нь 8 ГБ болон түүнээс дээш багтаамжтай GPU эсвэл 12 ГБ-аас дээш системийн санах ойтой ухаалаг утас, зөөврийн компьютер дээр интернэт холболтгүй орчинд эмнэлгийн лавлах баримт бичгийг local RAG хэлбэрээр боловсруулах боломж олгож байна.\n\nХөгжүүлэгчид Hugging Face дээрх .litertlm багцыг ашиглан Android (Kotlin), iOS (Swift), Desktop (Python, C++) болон Web (WASM) платформ дээр төхөөрөмжийн CPU, GPU хурдасгуурыг ашиглан нэвтрүүлэх боломжтой. Мөн LiteRT-LM CLI (litert-lm run болон litert-lm serve) ашиглан OpenAI-тэй нийцтэй endpoint үүсгэж хурдан турших боломжийг бүрдүүлжээ.",
+   "published": "2026-12-08T18:30:49Z",
+   "added": "2026-12-08T18:30:49Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 5
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "8151001e40f270f8",
+   "subtopic": "css-web",
+   "source": "CSS-Tricks",
+   "source_label": "CSS-Tricks",
+   "url": "https://css-tricks.com/newsletter/whats-important-23/",
+   "image": "https://css-tricks.com/wp-content/uploads/2026/12/native-1200x600@2x-css-tricks-2-1024x512.png",
+   "title": "What’s !important Newsletter #23",
+   "summary_en": "Here’s Kevin Powell saying something positive about vibe coding as a pathway to learning how to code, which is nice given how divisive AI is, especially in our industry. It’s also nice to see that vibe coding doesn’t necessarily suppress the desire to learn how to code, a stance that’s slightly more hopeful than others. And Kevin’s right, there have been many different pathways to learning how to code over the years, and this is just another one. Mine was Myspace. Anyway, regardless of what your front-end learning path looks like, this issue of What’s !important is pretty stacked and…",
+   "title_mn": "CSS-Tricks: CSS mixins, pointer-driven animation болон UI шинэ боломжууд",
+   "summary_mn": "CSS-Tricks-ийн тоймд CSS mixins (@mixin, @apply), anchor positioning бүхий motion дизайн болон pointer-driven animations зэрэг шинэ стандартуудын хөгжлийг танилцуулжээ.",
+   "body_mn": "CSS-Tricks-ийн What's !important ээлжит дугаарт сүүлийн үед CSS болон веб платформын стандартуудад гарч буй гол өөрчлөлтүүдийг онцолжээ. Тухайлбал, SASS зэрэг preprocessor-ийг бүрэн орлох магадлалтай CSS mixins (@mixin болон @apply) боломжийн талаар Patrick Brosset болон Roma Komarov нарын хийсэн шинжилгээ, scoped CSS-тэй хэрхэн хорших туршилтуудыг хуваалцсан байна.\n\nМөн Preethi Sam-ийн anchor positioning ашиглан хийсэн шилжилт, motion дизайн болон уян хатан суналт (elastic stretching) зэрэг сэдвүүд багтжээ. Үүнээс гадна контент хөдөлгөөний шинэ чиг хандлага болох pointer-driven animations стандартын замдаа орж, хулганы заагчийн байрлалаас хамаарсан анимац хийх боломж бүрдэж байна.\n\nChrome Canary дээр туршигдаж буй overscroll areas функц нь bottom sheet болон drawer зэрэг хөдөлгөөнт интерфэйсийн элементүүдийг илүү хялбар, цэвэр CSS болон веб платформын төрөлх боломжуудаар бүтээх шинэ замыг нээж байна.",
+   "published": "2026-12-08T14:45:43Z",
+   "added": "2026-12-08T18:30:49Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "1c1d0e7dc6c06504",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "UC Today",
+   "url": "https://uctoday.com/claude-duet-live-enterprise-no-date",
+   "image": "https://media.uctoday.com/article-images/1796752939082-e7787df7-212c-45da-80e7-b7d2e355a5e7-Claude-Duet-Released-but-not-in-the-EU.png",
+   "title": "Claude Duet Is Live, and Enterprise Has No Date. Staff Won't Wait",
+   "summary_en": "Claude Duet has been live since October 21, but Anthropic hasn't dated Enterprise. How it differs from Cowork, how rivals compare and what buyers should do.",
+   "title_mn": "Anthropic-ийн бие даасан туслах Claude Duet туршилтаар гарч эхэллээ",
+   "summary_mn": "Anthropic өөрөө түрүүлж харилцдаг, үүлэн орчинд даалгавар биелүүлдэг Claude Duet агентын судалгааны хувилбарыг Pro болон Max хэрэглэгчдэд нээлттэй туршиж байна.",
+   "body_mn": "Anthropic компани Claude Duet хэмээх шинэ proactive агентынхаа судалгааны хувилбарыг гар утас болон веб дээр нээгээд байна. Duet нь хэрэглэгчээс асуулт хүлээх бус, холбогдсон аппуудаас өглөө бүр товч мэдээлэл бэлтгэж өгөх, өдрийн турш цагийн хуваарийн дагуу даалгавруудыг шалгаж гүйцэтгэх зэргээр үүлэн сервер дээр бие даан ажилладгаараа онцлог юм.\n\nОдоогоор энэхүү функц нь хувийн Pro, Max болон Ultra багцын хэрэглэгчдэд урилгаар болон waitlist-ээр хүрч байгаа бөгөөд Enterprise байгууллагын багцуудад хараахан албан ёсоор гараагүй байна. Гэсэн хэдий ч багийн хөгжүүлэгчдийн мэдээлснээр Teams багцын админуудад уг тохиргоог асаах сонголт аажмаар нээгдэж эхэлжээ.\n\nClaude Duet нь хөгжүүлэгч, мэргэжилтнүүдэд ажлын урсгалаа автоматжуулах шинэ түвшний боломж олгож байгаа ч компанийн дотоод өгөгдлийн хяналтгүйгээр хувийн бүртгэлээр ашиглагдах эрсдэлийг мөн бий болгож байна.",
+   "published": "2026-12-08T18:04:29Z",
+   "added": "2026-12-08T18:30:49Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "051d2c2bf4b8fc67",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "Unite.AI",
+   "url": "https://www.unite.ai/anthropic-adds-individual-agent-credentials-to-claude-in-beta/",
+   "image": "https://www.unite.ai/wp-content/uploads/2026/12/anthropic-adds-individual-agent-credentials-to-claude-in-beta.jpg",
+   "title": "Anthropic Adds Individual Agent Credentials to Claude in Beta",
+   "summary_en": "Anthropic introduced beta support on December 8, 2026 for the Workload Authorization Grant (WAG), an OAuth-based proposal that gives each AI agent a short-lived credential and access limited to its permissions. WAG is av...",
+   "title_mn": "Anthropic Claude-д агент бүрт тусдаа эрх олгох WAG бета хувилбар нэвтрүүллээ",
+   "summary_mn": "Anthropic 2026 оны 12-р сарын 8-нд Workload Authorization Grant (WAG) стандартад суурилсан бета дэмжлэгээ нэвтрүүлсэн. Энэ нь агент бүрт богино хугацаат, тусдаа эрхийн тэмдэг олгож, хуваалцсан API түлхүүрийн эрсдэлийг бууруулна.",
+   "body_mn": "Anthropic 2026 оны 12-р сарын 8-нд Workload Authorization Grant (WAG) гэж нэрлэгдэх OAuth-д суурилсан саналыг бета хэлбэрээр нэвтрүүлсэн. WAG нь AI агент бүрт богино хугацаат тусгай эрхийн тэмдэг өгч, зөвхөн тухайн агентад зөвшөөрөгдсөн эрхийг олгоно. Claude Tag-д нийтийн бета, Claude Managed Agents-ийн хостлогдсон болон өөрсдөө байрлуулсан орчинд хувийн бета боломжтой.\n\nӨмнө нь олон агент нэг хуваалцсан API түлхүүр эсвэл service account ашигладаг байсан. Энэ нь системд дуудагчийг ялгах боломжгүй, агентууд хэт их эрхтэй байдаг, нэг агентыг хаахад бүх байрлалд түлхүүр солих шаардлагатай болдог гэсэн асуудал үүсгэдэг байв. WAG-д администратор агентын платформын Workload Identity Provider-ийг нэг удаа бүртгэнэ. Үүний дараа агент бүрийг тусад нь client болгож бүртгэх шаардлагагүй болно.\n\nЭрхийн сервер токен олгохдоо хүссэн эрхээс зөвхөн хэсгийг нь зөвшөөрч болно, мөн нэг агентыг буцаан хаахад бусдад нөлөөлөхгүй. Claude Tag-ийн хэрэгжүүлэлтэд гарын үсэгтэй identity token 10 минутын дараа дуусна. Managed Agents-ийн grant 45 секундээс илүүгүй хугацаатай бөгөөд replay ID-г давтан ашиглахыг сервер татгалзах ёстой. Anthropic хэлэхдээ Datadog болон PostHog нь MCP серверийн талаар энэ стандартыг туршиж байна. Гэхдээ стандарт нь IETF-ийн Internet-Draft хэлбэрт байгаа тул ерөнхий стандарт гэж үзэхэд эрт байна.\n\nХөгжүүлэгчдэд энэ нь MCP серверүүд болон агентуудын хандалтыг илүү нарийн удирдах боломж олгох юм. Харин хэрэгжүүлэхдээ токен хугацаа, replay шалгалт, customer policy зэргийг анхааралтай тохируулах шаардлагатай.",
+   "published": "2026-12-08T18:14:06Z",
+   "added": "2026-12-08T18:30:49Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
  }
 ]
