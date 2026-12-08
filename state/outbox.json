@@ -1,1 +1,22 @@
-[]
+[
+ {
+  "kind": "article",
+  "article": {
+   "id": "3c7201042042c42b",
+   "subtopic": "design-systems",
+   "source": "Smashing Magazine",
+   "source_label": "Smashing Magazine",
+   "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+   "image": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/how-make-design-system-documentation-ai-ready.jpg",
+   "title": "How To Make Your Design System Documentation AI-Ready",
+   "summary_en": "What happens when AI agents read your design system documentation? Drawing on around 1,000 agent runs, Luke Murphy shows what agents do with your docs, where they fall over, and what you can change on the page.",
+   "title_mn": "Дизайн системийн баримт бичгийг AI-д ойлгомжтой болгох нь",
+   "summary_mn": "Smashing Magazine дээрх нийтлэлд дизайн системийн баримт бичгийг AI агентад ойлгомжтой болгох арга, гол алдаа нь техникээс илүү бичвэрийн хэв маягт байдаг тухай өгүүлжээ. Зохиолч DS ARC хэмээх баримт бичгийн уншигдах чадварыг шалгах үнэгүй хэрэгслийг танилцуулсан байна.",
+   "body_mn": "Smashing Magazine сайтад нийтлэгдсэн нийтлэлд дизайн системийн баримт бичгийг AI-д бэлэн болгох тухай өгүүлжээ. Сүүлийн жилүүдэд хөгжүүлэгчид болон дизайнерууд AI ашиглан прототип болон бодит бүтээгдэхүүний код бичиж байгаа ч үр дүн нь дизайн системтэй нийцдэггүй гэж zeroheight-ийн тайланд дурдсан байна. Тус тайланд хамрагдсан 123 мэргэжилтнийн 82% нь ямар нэгэн хэлбэрээр AI ашигладаг, 48% нь аль хэдийн MCP сервер ажиллуулж байгаа ч зөвхөн 17% нь баримт бичгээ “маш AI-бэлэн” гэж үнэлсэн байна.\n\nЗохиолч 2025 оны 10-р сард DS ARC хэмээх үнэгүй хэрэгслийг гаргасан бөгөөд энэ нь AI агентад дизайн системийн баримт бичгээс асуулт асууж, хариултыг нь шалгадаг. Зохиолч мянга орчим удаагийн туршилтаас дүгнэхдээ плюмбинг буюу MCP сервер, llms.txt, токен хоолойнууд нь зөв боловч агент бүтэлгүйтэх гол шалтгаан нь бичвэр байсан гэжээ. Баримт бичгүүд нь аль хэдийн зарим хариултыг мэддэг уншигч зориулж бичигдсэн байдаг бөгөөд агент үүнийг шууд утгаар нь уншдаг.\n\nЭнэ нь хөгжүүлэгчдэд чухал, учир нь компонентын нэр, props, өнгөний токен зэрэг мэдээлэл баримт бичигт тодорхой байх ёстой. Агентад илүү сайн мэдээлэл өгөх нь UI-ийн тогтвортой байдал, кодын чанарыг шууд сайжруулдаг.",
+   "published": "2026-12-08T10:00:00Z",
+   "added": "2026-12-08T13:01:11Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
+ }
+]
