@@ -458,5 +458,25 @@
    "ai": "claude:claude-haiku-5-5",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "9a39051646799f1c",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/09/anthropic-launches-explore-for-sharing-claude-tools-at-work/",
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/07/claude.webp?resize=1200,628",
+   "title": "Anthropic launches Explore feature for sharing Claude tools at work",
+   "summary_en": "Anthropic today introduced Explore, a new page for finding tools other people have made with Claude. The idea is to help...",
+   "title_mn": "Anthropic ажлын байранд зориулсан Claude Explore хуудсыг танилцууллаа",
+   "summary_mn": "Anthropic компани Claude ашиглан хийсэн дашборд, хэрэгслүүдийг баг дотроо хуваалцах, хуулбарлан өөрчлөх боломжтой Explore нэмэлтийг гаргав.",
+   "body_mn": "Anthropic компани хөгжүүлэгчид болон багуудад зориулан бусдын бүтээсэн хэрэгслүүдийг хайж олох, дахин ашиглах боломжтой Explore нэртэй шинэ хуудсыг танилцууллаа. Энэ нь багийн гишүүдэд өмнө нь хийгдсэн дашборд, тооцоолуур, таск хэрэгслүүдийг дахин эхнээс нь хийлгүйгээр хуваалцах боломжийг олгож байна.\n\nTeam болон Enterprise хэрэглэгчид өөрсдийн тусгай Explore хуудастай болох бөгөөд нийтийн artifact дээр Make your own товчийг даран өөрийн хувилбарыг үүсгэж, Claude-аар өөрчлүүлэх боломжтой. Мөн админууд байгууллагынхаа чухал хэрэгслүүдийг хуудасны дээр онцлох боломжтой юм. Тус компанийн онцолсноор олонд танигдсан Claude Code хэрэгсэл нь ч анх инженерийн багтаа зориулан үзүүлсэн жижиг демоноос эхэлж байжээ.\n\nОдоогоор Explore цэс нь вэб болон Mac зэрэг десктоп аппуудад бета байдлаар нээгдээд байна. Team хэрэглэгчдэд автоматаар идэвхжсэн бол Enterprise түвшний байгууллагуудын админууд тохиргооноос нь асаах шаардлагатай.",
+   "published": "2026-12-09T19:15:00Z",
+   "added": "2026-12-09T19:30:48Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 4
+  }
  }
 ]
