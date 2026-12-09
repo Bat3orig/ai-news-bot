@@ -1,0 +1,17 @@
+{
+ "id": "40ac107c54ba0bfe",
+ "subtopic": "gh-python",
+ "source": "GitHub Trending Python",
+ "source_label": "GitHub Trending Python",
+ "url": "https://github.com/github/copilot-cli",
+ "image": "https://repository-images.githubusercontent.com/585860664/88c02908-2585-431c-9c8a-8db1f3521e91",
+ "title": "github/copilot-cli",
+ "summary_en": "GitHub Copilot CLI brings the power of Copilot coding agent directly to your terminal. GitHub Copilot CLI The power of GitHub Copilot, now in your terminal. GitHub Copilot CLI brings AI-powered coding assistance directly to your command line, enabling you to build, debug, and understand code through natural language conversations. Powered by the same agentic harness as GitHub's Copilot coding agent, it provides intelligent assistance while staying deeply integrated with your GitHub workflow. See our official documentation for more information. 🚀 Introduction and Overview We're bringing the…",
+ "title_mn": "GitHub Copilot CLI: терминалд ажилладаг AI агент хэрэгсэл",
+ "summary_mn": "GitHub Copilot CLI нь терминалаас байгалийн хэлээр код бичих, дебаг хийх, GitHub-ийн ажлын урсгалтай холбогдох боломж олгодог хэрэгсэл юм. Суулгах скрипт, npm, container image-ээр нийтэлсэн.",
+ "body_mn": "GitHub Copilot CLI нь Copilot coding agent-ийн харьцах дотоод системийг терминал дээр авчирсан хэрэгсэл юм. Хөгжүүлэгч локал кодтойгоо синхрон байдлаар агенттай ярилцаж, кодыг бичих, дебаг хийх, ойлгоход ашиглана. GitHub-ийн контекстийг ашигладаг. macOS, Linux дээр install скрипт, бүх платформ дээр npm-ээр суулгаж болно.\n\nАнхдагч модель нь Claude Sonnet 4.5 бөгөөд /model командаар Claude Sonnet 4, GPT-5 зэрэг бусад модель сонгож болно. Нэвтрэхийн тулд /login эсвэл «Copilot Requests» эрхтэй fine-grained PAT ашиглаж болно. Туршилтын шинэ функцүүдийг --experimental горимоор идэвхжүүлнэ.\n\nМөн ghcr.io/github/copilot-cli дээр container image нийтлэгдсэн бөгөөд Copilot SDK клиентүүдэд зориулсан headless сервер юм. COPILOT_CONNECTION_TOKEN ашиглан холбогдоно. Байгууллагын админ хориглосон бол ашиглах боломжгүй гэдгийг анхаарах хэрэгтэй.",
+ "published": "2026-12-09T13:30:47Z",
+ "added": "2026-12-09T13:30:47Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}

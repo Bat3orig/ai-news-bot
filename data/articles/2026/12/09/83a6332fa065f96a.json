@@ -1,0 +1,17 @@
+{
+ "id": "83a6332fa065f96a",
+ "subtopic": "gh-python",
+ "source": "GitHub Trending Python",
+ "source_label": "GitHub Trending Python",
+ "url": "https://github.com/CursorTouch/Windows-MCP",
+ "image": "https://opengraph.githubassets.com/f1e73f5891770ca95d37d2e11f5fc87f2851adafa44ccf73f99c95a40ce4b795/CursorTouch/Windows-MCP",
+ "title": "CursorTouch/Windows-MCP",
+ "summary_en": "MCP Server for Computer Use in Windows 🪟 Windows-MCP English | 简体中文 | 繁體中文 | 日本語 | 한국어 | Español | Português (Brasil) | Deutsch | Français | Русский Windows-MCP is a lightweight, open-source project that enables seamless integration between AI agents and the Windows operating system. Acting as an MCP server bridges the gap between LLMs and the Windows operating system, allowing agents to perform tasks such as file navigation, application control, UI interaction, QA testing, and more. mcp-name: io.github.CursorTouch/Windows-MCP Updates Windows-MCP reached 2M+ Users in Claude Desktop…",
+ "title_mn": "Windows-MCP: AI агентууд Windows үйлдлийн системтэй шууд ажиллах MCP сервер",
+ "summary_mn": "Windows-MCP нь LLM агентуудад файл, аппликейшн, цонх, UI элемент удирдах боломж олгодог MIT лицензтэй MCP сервер юм. Компьютерийн харааны моделгүй, ямар ч LLM-тэй ажиллана.",
+ "body_mn": "Windows-MCP нь AI агентууд Windows үйлдлийн системтэй холбогдох MCP сервер юм. Файл удирдах, аппликейшн нээх, цонх удирдах, гар болон хулганы оролт илгээх, UI элементийн төлөвийг авах зэрэг функцтэй. QA тест хийхэд ч ашиглах боломжтой гэж бичсэн.\n\nОнцлог нь уламжлалт computer vision эсвэл тусгайлан тохируулсан модель шаарддаггүйд оршино. Тиймээс ямар ч LLM-тэй ажиллана, харин харааны чадвар заавал биш. Chrome, Edge, Firefox дээр вэбийн DOM горимыг use_dom=True-ээр асаах боломжтой. Үйлдэл хооронд 0.2-0.5 секундын хоцрогдолтой гэж мэдээлсэн.\n\nСуулгахад Python 3.14+ шаардлагатай бөгөөд зөвхөн Windows 10 болон түүнээс шинэ хувилбарт ажиллана. uvx-ээр PyPI-гаас суулгаж, Claude Desktop-ийн тохиргоонд нэмнэ. Microsoft Store-ийн Claude Desktop нь %APPDATA% виртуал болгодог тул тохиргоог гараар засах хэрэгтэй.",
+ "published": "2026-12-09T13:30:47Z",
+ "added": "2026-12-09T13:30:47Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}

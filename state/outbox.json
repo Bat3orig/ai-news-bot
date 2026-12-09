@@ -1,1 +1,182 @@
-[]
+[
+ {
+  "kind": "article",
+  "article": {
+   "id": "ac4d5c9bbfc3c0ae",
+   "subtopic": "gh-js",
+   "source": "GitHub Trending TypeScript",
+   "source_label": "GitHub Trending TypeScript",
+   "url": "https://github.com/ahmedkhaleel2004/gitdiagram",
+   "image": "https://opengraph.githubassets.com/eccc55d4a4a9355a8ea16194c522dd936545177afb52d3cfb931415a1d412370/ahmedkhaleel2004/gitdiagram",
+   "title": "ahmedkhaleel2004/gitdiagram",
+   "summary_en": "Visualize any GitHub codebase: free interactive architecture diagrams and one-minute explainer videos. Replace 'hub' with 'diagram' in any GitHub URL. https://gitdiagram.com GitDiagram Visualize any codebase: turn any public or private GitHub repository into an interactive architecture diagram, or watch it explained in a one-minute narrated video. AI agents can use it too, through the MCP server or the Markdown version of any diagram ( gitdiagram.com/owner/repo.md ). Try GitDiagram → · Or replace hub with diagram in any GitHub repository URL. Ad space · Advertise your product here. New…",
+   "title_mn": "gitdiagram: GitHub репозиторийг интерактив архитектурын диаграм болгодог хэрэгсэл",
+   "summary_mn": "gitdiagram нь аливаа нийтийн эсвэл хувийн GitHub репозиторийг интерактив архитектурын диаграм болгож, мөн нэг минутын тайлбар видео үүсгэдэг нээлттэй төсөл юм. AI агентууд үүнийг MCP сервераар дамжуулан ашиглах боломжтой.",
+   "body_mn": "gitdiagram нь GitHub репозиторийн URL-ийн «hub» гэснийг «diagram» болгон солиход л архитектурын диаграм харагдах энгийн хэрэгсэл юм. Шинэ функц нь репозиторийг бараг нэг минутын тайлбар видео болгох бөгөөд эхэнд төслийн зорилго, дараа нь гол хэсгүүдийн холбоо, нэг дизайны шийдвэрийг товч харуулдаг.\n\nТөслийг Next.js, React, TypeScript, Tailwind CSS, Mermaid дээр бичсэн бөгөөд видеонд Claude эсвэл GPT скрипт болгож, OpenRouter-ийн Gemini TTS дуу оруулдаг. Cloudflare Workers дээр байрлуулсан. Видео функц нь анхдагчаар унтраалттай бөгөөд ANTHROPIC_API_KEY, OPENAI_API_KEY, OPENROUTER_API_KEY зэрэг тохиргоо шаарддаг.\n\nХөгжүүлэгчдэд хамгийн чухал нь MCP сервер юм. https://gitdiagram.com/mcp хаягаас түлхүүргүй, нэвтрэлтгүйгээр холбогдож, нийтийн репозиторийн архитектурын тайлбар, компонент, холбоо, Mermaid кодыг авч болно. Жишээ нь «how is fastapi/fastapi structured?» гэх мэт асуулт асууж болно. Кодын санг шинэ гишүүдэд ойлгуулах, баримт бичгийн хураангуй хийхэд тустай хэрэгсэл юм.\n\nШаардлага нь Bun, Cloudflare R2, Upstash Redis, мөн OpenAI эсвэл OpenRouter API түлхүүр юм. Суулгах зааврыг репозиторийн баримт бичгээс харж болно.",
+   "published": "2026-12-09T13:30:47Z",
+   "added": "2026-12-09T13:30:47Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "a4612c1afd979e29",
+   "subtopic": "gh-js",
+   "source": "GitHub Trending TypeScript",
+   "source_label": "GitHub Trending TypeScript",
+   "url": "https://github.com/BytePioneer-AI/codex-host",
+   "image": "https://opengraph.githubassets.com/d24697e556ae035846e093e6796f92975964140333c37c6bb7b6162eccca4c4a/BytePioneer-AI/codex-host",
+   "title": "BytePioneer-AI/codex-host",
+   "summary_en": "Codex-grade GUI for multi-agent coding — seamless cross-harness delegation, multi-agent group chats, and cross-machine agent collaboration. Codex 级简洁体验：跨 Harness 委派 · 多 Agent 群聊 · 跨机器协作。 https://chost.dev English · 简体中文 · 한국어 Codex-grade interface. Multi-agent collaboration that just works. Bring Codex , Claude Code , Antigravity , Grok , Pi , and 20+ coding agents into one clean interface — parallel cross-agent delegation, multi-agent group chats, and cross-machine task dispatch; ships with a standalone desktop app, optionally enhances official Codex Desktop, and syncs live across desktop…",
+   "title_mn": "CodexHost: Codex, Claude Code, Grok зэрэг 20 гаруй AI агентыг нэг интерфэйсэд нэгтгэнэ",
+   "summary_mn": "CodexHost нь Codex, Claude Code, Antigravity, Grok болон бусад 20 гаруй кодын агентыг нэг цэвэр интерфэйсээр удирдах нээлттэй төсөл юм. Агентуудад даалгавар хуваарилах, контекст шилжүүлэх, олон машинаар ажиллуулах боломжтой.",
+   "body_mn": "CodexHost нь өөр өөр AI кодын агентуудыг нэг дор ажиллуулах зориулалттай desktop болон web, mobile-д синк хийдэг хэрэгсэл юм. Стандалон desktop апп хэлбэрээр татаж авах боломжтой бөгөөд албан ёсны Codex Desktop-ийг сайжруулж болно. Windows-д WinGet-ээр суулгаж болно.\n\nГол онцлог нь чатын дотор # тэмдэгтээр янз бүрийн агентад зэрэгцээ дэд даалгавар өгөх явдал юм. Дэд сесс бүр өөрийн эх сесстэй холбоотойгоор ажиллаж, хураангуйг автоматаар буцаана. Мөн даалгаврын дунд бүх яриаг өөр агентад шилжүүлэх Cross-Harness Handoff функц байна. Group Chat-д олон агент, захиалгат дүрийг нэг өрөөнд оруулж, хамтын санах ой болон @mention-ээр ажиллуулна.\n\nХөгжүүлэгчдэд сонирхолтой нь Mac, Linux, Windows машинуудыг нэг товчлуураар холбож, өөр машин дээрх агентууд хоорондоо даалгавар дамжуулах боломж юм. Жишээлбэл, Linux сервер дээр тест ажиллуулж, Windows дээр шалгуулж болно. Утаснаас зөвшөөрөх, удирдах боломжтой. Төслийн дэлгэрэнгүйг GitHub Releases болон вэбсайтаас үзэж болно.",
+   "published": "2026-12-09T13:30:47Z",
+   "added": "2026-12-09T13:30:47Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "817f7feba8e3989e",
+   "subtopic": "gh-js",
+   "source": "GitHub Trending JavaScript",
+   "source_label": "GitHub Trending JavaScript",
+   "url": "https://github.com/flizzywine/dsh-tavern",
+   "image": "https://opengraph.githubassets.com/b42483958ae1a8e071087dd65e77a32a353916df4f407a1c5d93bf96b17a6e2c/flizzywine/dsh-tavern",
+   "title": "flizzywine/dsh-tavern",
+   "summary_en": "基于DSH的Agent酒馆。兼容SillyTavern生态，人物卡直接导入就能玩。更快、更稳、更鲜活。所有模型都能用。手机也能玩。 | An Agent-powered Tavern built on DSH. SillyTavern-compatible — import character cards and play. Faster, more stable, more alive. Any model, desktop & mobile. https://flizzywine.github.io/dsh-tavern/ 中文 | English 桌面版支持官方 DeepSeek Harness 0.2.x 和 DSH NEXT 。各平台的安装步骤见 快速开始 。 DSH Tavern 基于 DSH（DeepSeek Harness）的 Agent 酒馆。兼容 SillyTavern 生态，人物卡导入就能玩。 更快 · 更稳 · 更鲜活 · 所有模型都能用 · 手机也能玩 产品网站 · 安装 · Wiki 文档 · Discord 兼容 SillyTavern 生态 ：人物卡、世界书、预设、正则美化、MVU、酒馆助手脚本，导入就能用。 更快 ：一轮约 10 秒，缓存命中率 95% 以上。 更稳…",
+   "title_mn": "dsh-tavern: DeepSeek Harness дээр ажилладаг Agent тоглоомын «Тавери»",
+   "summary_mn": "dsh-tavern нь DeepSeek Harness (DSH) дээр суурилсан, SillyTavern экосистемтэй нийцтэй Agent-т суурилсан ролевой чат тоглоомын төсөл юм. Desktop, Android болон Termux дээр ажиллуулж болно.",
+   "body_mn": "dsh-tavern нь DSH-ийн дээр ажилладаг Agent тоглоомын «тавери» юм. SillyTavern-ийн человек карт импортлож шууд тоглох боломжтой. Роман, жүжгийн зохиол импортлож карттай холбоод, гол үйл явдлыг удирддаг. Зохиолыг хэсэгчлэн уншдаг тул урт текст контекстэд багтахгүй асуудлаас зайлсхийнэ.\n\nМөн карт засварлах Agent workbench, MVU хувилбар, алдаа засах дебаг Agent, Guide болон Skill гэх мэт функцүүд байна. Плагин системтэй тул DSH-ийн бусад плагиныг нэмж болно. Desktop болон NEXT-ээс суулгах, dsh-tavern CLI-ээр суулгах, Android дээр Termux-ээр ажиллуулах гэсэн олон арга зам бий.\n\nХөгжүүлэгчдэд сонирхолтой нь олон загвар дэмждэг, Agent-ээр карт, world book, preset засах туршлага юм. Суулгахын өмнө DeepSeek Harness 0.2.x болон Node.js 24.9 буюу түүнээс дээш хувилбар шаардлагатай.",
+   "published": "2026-12-09T13:30:47Z",
+   "added": "2026-12-09T13:30:47Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "29dc868a13d9ac7a",
+   "subtopic": "gh-python",
+   "source": "GitHub Trending Python",
+   "source_label": "GitHub Trending Python",
+   "url": "https://github.com/hindsightai/hindsight",
+   "image": "https://opengraph.githubassets.com/c77c84f2d130de8a4448128ada4be677601ec04e964fcaf31acd1932402a2a76/hindsightai/hindsight",
+   "title": "hindsightai/hindsight",
+   "summary_en": "Hindsight: Agent Memory That Learns https://hindsight.ai/oss Documentation • Integrations • Cookbook • Benchmarks • Paper • Hindsight Cloud What is Hindsight? Hindsight™ is an agent memory system built to create smarter agents that learn over time. Most agent memory systems focus on recalling conversation history. Hindsight is focused on making agents that learn, not just remember. It eliminates the shortcomings of alternative techniques such as RAG and knowledge graph and delivers state-of-the-art performance on long term memory tasks. 🆕 Vectorize is now Hindsight AI : the company behind…",
+   "title_mn": "Hindsight: LLM агентуудад суралцдаг санах ойн систем нээлттэй төсөл болжээ",
+   "summary_mn": "Hindsight нь зөвхөн яриа санахаас илүү суралцдаг агентуудад зориулсан, MIT лицензтэй санах ойн систем юм. LongMemEval дээр шилдэг үр дүн үзүүлсэн гэж мэдээлсэн бөгөөд 25 гаруй LLM провайдерийг дэмждэг.",
+   "body_mn": "Hindsight бол агентын санах ойн систем бөгөөд зөвхөн яриаг санахаас илүүтэйгээр агентууд цаг хугацааны явцад суралцах зорилготой. Төсөл RAG болон knowledge graph-ийн сул талыг арилгах гэж байгаагаа бичсэн. LongMemEval benchmark дээр хамгийн өндөр үр дүн үзүүлсэн гэж мэдээлсэн бөгөөд Virginia Tech болон The Washington Post-ийн судлаачид дахин шалгасан гэж зохиогчид бичжээ.\n\nСуулгахад LLM Wrapper гэх хялбар арга байна. Клиентээ орооход санах ой автоматаар хадгалагдаж, эргүүлэн татна. Anthropic SDK-д wrap_anthropic() ч бий. Python, Node.js, Go, CLI, REST API гэсэн олон интерфэйстэй. HINDSIGHT_API_LLM_PROVIDER-ээр OpenAI, Anthropic, Gemini, Ollama, LM Studio зэрэг провайдер сонгоно. Claude Pro/Max, ChatGPT Plus зэрэг захиалгаар API түлхүүргүйгээр холбогдох боломжтой гэж бичсэн.\n\nHindsight Cloud-ийн хэрэглээнд суурилсан төлбөртэй үйлчилгээ мөн бий. Төслийн эзэн компани Vectorize-ээс Hindsight AI болж нэрээ солисон бөгөөд лиценз MIT хэвээр. Docker-ээр өөрийн серверт суулгаж болно.",
+   "published": "2026-12-09T13:30:47Z",
+   "added": "2026-12-09T13:30:47Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "40ac107c54ba0bfe",
+   "subtopic": "gh-python",
+   "source": "GitHub Trending Python",
+   "source_label": "GitHub Trending Python",
+   "url": "https://github.com/github/copilot-cli",
+   "image": "https://repository-images.githubusercontent.com/585860664/88c02908-2585-431c-9c8a-8db1f3521e91",
+   "title": "github/copilot-cli",
+   "summary_en": "GitHub Copilot CLI brings the power of Copilot coding agent directly to your terminal. GitHub Copilot CLI The power of GitHub Copilot, now in your terminal. GitHub Copilot CLI brings AI-powered coding assistance directly to your command line, enabling you to build, debug, and understand code through natural language conversations. Powered by the same agentic harness as GitHub's Copilot coding agent, it provides intelligent assistance while staying deeply integrated with your GitHub workflow. See our official documentation for more information. 🚀 Introduction and Overview We're bringing the…",
+   "title_mn": "GitHub Copilot CLI: терминалд ажилладаг AI агент хэрэгсэл",
+   "summary_mn": "GitHub Copilot CLI нь терминалаас байгалийн хэлээр код бичих, дебаг хийх, GitHub-ийн ажлын урсгалтай холбогдох боломж олгодог хэрэгсэл юм. Суулгах скрипт, npm, container image-ээр нийтэлсэн.",
+   "body_mn": "GitHub Copilot CLI нь Copilot coding agent-ийн харьцах дотоод системийг терминал дээр авчирсан хэрэгсэл юм. Хөгжүүлэгч локал кодтойгоо синхрон байдлаар агенттай ярилцаж, кодыг бичих, дебаг хийх, ойлгоход ашиглана. GitHub-ийн контекстийг ашигладаг. macOS, Linux дээр install скрипт, бүх платформ дээр npm-ээр суулгаж болно.\n\nАнхдагч модель нь Claude Sonnet 4.5 бөгөөд /model командаар Claude Sonnet 4, GPT-5 зэрэг бусад модель сонгож болно. Нэвтрэхийн тулд /login эсвэл «Copilot Requests» эрхтэй fine-grained PAT ашиглаж болно. Туршилтын шинэ функцүүдийг --experimental горимоор идэвхжүүлнэ.\n\nМөн ghcr.io/github/copilot-cli дээр container image нийтлэгдсэн бөгөөд Copilot SDK клиентүүдэд зориулсан headless сервер юм. COPILOT_CONNECTION_TOKEN ашиглан холбогдоно. Байгууллагын админ хориглосон бол ашиглах боломжгүй гэдгийг анхаарах хэрэгтэй.",
+   "published": "2026-12-09T13:30:47Z",
+   "added": "2026-12-09T13:30:47Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "83a6332fa065f96a",
+   "subtopic": "gh-python",
+   "source": "GitHub Trending Python",
+   "source_label": "GitHub Trending Python",
+   "url": "https://github.com/CursorTouch/Windows-MCP",
+   "image": "https://opengraph.githubassets.com/f1e73f5891770ca95d37d2e11f5fc87f2851adafa44ccf73f99c95a40ce4b795/CursorTouch/Windows-MCP",
+   "title": "CursorTouch/Windows-MCP",
+   "summary_en": "MCP Server for Computer Use in Windows 🪟 Windows-MCP English | 简体中文 | 繁體中文 | 日本語 | 한국어 | Español | Português (Brasil) | Deutsch | Français | Русский Windows-MCP is a lightweight, open-source project that enables seamless integration between AI agents and the Windows operating system. Acting as an MCP server bridges the gap between LLMs and the Windows operating system, allowing agents to perform tasks such as file navigation, application control, UI interaction, QA testing, and more. mcp-name: io.github.CursorTouch/Windows-MCP Updates Windows-MCP reached 2M+ Users in Claude Desktop…",
+   "title_mn": "Windows-MCP: AI агентууд Windows үйлдлийн системтэй шууд ажиллах MCP сервер",
+   "summary_mn": "Windows-MCP нь LLM агентуудад файл, аппликейшн, цонх, UI элемент удирдах боломж олгодог MIT лицензтэй MCP сервер юм. Компьютерийн харааны моделгүй, ямар ч LLM-тэй ажиллана.",
+   "body_mn": "Windows-MCP нь AI агентууд Windows үйлдлийн системтэй холбогдох MCP сервер юм. Файл удирдах, аппликейшн нээх, цонх удирдах, гар болон хулганы оролт илгээх, UI элементийн төлөвийг авах зэрэг функцтэй. QA тест хийхэд ч ашиглах боломжтой гэж бичсэн.\n\nОнцлог нь уламжлалт computer vision эсвэл тусгайлан тохируулсан модель шаарддаггүйд оршино. Тиймээс ямар ч LLM-тэй ажиллана, харин харааны чадвар заавал биш. Chrome, Edge, Firefox дээр вэбийн DOM горимыг use_dom=True-ээр асаах боломжтой. Үйлдэл хооронд 0.2-0.5 секундын хоцрогдолтой гэж мэдээлсэн.\n\nСуулгахад Python 3.14+ шаардлагатай бөгөөд зөвхөн Windows 10 болон түүнээс шинэ хувилбарт ажиллана. uvx-ээр PyPI-гаас суулгаж, Claude Desktop-ийн тохиргоонд нэмнэ. Microsoft Store-ийн Claude Desktop нь %APPDATA% виртуал болгодог тул тохиргоог гараар засах хэрэгтэй.",
+   "published": "2026-12-09T13:30:47Z",
+   "added": "2026-12-09T13:30:47Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "858e8866ef4c4b20",
+   "subtopic": "gh-rust",
+   "source": "GitHub Trending Rust",
+   "source_label": "GitHub Trending Rust",
+   "url": "https://github.com/slint-ui/slint",
+   "image": "https://repository-images.githubusercontent.com/261124045/ce59c3bb-f3e5-44b0-b4af-aa4386f96165",
+   "title": "slint-ui/slint",
+   "summary_en": "Slint is an open-source declarative GUI toolkit to build native user interfaces for Rust, C++, JavaScript, or Python apps. https://slint.dev Slint is an open-source declarative GUI toolkit to build native user interfaces for any device. Write your UI in .slint , a simple markup language, and connect it to business logic written in Rust, C++, JavaScript, or Python. Slint scales from desktop apps to mobile apps on Android and iOS, and down to embedded Linux and microcontrollers such as STM32, ESP32, and RP2040. Why Slint? The name Slint is derived from our design goals: Scalable : Slint should…",
+   "title_mn": "Slint: Rust, C++, Python, JavaScript-д зориулсан нээлттэй GUI toolkit",
+   "summary_mn": "Slint нь .slint гэх тусгай маркап хэлээр UI зохиж, Rust, C++, JavaScript, Python логиктой холбох нээлттэй GUI toolkit юм. Desktop, Android, iOS-ээс эхлээд STM32, ESP32 зэрэг микроконтроллер хүртэл ажиллана.",
+   "body_mn": "Slint бол хэрэглэгчийн интерфэйсийг өөр төхөөрөмжид зориулан хийх нээлттэй декларатив GUI toolkit юм. Интерфэйсээ .slint хэлээр бичээд, логикоо Rust, C++, JavaScript, Python-оор холбоно. Бүтэц, байрлал, өгөгдлийн холбоо зэрэг бүгд тодорхойлогдоно.\n\nКомпайлер нь .slint файлуудыг урьдчилан native код болгон хөрвүүлдэг. Rust, C++ генератор болон интерпретатор байна. Desktop, мобайл, embedded Linux, STM32, ESP32, RP2040 дээр ажиллах боломжтой. Rendering backend болон загварыг compile цагт тохируулна. Qt суусан бол Qt-ийн QStyle ашигласан native харагдах загвар сонгож болно.\n\nЛиценз нь компанийн сонголтоор гурван лицензтэй. Repo-д .slint засварлагч, редактор дэмжлэг бий. Хөгжүүлэгчид GitHub Discussions болон Issues-ээр санал, алдаа мэдээлж болно.",
+   "published": "2026-12-09T13:30:47Z",
+   "added": "2026-12-09T13:30:47Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "a09f265cd93232d0",
+   "subtopic": "gh-rust",
+   "source": "GitHub Trending Rust",
+   "source_label": "GitHub Trending Rust",
+   "url": "https://github.com/GeorgeXie2333/usque-app",
+   "image": "https://repository-images.githubusercontent.com/1316755412/650d341d-944c-4c18-8367-792b2c7ae03f",
+   "title": "GeorgeXie2333/usque-app",
+   "summary_en": "Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules. https://github.com/GeorgeXie2333/usque-app/wiki English · 简体中文 · 繁體中文 · 日本語 · 한국어 · Русский · فارسی An unofficial client compatible with Cloudflare® WARP® services for Windows, macOS, Linux and Android / Android TV, with a native Flutter interface and a Rust MASQUE engine. An independent project. Not affiliated with, sponsored by, or endorsed by Cloudflare, Inc. Windows Android English interface previews rendered from the current…",
+   "title_mn": "usque-app: Cloudflare WARP-д зориулсан Rust/Flutter клиент",
+   "summary_mn": "usque-app нь Windows, macOS, Linux болон Android дээр ажиллах Cloudflare WARP-тэй нийцтэй, албан бус клиент юм. Flutter интерфэйс дээр суурилж, MASQUE хөдөлгүүрийг Rust-аар бичсэн байна.",
+   "body_mn": "usque-app бол Cloudflare WARP үйлчилгээтэй нийцтэй, Windows, macOS, Linux болон Android / Android TV дээр ажилладаг албан бус клиент юм. Төсөл нь Cloudflare, Inc.-тай ямар ч харьцаагүй бөгөөд тэдний зөвшөөрөл авсан биш гэдгийг тодорхой заасан байна.\n\nКлиентийн интерфэйсийг Flutter-ээр, харин MASQUE хөдөлгүүрийг Rust-аар бичсэн байна. Хэрэглэгчийн апп-ууд VPN эсвэл прокси-оор дамжуулан трафикаа Usque рүү чиглүүлдэг, харин Usque нь MASQUE протоколоор WARP руу дамжуулдаг. Тодорхой дүрмээр зарим трафикийг шууд сүлжээгээр явуулах боломжтой.\n\nv0.3.5 хувилбар macOS дээр ажиллах дэмжлэг нэмж, холболтын параллель тоог тохируулах боломжийг өгчээ. Windows x64 нь x86-64-v2 дэмжлэгтэй CPU шаарддаг. Суулгахаасаа өмнө GitHub Releases-ээс SHA-256 хэшээ шалгах нь зүйтэй. Zero Trust холболт туршилтын шатанд байгаа бөгөөд iOS болон нийтийн CLI энэ хувилбарт багтаагүй.\n\nRust, Flutter-ээр бичсэн, WARP хэрэглэгч болон хөгжүүлэгчдэд сонирхолтой нээлттэй эхийн төсөл юм.",
+   "published": "2026-12-09T13:30:47Z",
+   "added": "2026-12-09T13:30:47Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "b30bad81c1ac8bfa",
+   "subtopic": "gh-rust",
+   "source": "GitHub Trending Rust",
+   "source_label": "GitHub Trending Rust",
+   "url": "https://github.com/rust-lang/rust-analyzer",
+   "image": "https://opengraph.githubassets.com/a232a9b40f4db7144e7737c6e32b35c968dc1db9d7f143d1e830deb9058a7343/rust-lang/rust-analyzer",
+   "title": "rust-lang/rust-analyzer",
+   "summary_en": "A Rust compiler front-end for IDEs https://rust-analyzer.github.io/ rust-analyzer is a language server that provides IDE functionality for writing Rust programs. You can use it with any editor that supports the Language Server Protocol (VS Code, Vim, Emacs, Zed, etc). rust-analyzer features include go-to-definition, find-all-references, refactorings and code completion. rust-analyzer also supports integrated formatting (with rustfmt) and integrated diagnostics (with rustc and clippy). Internally, rust-analyzer is structured as a set of libraries for analyzing Rust code. See Architecture in…",
+   "title_mn": "rust-analyzer: Rust хэлний IDE функцуудыг хангадаг language server",
+   "summary_mn": "rust-analyzer нь Rust програмчлалд зориулсан language server бөгөөд Language Server Protocol дэмждэг аль ч редактортой ажилладаг. Go-to-definition, reference, рефакторинг болон completion зэрэг боломжтой.",
+   "body_mn": "rust-analyzer бол Rust програм бичихэд IDE функцуудыг хангадаг language server юм. VS Code, Vim, Emacs, Zed зэрэг Language Server Protocol дэмждэг аль ч редактортой ажиллана.\n\nДэмждэг функцуудад go-to-definition, find-all-references, рефакторинг болон code completion багтана. Мөн rustfmt-ээр форматлах, rustc болон clippy-ээр диагностик гаргах боломжтой.\n\nТөсөл нь Rust код шинжлэх олон санг нэгтгэсэн модульчлагдсан архитектуртай. Суулгах заавар болон туслах зөвлөмжийг албан ёсны гарын авлагаас харж болно.\n\nMIT болон Apache License 2.0 лицензээр тараагддаг. Rust-ээр ажил хийдэг хөгжүүлэгчдэд зайлшгүй хэрэгтэй хэрэгсэл юм.",
+   "published": "2026-12-09T13:30:47Z",
+   "added": "2026-12-09T13:30:47Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
+ }
+]

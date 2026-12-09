@@ -1,0 +1,17 @@
+{
+ "id": "29dc868a13d9ac7a",
+ "subtopic": "gh-python",
+ "source": "GitHub Trending Python",
+ "source_label": "GitHub Trending Python",
+ "url": "https://github.com/hindsightai/hindsight",
+ "image": "https://opengraph.githubassets.com/c77c84f2d130de8a4448128ada4be677601ec04e964fcaf31acd1932402a2a76/hindsightai/hindsight",
+ "title": "hindsightai/hindsight",
+ "summary_en": "Hindsight: Agent Memory That Learns https://hindsight.ai/oss Documentation • Integrations • Cookbook • Benchmarks • Paper • Hindsight Cloud What is Hindsight? Hindsight™ is an agent memory system built to create smarter agents that learn over time. Most agent memory systems focus on recalling conversation history. Hindsight is focused on making agents that learn, not just remember. It eliminates the shortcomings of alternative techniques such as RAG and knowledge graph and delivers state-of-the-art performance on long term memory tasks. 🆕 Vectorize is now Hindsight AI : the company behind…",
+ "title_mn": "Hindsight: LLM агентуудад суралцдаг санах ойн систем нээлттэй төсөл болжээ",
+ "summary_mn": "Hindsight нь зөвхөн яриа санахаас илүү суралцдаг агентуудад зориулсан, MIT лицензтэй санах ойн систем юм. LongMemEval дээр шилдэг үр дүн үзүүлсэн гэж мэдээлсэн бөгөөд 25 гаруй LLM провайдерийг дэмждэг.",
+ "body_mn": "Hindsight бол агентын санах ойн систем бөгөөд зөвхөн яриаг санахаас илүүтэйгээр агентууд цаг хугацааны явцад суралцах зорилготой. Төсөл RAG болон knowledge graph-ийн сул талыг арилгах гэж байгаагаа бичсэн. LongMemEval benchmark дээр хамгийн өндөр үр дүн үзүүлсэн гэж мэдээлсэн бөгөөд Virginia Tech болон The Washington Post-ийн судлаачид дахин шалгасан гэж зохиогчид бичжээ.\n\nСуулгахад LLM Wrapper гэх хялбар арга байна. Клиентээ орооход санах ой автоматаар хадгалагдаж, эргүүлэн татна. Anthropic SDK-д wrap_anthropic() ч бий. Python, Node.js, Go, CLI, REST API гэсэн олон интерфэйстэй. HINDSIGHT_API_LLM_PROVIDER-ээр OpenAI, Anthropic, Gemini, Ollama, LM Studio зэрэг провайдер сонгоно. Claude Pro/Max, ChatGPT Plus зэрэг захиалгаар API түлхүүргүйгээр холбогдох боломжтой гэж бичсэн.\n\nHindsight Cloud-ийн хэрэглээнд суурилсан төлбөртэй үйлчилгээ мөн бий. Төслийн эзэн компани Vectorize-ээс Hindsight AI болж нэрээ солисон бөгөөд лиценз MIT хэвээр. Docker-ээр өөрийн серверт суулгаж болно.",
+ "published": "2026-12-09T13:30:47Z",
+ "added": "2026-12-09T13:30:47Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}
