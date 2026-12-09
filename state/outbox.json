@@ -558,5 +558,65 @@
    "ai": "gemini:gemini-3.8-flash",
    "score": 3
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "ddc7e9d2d01eec0f",
+   "subtopic": "vercel-cloud",
+   "source": "Vercel",
+   "source_label": "Vercel",
+   "url": "https://vercel.com/changelog/add-vercel-ci-as-a-deployment-check",
+   "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/ceng-update-32a1af07936504729958f125c5012543-asset-0/bb14675fbf8f3c139111e64b2031a039/vercel-ci-deployment-checks-og.png",
+   "title": "Add Vercel CI as a Deployment Check",
+   "summary_en": "You can now require Vercel CI tasks to pass before new deployments can be promoted to production. For example, you can configure end-to-end tests that run against new deployments once they are ready. If these tests are required for automatic promotion, your production domains will continue serving their existing versions until the tests pass and the new deployment is promoted. Vercel CI supports checking two requirement types: Deployment: Requires all CI tasks in the package being deployed and its dependencies to pass. Filtered Tasks: Requires all affected or cached tasks with a given name…",
+   "title_mn": "Vercel CI-ийг deployment шалгуур (Deployment Check) болгон тохируулах боломжтой боллоо",
+   "summary_mn": "Шинэ хувилбарыг production руу гаргахын өмнө Vercel CI-ийн даалгаврууд амжилттай давсан байх шаардлага тавьж болдог боллоо. Тестүүд амжилттай дуусах хүртэл өмнөх хувилбар хэвийн ажилласаар байх болно.",
+   "body_mn": "Vercel тавцан шинэ хувилбарыг production орчинд нэвтрүүлэхээс өмнө Vercel CI даалгаврууд бүрэн биелсэн байх шаардлага тавих Deployment Check боломжийг танилцууллаа. Үүний үр дүнд end-to-end тестүүд шинэ хувилбар дээр бүрэн ажиллаж дуустал хэрэглэгчдэд одоогийн тогтвортой хувилбар үйлчилсээр байх юм.\n\nVercel CI нь шалгуурын хувьд хоёр төрлийн тохиргоог дэмжиж байна. Үүнд тухайн багц болон түүний хамаарлуудын бүх CI даалгаврыг шалгах Deployment төрөл, эсвэл зөвхөн test:e2e зэрэг тодорхой нэртэй даалгавар, тодорхой багцын хүрээнд хязгаарлах Filtered Tasks төрөл багтжээ.\n\nХэрэв яаралтай хувилбар гаргах шаардлага гарвал админууд Force Promote сонголтыг ашиглан шалгууруудыг алгасан хувилбараа гаргах боломжтой. Энэхүү функцийг идэвхжүүлэхийн тулд турбо тохиргооны turbo.json дээр ажиллах даалгавруудыг ci шошгоор тэмдэглэж, төслийн тохиргоонд нэмэх шаардлагатай.",
+   "published": "2026-12-09T00:00:00Z",
+   "added": "2026-12-09T23:00:56Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "24af17d4f6e9c01a",
+   "subtopic": "gemini",
+   "source": "Google AI Blog",
+   "source_label": "Google AI Blog",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x1566_UAm5GAB.width-1300.png",
+   "title": "Try your Google AI Ultra plan in eligible coding agents",
+   "summary_en": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+   "title_mn": "Google AI Ultra хэрэглэгчид Gemini 4 моделүүдийг кодын агентууд дээр ашиглах боломжтой боллоо",
+   "summary_mn": "Google AI Ultra эрхтэй хөгжүүлэгчид Gemini 4 моделүүдийг Amp, OpenCode, Pi, Vercel fx зэрэг гуравдагч талын кодын агентуудад сар бүрийн тусдаа лимиттэйгээр турших боломжтой туршилтын хөтөлбөр эхэллээ.",
+   "body_mn": "Google DeepMind шинэ туршилтын хөтөлбөрөө зарлаж, Google AI Ultra захиалагчид өөрсдийн эрхээрээ Gemini 4 моделүүдийг гуравдагч талын код бичих агентууд дээр шууд ашиглах боломжийг олгож байна. Энэхүү пилот хөтөлбөр 2027 оны 1-р сарын 9 хүртэл үргэлжлэх бөгөөд Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, Pi зэрэг хэрэгслүүдийг дэмжиж байна.\n\nЭдгээр агентуудад ашиглах лимит нь хэрэглэгчийн Google Antigravity, Gemini апп болон Google AI Studio дээрх үндсэн хэрэглээний эрхээс тусдаа тооцогдох давуу талтай. Хэрэв сарын эрх дуусвал Gemini API түлхүүрээ холбон үргэлжлүүлэн ажиллах боломжтой юм байна.\n\nУг холболтоор зөвхөн Gemini моделд хандах inference эрх олгогдох бөгөөд хэрэглэгчийн Gmail, Google Drive болон төлбөрийн мэдээлэл зэрэг бусад үйлчилгээнд хандахгүй. Хөгжүүлэгчид дэмжигдсэн аппын тохиргооноос Google AI Ultra сонголтыг хийж системээр дамжуулан аккаунтаа холбосноор шууд ашиглах боломжтой болно.",
+   "published": "2026-12-09T22:30:00Z",
+   "added": "2026-12-09T23:00:56Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "9cb4ab39cac06e61",
+   "subtopic": "ai-devtools",
+   "source": "GitHub Changelog",
+   "source_label": "GitHub Changelog",
+   "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/",
+   "image": "https://blog.github.com/media/changelog/filter-comments-by-severity-in-copilot-code-review-ga/filter-comments-by-severity-header.jpeg",
+   "title": "Severity filters for GitHub Copilot code review",
+   "summary_en": "You can now choose which comment severities GitHub Copilot code review posts on your pull requests, using a new repository setting.",
+   "title_mn": "GitHub Copilot кодын шалгалтад зэрэглэлийн шүүлтүүр (Severity filter) нэмэгдлээ",
+   "summary_mn": "GitHub Copilot code review-ийн сэтгэгдлүүдийг ач холбогдлын зэрэглэлээр нь шүүж, бага түвшний зөвлөмжүүдийг нуух тохиргоо репозиториудад нэвтэрлээ.",
+   "body_mn": "GitHub Copilot-ийн pull request дээр автоматаар хийгддэг кодын шалгалтад (code review) сэтгэгдлийн ач холбогдлын зэрэглэлээр шүүлт хийх шинэ боломж нэмэгдлээ. Энэхүү тохиргоо нь багуудад чухал биш жижиг санал хүсэлтүүдэд сатааралгүйгээр өндөр ач холбогдолтой сэтгэгдлүүдэд төвлөрөх боломжийг олгоно.\n\nХэрэв туслахын бичсэн олон жижиг хэв маягийн зөвлөмжүүд үндсэн асуудлуудыг харахад төвөг учруулж байвал Copilot-ийг бүхэлд нь унтраах шаардлагагүй болж, зөвхөн бага зэрэглэлийн сэтгэгдлүүдийг харуулахгүй байхаар тохируулах боломжтой болсон юм.\n\nУг тохиргоог идэвхжүүлэхийн тулд репозиторын Settings хэсгээс Copilot -> Code review цэс рүү хандах бөгөөд үүнд админ эрх шаардлагатай. Шинэ шүүлтүүр нь github.com дээрх Copilot Pro, Pro+, Max, Business болон Enterprise багцтай хэрэглэгчдэд нээлттэй болжээ.",
+   "published": "2026-12-09T22:36:10Z",
+   "added": "2026-12-09T23:00:56Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 4
+  }
  }
 ]

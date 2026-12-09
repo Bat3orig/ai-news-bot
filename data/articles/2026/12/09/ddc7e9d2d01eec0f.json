@@ -1,0 +1,17 @@
+{
+ "id": "ddc7e9d2d01eec0f",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/add-vercel-ci-as-a-deployment-check",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/ceng-update-32a1af07936504729958f125c5012543-asset-0/bb14675fbf8f3c139111e64b2031a039/vercel-ci-deployment-checks-og.png",
+ "title": "Add Vercel CI as a Deployment Check",
+ "summary_en": "You can now require Vercel CI tasks to pass before new deployments can be promoted to production. For example, you can configure end-to-end tests that run against new deployments once they are ready. If these tests are required for automatic promotion, your production domains will continue serving their existing versions until the tests pass and the new deployment is promoted. Vercel CI supports checking two requirement types: Deployment: Requires all CI tasks in the package being deployed and its dependencies to pass. Filtered Tasks: Requires all affected or cached tasks with a given name…",
+ "title_mn": "Vercel CI-ийг deployment шалгуур (Deployment Check) болгон тохируулах боломжтой боллоо",
+ "summary_mn": "Шинэ хувилбарыг production руу гаргахын өмнө Vercel CI-ийн даалгаврууд амжилттай давсан байх шаардлага тавьж болдог боллоо. Тестүүд амжилттай дуусах хүртэл өмнөх хувилбар хэвийн ажилласаар байх болно.",
+ "body_mn": "Vercel тавцан шинэ хувилбарыг production орчинд нэвтрүүлэхээс өмнө Vercel CI даалгаврууд бүрэн биелсэн байх шаардлага тавих Deployment Check боломжийг танилцууллаа. Үүний үр дүнд end-to-end тестүүд шинэ хувилбар дээр бүрэн ажиллаж дуустал хэрэглэгчдэд одоогийн тогтвортой хувилбар үйлчилсээр байх юм.\n\nVercel CI нь шалгуурын хувьд хоёр төрлийн тохиргоог дэмжиж байна. Үүнд тухайн багц болон түүний хамаарлуудын бүх CI даалгаврыг шалгах Deployment төрөл, эсвэл зөвхөн test:e2e зэрэг тодорхой нэртэй даалгавар, тодорхой багцын хүрээнд хязгаарлах Filtered Tasks төрөл багтжээ.\n\nХэрэв яаралтай хувилбар гаргах шаардлага гарвал админууд Force Promote сонголтыг ашиглан шалгууруудыг алгасан хувилбараа гаргах боломжтой. Энэхүү функцийг идэвхжүүлэхийн тулд турбо тохиргооны turbo.json дээр ажиллах даалгавруудыг ci шошгоор тэмдэглэж, төслийн тохиргоонд нэмэх шаардлагатай.",
+ "published": "2026-12-09T00:00:00Z",
+ "added": "2026-12-09T23:00:56Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 3
+}
