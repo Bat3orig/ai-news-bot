@@ -1,0 +1,17 @@
+{
+ "id": "b8c8eef8dc39a197",
+ "subtopic": "anthropic",
+ "source": "Anthropic (Google News)",
+ "source_label": "VentureBeat",
+ "url": "https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees",
+ "image": "https://images.ctfassets.net/jdtwqhzvc2n1/1sLWMT31xYP5tNMIQjWrrC/45e3d92cfa65dfc3ca9ad8fc8c376222/Ivory_paper_backdrop_with_charcoal_rays.png?w=800&q=75",
+ "title": "Google launches its Gemini Agent for Workspace with support for Anthropic, OpenAI, and new 'Minis' for individual employees",
+ "summary_en": "Inside the Gemini agent, dynamic routing automatically dispatches routine, high-volume sub-tasks to faster, lower-cost models (Gemini 4 Argon and Gemini 4 Hydrogen) while reserving Neon for complex synthesis.",
+ "title_mn": "Google Workspace-д зориулсан Gemini Agent-д Anthropic болон OpenAI загварууд нэмэгдлээ",
+ "summary_mn": "Google компани Gemini Agent-ийн шинэ хувилбарыг гаргаж, Anthropic-ийн Claude загваруудыг нэгтгэснээр хэрэглэгчид олон төрлийн загварыг нэг дор ашиглах боломжтой боллоо.",
+ "body_mn": "Google компани Workspace програмд зориулсан Gemini Agent-ээ албан ёсоор нээж, хувь хүн болон багуудад зориулсан мини агентууд болон админ консолыг танилцууллаа. Энэхүү систем нь хэрэглэгчийн даалгаврыг имэйл, хүснэгт, код болон үүлэн өгөгдлийн санд гүйцэтгэх чадвартай үүлэн орчны байнгын ажиллагаатай runtime хэлбэрээр ажилладаг.\n\nХөгжүүлэгч болон байгууллагын хувьд анхаарах нэг чухал зүйл бол Google зөвхөн өөрийн загваруудаар хязгаарлалгүйгээр олон загварын зохион байгуулалтыг (multi-model orchestration) дэмжиж эхэлсэн явдал юм. Өнөөдрөөс эхлэн админууд Anthropic-ийн Claude Opus 5.5 болон Claude Sonnet 5.5 загваруудыг Google Cloud дээр сонгон ашиглах боломжтой болсон бөгөөд ирэх долоо хоногоос OpenAI загварууд нэмэгдэх юм.\n\nЭнэ нь хиймэл оюун ухааны чадварыг оновчтой болгож, зардлыг бууруулах зорилготой бөгөөд даалгавар бүрд тохирох загварыг автоматаар сонгох замаар кодын болон өгөгдлийн аюулгүй байдлын хяналтыг алдагдуулахгүйгээр ажиллах боломжийг олгож байна.",
+ "published": "2026-12-09T15:01:49Z",
+ "added": "2026-12-09T15:30:52Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}
