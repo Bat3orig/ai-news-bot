@@ -1,0 +1,17 @@
+{
+ "id": "f1938469d954a48f",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/create-custom-monitors-for-speed-insights-and-web-analytics",
+ "image": "https://vercel.com/api/dynamic-og?title=Create%20custom%20monitors%20for%20Speed%20Insights%20and%20Web%20Analytics&format=changelog",
+ "title": "Create custom monitors for Speed Insights and Web Analytics",
+ "summary_en": "Custom monitors for Speed Insights and Web Analytics are now available to Pro and Enterprise teams without an Observability Plus subscription, which these metrics previously required. A custom monitor evaluates a metric and notifies you when it crosses a threshold or moves anomalously, such as LCP p75 rising above your target or page views dropping below their recent baseline. Get started In the dashboard, navigate to Settings > Alerts , click Add Monitor , choose Custom , and select a Speed Insights or Web Analytics metric for your project. To create a monitor from the Vercel CLI, first…",
+ "title_mn": "Vercel: Speed Insights болон Web Analytics-д захиалгат монитор Pro болон Enterprise багт нээлттэй боллоо",
+ "summary_mn": "Vercel-ийн Speed Insights болон Web Analytics-ийн захиалгат мониторууд одоо Observability Plus захиалгагүйгээр Pro болон Enterprise багуудад боломжтой боллоо. Бусад хэмжүүрт Observability Plus шаардлагатай хэвээр байна.",
+ "body_mn": "Vercel-ийн захиалгат монитор (custom monitor) нь тодорхой хэмжүүрийг хянаж, босго хэтрэх эсвэл хэвийн бус өөрчлөгдөх үед мэдэгдэл илгээдэг. Жишээ нь LCP p75 утга 2.5 секундээс давах, эсвэл хуудасны үзэлт суурь түвшнээсээ буурах үед монитор ажиллана.\n\nӨмнө нь эдгээр мониторууд Observability Plus захиалга шаардлагатай байсан бол одоо Pro болон Enterprise багууд үүнгүйгээр ашиглах боломжтой боллоо. Dashboard-д Settings > Alerts хэсгээс Add Monitor дараад Custom сонгоод Speed Insights эсвэл Web Analytics хэмжүүрээ сонгоно. Vercel CLI-аар бол эхлээд JSON файлд монитороо тодорхойлоод, vercel monitors add командаар нэмнэ.\n\nАнхаарах зүйл: Speed Insights монитор ажиллахын тулд Speed Insights Plus багц идэвхжсэн байх ёстой, Web Analytics мониторт Web Analytics идэвхжсэн байх шаардлагатай. Шинээр идэвхжүүлсэн бүтээгдэхүүн мэдээлэл цуглуулж дуусах хүртэл хүлээх шаардлагатай байж болно. Бусад хэмжүүрийн захиалгат мониторт Observability Plus хэвээр шаардлагатай. Одоогийн захиалгат мониторын төлбөр скан хийсэн өгөгдлийн нэг GB-д 0.0035 доллараар үргэлжилнэ гэж тэмдэглэсэн байна.\n\nЭнэ өөрчлөлт нь жижиг багуудад мониторинг тохируулах зардлыг бууруулж, performance регрессийг эрт илрүүлэх боломжийг нээж өгнө. Хэрэв таны төсөл Speed Insights эсвэл Web Analytics ашигладаг бол захиалгат мониторуудаа тохируулж үзэх нь зохистой.",
+ "published": "2026-12-09T00:00:00Z",
+ "added": "2026-12-09T11:30:56Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 3
+}

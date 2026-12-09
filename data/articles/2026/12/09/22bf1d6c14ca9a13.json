@@ -1,0 +1,17 @@
+{
+ "id": "22bf1d6c14ca9a13",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/ghostty-applescript/",
+ "image": "https://images.flaviocopes.com/ghostty-applescript/og.jpg?v=c6d4c215",
+ "title": "How to automate Ghostty with AppleScript and AI agents",
+ "summary_en": "Control Ghostty 1.4 tabs, splits, surface configurations, and key events natively on macOS using AppleScript, Ghostty.sdef, and coding agents.",
+ "title_mn": "Ghostty 1.4-ийн AppleScript-ээр терминалаа AI агентаар автоматжуулах нь",
+ "summary_mn": "Ghostty 1.4 нь аппын дотор 17 KB хэмжээтэй Ghostty.sdef AppleScript толгойтой ирдэг. Үүгээр скрипт болон AI агентууд цонх, таб, панелийг удирдаж, команд илгээж чадна. Гэхдээ scrollback уншиж чаддаггүй.",
+ "body_mn": "Ghostty 1.4 нь macOS дээрх хурдан, натив терминал боловч AppleScript толгойтой гэдгийг олон хүн мэддэггүй. Аппын bundle дотор Ghostty.sdef файл байдаг бөгөөд үүнд терминалын объект загвар тодорхойлогдсон. Энэ нь кодын агентууд болон давтагддаг олон панельтай ажлын талбаруудыг автоматжуулахад тустай.\n\nSystem Events-ийн товчлуур дарах хуурамч keystroke-ийн оронд скрипт нь Apple Events-ээр Ghostty-тэй шууд ярилцаж, цонх, таб, терминалын UUID, ажлын хавтас, PID, TTY мэдээллийг авч, тодорхой панел руу текст илгээж болно. Ghostty нь шинэ цонх, таб, панел нэмэх үед орчны хувьсагч, команд, эхлэх оролтыг нэг record-оор тохируулах боломжтой. Жишээ нь NODE_ENV=development тохиргоотой tests панелийг /tmp дээр нээж, команд ажиллуулах скрипт зохиож болно.\n\nГэхдээ анхаарах зүйл бий. Ghostty-ийн dictionary нь панелийн scrollback-ийг уншдаггүй. Тиймээс агент интерактив TUI-ийн гаралтыг буцааж унших шаардлагатай бол tmux-тэй хослуулах эсвэл командын гаралтыг лог файлд чиглүүлэх хэрэгтэй. macOS-ийн Automation зөвшөөрлийн асуултын талаар ч мөн тайлбар өгсөн байна.",
+ "published": "2026-12-09T11:00:00Z",
+ "added": "2026-12-09T11:30:56Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}

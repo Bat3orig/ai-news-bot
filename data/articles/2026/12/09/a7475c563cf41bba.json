@@ -1,0 +1,17 @@
+{
+ "id": "a7475c563cf41bba",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/extract-taste/",
+ "image": "https://images.flaviocopes.com/extract-taste/og.jpg?v=e8975cae",
+ "title": "How to extract a design language into a live code canvas with extract-taste",
+ "summary_en": "Install and run Ibelick's extract-taste Agent Skill to measure any site or image with headless Chrome, build a verified Shadow DOM canvas, and guide coding agents.",
+ "title_mn": "extract-taste: вэбсайтын дизайны хэлийг AI агентад ойлгомжтой canvas болгож хөрвүүлэх нь",
+ "summary_mn": "Flavio Copes нь extract-taste нээлттэй Agent Skill-ийг туршиж, headless Chrome-оор вэбсайтыг хэмжин дизайны хэлийг HTML ба CSS canvas болгодог үйл явцыг харуулсан. Үр дүнд нь AI кодын агент ашиглах index.html файл гарна.",
+ "body_mn": "Кодын агентад \"Linear-ийн маягаар\" гэж үг хэлэхэд ихэвчлэн ерөнхий Tailwind карт гардаг. Энэ асуудлыг extract-taste нь эсрэг талаас шийддэг: тайлбар бичихийн оронд жинхэнэ вэбсайтыг headless Chrome-оор хэмжиж, дизайны хэлийг нь амьд HTML ба CSS болгон дахин бүтээдэг.\n\nАгент эхлээд measure.mjs скриптийг ажиллуулж, фонт, өнгө, хүрээ, радиус, сүүдэр зэргийн жинхэнэ утгыг цуглуулна. Скрипт нь Chrome-тэй DevTools Protocol-оор шууд холбогдож, 1440px desktop болон 390px утасны дэлгэцийн зураг авч, hover төлөвүүдийг бичдэг. Хамгийн гол зүйл нь модель өнгийн hex кодыг нүдээр таамаглахгүй, measure.mjs check командаар автоматаар шалгагдсан байх ёстой.\n\nТүүний үр дүнд taste/<slug>/ хавтсанд index.html ба canvas.js гэсэн хоёр файл үүснэ. index.html нь :root токен, тоон дүрэм, 6-14 тусдаа компонент загвартай. Интерфейс бүтээх ирээдүйн сессүүдэд агент энэ нэг файлыг уншаад ижил визуал хэл дээр шинэ дэлгэц бүтээж чадна. Туршилтад Claude Code, Codex зэрэг агентуудад нэг командаар суулгах боломжтой гэж бичсэн байна.",
+ "published": "2026-12-09T11:00:00Z",
+ "added": "2026-12-09T11:30:56Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}
