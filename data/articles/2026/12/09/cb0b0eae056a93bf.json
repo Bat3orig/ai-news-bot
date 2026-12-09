@@ -1,0 +1,17 @@
+{
+ "id": "cb0b0eae056a93bf",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/openbot-local-scripts/",
+ "image": "https://images.flaviocopes.com/openbot-local-scripts/og.jpg?v=840be60a",
+ "title": "How to turn OpenBot agents into local CLI and API workers",
+ "summary_en": "Turn OpenBot agents into local CLI and HTTP workers you can call from openbot-cli, Raycast, and coding agents while keeping browser logins and failover.",
+ "title_mn": "OpenBot агентуудыг терминалаас CLI болон HTTP ажилчин болгох заавар",
+ "summary_mn": "OpenBot-ийн Local scripts тохиргоог идэвхжүүлснээр агент нь локал CLI болон HTTP сервэр болж, Claude Code, Codex зэрэг кодын агентууд түүнийг дуудах боломжтой. Заавар нь openbot-cli болон bearer token-ийн аюулгүй тохиргоог тайлбарлана.",
+ "body_mn": "OpenBot-ийн агентыг чатаар ашиглахаас гадна Local scripts тохиргоог асаавал агент нь 127.0.0.1 дээр санамсаргүй порт дээр ажилладаг HTTP сервер болдог. Сервер нь url, token, headers гэсэн гурван файлыг 0700 хавтсанд 0600 эрхтэйгээр хадгалдаг тул зөвхөн тухайн OS хэрэглэгч уншина.\n\nTokenийг командын мөрөнд шууд бичихгүйгээр curl -H @headers хэлбэрээр ашиглах нь процессын жагсаалт болон shell түүхэд гарахаас сэргийлнэ. Мөн OpenBot нь Node.js 18+ дээр ажилладаг openbot-cli CLI-тай ирдэг бөгөөд ~/.local/bin дотор хоёр мөрт wrapper хийж Raycast болон кодын агентуудад холбож болно.\n\nClaude Code, Codex зэрэг кодын агентууд хадгалагдсан браузерын профайл, урт хугацааны санах ой, товлолтой routines зэргийг шууд ашиглах боломжгүй тул openbot-cli-ээр OpenBot-ийн агентыг дуудах нь практик арга юм. Хөгжүүлэгчид үүнийг өөрсдийн workflow-д туршиж үзэх боломжтой.",
+ "published": "2026-12-09T16:00:00Z",
+ "added": "2026-12-09T16:30:57Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}
