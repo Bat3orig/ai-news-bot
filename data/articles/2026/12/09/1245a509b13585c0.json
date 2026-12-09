@@ -1,0 +1,17 @@
+{
+ "id": "1245a509b13585c0",
+ "subtopic": "anthropic",
+ "source": "Anthropic (Google News)",
+ "source_label": "Unite.AI",
+ "url": "https://www.unite.ai/anthropic-adds-microsoft-purview-label-blocking-to-claude-enterprise/",
+ "image": "https://www.unite.ai/wp-content/uploads/2026/12/anthropic-adds-microsoft-purview-label-blocking-to-claude-enterprise.jpg",
+ "title": "Anthropic Adds Microsoft Purview Label Blocking to Claude Enterprise",
+ "summary_en": "Anthropic has made Microsoft Purview sensitivity-label blocking generally available for Claude Enterprise, allowing Owners to stop Claude from acting on selected classified files and emails in the Microsoft 365 connector...",
+ "title_mn": "Claude Enterprise нь Microsoft Purview шошгоор файл болон имэйлийг блоклох боломжтой боллоо",
+ "summary_mn": "Anthropic Claude Enterprise-д Microsoft Purview мэдээллийн нууцлалын шошгоор сонгосон файл болон имэйлд Claude хандахыг блоклох боломжийг ерөнхийд нь нээлттэй болгосон. Мөн файлын шалгалт beta-д гарч, Compliance API шошгын тайланг нэмжээ.",
+ "body_mn": "Anthropic 2026 оны 12-р сарын 9-нд Claude Enterprise-д Microsoft Purview sensitivity-label блоклох функцийг ерөнхийд нь нээлттэй болгосон. Энэ нь Microsoft 365 connector болон Office add-in дээр сонгосон ангилалтай файл, имэйлд Claude ажиллахгүй болгох боломжийг олгоно.\n\nТохиргоог Owner эсвэл Primary Owner Microsoft Entra tenant холбож, блоклох шошгуудаа сонгоно. Баримт бичгийн дагуу нэг организид нэг tenant, бүх холбогдсон Claude организуудад нийлээд 48 блоклох шошго хязгаартай. Эцэг шошго нь дэд шошгыг автоматаар агуулахгүй. Блоклосон файлын оронд Claude зөвхөн мэдэгдэл хүлээн авна.\n\nМөн beta хэлбэрээр чат болон төслийн файлуудыг хадгалахаас өмнө организацийн AI аюулгүй байдлын сервертэй холбож зөвшөөрөх эсвэл татгалзах шалгалт нэмэгдсэн. Compliance API нь файл байршуулсны дараа шошгын ID-г тайлагнана. Гэхдээ бүх маршрут хамрагдаагүй тул энэ нь бүрэн хамгаалалт биш гэдгийг баримт бичиг онцолжээ.\n\nХөгжүүлэгч болон IT багуудад энэ нь корпорацийн мэдээллийн нууцлалын бодлогыг Claude-д шууд холбох боломжийг олгож байна.",
+ "published": "2026-12-09T17:33:04Z",
+ "added": "2026-12-09T18:30:56Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}
