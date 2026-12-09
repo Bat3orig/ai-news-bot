@@ -278,5 +278,25 @@
    "ai": "claude:claude-haiku-5-5",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "8a38d17c3892236d",
+   "subtopic": "packages",
+   "source": "Frontend Focus",
+   "source_label": "Frontend Focus",
+   "url": "https://frontendfoc.us/issues/770",
+   "image": "https://res.cloudinary.com/cpress/image/upload/w_1280,e_sharpen:60,q_auto/v1796810589/f4rwyrt2eenvmhewwtcy.png",
+   "title": "33 CSS and UI features Chrome shipped in 2026",
+   "summary_en": "🚀 Frontend Focus #​770 — December 9, 2026 | Read on the web 🗓️ CSS Wrapped 2026 Chrome's annual look back at the year in CSS has landed , and it's a big one! Over 30 features have arrived and they're explained here across five categories. It's a great recap of new things gaining support, or already at our disposal, and includes code, demos, and a write-up of everything new, like: Scroll-Triggered Animations — Time-based animations that trigger when crossing a specific scroll offset. Anchor Positioning with transforms — Anchor Positioning is now transform-aware, meaning we can keep tooltips…",
+   "title_mn": "Chrome 2026 оны CSS болон UI шинэчлэлтүүд, Firefox 162 болон random() CSS",
+   "summary_mn": "Frontend Focus сонинд Chrome-ийн 2026 оны CSS болон UI шинэчлэлтүүд, Firefox 162 хувилбар, CSS random() функцийн тухай онцлох мэдээллүүд багтжээ. Scroll-triggered animations, transform-aware anchor positioning, focusgroup зэрэг шинэ боломжууд онцлогдсон. Хөгжүүлэгчдэд шууд хэрэгтэй шинэ CSS болон веб платформын мэдээлэл юм.",
+   "body_mn": "Chrome-ийн жилийн CSS-ийн тойм гарсан бөгөөд үүнд 30 гаруй шинэ боломж таван ангиллаар тайлбарлагдсан байна. Онцлох шинэчлэлтүүд дунд scroll-triggered animations, буюу гүйлгэх байрлалд тулгуурласан анимаци болон transform-д хариу үйлдэл үзүүлдэг anchor positioning байна. Энэ нь tooltip болон popover-ийг эргүүлэх, хөдөлгөх үед ч анхны элементтэй холбогдсон хэвээр байлгах боломжийг олгоно.\n\nМөн HTML-ийн focusgroup атрибут нь нарийн төвөгтэй widget-үүдэд native roving tabindex өгдөг. CSS random() функц нь хязгаарын дотор санамсаргүй утга үүсгэх боломжтой болсон. Firefox 162 хувилбар same-origin хуудсуудад cross-document view transitions-ийг дэмжиж, CSS Typed Object Model API-г идэвхтэй болгожээ.\n\nЭнэ дайджест мөн веб хөгжүүлэлтийн практик зөвлөмжүүдийг багтаасан. Жишээлбэл, Peter-Paul Koch-ийн судалгаагаар mobile браузеруудад width=device-width хангалттай гэж үзсэн байна. Chrome нь 2027 оны 3-р сараас ECDSA P-256 түлхүүртэй CA-гийн гэрчилгээг итгэхээ больж, post-quantum криптограф руу шилжих эхлэлийг тавьж байна.\n\nЭдгээр өөрчлөлтүүд нь хөгжүүлэгчдэд JavaScript-ээс илүү CSS-ээр асуудлыг шийдэх боломжийг нэмэгдүүлж байгаа бөгөөд хуудасны гүйцэтгэл болон хандалтын чанарт шууд нөлөөлнө.",
+   "published": "2026-12-09T00:00:00Z",
+   "added": "2026-12-09T17:01:00Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
  }
 ]
