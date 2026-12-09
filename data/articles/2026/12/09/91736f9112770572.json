@@ -1,0 +1,17 @@
+{
+ "id": "91736f9112770572",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/libredesk",
+ "image": "https://opengraph.githubassets.com/1/abhinavxd/libredesk",
+ "title": "Self-hosted customer support for email, live chat, and WhatsApp in one binary",
+ "summary_en": "You've probably been here: your support inbox lives in a SaaS tool that charges per seat, per conversation, or per whatever metric they invented last quarter. Meanwhile, your customers reach out over email, through a chat widget on your site, and increasingly over WhatsApp. LibreDesk is an open-sour... GitHub Repository: https://github.com/abhinavxd/libredesk",
+ "title_mn": "LibreDesk: Имэйл, чат, WhatsApp-ыг нэгтгэсэн туслах систем",
+ "summary_mn": "LibreDesk бол имэйл, вэб чат болон WhatsApp мессежүүдийг нэг дороос удирдах боломжийг олгодог нээлттэй эх сурвалжтай, нэг бинар файл бүхий хэрэглэгчийн дэмжлэгийн систем юм.",
+ "body_mn": "LibreDesk нь хэрэглэгчийн үйлчилгээний хүсэлтүүдийг нэгтгэн удирдах боломжийг олгодог задгай кодтой shared inbox систем юм. Энэ нь имэйл, сайтын амьд чат болон WhatsApp мессежүүдийг нэг дор төвлөрүүлж, багийн хамтын ажиллагааны хэрэгслүүдээр хангадаг.\n\nУг платформ нь олон хэл дээрх хайлт бүхий мэдлэгийн сан (help center), мэдлэгийн сангаас автоматаар хариулдаг хиймэл оюун ухааны туслах болон агентад зориулсан copilot функцуудыг багтаасан. Мөн SLA зорилт, автоматаар ажил хуваарилах, микро болон макро хариултуудын системтэй. OAuth/OIDC нэвтрэлт болон вэбхүүкийг дэмждэг.\n\nГол онцлог нь Docker эсвэл Railway-ээс гадна Go хэл дээр бичигдсэн ганцхан бинар файл хэлбэрээр ажилладаг тул Postgres болон Redis базын хамтаар серверт байрлуулахад тун хялбар. Хэрэглэгчийн дэмжлэгийн систем өөрийн сервер дээр байгуулах хүсэлтэй багуудад тохиромжтой шийдэл юм.",
+ "published": "2026-12-09T04:33:28Z",
+ "added": "2026-12-09T06:00:55Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

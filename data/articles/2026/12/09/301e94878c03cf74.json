@@ -1,0 +1,17 @@
+{
+ "id": "301e94878c03cf74",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/nanolize",
+ "image": "https://opengraph.githubassets.com/1/nvlabs/nanolize",
+ "title": "Let your coding agent rewrite your repo into a smaller one",
+ "summary_en": "You've probably noticed that the more code you have, the more tokens your coding agent burns every time it reads, edits, or runs it. Bloat costs you in context windows and in money, and it costs you in cognitive load too. *nanolize*, an open-source project from NVIDIA Labs, takes a direct approach t... GitHub Repository: https://github.com/nvlabs/nanolize",
+ "title_mn": "nanolize: AI агентад зориулж кодын санг жижгэрүүлэх хэрэгсэл",
+ "summary_mn": "NVIDIA Labs-ын гаргасан nanolize нь кодын санг дахин шинээр бичиж, шаардлагатай функцуудыг хадгалан үлдсэн кодын хэмжээг багасгаж токен зарцуулалтыг хэмнэдэг.",
+ "body_mn": "NVIDIA Labs-аас бүтээсэн nanolize нь кодын сангийн хэмжээг багасгах замаар AI агентуудын токен зарцуулалтыг эрс хэмнэх зорилготой задгай кодтой хэрэгсэл юм. Энэ нь кодын санг эхнээс нь хураангуйлан бичих замаар шаардлагагүй илүүдэл кодыг арилгаж, сонгосон бүх зан төлөв, үйл ажиллагааг хэвээр үлдээдэг.\n\nУг хэрэгсэл нь Python 3.11+, Git болон Claude Code, Codex, Gemini зэрэг AI агентуудтай хамтран ажиллах боломжтой залгаасуудтай. Мөн MCP сервер хэлбэрээр ажиллаж чаддаг тул бусад MCP клиентийн орчинд ч холбох боломжтой. Bubblewrap (bwrap) ашиглан агентын үйл ажиллагааг аюулгүй орчинд тусгаарлан гүйцэтгэдэг.\n\nКодын сан томрох тусам AI агентын унших санах ой болон зардал нэмэгддэг тул nanolize үүнийг оновчлох шийдлийг санал болгож байна. Хөгжүүлэгчид үүнийг ашиглахдаа цэвэр Git checkout дээр туршиж үзэх нь зүйтэй юм.",
+ "published": "2026-12-09T04:32:57Z",
+ "added": "2026-12-09T06:00:55Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

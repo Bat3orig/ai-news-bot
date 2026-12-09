@@ -1,0 +1,17 @@
+{
+ "id": "c9c28c6b886d4637",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/floorplan",
+ "image": "https://opengraph.githubassets.com/1/haydenschmitty/floorplan",
+ "title": "Claude or Codex draws a plain-English map of your codebase",
+ "summary_en": "You built an app—probably with a lot of help from AI—and it works. But ask yourself what happens when someone checks out, or what breaks if you change a particular file, and the honest answer is: no idea. Floorplan is a Claude Code and Codex plugin that reads your codebase and draws an interactive m... GitHub Repository: https://github.com/haydenschmitty/floorplan",
+ "title_mn": "Floorplan: AI кодын санг интерактив газрын зураг болгох нь",
+ "summary_mn": "Floorplan бол Claude Code болон Codex-т зориулсан залгаас бөгөөд таны кодын сан хэрхэн холбогдож буйг энгийн үгээр тайлбарласан харааны газрын зураг гаргаж өгдөг.",
+ "body_mn": "Floorplan нь хиймэл оюун ухааны тусламжтайгаар бий болгосон кодын санг ойлгоход хялбар болгох зорилготой Claude Code болон Codex туслахын залгаас юм. Энэ нь кодын файлуудыг нэг бүрчлэн уншиж, тэдгээрийн хоорондын хамаарал, вэб хүсэлтүүдийг хүн уншиж ойлгоход хялбар энгийн нэр томьёогоор интерактив газрын зураг хэлбэрээр зурж өгдөг.\n\nУг төсөл нь Node.js 18 болон түүнээс дээш хувилбар дээр ажилладаг бөгөөд ямар нэгэн нэмэлт хамааралгүйгээр ажилладаг нь npm пакетуудын ачааллыг бууруулдаг. Та кодын сангаа AI туслахад өгч хэдхэн минут хүлээсний дараа өөрийн бүтээсэн аппликейшн хэрхэн ажиллаж байгааг харах боломжтой.\n\nЭнэ нь кодыг шууд уншиж судлах цаг завгүй эсвэл AI туслахтай хамтран програм бүтээдэг хөгжүүлэгчдэд илүү тохиромжтой. Хөгжүүлэгчид суулгаад шууд ашиглахаас гадна вэб дээрх шууд жишээг (live demo) туршиж үзэх боломжтой юм.",
+ "published": "2026-12-09T04:31:59Z",
+ "added": "2026-12-09T06:00:55Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

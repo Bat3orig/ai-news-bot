@@ -1,0 +1,17 @@
+{
+ "id": "9f57e3901e98535f",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/zword",
+ "image": "https://opengraph.githubassets.com/1/sai2fast/zword",
+ "title": "Decompiles 34,000 functions in 18 seconds, built for AI agents",
+ "summary_en": "If you've ever pointed an AI agent at a compiled binary and asked it what the code does, you probably got a shrug, a hallucination, or a bill for a very expensive guessing game. Reverse engineering is slow, tooling-heavy work, and most decompilers weren't designed with autonomous agents in mind. Zwo... GitHub Repository: https://github.com/sai2fast/zword",
+ "title_mn": "Zword: AI агентудад зориулсан хурдан декомпилятор",
+ "summary_mn": "Zword бол AI агент болон хөгжүүлэгчдэд зориулсан задгай кодтой декомпилятор бөгөөд олон мянган функсийг ердөө хэдхэн секундийн дотор цэвэр C код руу хөрвүүлдэг.",
+ "body_mn": "Zword нь ассемблер код болон бинар файлуудыг бие даасан AI агент эсвэл хөгжүүлэгчид хурдан задлан шинжлэхэд зориулагдсан задгай кодтой шинэ хөдөлгүүр юм. Энэ нь гүйцэтгэх файлууд, фирмвэр болон апп багцуудыг уншиж, функцүүдийг хооронд нь холбон цэвэр C хэл рүү хөрвүүлдэг байна.\n\nУг хэрэгсэл нь Rust хэл дээр бичигдсэн тул ямар нэгэн JVM болон Python суулгах шаардлагагүйгээр шууд ажилладаг. Гол онцлог нь zword команд мөн zword-mcp сервер хэлбэрээр ажиллаж, олон AI агент нэгэн зэрэг ашиглах боломжийг олгодог. Туршилтаар 34,000 гаруй функсийг ердөө 18 секундийн дотор алдаагүй декомпиляц хийсэн нь уламжлалт хэрэгслүүдээс хамаагүй хурдан болохыг харуулжээ.\n\nХөгжүүлэгчид уг хэрэгслийг ашиглан бинар файлуудад дүн шинжилгээ хийх, AI агентууддаа шууд холбох боломжтой. Төсөл нь MIT лицензтэй бөгөөд Linux, macOS, Windows үйлдвэрийн системүүдийг дэмждэг.",
+ "published": "2026-12-09T04:30:46Z",
+ "added": "2026-12-09T06:00:55Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}

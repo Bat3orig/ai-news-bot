@@ -1,0 +1,17 @@
+{
+ "id": "c6ea0a07e0d1811f",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/dxvk",
+ "image": "https://opengraph.githubassets.com/1/doitsujin/dxvk",
+ "title": "a Vulkan-based translation layer for Direct3D 8/9/10/11 on Linux",
+ "summary_en": "You've got a Windows game that relies on Direct3D, and you're trying to run it on Linux through Wine. Wine's built-in wined3d translation layer handles a lot of cases, but it doesn't always give you the performance or compatibility you'd expect. That's where DXVK comes in—it's a Vulkan-based transla... GitHub Repository: https://github.com/doitsujin/dxvk",
+ "title_mn": "DXVK: Linux дээр Direct3D тоглоом ажиллуулах Vulkan давхарга",
+ "summary_mn": "DXVK нь Windows-ийн Direct3D 8, 9, 10, 11 дуудлагыг Vulkan руу хөрвүүлж, Wine ашиглан Linux дээр тоглоом болон апп ажиллуулах боломжийг олгодог нээлттэй эх сурвалжтай хэрэгсэл юм.",
+ "body_mn": "DXVK нь Direct3D дээр суурилсан Windows програмуудыг Linux үйлдвэрийн систем дээр Wine орчинд өндөр гүйцэтгэлтэйгээр ажиллуулахад зориулсан Vulkan суурьтай орчуулгын давхарга юм. Энэ нь хуучин болон харьцангуй шинэ Direct3D 8, 9, 10, 11 хувилбаруудыг бүрэн дэмждэг.\n\nЭнэхүү хэрэгсэл нь Wine угсралтын доторхи Windows Direct3D сангуудыг өөрийн DLL файлуудаар сольж ажилладаг. Тоглоом болон аппликейшн хүсэлт гаргахад DXVK нь шууд Vulkan драйвер руу хөрвүүлж өгдөг тул OpenGL-ээс илүү сайн үр дүн үзүүлдэг. Мөн FPS, санах ойн ашиглалт, зураасны тоог харуулдаг тохируулах боломжтой HUD (дэлгэцийн хэсэг) хэрэгслээс бүрддэг.\n\nSteam Play, Lutris, Bottles зэрэг лаунчерууд DXVK-г автоматаар суулгаж өгдөг бол хөгжүүлэгчид гараар Wine prefix дотор DLL файлуудыг байрлуулан тохируулах боломжтой. Олон тоглогчтой тоглоомуудад ашиглах үед анти-чит системд хориглогдох эрсдэлтэйг анхаарах хэрэгтэй.",
+ "published": "2026-12-09T04:31:13Z",
+ "added": "2026-12-09T06:00:55Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

@@ -1,0 +1,17 @@
+{
+ "id": "9bc29a6b0593ce45",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/agent-lightning",
+ "image": "https://opengraph.githubassets.com/1/microsoft/agent-lightning",
+ "title": "Training agent harnesses with RL, in ~3,500 lines of code",
+ "summary_en": "You've probably noticed that training an AI agent with reinforcement learning looks nothing like the agent you actually ship. Your production agent has tools, context management, retry logic, and a whole harness holding it together—but the moment you start RL training, that harness gets stripped awa... GitHub Repository: https://github.com/microsoft/agent-lightning",
+ "title_mn": "Agent Lightning: AI агент сургах хөнгөн жинтэй фреймворк",
+ "summary_mn": "Microsoft-ын гаргасан Agent Lightning бол үйлдвэрлэлийн орчин дахь агент бодит горимоор ажиллаж байх явцдаа RL аргаар загвараа сургах боломжийг олгодог 3,500 мөр код бүхий хэрэгсэл юм.",
+ "body_mn": "Microsoft компаниас гаргасан Agent Lightning нь хиймэл оюун ухааны агент болон суурь загваруудыг Reinforcement Learning (RL) буюу бататгах сургалтаар хөгжүүлэхэд зориулсан шинэ фреймворк юм. Энэ нь агентуудыг сургалтын тусгай орчинд оруулахын оронд бодит production орчинд ажиллаж буй хэлбэрээр нь сургадаг онцлогтой.\n\nУг систем нь Trainer, API Gateway болон Rollout Controller гэсэн үндсэн гурван хэсгээс бүрддэг. Агент өөрийн хэрэгсэл, контекст удирдлага болон кодоо ямар ч өөрчлөлтгүйгээр ашиглах ба Proxy дамжуулан гарсан харилцан үйлчлэлийг сургалтын өгөгдөл болгон хувиргадаг. Kubernetes орчинд шууд ажиллах чадвартай бөгөөд Qwen загваруудыг SWE-bench сорилтод амжилттай сайжруулж чадсанаа харуулжээ.\nCuda 13.0 орчинд суурилдаг бөгөөд 3,500 орчим мөр кодтойгоосоо шалтгаалан хөгжүүлэгчид сургалтын гогцоог (training loop) хялбархан ойлгож, өөрчлөх боломжийг олгодог. Өөрийн агентынхаа суурь загварыг сайжруулах хүсэлтэй хөгжүүлэгчдэд тохиромжтой шийдэл юм.",
+ "published": "2026-12-09T04:31:37Z",
+ "added": "2026-12-09T06:00:55Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

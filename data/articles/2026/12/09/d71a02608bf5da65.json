@@ -1,0 +1,17 @@
+{
+ "id": "d71a02608bf5da65",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/decepticon",
+ "image": "https://opengraph.githubassets.com/1/bittersecurity/decepticon",
+ "title": "An autonomous red team agent that doesn't just run nmap",
+ "summary_en": "You've probably seen a dozen \"AI hacker\" projects by now. Most of them do the same thing: run a port scan, spit out a PDF, and call it a day. The Decepticon README opens by calling this out directly—\"Another AI hacker? Let us guess — it runs nmap and writes a report.\" That self-aware jab is a decent... GitHub Repository: https://github.com/bittersecurity/decepticon",
+ "title_mn": "Decepticon: Автомат халдлага болон хамгаалалтын Red Team агент",
+ "summary_mn": "Decepticon бол скан хийгээд зогсохгүй Ghidra, BloodHound зэрэг хэрэгслүүдийг ашиглан пентест болон reverse engineering хийдэг бие даасан Red Team агентын CLI хэрэгсэл юм.",
+ "body_mn": "Decepticon нь сүлжээний сканер ажиллуулаад зогсохгүй кибер аюулгүй байдлын шалгалтыг бүрэн автоматжуулах зорилготой Red Team агент юм. Энэ нь Docker Compose ашиглан машин дээрээ үйлчилгээ хэлбэрээр ажилладаг бөгөөд команд мөрийн интерфейстэй.\n\nЭнэхүү хэрэгсэл нь энгийн port scan хийхээс илүү өргөн хүрээтэй бөгөөд Ghidra (декомпилятор) болон BloodHound (Active Directory аналитик) зэрэг мэргэжлийн хэрэгслүүдийг агентуудтай хослуулан ажиллуулдаг. Ингэснээр агентууд халдлагын янз бүрийн түвшинд өөрсдөө дүгнэлт хийж ажиллах чадвартай болдог.\n\nОдоогоор Python хэл дээр бичигдсэн байгаа ба багийнхан үүнийг бүхэлд нь Rust хэл рүү шилжүүлж, Windows, Linux, macOS системд зориулсан десктоп апп бүтээж байгаа аж. Хөгжүүлэгчид өөрсдийн системд аюулгүй байдлын туршилт хийх болон автомат халдлагын агентуудыг судлахад ашиглахад тохиромжтой.",
+ "published": "2026-12-09T04:32:30Z",
+ "added": "2026-12-09T06:00:55Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
