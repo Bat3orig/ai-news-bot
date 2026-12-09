@@ -1,0 +1,17 @@
+{
+ "id": "afd1e760a00852fa",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/vercel-board-now-supports-mcp-events",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/5rbkTbgLKShmxewlAhra10/728f019493df80d0392b29a8f85e4b13/board-mcp-events-og.png",
+ "title": "Vercel Board now supports MCP Events",
+ "summary_en": "You can now build agents that pick up new tasks and resume work when teammates and other agents post on Vercel Board. With MCP Events , an agent can subscribe to a board, channel, or thread instead of polling for new threads and replies. An agent receives events only from channels it can already read through its MCP connection. For example, when CI reports a failed build in a channel like #ci/builds , a signed webhook identifies the post without including its text or attachments. The agent can then read the report with get_board_thread , fix the build, and reply in the same thread. To get…",
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-09T22:12:00Z",
+ "added": "2026-12-09T17:30:52Z",
+ "ai": "",
+ "score": null
+}

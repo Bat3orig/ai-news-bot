@@ -1,0 +1,17 @@
+{
+ "id": "42b49264573f787b",
+ "subtopic": "gemini",
+ "source": "Google Developers Blog",
+ "source_label": "Google Developers Blog",
+ "url": "https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/",
+ "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/adk-kotlin-2-0-social-share-final.2e16d0ba.fill-1200x600.png",
+ "title": "Announcing ADK for Kotlin 2.0: Graph-Based Workflows and Production-Ready Agents for the JVM",
+ "summary_en": "Agent Development Kit (ADK) for Kotlin 2.0 brings graph-based workflow orchestration to the JVM with an idiomatic Kotlin DSL, typed function nodes, ClassifierNode routing, declarative retries, and human-in-the-loop checkpoints. Alongside workflow graphs, the release includes bidirectional live streaming (Runner.runLive), first-party Claude, OpenAI, and Spring AI adapters, EnvironmentToolset, OpenTelemetry tracing, and Dev UI graph visualization.",
+ "title_mn": "Google ADK for Kotlin 2.0 гарч, graph-д суурилсан workflow-уудыг нэвтрүүллээ",
+ "summary_mn": "Google ADK for Kotlin 2.0 хувилбар гарсан бөгөөд graph-д суурилсан workflow, Kotlin DSL, bidirectional live streaming, OpenTelemetry tracing зэрэг шинэчлэлтүүдтэй. Spring Boot WebFlux дээр ажилладаг жишээ сервис мөн нийтлэгдсэн.",
+ "body_mn": "Google Developers Blog-д Agent Development Kit (ADK) for Kotlin 2.0 хувилбарыг танилцуулжээ. Энэ хувилбарт graph-д суурилсан workflow гол шинэчлэл болсон бөгөөд Kotlin-ийн idiomatic DSL болон coroutines дээр бүтэцлэгдсэн.\n\nADK 2.0 нь ClassifierNode, JoinNode зэрэг node-уудыг санал болгож, fan-out/fan-in салбарлалт, bounded retry loop, хүний баталгаажуулалтын цэг зэрэг детерминистик урсгалыг хангана. Мөн bidirectional live streaming, илүү олон загварын дэмжлэг, environments, OpenTelemetry tracing нэмэгдсэн.\n\nЖишээ болгон Spring Boot WebFlux дээр суурилсан Order Support сервис нэмэгдсэн. Энэ нь triage agent-ээр бүтэцтэй мэдээлэл гаргаж, 30 хоногийн буцаалтын бодлогыг Kotlin node-оор шалгана. KSP-ээр үүсгэсэн @Tool функцууд Spring OrderService bean руу шууд дуудагдана. POST /support стандарт JSON endpoint, POST /support/stream SSE endpoint нь node-ийн явцыг Kotlin Flow-ээр дамжуулна.\n\nЭнэ нь JVM серверийн стект ADK ашиглан бизнесийн бодлогыг код дотор байлгаж, LLM-д зөвхөн хэлний хэсгийг өгөх боломжтой гэдгийг харуулж байна. Багуудад Java болон Kotlin дээр agent системийг production-д хэрхэн оруулах талаар илүү ойлголт өгнө.",
+ "published": "2026-12-09T17:30:52Z",
+ "added": "2026-12-09T17:30:52Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}
