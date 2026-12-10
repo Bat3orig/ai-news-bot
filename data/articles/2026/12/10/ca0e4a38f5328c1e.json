@@ -1,0 +1,17 @@
+{
+ "id": "ca0e4a38f5328c1e",
+ "subtopic": "react-native",
+ "source": "React Native Blog",
+ "source_label": "React Native Blog",
+ "url": "https://reactnative.dev/blog/2026/12/10/scaling-react-native-binary-downloads",
+ "image": "https://reactnative.dev/blog/assets/maven-proxy-card.png",
+ "title": "Scaling React Native Binary Downloads with a Maven Proxy",
+ "summary_en": "We're introducing a caching proxy at repo.reactnative.dev to help distribute React Native's precompiled binaries. Working with Sonatype and with support from the React Foundation, we're changing how these downloads are delivered as demand grows. The proxy is already serving over 240 TB of data and handling more than 12 million requests a week.",
+ "title_mn": "React Native-ийн binary татаалтыг Maven Proxy-р хурдасгаж байна",
+ "summary_mn": "React Native баг repo.reactnative.dev гэдэг кэшлэх proxy нэвтрүүлж, урьдчилан бүтээсэн binary-үүдийн татаалтыг Maven Central-аас салгаж байна. Proxy одоогоор 240 TB-аас илүү өгөгдөл үйлчилж, долоо хоногт 12 сая гаруй хүсэлт боловсруулж байна. npm дээрх react-native-ий өдрийн татаалт 2025 оны 11-р сараас 2026 оны 11-р сард 0.63 сая-аас 3.05 сая болж өссөн.",
+ "body_mn": "React Native баг precompiled binary-үүдийнхээ татаалтыг хүлээн авах зориулалттай repo.reactnative.dev caching proxy-г ашиглаж эхэллээ. Sonatype компанитай хамтран React Foundation-ийн дэмжлэгтэйгээр энэ өөрчлөлт хийгдсэн бөгөөд одоогийн хувилбаруудад ямар ч өөрчлөлт шаардахгүй.\n\nТатаалт огцом өссөнийг баг AI coding agent-үүдтэй холбож тайлбарлаж байна. Агент бүр dependency суулгаж, app-ийг бүтээдэг тул CI болон cloud sandbox дээр олон татаалт үүсдэг. npm дээрх react-native-ий өдрийн татаалт 2025 оны 11-р сарын 0.63 саяас 2026 оны 11-р сарын 3.05 сая хүрчээ.\n\nAndroid-ийн Maven Central загвар React Native 0.71-ээс эхэлсэн бөгөөд iOS-ийн precompiled React Native 0.81-д гарч, 0.84-өөс анхдагчаар идэвхжсэн. Гэвч debug багц маш том: 0.86.3-ийн Android debug багц ойролцоогоор 279 МБ байдаг бол release номын сан 7 МБ орчим.\n\nЭнэ нь хөгжүүлэгчдэд CI болон локал build хурдан болох ач холбогдолтой. Хэрэв таны төсөл CI дээр React Native-ийг их бүтээдэг бол proxy-ийн ашиг тусыг шалгаж үзэх хэрэгтэй.",
+ "published": "2026-12-10T00:00:00Z",
+ "added": "2026-12-10T16:01:01Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}
