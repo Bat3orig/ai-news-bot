@@ -478,5 +478,25 @@
    "ai": "claude:claude-haiku-5-5",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "ca0d437cffc6d80e",
+   "subtopic": "ai-devtools",
+   "source": "GitHub Changelog",
+   "source_label": "GitHub Changelog",
+   "url": "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/",
+   "image": "https://blog.github.com/media/changelog/issue-artifacts-ga/hero.png",
+   "title": "Issue artifacts are now generally available",
+   "summary_en": "Issue artifacts are now generally available, giving you a place to attach agent-generated outputs and other important context directly to an issue. By keeping plans, research, links, and visualizatio…",
+   "title_mn": "GitHub дээр Issue artifacts албан ёсоор нээгдл",
+   "summary_mn": "GitHub-ийн issue хэсэгт AI агентуудын үүсгэсэн тайлан, төлөвлөгөө болон бусад файлуудыг шууд хавсаргах боломжтой боллоо.",
+   "body_mn": "GitHub дээр Issue artifacts боломж ерөнхий хэрэглээнд нээгдсэн нь хөгжүүлэгчдэд болон кодинг агент хэрэгслүүдэд томоохон дэвшил болж байна. Энэ нь агентуудын үүсгэсэн гаралтын утга, судалгаа, дүрслэлийг тухайн issue-тэй нь шууд холбож хадгалах боломжийг олгодог.\n\nЭнэхүү шинэ боломжийн ачаар багууд болон хиймэл оюун ухааны хэрэгслүүд ажилт явцын талаар илүү баялаг контексттэй ажиллах нөхцөл бүрдэж байна. Төлөвлөгөө, холбоос болон бусад чухал баримтууд ажлын явцад хамт хувьсан өөрчлөгдөх юм.\n\nОдоогоор GitHub Free, Team, Enterprise Cloud хэрэглэгчид энэхүү боломжийг ашиглах боломжтой бөгөөд Enterprise Server хувилбарт 3.25 хувилбараас эхлэн нэмэгдэх төлөвтэй байна.",
+   "published": "2026-12-10T18:37:50Z",
+   "added": "2026-12-10T19:00:59Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
  }
 ]
