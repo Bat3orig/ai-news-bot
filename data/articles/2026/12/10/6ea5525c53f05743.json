@@ -1,0 +1,17 @@
+{
+ "id": "6ea5525c53f05743",
+ "subtopic": "anthropic",
+ "source": "Anthropic (Google News)",
+ "source_label": "infoq.com",
+ "url": "https://www.infoq.com/news/2026/12/anthropic-agent-harnesses/",
+ "image": "https://res.infoq.com/news/2026/12/anthropic-agent-harnesses/en/headerimage/generatedHeaderImage-1796924865388.jpg",
+ "title": "Anthropic Urges Developers to Strip Outdated Structure from Agent Harnesses",
+ "summary_en": "Anthropic has released \"Unhobbling Agent Harnesses,\". It argues that agent harnesses should eliminate the structure needed by older Claude models, as frontier models can now check their work and handle longer tasks. The post highlights anti-patterns that increase costs without improving accuracy and includes matching prompt-audit and harness-audit commands for Claude Code.",
+ "title_mn": "Anthropic агент harness-аас хуучирсан бүтцийг хасахыг зөвлөв",
+ "summary_mn": "Anthropic \"Unhobbling Agent Harnesses\" гарын авлагыг нийтэлсэн бөгөөд шинэ Claude загварууд алдаагаа шалгаж, урт даалгаврыг давж чаддаг тул хуучин бүтэц шаардлагагүй гэж үзжээ. Claude Code-д prompt-audit болон harness-audit командуудыг танилцуулсан.",
+ "body_mn": "Anthropic-ийн \"Unhobbling Agent Harnesses\" гарын авлагад хуучин Claude загварт зориулсан бүтэц, дүрмүүд шинэ загварт шаардлагагүй болсон тул харнесс-аа хялбарчлахыг зөвлөжээ. Тэд үр ашиггүй, зардлыг нэмэгдүүлэх anti-pattern-уудыг жагсаасан.\n\nТуршилтын дүнд Opus 5.5-д захиалга дахин шалгах, tool call бүрийг шалгах reviewer нэмэх нь зардлыг хамгийн ихээр нэмсэн боловч нарийвчлалыг сайжруулаагүй. Claude Code системийн prompt-ийн 80 гаруй хувийг хасахад коды дээрх үнэлгээнд мэдэгдэхүйц бууралт гараагүй гэжээ.\n\nХөгжүүлэгчид Claude Code дээр /doctor prompt-audit, эсвэл Claude API skill дахь /claude-api harness-audit командыг ажиллуулж, санал болгосон өөрчлөлтийг eval оноо болон зардлын харьцуулалтаар шалгаж болно. Энэ нь агент системийн зардлыг бууруулах практик арга юм.",
+ "published": "2026-12-10T18:00:39Z",
+ "added": "2026-12-10T18:30:55Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}
