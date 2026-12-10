@@ -598,5 +598,25 @@
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "f21029d756807587",
+   "subtopic": "vibe-coding",
+   "source": "Flavio Copes",
+   "source_label": "Flavio Copes",
+   "url": "https://flaviocopes.com/t3-code-cheat-sheet/",
+   "image": "https://images.flaviocopes.com/t3-code-cheat-sheet/og.jpg?v=56ce8e8a",
+   "title": "T3 Code commands and keyboard shortcuts cheat sheet",
+   "summary_en": "Scannable T3 Code cheat sheet: desktop and web shortcuts, composer prefixes, slash commands, t3 CLI flags, t3.json, keybindings.json, and a 2-page PDF.",
+   "title_mn": "T3 Code: Товчлолууд болон командуудын иж бүрэн гарын авлага",
+   "summary_mn": "Claude Code, Codex зэрэг агентуудыг зэрэг ажиллуулдаг хөгжүүлэгчдэд зориулсан T3 Code орчны гарны товчлол, slash командууд болон CLI тохиргоонуудыг нэгтгэжээ.",
+   "body_mn": "Олон төрлийн AI агентуудтай (Claude Code, Codex гэх мэт) зэрэг ажиллах үед гарны товчлолууд бүтээмжийг эрс нэмэгдүүлдэг. T3 Code нь үндсэн 95 товчлол, composer slash командууд болон t3 CLI хэрэгсэлтэй бөгөөд тохиргоо нь ~/.t3/userdata/ хавтсанд хадгалагддаг.\n\nХөгжүүлэгчдийн хувьд цонх, панел хооронд хулгана хүрэхгүй шилжих товчлолууд болон draft thread эхлүүлэх үеийн mod+Enter хослол онцгой ач холбогдолтой. Шинэ thread үүсгэхдээ mod+Enter дарвал өмнөх ажлын талбар, суурь салбар салааг (worktree) хадгалан шинэ даалгаврыг шууд зэрэгцүүлэн эхлүүлж болно. Мөн Mod+Shift хослолоор моделийн сонголт, effort түвшингээ эхнээс нь зааж өгөх боломжтой.\n\nҮүнээс гадна t3 CLI ашиглан серверээ удирдах, ~/.agents/skills/ дотор шинэ чадвар нэмсний дараа сессийг дахин эхлүүлэх, t3 doctor --dry-run командаар санах ойн SQLite санг цэвэрлэх зэрэг практик алхмуудыг төсөлдөө нэвтрүүлж болно.",
+   "published": "2026-12-10T19:55:00Z",
+   "added": "2026-12-10T22:01:01Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 4
+  }
  }
 ]
