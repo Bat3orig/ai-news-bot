@@ -538,5 +538,25 @@
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "ca8597a0298efba1",
+   "subtopic": "ai-devtools",
+   "source": "GitHub Changelog",
+   "source_label": "GitHub Changelog",
+   "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
+   "image": "https://blog.github.com/changelog-social/new-releases.jpg",
+   "title": "Programmatic tool calling in GitHub Copilot",
+   "summary_en": "You can now opt in to programmatic tool calling in GitHub Copilot CLI, the GitHub Copilot app, and the Copilot SDK, available in public preview.",
+   "title_mn": "GitHub Copilot programmatic tool calling дэмждэг боллоо",
+   "summary_mn": "GitHub Copilot CLI, Copilot апп болон SDK-д programmatic tool calling нийтийн туршилтаар гарлаа. Модель олон багажийг тус бүрд нь дуудахын оронд JavaScript программ бичиж нэг дор гүйцэтгэх чадвартай болов.",
+   "body_mn": "GitHub компани Copilot CLI, GitHub Copilot аппликейшн болон Copilot SDK-д зориулан programmatic tool calling функцийг public preview хэлбэрээр нэвтрүүллээ. Өмнө нь загвар хэрэгсэл (tool) дуудах бүрдээ сервэр рүү хариу илгээж дараагийн алхмыг шийддэг байсан бол одоо богино хэмжээний JavaScript код бичин run_program хэрэгслээр дамжуулан олон дуудалтыг нэг дор гүйцэтгэх боломжтой болжээ.\n\nЭнэхүү шинэчлэл нь хамааралтай дуудлагуудыг холбох, давталт хийх, их хэмжээний өгөгдлийг шүүж зөвхөн эцсийн үр дүнг буцаах ажлыг оновчилсон. Үүний үр дүнд модель руу олон удаа round-trip хийх шаардлагагүй болж, context window-ийн ачаалал бууран, даалгавар гүйцэтгэх хурд болон токен зарцуулалт мэдэгдэхүйц хэмнэгдэнэ.\n\nУг кодууд нь Copilot runtime доторх хязгаарлагдмал JavaScript орчинд локал байдлаар ажилладаг тул файл систем, сүлжээ эсвэл shell рүү шууд хандах эрсдэлгүй. Бүх дуудалтууд нь одоогийн зөвшөөрлийн тохиргоо, sandbox дүрмийн дагуу явагдах бөгөөд туршилтын хугацаанд анхдагч тохиргоогоор унтраалттай байна.",
+   "published": "2026-12-10T19:34:24Z",
+   "added": "2026-12-10T20:00:56Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 5
+  }
  }
 ]
