@@ -1,0 +1,17 @@
+{
+ "id": "04876484404113d3",
+ "subtopic": "nextjs",
+ "source": "Next.js Blog",
+ "source_label": "Next.js Blog",
+ "url": "https://nextjs.org/blog/how-nextjs-makes-your-apps-safer-faster-and-better-with-every-release",
+ "image": "https://h8dxkfmaphn8o0p3.public.blob.vercel-storage.com/static/blog/how-nextjs-makes-your-apps-safer-faster-and-better-with-every-release/twitter-card.png",
+ "title": "How Next.js makes your apps safer, faster, and better with every release",
+ "summary_en": "Learn how we invest in security hardening, daily canary benchmarks, and full-app agent evals across Next.js releases.",
+ "title_mn": "Next.js 16.x хувилбарууд хурдан, найдвартай болж байгааг Next.js баг тайлбарлав",
+ "summary_mn": "Next.js баг 16.2-16.5 хувилбаруудын гүйцэтгэлийн сайжруулалт, аюулгүй байдлын шинэчлэлт, регрессийн хамгаалалтын системээ танилцууллаа. Шинэ Release Safety Net систем өдөр бүр canary benchmark ажиллуулдаг. Хөгжүүлэгчдэд шинэчлэх итгэлтэй болгох зорилготой.",
+ "body_mn": "Next.js-ийн баг сүүлийн хувилбаруудад гүйцэтгэлийн тогтмол ахиц гарсныг онцолжээ. 16.2 хувилбар рендерийг ~50% хурдасгаж, 16.3 dev санах ойг 90 хүртэл хувиар бууруулсан гэж мэдэгджээ. 16.4 хувилбарт Turbopack дискний кэш 20-25% жижгэрсэн бөгөөд 16.5 дээр Vercel-ийн dashboard дээр хөрвүүлэлт ~4.2 дахин хурдассан байна.\n\nАюулгүй байдлын хувьд нээлттэй эх кодын суурь дээр AI алдаа олох ажиллагаа эрчимжсэн тул зөвлөмжийн тоо мэдэгдэх хэмжээгээр нэмэгдсэн. Next.js баг үүнийг идэвхтэй шалгалтын үр дүн гэж тайлбарлаж, bug bounty, бие даасан аудит, Vercel Security Review болон сар бүрийн аюулгүй байдлын засвар зэргийг дурджээ. 16.5 хувилбарт зургийн оновчлолд memory-safe Rust санг санах ой, хугацааны хязгаартай sandbox дотор ажиллуулах safe mode нэмсэн.\n\nГуравдугаарт, олон PR хурдан нэгтгэгдсэн тул регресс илүү амар нэвтэрдэг болсон. Иймд баг өдөр бүрийн canary benchmark-аар дамжуулан релизийг хаах автомат систем бүтээжээ. Одоогоор энэ нь 48 аппликешн fixture, ~18 сая мөр кодыг хамарч байна.\n\nХөгжүүлэгчдэд энэ нь чухал: шинэ хувилбар руу шилжихдээ гүйцэтгэл, аюулгүй байдал болон AI агентуудын ажиллагаа эвдэрч байгаа эсэхийг цаг алдалгүй хянах хэрэгтэй. Харин энэ пост нь ихэвчлэн өөрсдийн системийн тайлбар тул бие даасан туршилтаар баталгаажуулах нь зүйтэй.",
+ "published": "2026-12-10T18:00:00Z",
+ "added": "2026-12-10T16:30:53Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}

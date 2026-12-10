@@ -258,5 +258,65 @@
    "ai": "claude:claude-haiku-5-5",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "e01b558ea0aaeed8",
+   "subtopic": "vibe-coding",
+   "source": "Flavio Copes",
+   "source_label": "Flavio Copes",
+   "url": "https://flaviocopes.com/varlock/",
+   "image": "https://images.flaviocopes.com/varlock/og.jpg?v=86be7568",
+   "title": "How to manage .env files and secrets with Varlock",
+   "summary_en": "Validate .env files with .env.schema, generate TypeScript types, redact secrets from logs, scan for leaks, and isolate keys from AI agents with Varlock.",
+   "title_mn": "Varlock: .env файл болон нууц мэдээллийг .env.schema-аар найдвартай удирдах",
+   "summary_mn": "Varlock нь .env.schema файлд хувьсагчдыг нэг удаа тодорхойлж, эхлэх үед шалгаж, TypeScript төрөл үүсгэж, логоос нууцыг нуудаг open-source CLI юм. AI агентууд репо руу хандахаас сэргийлэх прокси мөн санал болгодог.",
+   "body_mn": "Flavio Copes Varlock-ийн хэрэглээг алхам алхмаар тайлбарлажээ. Varlock нь @env-spec гэдэг комментод суурилсан схем форматыг ашигладаг open-source CLI болон runtime сан юм. Хувьсагч бүрийг .env.schema файлд нэг удаа тодорхойлоход програм эхлэх үед төрлийг шалгаж, TypeScript төрөл үүсгэж, нууц утгыг логоос автоматаар нуух боломжтой.\n\nСуулгахдаа Node.js 22 эсвэл түүнээс дээш хувилбар шаардагдана. npm-ээр хамааралд нэмэх эсвэл varlock init тушаалаар одоо байгаа төсөлд .env.schema-г автоматаар үүсгүүлж болно. Python, Go, Rust, Docker-тай ажиллагсад standalone binary суулгаж болно. VS Code-д @env-spec өргөтгөл, shell-д tab completion нэмэх зөвлөмжтэй.\n\nХөгжүүлэгчдэд хамгийн практик зөвлөгөө нь схемийг бүтэн хугацаанд хадгалж, AI агентууд .env файлаас нууц унших эрсдэлийг бууруулах явдал юм. Нэг схемээр локал хөгжүүлэлт, CI болон production-ыг удирдах боломжтой тул validation код бичих ачаалал буурна.",
+   "published": "2026-12-10T16:00:00Z",
+   "added": "2026-12-10T16:30:53Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "67479833374d2026",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "The New Stack",
+   "url": "https://thenewstack.io/claude-code-bun-aot/",
+   "image": "",
+   "title": "Anthropic found a way to speed up Claude Code without a Rust rewrite",
+   "summary_en": "",
+   "title_mn": "Anthropic Claude Code-ийг Rust-д бичихгүйгээр хурдасгах арга олжээ",
+   "summary_mn": "The New Stack Anthropic Claude Code-ийн хурдыг Rust-ээр дахин бичихгүйгээр сайжруулах арга олсныг мэдээлжээ. Мэдээний эх текст маш богино байна.",
+   "body_mn": "The New Stack-ийн мэдээлснээр Anthropic Claude Code-ийн гүйцэтгэлийг Rust-ээр дахин бичихгүйгээр хурдасгах арга олжээ. Эх текст зөвхөн гарчиг байгаа тул техникийн дэлгэрэнгүй, хэмжсэн үр дүн, ашигласан аргыг баталгаатай тайлбарлах боломжгүй байна.\n\nХөгжүүлэгчдэд сонирхолтой нь CLI хэрэгслийн хурд нь өдөр тутмын ажилд шууд нөлөөлдөг тул энэ төрлийн оновчлол чухал юм. Rust руу шилжүүлэх нь төсөл, багийн зардал их байдаг тул өөр арга олсон нь сонирхолтой.\n\nДэлгэрэнгүйг эх сурвалжаас шалгаж, өөрийн ажлын орчинд хэмжилт хийж үзэхийг зөвлөж байна.",
+   "published": "2026-12-10T16:03:04Z",
+   "added": "2026-12-10T16:30:53Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "04876484404113d3",
+   "subtopic": "nextjs",
+   "source": "Next.js Blog",
+   "source_label": "Next.js Blog",
+   "url": "https://nextjs.org/blog/how-nextjs-makes-your-apps-safer-faster-and-better-with-every-release",
+   "image": "https://h8dxkfmaphn8o0p3.public.blob.vercel-storage.com/static/blog/how-nextjs-makes-your-apps-safer-faster-and-better-with-every-release/twitter-card.png",
+   "title": "How Next.js makes your apps safer, faster, and better with every release",
+   "summary_en": "Learn how we invest in security hardening, daily canary benchmarks, and full-app agent evals across Next.js releases.",
+   "title_mn": "Next.js 16.x хувилбарууд хурдан, найдвартай болж байгааг Next.js баг тайлбарлав",
+   "summary_mn": "Next.js баг 16.2-16.5 хувилбаруудын гүйцэтгэлийн сайжруулалт, аюулгүй байдлын шинэчлэлт, регрессийн хамгаалалтын системээ танилцууллаа. Шинэ Release Safety Net систем өдөр бүр canary benchmark ажиллуулдаг. Хөгжүүлэгчдэд шинэчлэх итгэлтэй болгох зорилготой.",
+   "body_mn": "Next.js-ийн баг сүүлийн хувилбаруудад гүйцэтгэлийн тогтмол ахиц гарсныг онцолжээ. 16.2 хувилбар рендерийг ~50% хурдасгаж, 16.3 dev санах ойг 90 хүртэл хувиар бууруулсан гэж мэдэгджээ. 16.4 хувилбарт Turbopack дискний кэш 20-25% жижгэрсэн бөгөөд 16.5 дээр Vercel-ийн dashboard дээр хөрвүүлэлт ~4.2 дахин хурдассан байна.\n\nАюулгүй байдлын хувьд нээлттэй эх кодын суурь дээр AI алдаа олох ажиллагаа эрчимжсэн тул зөвлөмжийн тоо мэдэгдэх хэмжээгээр нэмэгдсэн. Next.js баг үүнийг идэвхтэй шалгалтын үр дүн гэж тайлбарлаж, bug bounty, бие даасан аудит, Vercel Security Review болон сар бүрийн аюулгүй байдлын засвар зэргийг дурджээ. 16.5 хувилбарт зургийн оновчлолд memory-safe Rust санг санах ой, хугацааны хязгаартай sandbox дотор ажиллуулах safe mode нэмсэн.\n\nГуравдугаарт, олон PR хурдан нэгтгэгдсэн тул регресс илүү амар нэвтэрдэг болсон. Иймд баг өдөр бүрийн canary benchmark-аар дамжуулан релизийг хаах автомат систем бүтээжээ. Одоогоор энэ нь 48 аппликешн fixture, ~18 сая мөр кодыг хамарч байна.\n\nХөгжүүлэгчдэд энэ нь чухал: шинэ хувилбар руу шилжихдээ гүйцэтгэл, аюулгүй байдал болон AI агентуудын ажиллагаа эвдэрч байгаа эсэхийг цаг алдалгүй хянах хэрэгтэй. Харин энэ пост нь ихэвчлэн өөрсдийн системийн тайлбар тул бие даасан туршилтаар баталгаажуулах нь зүйтэй.",
+   "published": "2026-12-10T18:00:00Z",
+   "added": "2026-12-10T16:30:53Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
  }
 ]

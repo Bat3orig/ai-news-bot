@@ -1,0 +1,17 @@
+{
+ "id": "e01b558ea0aaeed8",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/varlock/",
+ "image": "https://images.flaviocopes.com/varlock/og.jpg?v=86be7568",
+ "title": "How to manage .env files and secrets with Varlock",
+ "summary_en": "Validate .env files with .env.schema, generate TypeScript types, redact secrets from logs, scan for leaks, and isolate keys from AI agents with Varlock.",
+ "title_mn": "Varlock: .env файл болон нууц мэдээллийг .env.schema-аар найдвартай удирдах",
+ "summary_mn": "Varlock нь .env.schema файлд хувьсагчдыг нэг удаа тодорхойлж, эхлэх үед шалгаж, TypeScript төрөл үүсгэж, логоос нууцыг нуудаг open-source CLI юм. AI агентууд репо руу хандахаас сэргийлэх прокси мөн санал болгодог.",
+ "body_mn": "Flavio Copes Varlock-ийн хэрэглээг алхам алхмаар тайлбарлажээ. Varlock нь @env-spec гэдэг комментод суурилсан схем форматыг ашигладаг open-source CLI болон runtime сан юм. Хувьсагч бүрийг .env.schema файлд нэг удаа тодорхойлоход програм эхлэх үед төрлийг шалгаж, TypeScript төрөл үүсгэж, нууц утгыг логоос автоматаар нуух боломжтой.\n\nСуулгахдаа Node.js 22 эсвэл түүнээс дээш хувилбар шаардагдана. npm-ээр хамааралд нэмэх эсвэл varlock init тушаалаар одоо байгаа төсөлд .env.schema-г автоматаар үүсгүүлж болно. Python, Go, Rust, Docker-тай ажиллагсад standalone binary суулгаж болно. VS Code-д @env-spec өргөтгөл, shell-д tab completion нэмэх зөвлөмжтэй.\n\nХөгжүүлэгчдэд хамгийн практик зөвлөгөө нь схемийг бүтэн хугацаанд хадгалж, AI агентууд .env файлаас нууц унших эрсдэлийг бууруулах явдал юм. Нэг схемээр локал хөгжүүлэлт, CI болон production-ыг удирдах боломжтой тул validation код бичих ачаалал буурна.",
+ "published": "2026-12-10T16:00:00Z",
+ "added": "2026-12-10T16:30:53Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}
