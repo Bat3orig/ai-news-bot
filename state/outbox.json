@@ -18,5 +18,25 @@
    "ai": "claude:claude-haiku-5-5",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "19fc7de4f50a7beb",
+   "subtopic": "qwen",
+   "source": "Hacker News",
+   "source_label": "Hacker News",
+   "url": "https://github.com/QwenLM/Qwen-SVG",
+   "image": "https://opengraph.githubassets.com/2e0cc31f7b86da400ece8defc369e52621c64da599c7d1b90d3952c50e029dc2/QwenLM/Qwen-SVG",
+   "title": "Qwen-SVG",
+   "summary_en": "Article URL: https://github.com/QwenLM/Qwen-SVG Comments URL: https://news.ycombinator.com/item?id=50837516 Points: 106 # Comments: 21",
+   "title_mn": "Qwen-SVG: Alibaba зураг, видео, аудиог засагдах код болгон бичдэг загвар танилцуулав",
+   "summary_mn": "Alibaba-гийн Qwen-SVG загвар зураг, видео, аудиог нэг SVG файл дотор код хэлбэрээр илэрхийлдэг. Загварын гол санаа бол олон хэлбэрийн мэдээллийг тайлбарлах боломжтой, засварлаж болох нэгдсэн төлөөлөл юм. Энэ нь төсөөлөлд суурилсан тайлбарт шинэ хандлага болж байна.",
+   "body_mn": "Alibaba-гийн судлаачид Qwen-SVG нэртэй загварыг танилцуулав. Загвар хэл, дүрс, аудиог нэг илэрхийллээр, тодорхой кодоор хадгалдаг. Зурагт <path> болон үндсэн хэлбэрүүд, градиент ашиглана. Видеод <animateTransform> эсвэл CSS @keyframes ашиглан хөдөлгөөнийг тодорхойлно.\n\nАудио хэсэгт загвар хэмнэлийн коэффициент, энергийн утга, <cosine> элементүүдийг ашигладаг. Жишээнд 107 мөр код 73,168 аудио дээжийг сэргээж байна. Браузер нь SVG-г шууд харуулж, JavaScript нь аудиог тайлдаг.\n\nЭнэ нь хөгжүүлэгчдэд чухал, учир нь зургийн объект, текст, дуу бүгд текст шиг засварлагдах боломжтой. Гэхдээ энэ нь судалгааны төсөл бөгөөд одоогоор бүтээгдэхүүний API эсвэл SDK гарсан тухай мэдээлэл байхгүй.",
+   "published": "2026-12-10T12:50:21Z",
+   "added": "2026-12-10T14:01:03Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 3
+  }
  }
 ]
