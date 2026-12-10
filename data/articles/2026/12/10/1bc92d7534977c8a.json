@@ -1,0 +1,17 @@
+{
+ "id": "1bc92d7534977c8a",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/ltx-desktop",
+ "image": "https://opengraph.githubassets.com/1/lightricks/ltx-desktop",
+ "title": "Local AI video generation with LTX models on your own GPU",
+ "summary_en": "Most AI video tools live in the cloud, which means your prompts, your source clips, and your generated media all leave your machine. If you'd rather keep that workflow on hardware you control, LTX Desktop is worth a look—it's an open-source desktop app for AI video generation with LTX models that ru... GitHub Repository: https://github.com/lightricks/ltx-desktop",
+ "title_mn": "LTX Desktop: өөрийн GPU дээр LTX загвараар видео үүсгэх нээлттэй апп",
+ "summary_mn": "LTX Desktop нь NVIDIA GPU болон Apple Silicon Mac дээр локал ажилладаг нээлттэй эхийн видео үүсгэх desktop апп юм. Text to Video, Image to Video, Retake, Extend зэрэг функцтэй. Cloud функцыг зөвхөн сонголтоор ашиглана.",
+ "body_mn": "LTX Desktop нь LTX видео загваруудыг хэрэглэгчдэд ойлгомжтой интерфэйсээр дамжуулдаг нээлттэй эхийн desktop апп юм. Бүх үүсгэлт хэрэглэгчийн өөрийн техник хангамжид дээр явагдах бөгөөд зөвхөн сонголтоор cloud функц ашиглахад prompt болон медиа гадагш гарна.\n\nГол боломжууд нь Text to Video (аудиотой), Image to Video, Audio to Video, Retake, Extend, IC-LoRA эффект болон LoRA загварууд юм. Ажлын дараалал болон Assets сан нь дахин эхлүүлсний дараа ч хадгалагдана. Assistant нь Gemini API эсвэл локал Qwen загвараар ажиллана.\n\nТөсөл нь одоогоор beta шатанд байгаа бөгөөд breaking өөрчлөлт гарч магадгүй гэж анхааруулсан. Фронтенд архитектур шинэчлэгдэж байгаа тул томоохон UI PR-ууд хүлээн авагдахгүй байж магадгүй. Build хийх заавар docs/DEVELOPMENT.md дотор байна.\n\nЭнэ нь видео үүсгэх ажил хийдэг, GPU-тэй хүмүүст зориулагдсан. Хөгжүүлэгчийн хувьд шууд хэрэглээ харьцангуй хязгаарлагдмал тул боловсруулалтын сонирхол байна. Эх код github дээр.",
+ "published": "2026-12-10T08:12:49Z",
+ "added": "2026-12-10T09:30:57Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 3
+}

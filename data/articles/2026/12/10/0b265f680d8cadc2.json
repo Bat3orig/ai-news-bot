@@ -1,0 +1,17 @@
+{
+ "id": "0b265f680d8cadc2",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/hindsight",
+ "image": "https://opengraph.githubassets.com/1/hindsightai/hindsight",
+ "title": "Agent memory that learns over time, not just recalls conversation history",
+ "summary_en": "You've probably built or used an agent that dutifully recalls every line of a conversation, yet somehow feels like it never actually gets smarter. Recalling history isn't the same as learning from it, and that gap is where most memory systems quietly fail. Hindsight is an open-source agent memory sy... GitHub Repository: https://github.com/hindsightai/hindsight",
+ "title_mn": "Hindsight: зөвхөн яриа санахгүй, цаг хугацаанд суралцдаг agent санах ойн систем",
+ "summary_mn": "Hindsight бол AI agent-д зориулсан нээлттэй эхийн санах ойн систем юм. Retain, recall, reflect гэсэн гурван үйлдэлтэй. Python, JavaScript клиент болон MCP сервертэй. LongMemEval дээр тогтмол benchmark нийтэлдэг.",
+ "body_mn": "Hindsight нь зөвхөн яриаг санах бус, agent-ийн дүгнэлт болон туршлагыг хуримтлуулах зорилготой санах ойн систем юм. Энэ нь RAG болон knowledge graph-аас ялгаатай, урт хугацааны санах ойн даалгаварт илүү тохиромжтой гэж зохиогчид үзжээ.\n\nСистем нь сервер хэлбэрээр ажилладаг бөгөөд Python (PyPI), JavaScript (NPM) клиенттэй. Мөн сервергүйгээр ажиллах embedded Python горим байна. Үндсэн үйлдлүүд нь retain, recall, reflect юм. Холболтыг хоёр мөрийн LLM wrapper, интеграци, coding agent, эсвэл MCP сервараар хийж болно.\n\nЗохиогчид LongMemEval дээр state-of-the-art үр дүн гаргасан гэж мэдэгдэж, үр дүнг benchmarks.hindsight.ai дээр тогтмол нийтэлдэг. Гэхдээ өөрийн ашиглалтад тохирохыг шалгах хэрэгтэй.\n\nMIT лицензтэй бөгөөд компани нь Vectorize-аас Hindsight AI болж нэрээ өөрчилсөн. Эх код github.com/hindsightai дээр байна.",
+ "published": "2026-12-10T08:13:20Z",
+ "added": "2026-12-10T09:30:57Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}

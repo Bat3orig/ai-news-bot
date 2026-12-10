@@ -1,0 +1,17 @@
+{
+ "id": "86888e134645c8f2",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/windshift",
+ "image": "https://opengraph.githubassets.com/1/windshiftapp/windshift",
+ "title": "A Jira alternative that's a single Go binary with SQLite",
+ "summary_en": "You've probably been there: your team needs real project tracking, so you spin up Jira, and suddenly you're maintaining a Java application, an Elasticsearch cluster, and a licensing spreadsheet that grows every time someone new joins. Windshift asks a reasonable question—what if you kept the depth o... GitHub Repository: https://github.com/windshiftapp/windshift",
+ "title_mn": "Windshift: Jira-ийн хөнгөн өрсөлдөгч, нэг Go binary ба SQLite-тай",
+ "summary_mn": "Windshift бол Go binary-оор ажилладаг, SQLite эсвэл PostgreSQL дээр суурилсан нээлттэй эхийн төсөл бүхий ажлын удирдлагын платформ юм. Jira-ийн гол боломжуудыг, түүний дотор JQL төст хайлт, импортыг санал болгодог. Жижиг багуудад ашиглахад тохиромжтой.",
+ "body_mn": "Windshift нь Jira шиг төслийн удирдлага, sprint, backlog, roadmap, custom workflow зэрэг боломжийг өгдөг нээлттэй эхийн, өөрийн серверт суулгах платформ юм. Гол онцлог нь бүх зүйл нэг Go binary дотор Svelte фронтендтэй хамт багтсан бөгөөд анхдагчаар суулсан SQLite-ээр ажиллана. Том болсон тохиолдолд PostgreSQL рүү шилжих боломжтой.\n\nТөсөл нь Jira-гийн үндсэн функцээс гадна service management, SLA, customer portal, knowledge base, test management, цаг бүртгэл, CMDB төст asset бүртгэлийг нэг дор санал болгодог. Workspace бүр өөрийн item type, custom field, workflow, эрхийг тохируулах боломжтой. Jira-аас шилжихэд зориулсан импортлогч болон GitHub, GitLab, Gitea, Forgejo-той интеграц байна.\n\nДеплойд ачаалал багатай нь хамгийн том давуу тал юм. Java, Elasticsearch кластер шаардахгүй, хэрэглэгч тутмын төлбөргүй. Мөн AGPL v3 лицензтэй бөгөөд Docker image болон desktop апп хэлбэрээр гардаг.\n\nЭнэ нь жижиг ба дунд багуудад тохиромжтой. Туршиж үзэхийн тулд live demo-г ашиглаж болох бөгөөд эх код github.com/windshiftapp/windshift дээр байна.",
+ "published": "2026-12-10T08:10:11Z",
+ "added": "2026-12-10T09:30:57Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 3
+}

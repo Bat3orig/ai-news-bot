@@ -1,0 +1,17 @@
+{
+ "id": "65c740243d8df551",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/detect-it-easy",
+ "image": "https://opengraph.githubassets.com/1/horsicq/detect-it-easy",
+ "title": "Detect It Easy: cross-platform file identification with a DiE-JS analysis layer",
+ "summary_en": "You've pulled a suspicious binary off a compromised host, or you're staring at a file with no extension and a generic icon. You need to know what it is, how it was built, and what it's going to do. Detect It Easy (DiE) is a cross-platform tool built for exactly that moment. It's aimed at malware ana... GitHub Repository: https://github.com/horsicq/detect-it-easy",
+ "title_mn": "Detect It Easy: DiE-JS дээр суурилсан файл таних кросс-платформ хэрэгсэл",
+ "summary_mn": "Detect It Easy (DiE) нь файлыг ажиллуулалгүйгээр статик аргаар таних, шинжлэх кросс-платформ хэрэгсэл юм. Шинжээчид JavaScript-ээр өөрийн илрүүлэх логик бичих боломжтой. PE-ийн heuristic шинжилгээ нь ямар хэсэг сэжигтэйг нотолгоотойгоор харуулдаг.",
+ "body_mn": "Detect It Easy (DiE) нь Windows, Linux, macOS дээр ажилладаг файл таних хэрэгсэл бөгөөд гол зорилтот хэрэглэгч нь вирусын шинжээч, аюулгүй байдлын судлаач болон reverse engineer юм. Файлыг ажиллуулахгүйгээр статик байдлаар шинжилдэг.\n\nГол онцлог нь DiE-JS шинжилгээний давхарга юм. Энэ давхаргаар шинжээчид JavaScript-ээр илрүүлэлтийн логик бичиж, зөвхөн сигнатур жагсаалтаас хамаарахгүй, бүтэцтэй шинжилгээ хийж болно. Native core нь формат задлах, хаягийн хөрвүүлэлт, disassembly зэрэг үндсэн үйлдлүүдийг хангана. Тусдаа DiE API Library нь хөгжүүлэгчдэд өөрийн хэрэгсэлд нэгтгэх боломж олгоно.\n\nPE heuristic engine нь бүтцийн болон зан төлөвийн сэжигтэй шинжүүдийг нотолгоотойгоор заадаг. Heuristic дүгнэлт нь тусдаа давхарга бөгөөд тодорхой тэмдэглэгдсэн байдаг. Шинжилгээ нь файлыг хэзээ ч ажиллуулдаггүй.\n\nЭнэ нь аюулгүй байдлын ажилд зориулагдсан тул хөгжүүлэгчийн өдөр тутмын хэрэгсэл биш боловч кодын шинжилгээ, binary судалгаанд сонирхолтой. Татах хуудас: releases page дээр.",
+ "published": "2026-12-10T08:12:18Z",
+ "added": "2026-12-10T09:30:57Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 3
+}

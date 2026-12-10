@@ -1,0 +1,17 @@
+{
+ "id": "fe004aa818ed2d33",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/gear",
+ "image": "https://opengraph.githubassets.com/1/rsi-gear/gear",
+ "title": "Optimizing agent harnesses against benchmark tasks with Gear",
+ "summary_en": "You've built an agent, wired up some tools, and it mostly does what you want. But \"mostly\" is doing a lot of heavy lifting there, and you're not sure whether the problem is the model, your instructions, or the workflow you've assembled around them. Gear is an open-source optimization framework that ... GitHub Repository: https://github.com/rsi-gear/gear",
+ "title_mn": "Gear: benchmark дээр суурилан agent harness-ийг сайжруулах нээлттэй фреймворк",
+ "summary_mn": "Gear нь моделийг солихгүйгээр agent-ийн заавар, tool, workflow-ийг benchmark-ийн санал хүсэлтээр сайжруулдаг нээлттэй фреймворк юм. Python SDK болон npm пакеттай. Ижил модель дээр Marketing тестийн хувь 27%-иас 40% хүрсэн үр дүн нийтэлсэн.",
+ "body_mn": "Gear нь agent-ийн harness гэх ойлголтыг, тухайлбал заавар, tool, workflow-уудыг systematically сайжруулах зориулалттай нээлттэй фреймворк юм. Ихэвчлэн хөгжүүлэгчид эдгээрийг гараар туршиж засдаг бол Gear нь benchmark дээрх амжилтыг хайлтын шалгуур болгон ашигладаг.\n\nАшиглахдаа representative даалгаврууд, тодорхой амжилтын шалгуур бүхий benchmark бэлдэж, дараа нь оновчлолын алгоритмыг ажиллуулна. Python SDK болон Refine Skill-ээр хандах боломжтой. Пакет нь npm дээр rsi-gear нэрээр, MIT лицензээр гарсан.\n\nЗохиогчдын нийтэлсэн харьцуулалтад ижил модель, ижил reasoning түвшинд харьцуулсан байна. GPT 5.6 Luna загварын Marketing тестийн хувь 27.0%-иас 40.0%, Support 17.0%-иас 25.0%, Terminal-Bench 2.1 52.8%-иас 62.9% болсон гэжээ. Модель тогтмол байхад үр дүнгийн ялгаа харьцангуй найдвартай гэж үзэж болно.\n\nГэхдээ харьцуулалт нь зарим хэсэгт зөвхөн хэдхэн хувийн ялгаа гаргасан бөгөөд model training нь туршилтын шатанд байна. Хэрэв агент чинь аль хэдийн ажиллаж байгаа бөгөөд илүү сайжруулах боломжийг шалгамаар байвал туршиж үзэх сонирхолтой төсөл юм. Эх код: github.com/rsi-gear/gear.",
+ "published": "2026-12-10T08:10:49Z",
+ "added": "2026-12-10T09:30:57Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}

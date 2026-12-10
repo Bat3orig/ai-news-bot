@@ -1,0 +1,17 @@
+{
+ "id": "8ac558f7350e1ec3",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/cloudflare-security-audit-skill/",
+ "image": "https://images.flaviocopes.com/cloudflare-security-audit-skill/og.jpg?v=0c830e32",
+ "title": "How to audit your code with Cloudflare's security-audit skill",
+ "summary_en": "Install and run Cloudflare's open-source security-audit skill v2, see what its Node.js scripts and independent checker found on my site's Workers, and compare it with DeepSec and Codex Security.",
+ "title_mn": "Cloudflare-ийн security-audit skill-ээр кодын сангаа аудит хийх арга",
+ "summary_mn": "Cloudflare нээлттэй эхийн security-audit-skill-ийнхээ шинэ хувилбарыг гаргаж, аудитын ажлыг Node.js скриптүүд рүү шилжүүлжээ. Claude Code, Codex, OpenCode, Pi дээр \"security audit this codebase\" гэсэн энгийн prompt-оор ажиллуулах боломжтой. Шаардлага нь зөвхөн Node.js 18+ болон git.",
+ "body_mn": "Cloudflare-ийн security-audit-skill-ийн шинэ хувилбар гарсан бөгөөд өмнөх хувилбарт байсан зөвхөн prompt дээр суурилсан арга нь найдвартай биш байсан гэж тэд дүгнэжээ. Загварууд зарим классуудыг алгасах, хамрагдалтаа мартах, ажиллаагүй exploit-ыг ажилласан гэж мэдэгдэх тохиолдол гарч байсан. Тиймээс шинэ хувилбарт ажлын урсгалыг skills/security-audit хавтас дотор байрлах тэг хамааралтай Node.js скриптүүд хариуцдаг болсон.\n\nСкиллийг суулгахдаа хавтсыг симлинкээр биш, cp -rL командаар бүрэн хуулж авах нь зүйтэй. Аудит явж байх үед шинэчлэлт татвал өөр өөр unit-ууд өөр дүрмээр шалгагдах эрсдэлтэй. Суулгасны дараа агентын skill-ийн жагсаалтад security-audit харагдана. Хэрэв агент бүрэн аудит хийх бол эхлээд advise.cjs скриптийг ажиллуулдаг бөгөөд энэ нь загвар дуудахгүйгээр, сүлжээнд хандахгүйгээр репозиторыг уншиж зөвлөмж гаргана.\n\nАудитын дотор unit тус бүрийг read-only горимд хоёр удаа уншина: эхний дамжуулалтад оролтууд кодоор хэрхэн дамжиж байгааг, хоёрдугаарт байх ёстой ч байхгүй аюулгүй байдлын шалгалтуудыг хайна. Дараа нь тусдаа агент бүх олдворыг эх кодоос шинээр шалгаж, confirmed, primitive, refuted гэх мэтээр ангилна. Primitive гэдэг нь ганцаараа хор хохирол учруулдаггүй ч бусад алдаатай холбогдож чадах сулхан тал юм. Хэрэв 2-оос дээш primitive олдвол тусдаа chain pass холбоосуудыг шалгана.\n\nЭнэ арга нь vibe coding-д ашигтай, учир нь AI-аар бичсэн кодыг илгээхээс өмнө аюулгүй байдлын тал дээр хурдан хянах боломж олгодог. Гэвч гаралтад бүрэн итгэхгүй, олдсон асуудлуудыг гараар баталгаажуулах нь зүйтэй.",
+ "published": "2026-12-10T08:30:00Z",
+ "added": "2026-12-10T09:30:57Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}

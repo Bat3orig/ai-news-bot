@@ -1,0 +1,17 @@
+{
+ "id": "d28499a212d328d3",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/projections",
+ "image": "https://opengraph.githubassets.com/1/githubnext/projections",
+ "title": "Review code changes without reviewing code, using projections",
+ "summary_en": "There's too much code to read line by line, and that's not changing anytime soon. But just because you can't review every diff doesn't mean you shouldn't understand the systems you're responsible for. Projections, an early exploration from GitHub Next, is a prototype for building repeatable, customi... GitHub Repository: https://github.com/githubnext/projections",
+ "title_mn": "Projections: код өөрчлөлтийг бүрэн унших шаардлагагүйгээр ойлгох GitHub Next-ийн туршилт",
+ "summary_mn": "Projections бол GitHub Next-ийн туршилтын прототип бөгөөд кодын бүтцийг commit эсвэл pull request-ийн хүрээнд дүрслэн харуулдаг. Extractor, comparator, renderer гэсэн гурван хэсгээс бүрдэнэ. Comparator-ийн дүрмийг CEL-ээр бичдэг.",
+ "body_mn": "Projections нь том кодын сантай хөгжүүлэгчдэд мөр мөрөөр унших боломжгүй үед системийн бүтцийн өөрчлөлтийг харах арга болгож өгдөг GitHub Next-ийн туршилтын төсөл юм. Тодорхой commit дээрх эсвэл хоёр цэгийн хооронд кодын загварыг график хэлбэрээр гаргана.\n\nБүтэц нь гурван хэсэгтэй: extractor нь кодоос мэдээлэл авч JSON гаргадаг, comparator нь хоёр төлөвийг харьцуулдаг, graph renderer нь харуулдаг. Extractor нь ямар ч хэл, шинжилгээний арга ашиглаж болно. Comparator-ийн дүрмийг Common Expression Language (CEL)-ээр бичдэг бөгөөд нэмэлт build алхам шаардахгүй.\n\nБэлэн projection-ууд нь API-ийн breaking өөрчлөлт, CI pipeline-ийн stage-ийн хамаарлыг харуулна. Агентад setup хийлгэх prompt мөн санал болгосон байна.\n\nЭнэ нь урьдчилсан туршилт тул ирээдрийн алдаа ихтэй гэж зохиогчид анхааруулсан. Дэлгэрэнгүйг github.com/githubnext/projections дээрээс үзнэ үү.",
+ "published": "2026-12-10T08:11:43Z",
+ "added": "2026-12-10T09:30:57Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}
