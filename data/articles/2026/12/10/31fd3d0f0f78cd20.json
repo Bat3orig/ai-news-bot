@@ -1,0 +1,17 @@
+{
+ "id": "31fd3d0f0f78cd20",
+ "subtopic": "qwen",
+ "source": "Qwen (Google News)",
+ "source_label": "explainx.ai",
+ "url": "https://explainx.ai/blog/qwen-svg-alibaba-images-video-audio-as-code-paper-no-weights-december-2026",
+ "image": "https://explainx.ai/images/blog-library/agent-code-review-pair.webp",
+ "title": "Qwen-SVG: Alibaba Writes Images, Video and Audio as Editable Code",
+ "summary_en": "Qwen-SVG from Alibaba stores pictures, motion, text and sound in one SVG file. What the paper shows, what is released, and what is still missing.",
+ "title_mn": "Alibaba зураг, видео, аудиог цэвэр SVG код болгон гаргадаг Qwen-SVG-г танилцуулав",
+ "summary_mn": "Alibaba-гийн Qwen баг дүрс, хөдөлгөөн болон дууг пиксел, долгион бус бүрэн засварлах боломжтой SVG болон JavaScript код хэлбэрээр үүсгэдэг Qwen-SVG судалгааны ажлаа танилцууллаа.",
+ "body_mn": "Alibaba-гийн Qwen баг дүрслэл, хэл болон дуу авиа үүсгэлтийг цэвэр код хэлбэрээр нэгтгэсэн Qwen-SVG төслийнхөө техникийн тайланг нийтэллээ. Уламжлалт хиймэл оюуны пиксел эсвэл аудио долгион үүсгэдэг далд орон зайн оронд Qwen-SVG нь дүрсийг path элемент, хөдөлгөөнийг transform, харин дуу авиаг хөтөч дээр жижиг JavaScript декодероор амилуулах косинусын коэффициент болгон SVG дотор бичдэг байна.\n\nCodeAudio нэртэй шинэ аргачлал нь аудиог богино цонхнуудад хувааж, C-DCT хувиргалт ашиглан тоон утга болгон хадгалдаг. Жишээ нь, 107 мөр код ашиглан 4.6 секунд орчим үргэлжлэх 73,168 аудио дээжийг амжилттай сэргээж үзүүлсэн бөгөөд текстийн редактор дээр аудионы давтамж, чанга сулыг кодоор гараар засах боломжийг олгож байгаа юм.\n\nЭнэхүү шийдэл нь нэг SVG файл дотор зураг, хөдөлгөөнт анимейшн, хадмал бичвэр төдийгүй дуу хоолойг багтаах боломжийг харуулжээ. Гэсэн хэдий ч одоогоор уг сан зөвхөн техникийн тайлан болон README хэлбэрээр гарсан бөгөөд загварын жин, эх код болон лиценз олон нийтэд бүрэн гараагүй судалгааны шатандаа байгааг Alibaba анхааруулсан байна.",
+ "published": "2026-12-10T00:00:00Z",
+ "added": "2026-12-10T12:01:06Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}
