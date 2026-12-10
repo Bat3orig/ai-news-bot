@@ -498,5 +498,45 @@
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "3add906dc5abbf25",
+   "subtopic": "vercel-cloud",
+   "source": "Vercel",
+   "source_label": "Vercel",
+   "url": "https://vercel.com/changelog/vercel-sandbox-now-supports-managed-ai-gateway-credentials",
+   "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/2lWlOtWehUyl85lIVl26N9/607a301d7d80d5b644263b1bbb794f14/sandbox-ai-gateway-og.png",
+   "title": "Vercel Sandbox now supports managed AI Gateway credentials",
+   "summary_en": "Vercel Sandbox now supports managed AI Gateway credentials, allowing your agents to use models through AI Gateway without creating an API key or passing one into your sandbox. The default sandbox image includes fx , Claude Code, Codex, Pi, and OpenCode. When you enable AI Gateway at sandbox creation, Vercel configures these agents to use it without a separate sign-in. You can also install fx in a custom image and enable AI Gateway the same way. For example, start fx in a new sandbox with AI Gateway access: You can also create the sandbox and give fx a task with the JavaScript and Python…",
+   "title_mn": "Vercel Sandbox AI Gateway үйлчилгээний эрхийн удирдлагыг дэмждэг боллоо",
+   "summary_mn": "Vercel Sandbox нь AI Gateway-ийн менежменттэй эрхүүдийг дэмжиж эхэлснээр хөгжүүлэгчид API түлхүүргүйгээр AI загваруудыг ашиглах боломжтой боллоо.",
+   "body_mn": "Vercel Sandbox орчин нь AI Gateway-ийн удирдлагатай эрхүүдийг дэмждэг болсноор таны агентууд тусдаа API түлхүүр үүсгэхгүйгээр загваруудтай ажиллах боломжтой болж байна. Үндсэн sandbox дүрсэнд fx, Claude Code, Codex зэрэг хэрэгслүүд урьдчилан суулгагдсан байдаг.\n\nSandbox үүсгэх явцдаа AI Gateway-ийг идэвхжүүлснээр Vercel эдгээр агентуудыг нэмэлт нэвтрэлтгүйгээр шууд холбож өгдөг. Хөгжүүлэгчид JavaScript болон Python SDK ашиглан sandbox үүсгэж, агентуудад даалгавар өгөх боломжтой.\n\nСистем нь sandbox сесс бүрт богино хугацааны эрх олгож, аюулгүй байдлыг хангах үүднээс түүнийг sandbox дотор харуулахгүйгээр гадагш гарах хүсэлтүүдэд автоматаар нэмдэг. Мөн AI Gateway хяналтын самбараас төслийн нийт зарцуулалтыг хянах, төсөв тогтоох боломжтой.",
+   "published": "2026-12-08T00:00:00Z",
+   "added": "2026-12-10T19:31:03Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "ad9f77170878c86d",
+   "subtopic": "vercel-cloud",
+   "source": "Vercel",
+   "source_label": "Vercel",
+   "url": "https://vercel.com/changelog/vercel-passport-python",
+   "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/222iyCEKGdK7JNTyxe6kNZ/678573851240bd9b4b7214fd0f764430/image.png",
+   "title": "Vercel Passport Python SDK is now available",
+   "summary_en": "The Python SDK for Vercel Passport is now available. With Passport support, Python backends can read and verify the identity of visitors who sign in through Passport. It brings the helpers from @vercel/passport to Python, with async and sync versions of each function. Read the visitor’s identity in a route: get_identity() verifies the Passport token on each request. You can return the identity directly because the bearer token is left out of serialized output and logs. To send the visitor’s token to another backend, use require_identity() , which throws an error if the request has no token…",
+   "title_mn": "Vercel Passport Python SDK албан ёсоор гарлаа",
+   "summary_mn": "Vercel Passport-ын Python SDK худалдаанд гарснаар Python сервер талууд Passport-оор нэвтэрсэн хэрэглэгчдийн эрхийг шалгах боломжтой боллоо.",
+   "body_mn": "Vercel Passport хэрэгслийн Python хэл дээрх SDK албан ёсоор гарлаа. Энэхүү шинэчлэлтийн тусламжтайгаар Python backend хөгжүүлэгчид @vercel/passport сангийн боломжуудыг ашиглаж, вэб сайтаар зочилж буй хэрэглэгчдийн эрхийг шалгах боломжтой болж байна. SDK нь асинхрон болон синхрон хувилбаруудыг бүрэн дэмждэг.\n\nget_identity() функц нь хүсэлт бүрт Passport токенийг баталгаажуулдаг бөгөөд bearer токен нь сериалчлагдсан өгөгдөл болон лог руу орохгүйгээр аюулгүй байдлыг хангана. Харин өөр backend руу токен дамжуулах бол require_identity() функцийг ашиглана.\n\nМөн хөгжүүлэлтийн явцад шалгахын тулд VERCEL_PASSPORT_DEV=1 тохиргоог ашиглан тест хэрэглэгчийн эрх үүсгэх боломжтой. Энэхүү үйлчилгээ нь Enterprise эрхтэй хэрэглэгчдэд зориулагдсан ба pip install vercel-passport команчаар суулгаж ашиглах боломжтой.",
+   "published": "2026-12-10T00:00:00Z",
+   "added": "2026-12-10T19:31:03Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
  }
 ]

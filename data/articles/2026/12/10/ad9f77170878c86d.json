@@ -1,0 +1,17 @@
+{
+ "id": "ad9f77170878c86d",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/vercel-passport-python",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/222iyCEKGdK7JNTyxe6kNZ/678573851240bd9b4b7214fd0f764430/image.png",
+ "title": "Vercel Passport Python SDK is now available",
+ "summary_en": "The Python SDK for Vercel Passport is now available. With Passport support, Python backends can read and verify the identity of visitors who sign in through Passport. It brings the helpers from @vercel/passport to Python, with async and sync versions of each function. Read the visitor’s identity in a route: get_identity() verifies the Passport token on each request. You can return the identity directly because the bearer token is left out of serialized output and logs. To send the visitor’s token to another backend, use require_identity() , which throws an error if the request has no token…",
+ "title_mn": "Vercel Passport Python SDK албан ёсоор гарлаа",
+ "summary_mn": "Vercel Passport-ын Python SDK худалдаанд гарснаар Python сервер талууд Passport-оор нэвтэрсэн хэрэглэгчдийн эрхийг шалгах боломжтой боллоо.",
+ "body_mn": "Vercel Passport хэрэгслийн Python хэл дээрх SDK албан ёсоор гарлаа. Энэхүү шинэчлэлтийн тусламжтайгаар Python backend хөгжүүлэгчид @vercel/passport сангийн боломжуудыг ашиглаж, вэб сайтаар зочилж буй хэрэглэгчдийн эрхийг шалгах боломжтой болж байна. SDK нь асинхрон болон синхрон хувилбаруудыг бүрэн дэмждэг.\n\nget_identity() функц нь хүсэлт бүрт Passport токенийг баталгаажуулдаг бөгөөд bearer токен нь сериалчлагдсан өгөгдөл болон лог руу орохгүйгээр аюулгүй байдлыг хангана. Харин өөр backend руу токен дамжуулах бол require_identity() функцийг ашиглана.\n\nМөн хөгжүүлэлтийн явцад шалгахын тулд VERCEL_PASSPORT_DEV=1 тохиргоог ашиглан тест хэрэглэгчийн эрх үүсгэх боломжтой. Энэхүү үйлчилгээ нь Enterprise эрхтэй хэрэглэгчдэд зориулагдсан ба pip install vercel-passport команчаар суулгаж ашиглах боломжтой.",
+ "published": "2026-12-10T00:00:00Z",
+ "added": "2026-12-10T19:31:03Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
