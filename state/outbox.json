@@ -358,5 +358,65 @@
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "9bca364c7af67566",
+   "subtopic": "gemini",
+   "source": "Google Developers Blog",
+   "source_label": "Google Developers Blog",
+   "url": "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/",
+   "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/05-social-share.2e16d0ba.fill-1200x600.png",
+   "title": "Declare AI agent workloads once and run them from your laptop to Kubernetes with AX",
+   "summary_en": "An AI agent that runs on your laptop usually needs a second setup on a Kubernetes cluster, because the sandbox, files, network rules, keys, and machine sizes change. This post declares a coding agent as three AX manifests (a Workspace, a Gateway, and a Task), runs it on a local Kubernetes cluster, checks what its sandbox can see, and copies the same manifests to GKE. It follows the previous post, \"Agents are sessions, not requests\", and the reader can hand the example to their coding agent.",
+   "title_mn": "AX: AI агентын ажлыг лаптопоос Kubernetes хүртэл нэг манифестээр ажиллуулах боломж",
+   "summary_mn": "Google Developers Blog-д AX (Agent Executor) нээлттэй эхийн хяналтын хавтгайг танилцуулжээ. AX-ээр AI агентын ажлыг YAML манифестээр нэг удаа тодорхойлоод локал kind кластер болон Google Kubernetes Engine дээр ижил байдлаар ажиллуулж болно.",
+   "body_mn": "AX (Agent Executor) нь Agent Substrate дээр суурилсан, AI агентын ажлын ачааллыг удирдах нээлттэй эхийн хяналтын хавтгай юм. Каждый бүрэлдэхүүн хэсэг нь YAML-д тодорхойлогдож, kubectl-тэй адил ажилладаг CLI-аар хэрэгжүүлэгдэнэ. Нийтлэлд жишээ болгож Antigravity CLI (agy) кодын агент тест унасан жижиг Python төслийг засах ажлыг авчээ.\n\nAX-ийн локал горим нь Kubernetes болон Helm-ийг гараар тохируулалгүйгээр kind кластер дээр бүх системийг хурдан бэлтгэх боломж олгодог. Workspace нь ажлын эхлэлийн орчныг тодорхойлж, тохиргоог нэг удаа ажиллуулаад агшин зургийг хадгалдаг. Gateway нь агентын sandbox-д хандах зөвшөөрөгдсөн хостуудыг заана. Gemini API түлхүүр нь sandbox-д орохгүйгээр egress proxy-ээр дамжин нэмэгддэг.\n\nЭнэ нь хөгжүүлэгчдэд лаптоп дээр туршсан агентын тохиргоог ижил манифестээр кластер руу шилжүүлэх боломжийг өгч, орчны хоёр өөр тохиргоо хөтлөх шаардлагыг багасгана. Анхаарах зүйл: ax describe нь Gateway-ийн татгалзсан хүсэлтийг одоогоор харуулдаггүй тул ажил зогсвол task-ийн гаралт болон /workspace/.ax/sessions/ дэх лог-ыг шалгах хэрэгтэй.",
+   "published": "2026-12-10T17:31:01Z",
+   "added": "2026-12-10T17:31:01Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "7ece8811cec0e5df",
+   "subtopic": "gemini",
+   "source": "Google AI Blog",
+   "source_label": "Google AI Blog",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Credentials.max-1440x810.png",
+   "title": "New updates to SynthID Detector",
+   "summary_en": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+   "title_mn": "SynthID Detector C2PA агуулгын тэмдэглэгээг шалгаж, Verify AI API ерөнхийдөө боломжтой боллоо",
+   "summary_mn": "Google SynthID Detector нь зураг, видео, аудиог C2PA Content Credentials болон SynthID тэмдэглэгээгээр шалгадаг болжээ. Мөн Verify AI API зургийн хувьд ерөнхийдөө боломжтой (GA) болсон.",
+   "body_mn": "SynthID Detector одоо оруулсан зураг, видео болон аудиог C2PA Content Credentials-аар шалгах боломжтой боллоо. Энэ нь SynthID-ийн харагдахгүй тэмдэглэгээгээс гадна OpenAI, NVIDIA, Kakao, Apple болон шинэ түнш HeyGen-ийн тэмдэглэгээг нэг дор харуулна.\n\nМөн Google Cloud нь Verify AI API-г зургийн хувьд ерөнхийдөө боломжтой гэж зарлаа. Энэ API нь C2PA мэдээллийг өргөн AI зураг илрүүлэлттэй нэг дуудлагад нэгтгэдэг.\n\nХөгжүүлэгчдэд контентын эх сурвалж шалгах, AI зураг илрүүлэх функцийг өөрсдийн платформдоо нэмэх боломж олгох нь чухал. Харин видео болон аудионы API-ийн талаар энэ мэдээллээс нарийвчилсан мэдээлэл байхгүй.",
+   "published": "2026-12-10T17:00:00Z",
+   "added": "2026-12-10T17:31:01Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "6aa30f785d4a7dc8",
+   "subtopic": "gemini",
+   "source": "Google DeepMind",
+   "source_label": "Google DeepMind",
+   "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg",
+   "title": "Accurate, robust transcription for real-world audio",
+   "summary_en": "Gemini Transcribe 1 and Live 1 bring higher-accuracy voice-agent streaming, 8-hour batch transcription, and 1,000-term biasing.",
+   "title_mn": "Gemini Transcribe Live 1 болон Gemini Transcribe 1 шинэ яриа таних загварууд гарлаа",
+   "summary_mn": "Google шинэ Gemini Transcribe Live 1 болон Gemini Transcribe 1 яриа таних загваруудыг танилцууллаа. Хөгжүүлэгчид Google AI Studio болон Gemini API-аар өнөөдрөөс эхлэн ашиглаж болно.",
+   "body_mn": "Gemini Transcribe Live 1 нь бодит цагийн дамжуулалтад, Gemini Transcribe 1 нь урт хугацааны бичлэгийн багц боловсруулалтад зориулагдсан шинэ яриа таних загварууд юм. Хоёулаа хэд хэдэн хэлээр өмнөх загваруудаасаа илүү нарийвчлалтай ажиллана. Мөн 1000 хүртэл захиалгат нэр томьёо нэмэх боломжтой.\n\nЗагваруудын гүйцэтгэлийн тухайд Gemini Transcribe Live 1 нь Voice Arena-ийн дамжуулалтын үзүүлэлтээр WER болон entity нарийвчлалаар #1 байрт оржээ. Artificial Analysis дээр дамжуулалтын WER 2.6%, урьдчилан бичлэгийн WER 2.2% гэж заасан. Gemini Transcribe Live 1 нь 88 хэл, Gemini Transcribe 1 нь 93 хэлийг дэмждэг.\n\nХөгжүүлэгчдэд гол нь эмийн нэр, дансны дугаар зэрэг нарийн мэдээллийг зөв таних, дуудлагын чимээ шуугианд тэсвэртэй байдал болон хэлийг автоматаар таних функц юм. Энэ нь яриа таних агент, захиалгат хөтөлбөр болон субтитр бүтээхэд шууд ашиглагдана.",
+   "published": "2026-12-10T17:06:40Z",
+   "added": "2026-12-10T17:31:01Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 5
+  }
  }
 ]

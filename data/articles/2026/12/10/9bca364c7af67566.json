@@ -1,0 +1,17 @@
+{
+ "id": "9bca364c7af67566",
+ "subtopic": "gemini",
+ "source": "Google Developers Blog",
+ "source_label": "Google Developers Blog",
+ "url": "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/",
+ "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/05-social-share.2e16d0ba.fill-1200x600.png",
+ "title": "Declare AI agent workloads once and run them from your laptop to Kubernetes with AX",
+ "summary_en": "An AI agent that runs on your laptop usually needs a second setup on a Kubernetes cluster, because the sandbox, files, network rules, keys, and machine sizes change. This post declares a coding agent as three AX manifests (a Workspace, a Gateway, and a Task), runs it on a local Kubernetes cluster, checks what its sandbox can see, and copies the same manifests to GKE. It follows the previous post, \"Agents are sessions, not requests\", and the reader can hand the example to their coding agent.",
+ "title_mn": "AX: AI агентын ажлыг лаптопоос Kubernetes хүртэл нэг манифестээр ажиллуулах боломж",
+ "summary_mn": "Google Developers Blog-д AX (Agent Executor) нээлттэй эхийн хяналтын хавтгайг танилцуулжээ. AX-ээр AI агентын ажлыг YAML манифестээр нэг удаа тодорхойлоод локал kind кластер болон Google Kubernetes Engine дээр ижил байдлаар ажиллуулж болно.",
+ "body_mn": "AX (Agent Executor) нь Agent Substrate дээр суурилсан, AI агентын ажлын ачааллыг удирдах нээлттэй эхийн хяналтын хавтгай юм. Каждый бүрэлдэхүүн хэсэг нь YAML-д тодорхойлогдож, kubectl-тэй адил ажилладаг CLI-аар хэрэгжүүлэгдэнэ. Нийтлэлд жишээ болгож Antigravity CLI (agy) кодын агент тест унасан жижиг Python төслийг засах ажлыг авчээ.\n\nAX-ийн локал горим нь Kubernetes болон Helm-ийг гараар тохируулалгүйгээр kind кластер дээр бүх системийг хурдан бэлтгэх боломж олгодог. Workspace нь ажлын эхлэлийн орчныг тодорхойлж, тохиргоог нэг удаа ажиллуулаад агшин зургийг хадгалдаг. Gateway нь агентын sandbox-д хандах зөвшөөрөгдсөн хостуудыг заана. Gemini API түлхүүр нь sandbox-д орохгүйгээр egress proxy-ээр дамжин нэмэгддэг.\n\nЭнэ нь хөгжүүлэгчдэд лаптоп дээр туршсан агентын тохиргоог ижил манифестээр кластер руу шилжүүлэх боломжийг өгч, орчны хоёр өөр тохиргоо хөтлөх шаардлагыг багасгана. Анхаарах зүйл: ax describe нь Gateway-ийн татгалзсан хүсэлтийг одоогоор харуулдаггүй тул ажил зогсвол task-ийн гаралт болон /workspace/.ax/sessions/ дэх лог-ыг шалгах хэрэгтэй.",
+ "published": "2026-12-10T17:31:01Z",
+ "added": "2026-12-10T17:31:01Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}
