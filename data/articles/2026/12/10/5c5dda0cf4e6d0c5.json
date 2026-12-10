@@ -1,0 +1,17 @@
+{
+ "id": "5c5dda0cf4e6d0c5",
+ "subtopic": "gh-rust",
+ "source": "GitHub Trending Rust",
+ "source_label": "GitHub Trending Rust",
+ "url": "https://github.com/xai-org/x-algorithm",
+ "image": "https://avatars.githubusercontent.com/u/130314967?s=400&v=4",
+ "title": "xai-org/x-algorithm",
+ "summary_en": "Algorithm powering the For You feed on X X For You Feed Algorithm This repository contains the core code that determines which posts a viewer sees in the For You feed on X. It combines in-network content (from accounts the viewer follows) with out-of-network content (discovered through ML-based retrieval and other mechanisms), filters content based on a variety of inputs, and ranks posts using a transformer model. Table of Contents Notable Updates October 26th, 2026 October 13th, 2026 October 8th, 2026 September 18th, 2026 August 14th, 2026 August 13th, 2026 Overview System Architecture…",
+ "title_mn": "x-algorithm: X платформын For You feed-ийг бүрдүүлдэг Rust кодын сан",
+ "summary_mn": "xai-org/x-algorithm нь X платформын For You feed-ийн постуудыг хэрхэн сонгож, эрэмбэлж, шүүдэг үндсэн кодыг агуулсан Rust төсөл юм. Шинэ Under the Hood хэрэгсэл хэрэглэгчид өөрийн бүртгэлд хэрхэн нөлөөлж буй шошгоны статистикийг харах боломж олгоно.",
+ "body_mn": "xai-org/x-algorithm нь X платформ дээрх For You feed хэрхэн бүрддэгийг тайлбарласан албан ёсны эх кодын repository юм. Нэг хүсэлт бүрт feed-ийн постууд хоёр эх сурвалжаас цуглуулагдана: хэрэглэгчийн дагадаг бүртгэлүүд болон ML-д суурилсан хайлтаар олдсон дагаагүй контент. Хоёуланг нь Phoenix загвар нэг эрэмбэлэгчээр оноо өгч, хэрэглэгчийн өмнөх харилцаанд үндэслэн like, reply, report зэрэг үйлдэл бүрийн магадлалыг таамаглана.\n\nРепозиторид Post Pipeline болон Blending Pipeline гэсэн хоёр гол урсгал байна. Эхнийх нь постуудыг олж, эрэмбэлж, шүүнэ. Хоёрдугаарт нь сурталчилгаа, Who to Follow санал, захиалгууд нэмэгдэнэ. Харагдах эрхийг тусдаа visibility-filtering модуль шийддэг бөгөөд блок, mute болон системийн шошгонууд дээр тулгуурладаг. Жин, тохиргоо home-mixer/params/param.rs болон vm-ranker/params.rs файлд байрлана.\n\nРепозиторийн гол технологи нь Rust боловч transformer загвартай холбоотой хэсгүүд нь тохиргооны систем, cron скриптээр дамжин ажилладаг. Энэ код нь Rust болон ML системийн архитектур сонирхдог инженерүүд, рекоменд системийн судлаачдад тустай. Гэхдээ энэ нь ашиглах бэлэн санг биш, харин нэг том платформын тайлбар код гэдгийг анхаарах хэрэгтэй.",
+ "published": "2026-12-10T15:30:52Z",
+ "added": "2026-12-10T15:30:52Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 3
+}

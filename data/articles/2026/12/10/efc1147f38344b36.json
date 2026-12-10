@@ -1,0 +1,17 @@
+{
+ "id": "efc1147f38344b36",
+ "subtopic": "css-web",
+ "source": "CSS-Tricks",
+ "source_label": "CSS-Tricks",
+ "url": "https://css-tricks.com/almanac/pseudo-selectors/h/highlight/",
+ "image": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp",
+ "title": "::highlight()",
+ "summary_en": "The ::highlight() pseudo-element applies custom highlighting styles to specific text or text fragments on the page. ::highlight() originally handwritten and published with love on CSS-Tricks . You should really get the newsletter as well.",
+ "title_mn": "CSS ::highlight() псевдо-элемент: JavaScript-ээр тодорхой текстийг загварчлах арга",
+ "summary_mn": "CSS ::highlight() псевдо-элемент нь JavaScript-ээр бүртгэгдсэн Custom Highlight API-д тулгуурлан тодорхой текстийг загварчлах боломж олгодог. Нийтлэлд Highlight, range болон CSS дүрмийг хэрхэн холбохыг жишээгээр тайлбарласан.",
+ "body_mn": "CSS ::highlight() псевдо-элемент нь хуудсан дээрх тодорхой текст эсвэл хэсгүүдэд стиль өгөх шинэ арга юм. Энэ нь хөтчийн find-in-page эсвэл ::target-text-ээс ялгаатай нь аргументдаа заасан тодорхой текстийг хайдаг. Ингэхдээ JavaScript-ээр нэрлэсэн highlight бүртгэж, CSS-д тэр нэрээр дүрэм бичнэ.\n\nЭнэ функц нь CSS Custom Highlight API-ийн нэг хэсэг бөгөөд CSS болон JavaScript хоёрыг хамтад нь ашигладаг. JavaScript-ийн CSS.highlights дотор нэрлэгдсэн Highlight объект бүртгэгдэж, түүнд тохирох ::highlight() дүрэм CSS-д байна. Зөвхөн тодорхой CSS шинж чанарууд л энэ псевдо-элементтэй ажиллана.\n\nНийтлэлд #sentence элементийн текст node-г firstChild-ээр авч, blueHL болон amberHL гэсэн хоёр Highlight үүсгэн CSS.highlights-д нэрээр нь бүртгэж байна. Дараа нь \"CSS\" гэх мэт үгийн эхлэл, төгсгөлийг заасан Range объектуудаар тодорхой хэсгүүдийг сонгож, тэдгээрт highlight нэр оноож байна. Ингэснээр CSS талд ::highlight(blueHL) гэх мэт дүрмээр тэр хэсгүүдийг загварчлах боломжтой болно.\n\nЭнэ арга нь хайлтын илрүүлэлт, синтакс тодруулах, хэрэглэгчийн сонголтыг харуулах зэрэг интерфэйсийн хэрэгцээнд ашигтай. Фронтенд хөгжүүлэгчид Custom Highlight API-г ойлгож авбал DOM-ийг өөрчлөхгүйгээр текстийг тодруулах боломжтой.",
+ "published": "2026-12-10T15:11:28Z",
+ "added": "2026-12-10T15:30:52Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}

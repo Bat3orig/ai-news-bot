@@ -38,5 +38,205 @@
    "ai": "claude:claude-haiku-5-5",
    "score": 3
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "006c7eeb54ff362f",
+   "subtopic": "gh-js",
+   "source": "GitHub Trending TypeScript",
+   "source_label": "GitHub Trending TypeScript",
+   "url": "https://github.com/MiniMax-AI/minimax-code",
+   "image": "https://opengraph.githubassets.com/6ea91f8a050700c8d3fb7aaec0c5dbb89172a95419ee9ff8b431fc0ce83347d0/MiniMax-AI/minimax-code",
+   "title": "MiniMax-AI/minimax-code",
+   "summary_en": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints https://code.minimax.cn/about MiniMax Code Open-source agentic coding harness and local runtime — terminal TUI, headless CLI, TypeScript & Python SDKs, ACP server, and the Bunny multi-workline coordinator. Download MCode · Install CLI · Technical Report · Capabilities · SDKs & ACP · Bunny (Preview) · Documentation · Contributing English · 简体中文 MiniMax Code ( mcode , v0.8.5) pairs an interactive terminal coding agent with an in-process agentic runtime. Use it with a MiniMax account / Token Plan or bring your own API…",
+   "title_mn": "minimax-code: MiniMax-ийн нээлттэй кодын агент харнесс ба терминал агент",
+   "summary_mn": "MiniMax-ийн нээлттэй эхтэй MiniMax Code (mcode) нь терминал TUI, CLI, TypeScript ба Python SDK-тай кодын агент юм. MIT лицензтэй бөгөөд OpenAI, Anthropic, Google Gemini протоколуудыг дэмжинэ.",
+   "body_mn": "MiniMax Code (mcode, v0.8.5) нь интерактив терминал кодын агент болон агентын рантайм хослуулсан нээлттэй эхийн төсөл юм. Терминал, CI дамжуулалт, Node.js болон Python програмууд, мөн ACP редакторуудаас ашиглаж болно.\n\nТөслийн техникийн тайланд M4 загварыг найман харнессд 230 даалгавар дээр ажиллуулсан үр дүн тодорхойлогдсон. Гүйцэтгэлийн дээд түвшин ойролцоо боловч даалгавар тутмын токен зардал бараг гурав дахин ялгаатай байв. Тайлангийн дагуу mcode нь Claude Code-тай адил чанарыг 57% бага токен ашиглан хүрдэг гэж мэдээлсэн.\n\nСуулгалт нь macOS, Linux, WSL болон Windows дээр боломжтой. Суулгагч Node.js 22.19+ эсвэл 24.2+ хэрэгцээтэй, админ эрх шаардахгүй. Alpine/musl Linux дэмжигдээгүй.\n\nЭнэ төсөл нь агентын харнесс хөгжүүлэгчид болон CI дээр AI агент ажиллуулахыг хүсэгчдэд хэрэгтэй юм. Нэмэлт мэдээлэл авахыг хүсвэл баримт бичгээс үзнэ үү.",
+   "published": "2026-12-10T15:30:52Z",
+   "added": "2026-12-10T15:30:52Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "b8b3bccc2b9c9003",
+   "subtopic": "gh-js",
+   "source": "GitHub Trending TypeScript",
+   "source_label": "GitHub Trending TypeScript",
+   "url": "https://github.com/Bennettxai/FounderOS",
+   "image": "https://opengraph.githubassets.com/3c9b69b9814146110ad88f3314cffa22304681ae1059547cc6f5831486b4823e/Bennettxai/FounderOS",
+   "title": "Bennettxai/FounderOS",
+   "summary_en": "An open-source, single-operator business command center: run a one-person operated company as AI-assisted departments (comms, funnel, social, finances, agents, and a knowledge graph) from one live dashboard. https://founderos.sh FounderOS Your AI-powered command center for a one-person company FounderOS brings the moving parts of a small business into one place: clients, comms, social growth, finances, knowledge, and a roster of AI-assisted agents. You set the direction; your departments and team work from the same operating picture. Tech stack FounderOS is a single Node.js app. There is no…",
+   "title_mn": "FounderOS: жижиг бизнесийн удирдлагын Node.js хэрэгсэл",
+   "summary_mn": "FounderOS нь харилцагч, мессеж, сошиал, санхүү, мэдлэгийн сан болон AI агентуудыг нэг самбарт нэгтгэдэг нээлттэй эхийн Node.js програм юм. Демо горимтой бөгөөд API түлхүүр шаардахгүй.",
+   "body_mn": "FounderOS нь жижиг бизнесийн үйл ажиллагааг нэг дор харуулах зорилготой нээлттэй эхийн төсөл юм. Харилцагчид, мессеж, сошиал өсөлт, санхүү, мэдлэгийн сан болон AI-д суурилсан агентуудыг нэг хяналтын самбарт нэгтгэнэ.\n\nПрограм нь ганц Node.js апп бөгөөд тусдаа backend сервер, өгөгдлийн сан эсвэл Docker шаардлагагүй гэж тайланд дурдсан. Анхдагчаар localhost:4100 дээр демо горимд нээгдэж, хуурамч компани болон жишээ мэдээллээр туршиж болно.\n\nИнтеграцууд (email, Slack, Notion, WhatsApp, Stripe, PayPal гэх мэт) бүгд сонголтын шинжтэй бөгөөд .env.local файлд түлхүүрээ хадгална. Мэдлэгийн санг хайхдаа G-Brain CLI ашиглана. WhatsApp болон Wispr Flow интеграци нь macOS шаардана.\n\nӨөрийн жижиг бизнесийг AI-аар удирдахыг хүсэгч хөгжүүлэгчдэд сонирхолтой төсөл юм.",
+   "published": "2026-12-10T15:30:52Z",
+   "added": "2026-12-10T15:30:52Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "0ad7ab3d65b2ec95",
+   "subtopic": "gh-js",
+   "source": "GitHub Trending JavaScript",
+   "source_label": "GitHub Trending JavaScript",
+   "url": "https://github.com/freestylefly/awesome-gpt-image-2",
+   "image": "https://opengraph.githubassets.com/1496d17fc1c6cb24b57facfb927674a4e3376f7b351969230c937c8683d973c7/freestylefly/awesome-gpt-image-2",
+   "title": "freestylefly/awesome-gpt-image-2",
+   "summary_en": "Prompt as Code | GPT Image 2 / 2.5 提示词与案例库，530+ 个案例、20+ 套工业级模板与可复用 Skills，新增 2.5 同提示词对比专区，附完整提示词与生成记录，持续更新。 https://gpt-image2.canghe.ai Prompt as Code | GPT-Image2 Industrial Prompt Engine & Template Library, 500+ Reverse-Engineered Cases, 20+ Industrial Templates English | 简体中文 | 日本語 GPT Image 2.5 Spotlight Explore the 2.5 spotlight : learn about Sunburst and Flare, then explore a shared-prompt comparison with a draggable divider, side-by-side view, image enlargement, and generation settings. Sunburst : image generation and precise editing. Flare : fast, high-quality everyday image…",
+   "title_mn": "awesome-gpt-image-2: GPT-Image2 зургийн prompt, загвар, skill цуглуулга",
+   "summary_mn": "awesome-gpt-image-2 нь GPT-Image2 зургийн генерацийн prompt-уудыг бүтэцтэй загвар болгон цуглуулсан нээлттэй эхийн төсөл юм. Agent skill болон npm CLI-ээр дамжуулан загваруудыг агент хэрэгсэлд холбож болно.",
+   "body_mn": "awesome-gpt-image-2 нь GPT-Image2 загварын олон жишээ prompt-уудыг \"Prompt-as-Code\" хэлбэрт оруулсан цуглуулга юм. Зорилго нь тогтвортой, хянагдах, дахин ашиглагдах зургийн prompt бүтцийг бий болгох.\n\nТөслийн гол хэсэг нь загварын номын сан ба agent skill юм. Skill-ийг Claude Code, Codex, Cursor гэх мэт skill дэмждэг хэрэгслүүдэд суулгана. npm CLI-ээр бас суулгаж болох бөгөөд install all командаар ~/.codex/skills, ~/.claude/skills, ~/.agents/skills хавтсуудад бичигдэнэ.\n\nВеб сайт нь APIMart-аар шууд зураг үүсгэх боломжтой. Хувийн API түлхүүр ашиглавал хөтөч дээр шууд ажиллана. Тайланд 2.5 тусгай хэсэг нэмэгдсэн ч шинэ загвар эсвэл live генераци нэмэгдээгүй гэж дурдсан.\n\nБатч генераци эсвэл автоматжуулсан зургийн урсгал хийх хөгжүүлэгчдэд хэрэгтэй төсөл юм.",
+   "published": "2026-12-10T15:30:52Z",
+   "added": "2026-12-10T15:30:52Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "8fd74573ee990685",
+   "subtopic": "gh-js",
+   "source": "GitHub Trending JavaScript",
+   "source_label": "GitHub Trending JavaScript",
+   "url": "https://github.com/Ylianst/MeshCentral",
+   "image": "https://repository-images.githubusercontent.com/101663032/a0f76700-4b4f-11eb-981e-ee7eea9fddf2",
+   "title": "Ylianst/MeshCentral",
+   "summary_en": "A complete web-based remote monitoring and management web site. Once setup you can install agents and perform remote desktop session to devices on the local network or over the Internet. https://meshcentral.com MeshCentral Table of Contents About Social Media Documentation Video Tutorials Community Meetings Feedback Unofficial Chatrooms Archive PDFs License About MeshCentral is a full computer management web site. With MeshCentral, you can run your own web server to remotely manage and control computers on a local network or anywhere on the internet. Once you get the server started, create…",
+   "title_mn": "MeshCentral: нээлттэй эхийн алсын компьютер удирдлагын вэб сервер",
+   "summary_mn": "MeshCentral нь өөрийн серверээс олон компьютерийг алсаас удирдах, вэб дээр remote desktop, терминал, файлын удирдлагыг хийх Apache 2.0 лицензтэй Node.js төсөл юм. Хоёр хүчин зүйлт нотолгоо болон SSO-г дэмжинэ.",
+   "body_mn": "MeshCentral нь локал сүлжээ болон интернэт дээрх компьютеруудыг удирдах бүрэн вэб сайт юм. Өөрийн сервер ажиллуулж, компьютер бүрт агент суулгасны дараа вэб дээрээс remote desktop, терминал болон файлын хандалтыг ашиглана.\n\nШинэчлэгдсэн баримт бичигт TLS offloading, Let's Encrypt, IP шүүлт, имэйл тохиргоо, reverse proxy, олон хүчин зүйлт нотолгоо, HashiCorp Vault болон SSO-ийн талаар тайлбарласан байна. Мөн архитектурын гарын авлагад agent-server handshake болон WebRTC relay-ийн тайлбар орсон.\n\nТөслийг Apache 2.0 лицензээр тараана. Хөгжүүлэгчдэд өөрсдийн дотоод сүлжээний удирдлагын хэрэгсэл бүтээхэд суурь болж болно.",
+   "published": "2026-12-10T15:30:52Z",
+   "added": "2026-12-10T15:30:52Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "8ca8ef399e3a6d5d",
+   "subtopic": "gh-python",
+   "source": "GitHub Trending Python",
+   "source_label": "GitHub Trending Python",
+   "url": "https://github.com/forcedotcom/sf-skills",
+   "image": "https://opengraph.githubassets.com/df563d1308fd3ab6c752453d3f6e41cd0b20f03c3ac4628ddb0b463b5ed7b2dc/forcedotcom/sf-skills",
+   "title": "forcedotcom/sf-skills",
+   "summary_en": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools. Salesforce Skills and Plugins Library This repository provides Salesforce agent skills, plugins, and sample apps for building applications. It includes skills for Agentforce agents, Lightning apps, Flow, Apex, SOQL, Lightning Web Components (LWC), UI bundles, objects and fields, permission sets, and related areas. The builder plugins package skills with additional capabilities such as agents, hooks, commands, and Model Context Protocol (MCP) servers. Each…",
+   "title_mn": "sf-skills: Salesforce-ийн agent skill, plugin цуглуулга",
+   "summary_mn": "sf-skills нь Salesforce-ийн Agentforce агент, Apex, SOQL, Flow, LWC зэргэд зориулсан agent skill болон plugin цуглуулга юм. Agent Skills стандартад нийцсэн бөгөөд OpenCode, Claude Code, Codex, Cursor дээр ажиллана.",
+   "body_mn": "sf-skills нь Salesforce-ийн платформ дээр апп хөгжүүлэхэд зориулсан agent skill, plugin болон жишээ аппуудыг нэгтгэсэн репозиторй юм. Агентforce агент, Lightning апп, Flow, Apex, SOQL, LWC, UI bundle болон permission set гэх мэт хэсгүүдийг хамардаг.\n\nPlugin-ууд skill-ээс гадна hook, command болон MCP серверийн тохиргоог багцлана. Claude Code-ийн агент болон hook-ууд бусад клиентэд автоматаар ажиллахгүй гэж тайланд тодорхой заасан. Cursor гэх мэт клиентүүд стандарт skill-ийг дэмжих боломжтой.\n\nТөсөл маш хурдан өөрчлөгдөж байгаа тул нэг хувилбараас нөгөөд skill нэр солигдох, устах магадлалтай гэж анхааруулсан. Salesforce дээр AI-аар апп хөгжүүлдэг хөгжүүлэгчдэд хэрэгтэй эх сурвалж юм.",
+   "published": "2026-12-10T15:30:52Z",
+   "added": "2026-12-10T15:30:52Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "ec2b8bd43eefd65f",
+   "subtopic": "gh-python",
+   "source": "GitHub Trending Python",
+   "source_label": "GitHub Trending Python",
+   "url": "https://github.com/NousResearch/hermes-agent",
+   "image": "https://opengraph.githubassets.com/43ab35793e51671710a338ce2ad5ed208f77036c768f5755b279f77d72e57a54/NousResearch/hermes-agent",
+   "title": "NousResearch/hermes-agent",
+   "summary_en": "The agent that grows with you https://hermesagent.com Hermes Agent ☤ Hermes Agent | Hermes Desktop The self-improving AI agent built by Nous Research . It's the only agent with a built-in learning loop — it creates skills from experience, improves them during use, nudges itself to persist knowledge, searches its own past conversations, and builds a deepening model of who you are across sessions. Run it on a $5 VPS, a GPU cluster, or serverless infrastructure that costs nearly nothing when idle. It's not tied to your laptop — talk to it from Telegram while it works on a cloud VM. Use any…",
+   "title_mn": "hermes-agent: Nous Research-ийн суралцдаг AI агент",
+   "summary_mn": "Hermes Agent нь туршлагаас skill үүсгэж, өөрийгөө сайжруулдаг Nous Research-ийн нээлттэй эхийн AI агент юм. Терминал, Telegram, Discord, Slack зэргээр холбогдож, олон провайдер дэмжинэ.",
+   "body_mn": "Hermes Agent нь Nous Research-ийн бүтээсэн, туршлагаас skill үүсгэж, ашиглалтын явцад сайжруулдаг AI агент юм. Өмнөх яриа хайж, хэрэглэгчийн талаарх мэдлэгээ сессүүдийн дагуу хадгална.\n\nАгентыг $5-ийн VPS, GPU кластер эсвэл serverless орчинд ажиллуулж болно. Telegram-аас cloud VM дээр ажиллаж буй агенттай ярьж болно. Загварыг hermes model командаар солих боломжтой ба Nous Portal, OpenRouter, OpenAI болон өөрийн endpoint-ыг дэмжинэ.\n\nWindows дээр WSL-гүйгээр натив ажиллана. Android/Termux-д APT repository байгаа. OpenClaw, Claude Code, Codex CLI болон Cursor-оос тохиргоо болон skill импортлох боломжтой. Terminal болон мессенжерийн gateway хоёулаа дэмжигдэнэ.\n\nӨөөрийн агент бүтээхийг хүсэгч хөгжүүлэгчдэд сонирхолтой нээлттэй эхийн төсөл юм.",
+   "published": "2026-12-10T15:30:52Z",
+   "added": "2026-12-10T15:30:52Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "3c87705c98eedbc9",
+   "subtopic": "gh-python",
+   "source": "GitHub Trending Python",
+   "source_label": "GitHub Trending Python",
+   "url": "https://github.com/google/artemis",
+   "image": "https://opengraph.githubassets.com/0a0929bc20947635945781c61bfcd48b867e528008104da666f289d0fbe78826/google/artemis",
+   "title": "google/artemis",
+   "summary_en": "ARTEMIS turns natural-language instructions into reliable Android automation. It automates end-to-end workflows, captures logs, and integrates seamlessly with AI coding assistants such as Antigravity, Codex, and Claude Code. It also achieves 99%+ success rate on AndroidWorld Benchmark. Let AI assistants and test suites use real phones like a human. English • 中文文档 • Workflow Showcase • Quick Start • MCP for IDEs • Benchmarks • Discord Community Live Demo: Setup driving routes and calculate total durations in Google Maps, then open YouTube to play a Coldplay song. Key Highlights Cross-App…",
+   "title_mn": "artemis: AI агент болон тест suite-д бодит утсыг ашиглуулах MCP сервер",
+   "summary_mn": "Google-ийн artemis нь AI туслах болон тест suite-д бодит Android утас эсвэл эмуляторыг хүнтэй адил удирдуулах боломж олгоно. Native MCP сервертэй бөгөөд Antigravity, Codex, Claude Code-д холбогдоно.",
+   "body_mn": "artemis нь AI туслахууд болон тест suite-д бодит утсыг хүн шиг ашиглуулах нээлттэй эхийн төсөл юм. Android төхөөрөмж эсвэл эмуляторыг USB Debugging-ээр холбоод, start скриптээр автоматаар тохируулна. Localhost:8000 дээр төхөөрөмжийн холболтын wizard, дэлгэцийн дамжуулалт, replay харагдана.\n\nТөсөл нь native Model Context Protocol сервертэй. mcode-ийн адил MCP тохиргоог uv run artemis mcp --generate-config командаар codex эсвэл antigravity-д зориулж гаргаж авна. mcp_server/rules.md файл нь агентад тест инженерийн дүрмийг өгнө.\n\nTelemetry-ийн талаар тайланд тодорхой дурдаагүй ч Accessibility helper суулгадаг тул аюулгүй байдлын тохиргоог анхаарах хэрэгтэй. Мобайл тест автоматжуулалтыг AI-аар хийхийг хүсэгч хөгжүүлэгчдэд хэрэгтэй.",
+   "published": "2026-12-10T15:30:52Z",
+   "added": "2026-12-10T15:30:52Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "0386d86e596acc2d",
+   "subtopic": "gh-rust",
+   "source": "GitHub Trending Rust",
+   "source_label": "GitHub Trending Rust",
+   "url": "https://github.com/zed-industries/gpui",
+   "image": "https://opengraph.githubassets.com/0af5d6d0f914517db9cb42efa294d2d1913d3652c6f90d8ee2603c5fa63bc269/zed-industries/gpui",
+   "title": "zed-industries/gpui",
+   "summary_en": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀 https://gpui.rs/ GPUI What is GPUI? GPUI is a GPU-accelerated UI framework for Rust from the creators of Zed and Delta . It runs natively on macOS, Windows, Linux, and in the browser via WebAssembly (with experimental iOS support), and is free and open source under Apache-2.0. Pre-1.0 Status GPUI is pre-1.0 and evolves actively alongside Zed and Delta, so releases can include breaking API changes. Rust version: GPUI makes no guarantees about a minimum supported Rust version (MSRV) and tracks…",
+   "title_mn": "gpui: Zed-ийн GPU-д суурилсан Rust UI framework",
+   "summary_mn": "GPUI нь Zed болон Delta-ийн бүтээгчдийн гаргасан, GPU хурдатгалтай Rust UI framework юм. macOS, Windows, Linux болон WebAssembly дээр ажиллана. Apache-2.0 лицензтэй боловч API-ууд 1.0-ээс өмнө байгаа тул өөрчлөгдөж болно.",
+   "body_mn": "GPUI нь Zed болон Delta-ийн баг бүтээсэн, GPU хурдатгалтай UI framework юм. Immediate болон retained горимыг хослуулсан. macOS, Windows, Linux дээр натив ажиллаж, WebAssembly-ээр хөтөч дээр ажиллана. Туршилтын iOS дэмжлэгтэй.\n\nФреймворк нь 1.0-ээс өмнөх хувилбар тул breaking API өөрчлөлт гарч болно. MSRV тодорхойлоогүй бөгөөд хамгийн сүүлийн stable Rust-ийг дагадаг. Зарим хамаарлын алдааг засах шаардлагатай бол Cargo [patch] ашиглана.\n\nApache-2.0 лицензтэй, нээлттэй эх. Rust-оор натив desktop UI бүтээх хөгжүүлэгчдэд сонирхолтой төсөл юм.",
+   "published": "2026-12-10T15:30:52Z",
+   "added": "2026-12-10T15:30:52Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "5c5dda0cf4e6d0c5",
+   "subtopic": "gh-rust",
+   "source": "GitHub Trending Rust",
+   "source_label": "GitHub Trending Rust",
+   "url": "https://github.com/xai-org/x-algorithm",
+   "image": "https://avatars.githubusercontent.com/u/130314967?s=400&v=4",
+   "title": "xai-org/x-algorithm",
+   "summary_en": "Algorithm powering the For You feed on X X For You Feed Algorithm This repository contains the core code that determines which posts a viewer sees in the For You feed on X. It combines in-network content (from accounts the viewer follows) with out-of-network content (discovered through ML-based retrieval and other mechanisms), filters content based on a variety of inputs, and ranks posts using a transformer model. Table of Contents Notable Updates October 26th, 2026 October 13th, 2026 October 8th, 2026 September 18th, 2026 August 14th, 2026 August 13th, 2026 Overview System Architecture…",
+   "title_mn": "x-algorithm: X платформын For You feed-ийг бүрдүүлдэг Rust кодын сан",
+   "summary_mn": "xai-org/x-algorithm нь X платформын For You feed-ийн постуудыг хэрхэн сонгож, эрэмбэлж, шүүдэг үндсэн кодыг агуулсан Rust төсөл юм. Шинэ Under the Hood хэрэгсэл хэрэглэгчид өөрийн бүртгэлд хэрхэн нөлөөлж буй шошгоны статистикийг харах боломж олгоно.",
+   "body_mn": "xai-org/x-algorithm нь X платформ дээрх For You feed хэрхэн бүрддэгийг тайлбарласан албан ёсны эх кодын repository юм. Нэг хүсэлт бүрт feed-ийн постууд хоёр эх сурвалжаас цуглуулагдана: хэрэглэгчийн дагадаг бүртгэлүүд болон ML-д суурилсан хайлтаар олдсон дагаагүй контент. Хоёуланг нь Phoenix загвар нэг эрэмбэлэгчээр оноо өгч, хэрэглэгчийн өмнөх харилцаанд үндэслэн like, reply, report зэрэг үйлдэл бүрийн магадлалыг таамаглана.\n\nРепозиторид Post Pipeline болон Blending Pipeline гэсэн хоёр гол урсгал байна. Эхнийх нь постуудыг олж, эрэмбэлж, шүүнэ. Хоёрдугаарт нь сурталчилгаа, Who to Follow санал, захиалгууд нэмэгдэнэ. Харагдах эрхийг тусдаа visibility-filtering модуль шийддэг бөгөөд блок, mute болон системийн шошгонууд дээр тулгуурладаг. Жин, тохиргоо home-mixer/params/param.rs болон vm-ranker/params.rs файлд байрлана.\n\nРепозиторийн гол технологи нь Rust боловч transformer загвартай холбоотой хэсгүүд нь тохиргооны систем, cron скриптээр дамжин ажилладаг. Энэ код нь Rust болон ML системийн архитектур сонирхдог инженерүүд, рекоменд системийн судлаачдад тустай. Гэхдээ энэ нь ашиглах бэлэн санг биш, харин нэг том платформын тайлбар код гэдгийг анхаарах хэрэгтэй.",
+   "published": "2026-12-10T15:30:52Z",
+   "added": "2026-12-10T15:30:52Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "efc1147f38344b36",
+   "subtopic": "css-web",
+   "source": "CSS-Tricks",
+   "source_label": "CSS-Tricks",
+   "url": "https://css-tricks.com/almanac/pseudo-selectors/h/highlight/",
+   "image": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp",
+   "title": "::highlight()",
+   "summary_en": "The ::highlight() pseudo-element applies custom highlighting styles to specific text or text fragments on the page. ::highlight() originally handwritten and published with love on CSS-Tricks . You should really get the newsletter as well.",
+   "title_mn": "CSS ::highlight() псевдо-элемент: JavaScript-ээр тодорхой текстийг загварчлах арга",
+   "summary_mn": "CSS ::highlight() псевдо-элемент нь JavaScript-ээр бүртгэгдсэн Custom Highlight API-д тулгуурлан тодорхой текстийг загварчлах боломж олгодог. Нийтлэлд Highlight, range болон CSS дүрмийг хэрхэн холбохыг жишээгээр тайлбарласан.",
+   "body_mn": "CSS ::highlight() псевдо-элемент нь хуудсан дээрх тодорхой текст эсвэл хэсгүүдэд стиль өгөх шинэ арга юм. Энэ нь хөтчийн find-in-page эсвэл ::target-text-ээс ялгаатай нь аргументдаа заасан тодорхой текстийг хайдаг. Ингэхдээ JavaScript-ээр нэрлэсэн highlight бүртгэж, CSS-д тэр нэрээр дүрэм бичнэ.\n\nЭнэ функц нь CSS Custom Highlight API-ийн нэг хэсэг бөгөөд CSS болон JavaScript хоёрыг хамтад нь ашигладаг. JavaScript-ийн CSS.highlights дотор нэрлэгдсэн Highlight объект бүртгэгдэж, түүнд тохирох ::highlight() дүрэм CSS-д байна. Зөвхөн тодорхой CSS шинж чанарууд л энэ псевдо-элементтэй ажиллана.\n\nНийтлэлд #sentence элементийн текст node-г firstChild-ээр авч, blueHL болон amberHL гэсэн хоёр Highlight үүсгэн CSS.highlights-д нэрээр нь бүртгэж байна. Дараа нь \"CSS\" гэх мэт үгийн эхлэл, төгсгөлийг заасан Range объектуудаар тодорхой хэсгүүдийг сонгож, тэдгээрт highlight нэр оноож байна. Ингэснээр CSS талд ::highlight(blueHL) гэх мэт дүрмээр тэр хэсгүүдийг загварчлах боломжтой болно.\n\nЭнэ арга нь хайлтын илрүүлэлт, синтакс тодруулах, хэрэглэгчийн сонголтыг харуулах зэрэг интерфэйсийн хэрэгцээнд ашигтай. Фронтенд хөгжүүлэгчид Custom Highlight API-г ойлгож авбал DOM-ийг өөрчлөхгүйгээр текстийг тодруулах боломжтой.",
+   "published": "2026-12-10T15:11:28Z",
+   "added": "2026-12-10T15:30:52Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
  }
 ]

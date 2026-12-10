@@ -1,0 +1,17 @@
+{
+ "id": "3c87705c98eedbc9",
+ "subtopic": "gh-python",
+ "source": "GitHub Trending Python",
+ "source_label": "GitHub Trending Python",
+ "url": "https://github.com/google/artemis",
+ "image": "https://opengraph.githubassets.com/0a0929bc20947635945781c61bfcd48b867e528008104da666f289d0fbe78826/google/artemis",
+ "title": "google/artemis",
+ "summary_en": "ARTEMIS turns natural-language instructions into reliable Android automation. It automates end-to-end workflows, captures logs, and integrates seamlessly with AI coding assistants such as Antigravity, Codex, and Claude Code. It also achieves 99%+ success rate on AndroidWorld Benchmark. Let AI assistants and test suites use real phones like a human. English • 中文文档 • Workflow Showcase • Quick Start • MCP for IDEs • Benchmarks • Discord Community Live Demo: Setup driving routes and calculate total durations in Google Maps, then open YouTube to play a Coldplay song. Key Highlights Cross-App…",
+ "title_mn": "artemis: AI агент болон тест suite-д бодит утсыг ашиглуулах MCP сервер",
+ "summary_mn": "Google-ийн artemis нь AI туслах болон тест suite-д бодит Android утас эсвэл эмуляторыг хүнтэй адил удирдуулах боломж олгоно. Native MCP сервертэй бөгөөд Antigravity, Codex, Claude Code-д холбогдоно.",
+ "body_mn": "artemis нь AI туслахууд болон тест suite-д бодит утсыг хүн шиг ашиглуулах нээлттэй эхийн төсөл юм. Android төхөөрөмж эсвэл эмуляторыг USB Debugging-ээр холбоод, start скриптээр автоматаар тохируулна. Localhost:8000 дээр төхөөрөмжийн холболтын wizard, дэлгэцийн дамжуулалт, replay харагдана.\n\nТөсөл нь native Model Context Protocol сервертэй. mcode-ийн адил MCP тохиргоог uv run artemis mcp --generate-config командаар codex эсвэл antigravity-д зориулж гаргаж авна. mcp_server/rules.md файл нь агентад тест инженерийн дүрмийг өгнө.\n\nTelemetry-ийн талаар тайланд тодорхой дурдаагүй ч Accessibility helper суулгадаг тул аюулгүй байдлын тохиргоог анхаарах хэрэгтэй. Мобайл тест автоматжуулалтыг AI-аар хийхийг хүсэгч хөгжүүлэгчдэд хэрэгтэй.",
+ "published": "2026-12-10T15:30:52Z",
+ "added": "2026-12-10T15:30:52Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}
