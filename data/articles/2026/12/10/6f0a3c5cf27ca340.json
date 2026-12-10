@@ -1,0 +1,17 @@
+{
+ "id": "6f0a3c5cf27ca340",
+ "subtopic": "packages",
+ "source": "Node Weekly",
+ "source_label": "Node Weekly",
+ "url": "https://nodeweekly.com/issues/651",
+ "image": "https://res.cloudinary.com/cpress/image/upload/v1653576619/lgfqinzbdqttwmhvljxb.png",
+ "title": "A proposal that could double Node HTTP server throughput",
+ "summary_en": "#​651 — December 10, 2026 Read on the Web Could a 'Batched' Mode Double Node's HTTP Server Throughput? — A PR from Matteo that adds an option to http.createServer() so native code handles sockets/HTTP parsing then hands requests to JavaScript in batches, with a basic benchmark jumping from 36k to 83k req/sec. Express and Fastify's tests already pass using the approach, so Matteo's hope is \"we could make the whole ecosystem faster by adopting this by default.\" Matteo Collina More AI Commits. More CI Runs. Less Waiting — More AI-assisted commits mean more CI runs to pay for. WarpBuild runs…",
+ "title_mn": "Node HTTP сервер батч горим, Node 26.15 аюулгүй байдлын засвар, Hono 5.0 ба tui",
+ "summary_mn": "Node Weekly жагсаалтад Node HTTP сервер хурдыг хоёр дахин нэмэх санал, Node 26.15/24.24/22.24 аюулгүй байдлын засвар, Hono 5.0 ESM-only хувилбар, Vercel-ийн tui туршилт багтжээ. Энэ долоо хоногт хөгжүүлэгчдэд хамгийн чухал зүйлс эдгээр юм.",
+ "body_mn": "Node.js-ийн HTTP сервер дээр 'batched' горим нэмэх PR-ийн санал гарчээ. Энэ горимд native код сокет болон HTTP задлалтыг хийгээд хүсэлтүүдийг JavaScript руу багцаар дамжуулна. Энгийн benchmark-аар 36k-аас 83k req/sec хүртэл өссөн гэж мэдээлсэн. Express болон Fastify-ийн тестүүд энэ аргаар аль хэдийн амжилттай өнгөрч байна.\n\nNode 26.15.0, 24.24.0 болон 22.24.0 хувилбарууд товлосон ёсоор гарсан бөгөөд нийт 17 аюулгүй байдлын уян хатан байдлыг засжээ. Үүний дөрөв нь 'high' зэрэглэлтэй. Нэг алдаа нь respondWithFD() ашигладаг HTTP/2 серверийг клиент унагах боломжтой байсан. Мөн TLS клиентийн гэрчилгээний шалгалт болон IPv6 хостын нэрийн баталгаажуулалт чангарчээ. Хэрэв та Node-оо шинэчлэх бол энэ хувилбарыг шууд авах нь зүйтэй.\n\nHono 5.0 хувилбар хэмжээгээрээ хагас болж, зөвхөн ESM болсон. Runtime adapter-ууд тусдаа пакет болсон бөгөөд Standard Schema (жишээ нь Zod, Valibot) ашиглан хүсэлт болон хариуг баталгаажуулдаг defineHandler() шинээр нэмэгдсэн. Fastify 6 RC удахгүй гарах бөгөөд Node 24+ шаардана.\n\nVercel-ийн tui туршилт нь Node дээр хөгжүүлэлт хийж, scriptc-ээр Node-гүй native executable болгон компиляци хийх терминал аппуудыг TypeScript-ээр бичих боломжийг санал болгож байна. Мөн TypeScript 7.1 RC гарсан бөгөөд тогтвортой хувилбар Христийн Мэндэлсний Баярын өмнө гарна гэж хүлээгдэж байна.\n\nЭдгээр бүгд хөгжүүлэгчдийн өдөр тутмын ажилд шууд нөлөөлөх сэдвүүд учраас энэ долоо хоногийн сонгодог мэдээ болно.",
+ "published": "2026-12-10T00:00:00Z",
+ "added": "2026-12-10T13:01:05Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}
