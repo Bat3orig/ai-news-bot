@@ -18,5 +18,25 @@
    "ai": "gemini:gemini-3.8-flash",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "53990e421f39456e",
+   "subtopic": "css-web",
+   "source": "CSS-Tricks",
+   "source_label": "CSS-Tricks",
+   "url": "https://css-tricks.com/styling-audio-video-css/",
+   "image": "https://css-tricks.com/wp-content/uploads/2026/11/styling_audio_and_video_with_CSS.png",
+   "title": "Styling and with CSS",
+   "summary_en": "We style our images with CSS, obviously. But what about styling videos? Or audio? Declan Chidlow dives into the tricky terrain that is styling audio and video in CSS. Styling <audio> and <video> with CSS originally handwritten and published with love on CSS-Tricks . You should really get the newsletter as well.",
+   "title_mn": "CSS-ээр <audio> болон <video> элементүүдийг хэрхэн загварчлах вэ",
+   "summary_mn": "CSS-Tricks нийтлэлд <audio> болон <video> элементүүдийн хөтчийн Shadow DOM-ийг Chrome дээр хэрхэн харж, загварчлах талаар тайлбарлажээ. Үүний тулд DevTools-ийн тохиргоог идэвхжүүлэх шаардлагатай.",
+   "body_mn": "CSS-Tricks сэтгүүл audio болон video элементүүдийг CSS-ээр загварчлах боломжийг судалжээ. Энэ элементүүдэд border, padding, object-fit, aspect-ratio зэрэг үндсэн шинж чанарууд ажилладаг боловч controls-ийг бүрэн загварчлах боломжгүй.\n\nХөтчийн Shadow DOM-оор хандахын тулд Chrome DevTools-ийн тохиргоонд 'User agent shadow DOM' сонголтыг идэвхжүүлэх хэрэгтэй. Тэгвэл элементүүдийн дотор байрлах далд DOM хэсгүүдийг харж, загварчлах боломж нэмэгддэг.\n\nГэхдээ энэ арга нь хөтчийн дотоод бүтцэд тулгуурладаг тул найдвартай биш. Safari болон Firefox энэ боломжийг хаасан бөгөөд одоогоор зөвхөн Chrome дээр ажиллана. Specificity өндөр байдаг тул загварыг дарахад хүндрэлтэй.\n\nПродакшн вэбт ашиглахаас өмнө хөтчийн дэмжлэгийг сайтар шалгах нь зүйтэй.",
+   "published": "2026-12-11T14:41:32Z",
+   "added": "2026-12-11T15:01:02Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
  }
 ]
