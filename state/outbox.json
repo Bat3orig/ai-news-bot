@@ -498,5 +498,25 @@
    "ai": "gemini:gemini-3.8-flash",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "76b63499688eac8b",
+   "subtopic": "vibe-coding",
+   "source": "Flavio Copes",
+   "source_label": "Flavio Copes",
+   "url": "https://flaviocopes.com/gpt-6-3-astra-vs-gemini-4-neon/",
+   "image": "https://images.flaviocopes.com/gpt-6-3-astra-vs-gemini-4-neon/og.jpg?v=c02f82c8",
+   "title": "GPT-6.3 Astra vs Gemini 4 Neon",
+   "summary_en": "I tested OpenAI's GPT-6.3 Astra against Google's Gemini 4 Neon across 10 real tasks: SQLite concurrency, a search engine optimization, Swift-to-Rust migration, video+audio bug hunting, UI craft, and 5 canonical benchmarks.",
+   "title_mn": "GPT-6.3 Astra ба Gemini 4 Neon загваруудын хөгжүүлэлтийн харьцуулалт",
+   "summary_mn": "Хөгжүүлэгч Флавио Копес OpenAI-ийн шинэ GPT-6.3 Astra болон Google-ийн Gemini 4 Neon загваруудыг код бичих чадвар, хурд болон зардлаар нь бодит жишээн дээр харьцуулжээ.",
+   "body_mn": "Энэхүү харьцуулалтад OpenAI-ийн шинэ GPT-6.3 Astra болон Google-ийн Gemini 4 Neon загваруудыг Codex CLI болон Antigravity орчинд туршиж үзсэн үр дүнг танилцуулжээ. Цаасан дээрх үнийн хувьд Gemini 4 Neon хямд харагдаж болох ч бодит гүйцэтгэл дээр GPT-6.3 Astra нь илүү цөөн тооны эргэцүүлэлтийн токен зарцуулж, олон сорилтод илүү хурдан бөгөөд үр дүнтэй ажилласан байна.\n\nЖишээлбэл, Node.js дээр суурилсан дарааллын систем (queue) засах болон янз бүрийн алгоритмын даалгавруудыг гүйцэтгэхэд GPT-6.3 Astra нь илүү цөөн токен зарцуулснаар зарим тохиолдолд илүү хэмнэлттэй болж байв. Харин Gemini 4 Neon нь видео болон аудио боловсруулах болон санах ойн хүрээнд өөрийн гэсэн давуу талуудыг харуулжээ. Хөгжүүлэгчид хиймэл оюун ухааны агентуудыг ашиглахдаа зөвхөн токений үнийг бус, даалгаврыг гүйцэтгэх явц дахь далд эргэцүүлэлтийн хэмжээг тооцох шаардлагатайг энэхүү туршилт харуулж байна.",
+   "published": "2026-12-11T21:00:00Z",
+   "added": "2026-12-11T21:30:51Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 5
+  }
  }
 ]
