@@ -1,0 +1,17 @@
+{
+ "id": "e81222d1930030d5",
+ "subtopic": "openai",
+ "source": "OpenAI News",
+ "source_label": "OpenAI News",
+ "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+ "image": "https://images.ctfassets.net/kftzwdyauwt9/5OH75rfTFeORS6gHNTNelA/4082d4baf7c39f79525de0e9857f0970/Mozilla_SEO.png?w=1600&h=900&fit=fill",
+ "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+ "summary_en": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+ "title_mn": "Mozilla GPT-6 Cyber ашиглан Firefox-ийн 146 эмзэг байдлыг илрүүлжээ",
+ "summary_mn": "Mozilla компани GPT-6 Cyber загвар дээр суурилсан агент урсгал бүтээж, Firefox хөтчийн кодоос 3 долоо хоногийн дотор 146 алдаа, үүнд өндөр эрсдэлтэй 17 эмзэг байдлыг илрүүлсэн байна.",
+ "body_mn": "Mozilla аюулгүй байдлын шалгалтдаа GPT-6 Cyber загварыг ашиглан Firefox хөтчийн кодоос 3 орчим долоо хоногт нийт 146 алдаа илрүүлснээ зарлалаа. Үүний 17 нь өндөр түвшний эрсдэлтэй алдаа байсан бөгөөд олон жилийн турш сайжруулагдсан кодын баазаас ийм хэмжээний цоорхойг богино хугацаанд олж илрүүлсэн нь онцлох үйл явдал болж байна.\n\nЭнэхүү пайплайн нь Codex SDK болон Python бүрхүүл дээр суурилсан бөгөөд аюулгүй байдлын шинжээчдийн ашигладаг фаззинг (fuzzing) хэрэгслүүдтэй нэгдэн ажилладаг. Агент бүр тусдаа виртуал машинд Firefox-ийн эх кодтой ажиллаж, алдааны таамаглал дэвшүүлж, системийг гацаах бодит тестүүдийг үүсгэдэг байна. Мөн өөр нэг агент алдаа бодитой эсэх, анхны агент кодыг дур мэдэн өөрчилсөн эсэхийг баталгаажуулснаар хуурамч анхааруулга (false positive) гарах магадлалыг эрс бууруулжээ.\n\nИлэрсэн алдаануудад засварын патч болон репро тестүүдийг автоматаар бэлтгэж, инженерийн багийн хяналтаар оруулдаг. Хөгжүүлэгчид Bugzilla болон код хяналтын санал хүсэлтээр агентуудын зааврыг тасралтгүй сайжруулж байгаа тул энэ арга барил нь томоохон системүүдийн автомат код шинжилгээний ирээдүйн чиг хандлагыг харуулж байна.",
+ "published": "2026-12-11T00:00:00Z",
+ "added": "2026-12-11T18:00:57Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}
