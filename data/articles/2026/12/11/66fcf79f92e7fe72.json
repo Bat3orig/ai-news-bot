@@ -1,0 +1,17 @@
+{
+ "id": "66fcf79f92e7fe72",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/mac-agent-performance/",
+ "image": "https://images.flaviocopes.com/mac-agent-file-churn/og.jpg?v=354b3e24",
+ "title": "How to make your Mac faster for agentic engineering",
+ "summary_en": "Find what slows down your Mac during coding agent runs, then tune parallel jobs, tests, dev servers, containers, and Spotlight.",
+ "title_mn": "AI инженерчлэл хийхэд Mac компьютерийнхээ хурдыг хэрхэн сайжруулах вэ?",
+ "summary_mn": "Кодинг агент болон хөгжүүлэлтийн хэрэгслүүдийг зэрэг ашиглахад Mac компьютер удааширдаг. CPU, диск болон санах ойн ачааллыг багасгаж, агентын ажлыг хурдасгах аргуудыг авч үзнэ.",
+ "body_mn": "Хиймэл оюун ухааны кодинг агентуудыг ашиглах үед таны Mac нэгэн зэрэг код хөрвүүлэх, тест ажиллуулах, файлуудыг индексийг шалгах зэрэг олон үйлдэл хийж удааширдаг. Энэ үед Activity Monitor ашиглан аль процесс CPU болон санах ойг хэт их ашиглаж байгааг шалгах хэрэгтэй.\n\nТест ажиллуулах явцдаа агентуудын worker болон утаснуудын тоог хязгаарлах нь системийн ачааллыг эрс бууруулна. Жишээ нь, Playwright тест ажиллуулахдаа --workers=1 тушаалыг ашиглан нэг удаад нэг л ажил гүйцэтгүүлэх нь агентад алдааг илүү хурдан олж засварлах боломж олгоно.\n\nТүүнчлэн олон агентууд нэг хөгжүүлэлтийн сервер (dev server) дуудаж байгаа эсэхийг шалгаарай. Docker болон виртуал орчин ашиглаж буй тохиолдолд өгөгдлийг Docker-ийн удирддаг волюмд хадгалах нь macOS болон виртуал орчны хоорондох файлын бичилтийг хурдасгана.",
+ "published": "2026-12-11T11:42:00Z",
+ "added": "2026-12-11T12:01:02Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
