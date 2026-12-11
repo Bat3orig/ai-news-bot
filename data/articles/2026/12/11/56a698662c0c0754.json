@@ -1,0 +1,17 @@
+{
+ "id": "56a698662c0c0754",
+ "subtopic": "qwen",
+ "source": "Qwen (Google News)",
+ "source_label": "igor´sLAB",
+ "url": "https://www.igorslab.de/en/alibaba-qwen-4-offloads-20-billion-parameters-to-ssd-or-ram/",
+ "image": "https://www.igorslab.de/wp-content/uploads/2026/12/Grafikkarte_-RAM-und-SSD-im-Datenfluss-3.jpg",
+ "title": "Alibaba Qwen 4 offloads 20 billion model parameters to SSD or RAM, reducing GPU memory requirements",
+ "summary_en": "Qwen4-35B-A3B can offload its 20 billion N-gram parameters to RAM or SSD, freeing up more GPU memory for model computation.",
+ "title_mn": "Alibaba Qwen 4 загвар нь 20 тэрбум параметрийг SSD эсвэл RAM руу шилжүүлжээ",
+ "summary_mn": "Alibaba компани Qwen4-35B-A3B загвартаа 20 тэрбум N-gram хайлт болон MTP параметрүүдийг системд эсвэл SSD дээр хадгалах боломжийг шийджээ. Энэ нь GPU санах ойн ачааллыг эрс багасгаж, локал төхөөрөмж дээр ажиллуулах боломжийг бүрдүүлж байна.",
+ "body_mn": "Alibaba компани саяхан танилцуулсан Qwen4-35B-A3B загвартаа шинэлэг архитектур нэвтрүүлж, загварын зарим хэсгийг GPU-ийн хурдан санах ойноос гадна SSD болон системийн RAM дээр байрлуулах боломжтой болгожээ. Уг загвар нь номинал хувьд 57 тэрбум орчим параметртэй боловч нэг token боловсруулахад үндсэн 35 тэрбум параметрээс ердөө 3 тэрбум нь идэвхждэг байна.\n\nТехнологийн хувьд хамгийн сонирхолтой хэсэг нь 20 тэрбум параметртэй N-gram embedding хүснэгт бөгөөд энэ нь дараалсан token-уудын хослолыг ашиглан тоон утгуудыг сэргээдэг. Бүх параметрүүдийг графика санах ойд байнгын байлгахын оронд энэхүү хайлтын хүснэгтийг удаан санах ой руу буулгах боломжтой болсноор VRAM-ийн хэрэгцээг эрс бууруулж байгаа юм.\n\nЭнэхүү загвар нь Apache-2.0 лицензээр нээлттэй гарсан бөгөөд llama.cpp болон локал AI орчны бусад хэрэгслүүдээр дэмжигдэж эхэлжээ. Хэдийгээр PCIe 5.0 SSD нь GPU санах ойг бүрэн орлож чадахгүй ч програм хангамжийн оновчлолын ачаар хөгжүүлэгчид өөрсдийн компьютер дээрээ томоохон хэмжээний open-weight загварыг туршиж үзэх боломжтой болж байна.",
+ "published": "2026-12-10T05:00:00Z",
+ "added": "2026-12-11T05:00:55Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}
