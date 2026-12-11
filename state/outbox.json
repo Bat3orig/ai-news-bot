@@ -518,5 +518,25 @@
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 5
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "8b4581cfaa89b1f1",
+   "subtopic": "vercel-cloud",
+   "source": "Vercel",
+   "source_label": "Vercel",
+   "url": "https://vercel.com/changelog/two-factor-authentication-required-for-all-vercel-accounts-by-january-20-2027",
+   "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/1SFyXbpK1wuSVTBlpAmfmL/d25ba1a3149a6d2c0412bffd76f943de/image__69_.png",
+   "title": "Two-factor authentication required for all Vercel accounts by January 20, 2027",
+   "summary_en": "Starting January 20, 2027, every Vercel account must enable two-factor authentication (2FA). Using 2FA significantly improves your account security and drastically reduces the chance of account takeover. We will implement the requirement in stages ahead of the deadline, starting with Enterprise teams, and we will notify accounts by email and in the dashboard when it takes effect. Once the requirement applies to your account, you will need to set up an authenticator app before you can continue using the Vercel dashboard, CLI, or API. We recommend setting up 2FA now to avoid any interruption…",
+   "title_mn": "Vercel бүх хэрэглэгчдээс 2FA тохируулахыг 2027 оны 1-р сар гэхэд шаардана",
+   "summary_mn": "Vercel платформын бүх хэрэглэгчид 2027 оны 1-р сарын 20 гэхэд хоёр шатлалт баталгаажуулалт (2FA) заавал идэвхжүүлэх шаардлагатай боллоо. Тохируулаагүй тохиолдолд dashboard, CLI болон API хандалт хязгаарлагдана.",
+   "body_mn": "Vercel платформ хэрэглэгчийн бүртгэлийн аюулгүй байдлыг сайжруулах, халдалтыг бууруулах зорилгоор хоёр шатлалт баталгаажуулалтыг (2FA) заавал идэвхжүүлэх шийдвэр гаргаснаа зарлалаа. Уг шаардлага нь 2027 оны 1-р сарын 20 гэхэд бүх төрлийн хэрэглэгчийн хувьд бүрэн хэрэгжиж дуусах бөгөөд эхний ээлжид Enterprise багуудаас эхлэн шат дараатай нэвтрүүлнэ.\n\nШаардлага хэрэгжиж эхэлсний дараа authenticator апп тохируулаагүй хэрэглэгчид Vercel-ийн dashboard, CLI болон API-д хандах боломжгүй болох юм. Тиймээс хандалтын саатал үүсэхээс сэргийлж хөгжүүлэгчдийг Authentication settings хэсгээр орон баталгаажуулалтыг урьдчилан идэвхжүүлэхийг зөвлөж байна.\n\nБагийн админууд одооноос эхлэн гишүүдийнхээ 2FA төлөвийг шалгаж, багийн түвшинд заавал идэвхжүүлэх тохиргоо хийх боломжтой. Мөн CI/CD пайплайн болон автоматжуулалтын скриптэд personal access token нь ашиглагдаж буй аккаунтуудад 2FA идэвхжсэн эсэхийг Security Dashboard дээрээс хянах шаардлагатайг сануулжээ.",
+   "published": "2026-12-11T00:00:00Z",
+   "added": "2026-12-11T22:00:58Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 3
+  }
  }
 ]
