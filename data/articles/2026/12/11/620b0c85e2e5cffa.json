@@ -1,0 +1,17 @@
+{
+ "id": "620b0c85e2e5cffa",
+ "subtopic": "gh-rust",
+ "source": "GitHub Trending Rust",
+ "source_label": "GitHub Trending Rust",
+ "url": "https://github.com/ai-dynamo/dynamo",
+ "image": "https://opengraph.githubassets.com/a640cd0a823ad280fb067f18d0d1f5d792c335a64091860d4d5ff4569fbec60a/ai-dynamo/dynamo",
+ "title": "ai-dynamo/dynamo",
+ "summary_en": "A Datacenter Scale Distributed Inference Serving Framework https://docs.nvidia.com/dynamo/latest | Docs | Roadmap | Recipes | Examples | Containers | Digest | Design Proposals | How to Contribute | Slack | English | 简体中文 Dynamo The open-source, datacenter-scale inference stack. Dynamo is the orchestration layer above inference engines — it doesn't replace SGLang, TensorRT-LLM, or vLLM, it turns them into a coordinated multi-node inference system. Disaggregated serving, intelligent routing, multi-tier KV caching, and automatic scaling work together to maximize throughput and minimize latency…",
+ "title_mn": "dynamo: Olon GPU-д тархсан LLM inference-ийн Rust-оор бичсэн orchestration layer",
+ "summary_mn": "NVIDIA-гийн нээлттэй эхийн Dynamo нь SGLang, TensorRT-LLM, vLLM-г олон node дээр нэгтгэж, disaggregated serving, KV cache, routing зэргийг удирддаг. OpenAI-д нийцсэн API санал болгодог.",
+ "body_mn": "Dynamo бол datacenter хэмжээний нээлттэй эхийн inference stack юм. Энэ нь inference engine-ийг солихгүй, харин тэднийг олон node дээр зохицуулалттай системд холбодог. SGLang, TensorRT-LLM, vLLM-тэй ажиллана.\n\nГол боломжууд нь disaggregated serving, ухаалаг routing, олон түвшний KV caching, автомат scaling юм. Frontend нь OpenAI-д нийцсэн API ашиглана, /openapi.json-оор OpenAPI 3 spec гаргана.\n\nRust-ээр гүйцэтгэлийг, Python-оор өргөтгөлийг хангана. Kubernetes дээр CRD-ээр, Slurm болон etcd/NATS JetStream-тэй ажиллах горимтой. Амазон EKS, Google GKE, Azure AKS-д гарын авлагатай.\n\nНэг GPU дээр нэг загвар ажиллуулдаг бол энэ нь шаардлагагүй гэдгийг зохиогчид шууд хэлдэг. Харин олон GPU, олон node дээр том LLM ажиллуулах хэрэгцээтэй хүмүүст чухал хэрэгсэл юм.",
+ "published": "2026-12-11T17:01:01Z",
+ "added": "2026-12-11T17:01:01Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}

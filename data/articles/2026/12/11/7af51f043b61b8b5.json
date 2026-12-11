@@ -1,0 +1,17 @@
+{
+ "id": "7af51f043b61b8b5",
+ "subtopic": "gh-python",
+ "source": "GitHub Trending Python",
+ "source_label": "GitHub Trending Python",
+ "url": "https://github.com/MervinPraison/PraisonAI",
+ "image": "https://opengraph.githubassets.com/f2914972b30477c11cc31e570c5950236d3777a06214cb3be585756ea41bca2b/MervinPraison/PraisonAI",
+ "title": "MervinPraison/PraisonAI",
+ "summary_en": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline. https://praison.ai PraisonAI AI agents that run on your own computers, even fully offline. 2M+ downloads · 9.3K stars · 600+ releases in the last year · 80+ contributors · MIT Private AI (early access) Private AI that earns trust one task at a time. Each task moves to your own AI only after it passes a test. If quality slips, it moves back automatically, and every step is recorded for regulators. For banks, insurers and hospitals. How…",
+ "title_mn": "PraisonAI: Өөрийн компьютер дээр, офлайн ч ажиллах AI agent framework",
+ "summary_mn": "PraisonAI нь Ollama, vLLM, LM Studio зэрэг локал моделиор офлайнаар ажилладаг AI agent framework юм. Харилцаа, харилцах мэдээлэл компьютерээс гарахгүй.",
+ "body_mn": "PraisonAI бол өөрийн компьютер дээр ажиллах AI agent framework юм. pip install praisonai-ээр суулгаад, Ollama дээрх Llama 3.2 загвараар API key-гүйгээр агент ажиллуулж болно. Суулгасны дараа агент интернэтгүйгээр ажиллана.\n\nFramework нь харьцуулж буй давхарга: role ба заавар, контекст удирдлага, harness (алхам хязгаар, төсвийн хязгаар, давталтын илрүүлэлт), graph хэлбэрийн AgentFlow гэсэн үндсэн хэсгүүдтэй. AgentFlow-г YAML-аар ч бичиж болно.\n\nМөн tools_run_on= параметрээр ажлын хэсгийг богино хугацааны cloud sandbox дээр ажиллуулж, локал CPU-г хэмнэх боломжтой. Sandbox бүр idle үед автоматаар унтардаг.\n\nMIT лицензтэй, 9.3K од гаруй. Хөгжүүлэгчдэд локал агент хийх, нууцлал чухал системд хэрэгтэй.",
+ "published": "2026-12-11T17:01:01Z",
+ "added": "2026-12-11T17:01:01Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}

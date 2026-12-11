@@ -1,0 +1,17 @@
+{
+ "id": "b321d228efd2bc14",
+ "subtopic": "gh-js",
+ "source": "GitHub Trending TypeScript",
+ "source_label": "GitHub Trending TypeScript",
+ "url": "https://github.com/garrytan/gstack",
+ "image": "https://opengraph.githubassets.com/f640e84e6580bb754f4379587c81399d9b8218757507da146df9dba4b53188b5/garrytan/gstack",
+ "title": "garrytan/gstack",
+ "summary_en": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents. gstack gstack: ship agent-written code you can trust. Review that catches blocking bugs, a guard that catches destructive commands, and a PR that carries its own evidence. gstack tests itself in public against the same model running without it, and deletes the skills that lose. Inside Claude Code, Codex CLI ( $ mentions), and other coding agents, gstack gives you slash-command roles: /office-hours pushes back on your idea, /review…",
+ "title_mn": "gstack: Claude Code болон Codex-д зориулсан агент ролийн slash-команд багц",
+ "summary_mn": "gstack нь Claude Code, Codex CLI зэрэг кодын агентуудад /review, /qa, /gstack-ship гэх мэт slash-командаар ажиллах ролийн багц юм. Үнэгүй, MIT лицензтэй бөгөөд PR нээхээс өмнө кодыг шалгана.",
+ "body_mn": "gstack бол AI кодын агентуудад зориулсан ролийн багц юм. Claude Code болон Codex CLI дотор /office-hours, /review, /qa, /gstack-ship гэх мэт slash-командуудаар идэвхждэг. /review нь таны diff дэх production алдааг олж, /qa нь бодит браузерт тест хийдэг.\n\nТөслийн зохиогч нь гэрээт хэлбэрээр тестээ нийтэд харуулж, ижил загварыг gstack-гүйгээр ажиллуулсантай харьцуулдаг. Ашиггүй болсон skill-үүдийг устгадаг гэж мэдэгдсэн, жишээлбэл /investigate болон /cso-г хасчээ.\n\nСуулгахдаа Git болон Bun v1.4.2+ шаардлагатай, Windows дээр Node.js хэрэгтэй. Claude Code-ийн plugin маркетплэйсээр мөн суулгаж болно. Capy Drive-тэй хамт ашиглах зориулалттай суулгагч ч бий.\n\nХөгжүүлэгчдэд хамгийн их хэрэг болох зүйл бол агентын бичсэн кодыг PR нээхээс өмнө автоматаар шалгах урсгал юм.'",
+ "published": "2026-12-11T17:01:01Z",
+ "added": "2026-12-11T17:01:01Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}
