@@ -478,5 +478,25 @@
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "7311dc095c7e72b4",
+   "subtopic": "vibe-coding",
+   "source": "Flavio Copes",
+   "source_label": "Flavio Copes",
+   "url": "https://flaviocopes.com/gpt-6-3-astra/",
+   "image": "https://images.flaviocopes.com/gpt-6-3-astra/og.jpg?v=2aca580c",
+   "title": "A deep dive into GPT-6.3 Astra",
+   "summary_en": "Hands-on with OpenAI's GPT-6.3 Astra: native video+audio bug hunting, a Swift-to-Rust migration, a Web Audio drum machine showdown, 5 canonical benchmarks, pricing, and persistent mode.",
+   "title_mn": "GPT-6.3 Astra ашиглан дэлгэцийн бичлэгээс алдаа оношлох практик арга",
+   "summary_mn": "Шинээр гарсан GPT-6.3 Astra загварын дуу болон дүрс зэрэг боловсруулах чадварыг хөгжүүлэлтэд хэрхэн ашиглах туршилтыг хуваалцжээ. Дэлгэцийн бичлэг болон дуут тайлбарыг загварт өгснөөр 400 миллисекунд анивчсан UI алдааг амжилттай илрүүлсэн байна.",
+   "body_mn": "Шинээр гарсан GPT-6.3 Astra загвар нь өмнөх GPT-6.2 Astra-тай ижил үнэтэй ($8 input, $40 output) боловч 25% хурдан ажиллагаа, 1 сая гаруй токены контекст цонх болон аудио, видеог нэгэн зэрэг шинжлэх чадвартай болжээ. Ялангуяа програм хангамжийн бодит алдааг илрүүлэх тал дээр шинэ боломжууд нээгдэж байна.\n\nПрактик туршилтаар дэлгэцийн бичлэг хийх явцад ердөө 400 миллисекундийн хугацаанд гарч алга болсон улаан toast мэдэгдэл болон дуут тайлбар бүхий 12 секундийн бичлэгийг Responses API-д өгсөн байна. GPT-6.3 Astra нь видеоны мета-өгөгдлийг шалгаж, дуу чимээ гарсан хэсэг рүү video_read дуудлагаар фокуслан алдааны код, үнийн огцом өсөлтийг 26 секундийн дотор алдаагүй тодорхойлж чаджээ.\n\nХөгжүүлэгчид өөрсдийн vibe-coding ажлын урсгалдаа дэлгэцийн бичлэг (screen recording) болон дуут тайлбарыг шууд загварт оруулж, түр зуур гарч алга болдог UI болон үйл ажиллагааны алдааг секундийн нарийвчлалтайгаар барьж оношлох боломжтой болж байна.",
+   "published": "2026-12-11T20:00:00Z",
+   "added": "2026-12-11T21:00:57Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 4
+  }
  }
 ]
