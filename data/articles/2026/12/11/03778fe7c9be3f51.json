@@ -1,0 +1,17 @@
+{
+ "id": "03778fe7c9be3f51",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/gemini-transcribe/",
+ "image": "https://images.flaviocopes.com/gemini-transcribe/og.jpg?v=afe708b5",
+ "title": "Testing Gemini Transcribe 1 and Gemini Transcribe Live 1 on real recordings",
+ "summary_en": "I ran Google's new speech-to-text models on a 5-minute video of me talking and a 9-minute two-host podcast: word error rates, speaker labels, custom vocabulary, live latency on 8 kHz phone audio, costs and the code.",
+ "title_mn": "Google-ийн шинэ Gemini Transcribe загваруудыг практикт туршсан үр дүн",
+ "summary_mn": "Google-ийн Gemini Transcribe 1 болон Transcribe Live 1 загваруудыг бодит аудио болон дуудлагын бичлэг дээр туршсан туршилтын үр дүн гарлаа.",
+ "body_mn": "Google компани аудио бичлэг хөрвүүлэхэд зориулсан gemini-transcribe-1 болон бодит цагийн яриаг бичих gemini-transcribe-live-1 загваруудаа гаргасан бөгөөд эдгээр нь өмнөх хувилбаруудаасаа хямд өртөгтэй төдийгүй 1,000 хүртэлх тусгай нэр томьёог бүртгэх боломж олгодог болжээ.\n\nТуршилтаар хоёр шинэ загварыг техник нэр томьёо ихтэй видео бичлэг болон шуугиантай утасны дуудлагын хэлбэрт хөрвүүлсэн 8 kHz чанартай бичлэг дээр шалгасан байна. Хөгжүүлэгчид үүнийг туршихын тулд Node.js дээр @google/genai сангийн interactions.create() аргыг v1beta хувилбараар дуудаж ямар нэг нэмэлт prompt шаардахгүйгээр шууд аудио файлаа илгээн үр дүнг авах боломжтой.\n\nҮр дүнгээс харахад шинэ Transcribe 1 загвар нь үгийн алдааны хувь (WER) багатай, өмнөх хувилбаруудаас нэр томьёо болон нийлмэл үгсийг алдаагүй танихдаа илүү сайн болох нь батлагдсан байна. Аудио нь бүхэлдээ бэлэн байгаа үед Transcribe 1-ийг, харин дуут агент зэрэг шууд дамжуулах шийдэлд Transcribe Live 1-ийг ашиглахыг зөвлөж байна.",
+ "published": "2026-12-11T09:20:00Z",
+ "added": "2026-12-11T09:30:50Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}
