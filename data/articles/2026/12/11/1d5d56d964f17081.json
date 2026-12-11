@@ -1,0 +1,17 @@
+{
+ "id": "1d5d56d964f17081",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/mcp-observability/",
+ "image": "https://images.flaviocopes.com/mcp-observability/og.jpg?v=863e5e86",
+ "title": "How to monitor an MCP server with OpenTelemetry",
+ "summary_en": "Why HTTP monitoring hides failing MCP tool calls, how to trace them with OpenTelemetry in TypeScript, and how Vercel, Sentry, and Grafana compare.",
+ "title_mn": "MCP серверийг OpenTelemetry ашиглан хэрхэн хянах вэ?",
+ "summary_mn": "MCP сервер дээрх алдаа HTTP 200 OK хариу буцаадаг тул эвдэрсэн хэрэгслүүдийг OpenTelemetry ашиглан бодитоор хянах аргатай танилцаарай.",
+ "body_mn": "Алсын MCP (Model Context Protocol) сервер ажиллуулахад ердийн HTTP хяналт хангалтгүй байдаг. Учир нь багаж дээр алдаа гарсан ч MCP нь JSON-RPC биед \"isError\": true гэсэн төлөвтэйгээр HTTP 200 OK хариу буцаадаг тул ажиллах хугацааны хяналт ногоон хэвээр үлдэж, агент эвдэрсэн багажийг давтан дууддаг.\n\nЭнэхүү харанхуй цэгийг арилгахын тулд стандарт OpenTelemetry спануудыг ашиглан MCP серверээ хэмжиж, Jaeger, Grafana, Vercel зэрэг дурын OTLP бэкенд рүү лог илгээх боломжтой. Жишээлбэл, TypeScript дээр суурилсан Streamable HTTP MCP сервер үүсгэж, server спан болон gen_ai.tool.name атрибутуудыг тохируулснаар ямар багаж ямар хугацаанд ажилласныг нарийн хянах боломж бүрдэнэ.\n\nҮйлдвэрлэлийн орчинд ажиллах үед санамсаргүй багажийн нэрс болон нууц өгөгдөл бүхий түүхий аргументуудыг спан руу шууд холбохоос зайлсхийх хэрэгтэй. Ингэснээр хөгжүүлэгчид агентуудынхаа гүйцэтгэлийг бодитойгоор хянаж, гарч буй алдааг цаг алдалгүй олж засварлах боломжтой болно.",
+ "published": "2026-12-11T11:00:00Z",
+ "added": "2026-12-11T11:30:53Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
