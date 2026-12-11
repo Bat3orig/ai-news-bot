@@ -1,0 +1,17 @@
+{
+ "id": "c16f636627053892",
+ "subtopic": "openai",
+ "source": "Hacker News",
+ "source_label": "Hacker News",
+ "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+ "image": "https://cdn.sanity.io/images/6vfeftx9/articles/8ec1e50ce3c3d25aa8989ebe5f5ea73a0672a584-1254x1254.png?w=1200&auto=format",
+ "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+ "summary_en": "Article URL: https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence Comments URL: https://news.ycombinator.com/item?id=50859326 Points: 113 # Comments: 40",
+ "title_mn": "GPT-6.3 Astra: Claude Fable 5.2-оос 4 дахин хямд өртөгтэй бенчмаркийн үр дүн гарлаа",
+ "summary_mn": "Artificial Analysis-ийн үнэлгээгээр GPT-6.3 Astra нь Claude Fable 5.2-оос ердөө 1 оноогоор дутаж, харин даалгавар гүйцэтгэх зардлын хувьд 4 дахин хямд гарчээ. Мөн шинэ 'persistent reasoning' горим нэмэгдсэн байна.",
+ "body_mn": "Artificial Analysis байгууллага OpenAI-ийн шинэ GPT-6.3 Astra загварын нарийвчилсан бенчмарк үр дүнг нийтэллээ. Тус загвар нь Intelligence Index дээр 64 оноо авч, тэргүүлэгч Claude Fable 5.2-оос (65 оноо) ердөө нэгхэн онооны зөрүүтэйгээр 2-р байранд бичигдсэн бол Gemini 4 Neon-ийг (62 оноо) ардаа орхижээ.\n\nХамгийн чухал үзүүлэлт нь зардал бөгөөд GPT-6.3 Astra нь Intelligence Index-ийн нэг даалгаврыг хамгийн дээд хүчин чадлаар гүйцэтгэхэд 6.13 ам.доллар зарцуулж байгаа нь Claude Fable 5.2-ын 26.54 ам.доллароос даруй 4 дахин хямд, ойролцоогоор 6 дахин цөөн output токен ашиглаж байна. Хөгжүүлэгчдэд зориулсан код бичих FrontierCode-AA 2.0 тестэд 48% авсан нь Claude Fable 5.2-оос ердөө 1 хувиар дутуу үзүүлэлт юм.\n\nТүүнчлэн уг хувилбарт тодорхой түвшний оронд даалгаврыг 24 цаг хүртэл хугацаанд тасралтгүй тунгаан бодох \"persistent reasoning\" горим нэмэгдсэн байна. Гэвч сул талууд бас ажиглагдсан бөгөөд загварын AA-Omniscience дэх хий үзэгдэл (hallucination) үүсгэх түвшин 64% болж нэмэгдсэн нь тодорхойгүй асуултад татгалзахын оронд итгэлтэйгээр буруу хариулах хандлага ихэссэнтэй холбоотой ажээ.",
+ "published": "2026-12-11T21:12:51Z",
+ "added": "2026-12-11T23:30:55Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}
