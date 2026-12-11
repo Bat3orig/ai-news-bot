@@ -1,0 +1,17 @@
+{
+ "id": "223042fbca70f055",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/gemini-3-8-flash-tts/",
+ "image": "https://images.flaviocopes.com/gemini-3-8-flash-tts/og.jpg?v=e9c67ba2",
+ "title": "Gemini 3.8 Flash TTS: generating realistic speech with the Gemini API",
+ "summary_en": "How to use Gemini 3.8 Flash TTS through the Gemini API: single-speaker and multi-speaker scripts, style tags, backchannels, voice design, remixing, replication, streaming PCM, and real latency and cost benchmarks.",
+ "title_mn": "Gemini 3.8 Flash TTS: Gemini API ашиглан дуу хоолой үүсгэх заавар",
+ "summary_mn": "Gemini 3.8 Flash TTS загварыг Interactions API-аар дамжуулан бодит төслүүдэд хэрхэн ашиглах практик гарын авлага гарлаа. Энэхүү загвар нь эмоцитой унших, тусгай дууны эффект оруулах болон шууд WAV формат гаргах боломжтой.",
+ "body_mn": "Хөгжүүлэгч Флавио Копес Google-ийн gemini-3.8-flash-tts загварыг ашиглан өдөр тутмын автомат подкаст бэлтгэдэг туршлагаасаа хуваалцаж, уг загварыг код дотроос хэрхэн удирдах нарийвчилсан зааврыг танилцууллаа. gemini-3.8-flash-tts нь 130 хэл дэмждэг, урт текстийг тогтвортой, өндөр жүжиглэлттэй уншдаг бол илүү хурдан gemini-3.8-flash-lite-tts хувилбар нь 101 хэл дэмждэг байна.\n\nУг загваруудыг ашиглахдаа POST /v1beta/interactions эндпойнтыг дуудах шаардлагатай бөгөөд хамгийн сүүлийн үеийн Google GenAI SDK-д apiVersion: 'v1beta' гэж зааж өгөх ёстой. Мөн текстийн талбарыг загвар шууд үгчлэн уншдаг тул жүжиглэлтийн заавар, тусгай үйлдэл (жишээ нь, санаа алдах, онцлон дуудах) болон унших текстийг зөв бүтэцтэй салгаж өгөх шаардлагатай.\n\nӨмнөх туршилтын TTS загварууд зөвхөн толгойгүй PCM өгөгдөл буцаадаг байсан бол Gemini 3.8 нь шууд 24 kHz моно WAV файлыг стандарт толгойтойгоор үүсгэдэг тул нэмэлт боловсруулалтгүйгээр шууд дискэнд хадгалах боломжтой. Төлбөрийн хувьд нэг секунд аудио тутамд 25 токен тооцогддог нь зардлыг урьдчилан таамаглахад тусална. Туршиж үзэхийг хүсвэл Node.js дээр @google/genai, Python дээр google-genai санг суулгаад шууд дуудах боломжтой.",
+ "published": "2026-12-11T08:00:00Z",
+ "added": "2026-12-11T08:30:51Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}
