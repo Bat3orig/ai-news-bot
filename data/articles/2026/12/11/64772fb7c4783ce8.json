@@ -1,0 +1,17 @@
+{
+ "id": "64772fb7c4783ce8",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/logfire",
+ "image": "https://opengraph.githubassets.com/1/pydantic/logfire",
+ "title": "Observability for Python apps, built on OpenTelemetry with SQL querying",
+ "summary_en": "You've got tracing set up, maybe some metrics and logs flowing in, and then someone asks a simple question: \"How long did that endpoint take for users on the free tier last Tuesday?\" Suddenly you're clicking through dashboards, wrestling with a query language you use once a quarter, and wondering wh... GitHub Repository: https://github.com/pydantic/logfire",
+ "title_mn": "Pydantic Logfire: OpenTelemetry болон SQL дээр суурилсан Python ажиглалтын хэрэгсэл",
+ "summary_mn": "Pydantic багийн бүтээсэн Logfire нь Python аппликейшнд зориулсан, OpenTelemetry стандартад суурилсан бөгөөд өгөгдлөө стандарт SQL хэлээр шүүж харах боломжтой ажиглалтын платформ юм.",
+ "body_mn": "Python хөгжүүлэгчдэд зориулсан шинэ үеийн ажиглалтын платформ болох Pydantic Logfire нь traces, metrics, logs зэрэг OpenTelemetry өгөгдлийг цуглуулж, түүнийгээ төвөгтэй тусгай хэлээр биш стандарт SQL ашиглан шүүж харах боломжийг олгодог.\n\nЭнэхүү хэрэгсэл нь Pydantic валидацийн загваруудтай нягт уялдаатай ажилладаг ба Python объект, эвент гогцооны телеметр зэргийг маш тодорхой харуулдаг. Суулгах болон тохируулах явц нь маш хялбар бөгөөд програмын код дотор logfire.configure() гэж дуудаад л ажиллаж эхэлнэ.\n\nСервер талын код нь хаалттай эх сурвалжтай хэдий ч Python SDK болон баримтжуулалт нь нээлттэй бөгөөд хөгжүүлэгчдэд аппликейшнийхээ гүйцэтгэлийг хянах хүчирхэг бөгөөд ойлгомжтой орчныг бүрдүүлж өгдөг.",
+ "published": "2026-12-11T18:43:20Z",
+ "added": "2026-12-11T20:01:11Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

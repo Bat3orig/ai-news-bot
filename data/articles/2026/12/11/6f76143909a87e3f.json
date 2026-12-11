@@ -1,0 +1,17 @@
+{
+ "id": "6f76143909a87e3f",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/llm-asm",
+ "image": "https://opengraph.githubassets.com/1/alesha-pro/llm.asm",
+ "title": "A 35B model running bare metal on an RTX 3090, no Linux or CUDA",
+ "summary_en": "You've probably spent more time than you'd like debugging CUDA version mismatches, kernel modules, or a Python environment that broke overnight. What if the entire stack between the silicon and the model just... wasn't there? That's the premise behind `llm.asm`, a project that boots straight onto an... GitHub Repository: https://github.com/alesha-pro/llm.asm",
+ "title_mn": "llm.asm: Linux болон CUDA шаардалгүйгээр шууд ажилладаг 35B загварын Ring-0 OS",
+ "summary_mn": "RTX 3090 график карт дээр Linux болон CUDA ашиглалгүйгээр шууд UEFI-аас ачаалж Qwen4-35B-A3B загварыг ажиллуулдаг x86-64 NASM ассемблер хэлээр бичигдсэн хувьсгалт төсөл.",
+ "body_mn": "Орчин үеийн хиймэл оюун ухааны стек маш олон давхарга, хамааралтай болсон үед llm.asm төсөл нь эдгээр бүх шаардлагыг үгүйсгэж, шууд техник хангамж дээр ажиллах боломжийг харуулж байна. Энэ нь ямар ч Linux үйлдлийн систем, CUDA болон NVIDIA драйвергүйгээр RTX 3090 карт дээр шууд ажилладаг Ring-0 AI үйлдлийн систем болон GPU дүгнэлтийн хөдөлгүүр юм.\n\nЭнэхүү төсөл нь NASM ассемблер хэл болон NVIDIA Ampere SASS руу гараар хөрвүүлсэн GPU цөмүүдийг ашигладаг. Qwen4-35B-A3B MoE загварыг 64K контексттэйгээр нэг ширхэг RTX 3090 картын 22 GB VRAM багтааж, секундийг 149 token хурдтайгаар ажиллуулдаг байна. Мөн дотроо жижиг C хэлний хөрвүүлэгч болон RAM файлын системтэй тул загвар нь өөрийнхөө ажиллаж буй орчинд програмыг шууд бичиж, хөрвүүлэн ажиллах чадвартай.\n\nЯмар ч гадаад хамаарал буюу zero-dependency зарчмаар бүтээгдсэн нь AI болон системийн програм хангамжийн хөгжүүлэгчдэд GPU-ийн дотоод ажиллагааг гүнзгий ойлгоход гайхалтай жишээ болж байна. GitHub дээрх эх кодоос дэлгэрэнгүйг судлах боломжтой.",
+ "published": "2026-12-11T18:41:19Z",
+ "added": "2026-12-11T20:01:11Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}

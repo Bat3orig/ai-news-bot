@@ -1,0 +1,17 @@
+{
+ "id": "5e49e9db30561d81",
+ "subtopic": "ai-devtools",
+ "source": "anthropics/claude-code",
+ "source_label": "anthropics/claude-code",
+ "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+ "image": "https://opengraph.githubassets.com/1474e4cc0c21ce896a54633b88177a7932d9b1c29f01b333d8d3f1f208b01c8d/anthropics/claude-code/releases/tag/v2.1.346",
+ "title": "claude-code v2.1.346",
+ "summary_en": "What's changed Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project Added a warning to claude plugin uninstall and /plugin when a plugin's saved options or secrets may not have been deleted, with what to do next Added OTEL_LOG_SYSTEM_PROMPTS , which puts custom and appended system prompts on OpenTelemetry trace spans in terminal and SDK sessions; off by default Added error.type , request settings and tool names to OpenTelemetry spans. Failed turns now have the status error, so check dashboards and alerts that…",
+ "title_mn": "claude-code v2.1.346 хувилбар шинэ боломж болон алдаа засвартайгаар гарлаа",
+ "summary_mn": "Anthropic компани Claude Code хэрэгслийн v2.1.346 хувилбарыг гаргаж, macOS систем дэх sandbox тохиргоо, OpenTelemetry трасс болон олон алдааг заслаа.",
+ "body_mn": "Anthropic компани өөрийн Claude Code хэрэгслийн шинэ буюу v2.1.346 хувилбарыг албан ёсоор гаргалаа. Энэхүү хувилбарт macOS хэрэглэгчдэд зориулсан sandbox.allowNewRepositories тохиргоог нэмсэн бөгөөд үүний тусламжтайгаар хаалттай орчин дахь команд клони хийх эсвэл шинэ git репозитор үүсгэх боломжтой болжээ.\n\nМөн OpenTelemetry интеграцчилалд OTEL_LOG_SYSTEM_PROMPTS тохиргоог оруулж, алдааны төрөл болон хэрэгслийн нэрсийг хянах боломжийг бүрдүүлсэн байна. Түүнчлэн урт яриа үед гардаг Prompt is too long алдаа, background сесс устгах үеийн гажиг зэрэг хөгжүүлэгчдийн анхаардаг олон чухал алдааг засжээ.",
+ "published": "2026-12-11T19:54:56Z",
+ "added": "2026-12-11T20:01:11Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

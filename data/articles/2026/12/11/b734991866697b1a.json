@@ -1,0 +1,17 @@
+{
+ "id": "b734991866697b1a",
+ "subtopic": "ai-devtools",
+ "source": "openai/openai-python",
+ "source_label": "openai/openai-python",
+ "url": "https://github.com/openai/openai-python/releases/tag/v3.67.0",
+ "image": "https://opengraph.githubassets.com/2ade66cf7b8def9cfa174867502e6ccaeedec4336fb92cdc508a77c587798847/openai/openai-python/releases/tag/v3.67.0",
+ "title": "openai-python v3.67.0",
+ "summary_en": "3.67.0 (2026-12-11) Features api: add GPT-6.3 Astra to Responses and Chat Completions ( ecdc740 ) api: add hosted and client-side video reads ( ecdc740 ) api: add organization and project text watermarking settings ( #4398 ) ( 9a64cf7 ) api: add persistent reasoning and clock tools to Responses ( ecdc740 ) api: add Responses audio inputs and WebSocket audio buffering ( ecdc740 ) api: add three Healthcare models for Responses ( ecdc740 ) api: expose image model IDs in responses ( #4391 ) ( 5c20f8b ) Chores api: clarify invite roles and image context compression ( #4390 ) ( 2441cae ) api: fix…",
+ "title_mn": "openai-python v3.67.0: GPT-6.3 Astra болон шинэ боломжууд нэмэгдлээ",
+ "summary_mn": "OpenAI Python сангийн v3.67.0 хувилбар гарч, GPT-6.3 Astra загвар, видео унших чадвар болон байнгын дүгнэлт хийх хэрэгслүүдийг дэмждэг боллоо.",
+ "body_mn": "OpenAI-н Python хөгжүүлэлтийн сангийн v3.67.0 хувилбар шинээр гарч, хөгжүүлэгчдэд олон чухал шинэ боломжуудыг санал болгож байна. Энэхүү шинэчлэлтээр Responses болон Chat Completions API-уудад шинэ GPT-6.3 Astra загварыг нэмсэн нь хамгийн гол онцлог юм.\n\nМөн зохион байгуулалт болон төслийн түвшний текст усан тэмдэглэгээний (watermarking) тохиргоонууд, байнгын дүгнэлт хийх болон цагийн хэрэгслүүд, WebSocket аудио буфержүүлэлт нэмэгджээ. Үүнээс гадна эрүүл мэндийн салбарт зориулсан гурван шинэ загвар болон үүлэн болон клайент талын видео унших функцийг дэмждэг болсон байна.",
+ "published": "2026-12-11T19:46:27Z",
+ "added": "2026-12-11T20:01:11Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}

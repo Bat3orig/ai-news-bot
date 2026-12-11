@@ -1,0 +1,17 @@
+{
+ "id": "328b24380207852e",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/dsh-superagent-prototype",
+ "image": "https://opengraph.githubassets.com/1/deepseek-ai/dsh-superagent-prototype",
+ "title": "A proactive coding agent that acts only when asked",
+ "summary_en": "You've probably seen what happens when a coding agent gets a little too eager. It comments on every issue, opens pull requests nobody asked for, and fills your notifications with updates that require a human to read, triage, and then ignore. Attention is the scarcest resource on a team, and an auton... GitHub Repository: https://github.com/deepseek-ai/dsh-superagent-prototype",
+ "title_mn": "dsh-superagent: GitHub дээр хүссэн үед л ажилладаг кодыг автоматжуулах агент",
+ "summary_mn": "DeepSeek-ийн гаргасан судалгааны прототип болох dsh-superagent нь хөгжүүлэгчийн анхаарлыг хамгийн багаар сарниулж, зөвхөн хүссэн үед эсвэл дүрэм зөвшөөрсөн үед л ажилладаг код бичих ухаалаг агент юм.",
+ "body_mn": "Ихэнх код бичих агентууд хэт идэвхтэй байж, шаардлагагүй pull request нээх эсвэл мэдэгдлээр бусдыг залхаадаг бол dsh-superagent нь энэ хандлагыг өөрчилжээ. Энэ нь GitHub болон Feishu-г ашиглан зөвхөн хүн шаардсан үед эсвэл урьдчилан тогтоосон дүрэмд зааснаар ажилладаг бөгөөд тусдаа сесс, лавлах дээр үүргээ гүйцэтгэдэг.\n\nЭнэхүү хэрэгсэл нь хүний анхаарлыг хязгаарлагдмал нөөц гэж үзэн оновчлогдсоноороо онцлог юм. Агент нь хүн заавал оролцох ёстой эсвэл үр дүнг ашиглах боломжтой болсон үед л мэдээлэл өгдөг. Зөвшөөрлийн систем нь маш тодорхой бөгөөд командыг хэн ажиллуулж болохыг нарийн тогтоож өгдөг.\n\nСуулгах болон тохируулах явц нь мөн агент өөрөө удирдах зарчим дээр суурилсан байна. Хөгжүүлэгчид SETUP.md файлыг агентаар уншуулж, шаардлагатай алхмуудыг харилцан ярианы горимоор хийлгэх боломжтой. pnpm check командаар төрөл шалгах, тест болон бүтээх үйл явцыг шалгах боломжтой.\n\nDeepSeek багийн энэхүү судалгааны прототип нь албан ёсны бүтээгдэхүүн биш боловч багийнхаа цагийг хэмнэхийг хүссэн хөгжүүлэгчдэд маш хэрэгтэй шийдэл юм.",
+ "published": "2026-12-11T18:40:24Z",
+ "added": "2026-12-11T20:01:11Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

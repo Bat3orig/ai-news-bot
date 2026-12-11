@@ -1,0 +1,17 @@
+{
+ "id": "be19897ab0d46d8f",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/panel-19",
+ "image": "https://opengraph.githubassets.com/1/pterodactyl/panel",
+ "title": "Pterodactyl v2: game servers in isolated Docker containers, now with an extension SDK",
+ "summary_en": "If you've ever run a game server for a community, you know the drill. You find a management panel, you hack it to pieces to make it look and behave how you want, and then the next update wipes out every custom change you made. Pterodactyl has been a solid answer to the \"how do I run game servers wit... GitHub Repository: https://github.com/pterodactyl/panel",
+ "title_mn": "Pterodactyl v2: Docker контейнерт тоглоомын сервер удирдах шинэчилсэн панел",
+ "summary_mn": "Тоглоомын сервер удирдах Pterodactyl v2 систем нь PHP, React, Go технологи дээр шинэчлэгдэн бүтээгдэж, шинэ Extension SDK болон дизайн токеноор өргөтгөх боломжийг олгож байна.",
+ "body_mn": "Тоглоомын серверүүдийг тусгаарлагдсан Docker контейнерт ажиллуулах боломжийг олгодог Pterodactyl менежментийн панелын v2 хувилбар хөгжүүлэлтийн шатандаа явж байна. Шинэ хувилбар нь хуучин хувилбарын гол сул тал болох системийн шинэчлэлт хийхэд өөрчлөлтүүд устдаг асуудлыг Extension SDK ашиглан бүрэн шийджээ.\n\nТехнологийн стек нь React 19, Vite, Tailwind 4, Laravel 13 зэрэг орчин үеийн хэрэгслүүдээр бүрэн шинэчлэгдсэн байна. Админ болон хэрэглэгчийн хэсгийг нэгтгэн нэгдсэн React аппликейшн болгосноор хэрэглэгчийн туршлага сайжирсан. Мөн дизайн токен ашиглан панелын өнгө үзэмжийг өөрчлөх боломжтой болжээ.\n\nТөсөл одоогоор хөгжүүлэлтийн шатанд (2.0-develop салбар) байгаа тул шууд продүкшнд ашиглахдаа анхаарах шаардлагатай. Сервер удирдлага болон хостинг чиглэлээр ажилладаг хөгжүүлэгчдэд зориулсан маш чухал нээлттэй эх сурвалжтай төсөл юм.",
+ "published": "2026-12-11T18:42:36Z",
+ "added": "2026-12-11T20:01:11Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
