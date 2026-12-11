@@ -1,0 +1,17 @@
+{
+ "id": "ca18febcb23bde22",
+ "subtopic": "anthropic",
+ "source": "Anthropic (Google News)",
+ "source_label": "Tech Times",
+ "url": "https://www.techtimes.com/articles/332495/20261211/anthropic-launches-claude-async-tools-agents-work-while-slow-jobs-run-developers-enforce-timeouts.htm",
+ "image": "https://d.techtimes.com/en/full/477797/anthropic.jpg",
+ "title": "Anthropic Launches Claude Async Tools: Agents Work While Slow Jobs Run, Developers Enforce Timeouts",
+ "summary_en": "Claude async tools let Anthropic’s agents keep working while slow custom tool calls run, now generally available on the Messages API and in public beta for Claude Managed Agents. The API tracks no job state, so developers own timeouts, retries and approvals, and late results can carry prompt",
+ "title_mn": "Anthropic компании Claude Async Tools боломж боломжтой боллоо",
+ "summary_mn": "Anthropic компани удаан үргэлжлэх хэрэгслүүдийг ажиллуулах үед агент өөр ажлаа үргэлжлүүлэх боломжтой Claude Async Tools функцийг Messages API-д албан ёсоор нэвтрүүлжээ.",
+ "body_mn": "Anthropic компани Claude Async Tools хэрэгслийг Messages API дээр албан ёсоор нэвтрүүлсэн бөгөөд ингэснээр агент хэдэн минут үргэлжлэх хэрэгслийн дуудлага хийх зуураа бусад ажлаа үргэлжлүүлэн гүйцэтгэх боломжтой болж байна. Энэхүү шинэ функц нь хөгжүүлэгчдэд зориулсан Claude Managed Agents үйлчилгээнд мөн нээлттэй бета хэлбэрээр хүрч эхэлжээ.\n\nХөгжүүлэгчид API дээр ажиллахдаа ажиллаж буй ажлуудыг хянах, хугацааны хязгаар тогтоох, зөвшөөрөл баталгаажуулах зэрэг нэмэлт ажлуудыг өөрсдөө хариуцах шаардлагатай болно. Жишээлбэл, 20 минут үргэлжлэх тест шалгах явцад Claude холбоогүй бусад хувилбарын тэмдэглэл боловсруулах эсвэл алдаа шалгах зэргээр зэрэгцүүлэн ажиллах боломжтой ажээ.\n\nЭнэхүү шийдэл нь өгөгдлийн том анализ хийх болон олон баримт бичгээс хайлт хийх зэрэг цаг хугацаа шаардсан ажлуудад маш тохиромжтой бөгөөд API нь холболтыг нээлттэй байлгахгүй, хугацааны хязгаарыг автоматаар хэмжихгүй тул хөгжүүлэгч талаас хяналт тавих шаардлагатай аж.",
+ "published": "2026-12-11T10:00:56Z",
+ "added": "2026-12-11T10:30:53Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}
