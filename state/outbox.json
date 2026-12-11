@@ -38,5 +38,25 @@
    "ai": "claude:claude-haiku-5-5",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "98f4e28a9920b568",
+   "subtopic": "xai",
+   "source": "xAI (Google News)",
+   "source_label": "Crypto Briefing",
+   "url": "https://cryptobriefing.com/grok-build-amd-gpu-diagnostic-tools/",
+   "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/11105410/library-musk-says-grok-build-cut-amd-s-gpu-diagnostic-tool-devel.jpg",
+   "title": "Musk says Grok Build cut AMD’s GPU diagnostic tool development time to about a week",
+   "summary_en": "Elon Musk says xAI's Grok Build cut AMD's GPU diagnostic tool development from a month to about a week, with agents writing most code in days.",
+   "title_mn": "Grok Build нь AMD-ийн GPU оношилгооны хэрэгсэл хөгжүүлэх хугацааг 1 долоо хоног болгон богиносгожээ",
+   "summary_mn": "xAI-ийн код бичих агент Grok Build нь AMD компанийн Instinct MI355X кластеруудын оношилгооны хэрэгслийг хөгжүүлэх 1 сарын ажлыг ердөө долоо хоногийн дотор дуусгахад тусалсан байна.",
+   "body_mn": "xAI компаниас танилцуулсан хэрэглэгчийн түүхээр бол хиймэл оюунд суурилсан кодинг агент Grok Build нь AMD компанийн сарын хугацаа шаардах байсан инженерингийн ажлыг ердөө нэг долоо хоног болгон богиносгожээ. Энэ тухай Илон Маск X платформ дээр онцолсон байна.\n\nУг кодинг агент нь эхний 2-3 өдрийн дотор ихэнх кодыг автоматаар бичиж гүйцэтгэсэн бөгөөд AMD-ийн инженерүүд үлдсэн хугацаанд интеграци болон туршилт шалгалтын ажлыг хийсэн байна. Бүтээсэн хэрэгслүүд нь лог шинжлэх, GPU-ийн гүйцэтгэлийг хянах хяналтын самбар үүсгэх, AMD Instinct MI355X кластерын оношилгоог автоматжуулах үндсэн гурван чиглэлээр ажилладаг ажээ.\n\nХиймэл оюуны загваруудыг ажиллуулдаг тоног төхөөрөмж үйлдвэрлэгч AMD компани өөрийн кластерын дэд бүтцийн хэрэгслийг хиймэл оюуны тусламжтай хөгжүүлж буй нь инженерийн бүтээмжид coding agent бодит нөлөө үзүүлж эхэлснийг харуулсан сонирхолтой кейс болж байна.",
+   "published": "2026-12-11T15:54:18Z",
+   "added": "2026-12-11T16:01:04Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 4
+  }
  }
 ]
