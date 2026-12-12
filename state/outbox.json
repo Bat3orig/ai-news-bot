@@ -2,206 +2,6 @@
  {
   "kind": "article",
   "article": {
-   "id": "e81222d1930030d5",
-   "subtopic": "openai",
-   "source": "OpenAI News",
-   "source_label": "OpenAI News",
-   "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/5OH75rfTFeORS6gHNTNelA/4082d4baf7c39f79525de0e9857f0970/Mozilla_SEO.png?w=1600&h=900&fit=fill",
-   "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-   "summary_en": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
-   "title_mn": "Mozilla GPT-6 Cyber ашиглан Firefox-ийн 146 эмзэг байдлыг илрүүлжээ",
-   "summary_mn": "Mozilla компани GPT-6 Cyber загвар дээр суурилсан агент урсгал бүтээж, Firefox хөтчийн кодоос 3 долоо хоногийн дотор 146 алдаа, үүнд өндөр эрсдэлтэй 17 эмзэг байдлыг илрүүлсэн байна.",
-   "body_mn": "Mozilla аюулгүй байдлын шалгалтдаа GPT-6 Cyber загварыг ашиглан Firefox хөтчийн кодоос 3 орчим долоо хоногт нийт 146 алдаа илрүүлснээ зарлалаа. Үүний 17 нь өндөр түвшний эрсдэлтэй алдаа байсан бөгөөд олон жилийн турш сайжруулагдсан кодын баазаас ийм хэмжээний цоорхойг богино хугацаанд олж илрүүлсэн нь онцлох үйл явдал болж байна.\n\nЭнэхүү пайплайн нь Codex SDK болон Python бүрхүүл дээр суурилсан бөгөөд аюулгүй байдлын шинжээчдийн ашигладаг фаззинг (fuzzing) хэрэгслүүдтэй нэгдэн ажилладаг. Агент бүр тусдаа виртуал машинд Firefox-ийн эх кодтой ажиллаж, алдааны таамаглал дэвшүүлж, системийг гацаах бодит тестүүдийг үүсгэдэг байна. Мөн өөр нэг агент алдаа бодитой эсэх, анхны агент кодыг дур мэдэн өөрчилсөн эсэхийг баталгаажуулснаар хуурамч анхааруулга (false positive) гарах магадлалыг эрс бууруулжээ.\n\nИлэрсэн алдаануудад засварын патч болон репро тестүүдийг автоматаар бэлтгэж, инженерийн багийн хяналтаар оруулдаг. Хөгжүүлэгчид Bugzilla болон код хяналтын санал хүсэлтээр агентуудын зааврыг тасралтгүй сайжруулж байгаа тул энэ арга барил нь томоохон системүүдийн автомат код шинжилгээний ирээдүйн чиг хандлагыг харуулж байна.",
-   "published": "2026-12-11T00:00:00Z",
-   "added": "2026-12-11T18:00:57Z",
-   "ai": "gemini:gemini-3.8-flash",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "c4759384a470e21e",
-   "subtopic": "anthropic",
-   "source": "Anthropic (Google News)",
-   "source_label": "Amazon Web Services (AWS)",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaGNCY0lwbFlIemw5N01SVV82cEgtbnAtR1B0dHVHN2U2OEd5T1JzZkJsT2lvSXJKd05YeVUzcThhUWhPYU1pYW1RbUJoTVluOWhfTUZ0RXdqam9Fd0xjSkRkRTBLakZRXzBHRm93NVQxT1JBZElGaU10ZkZKT3FZQlE3THVFOTFzbm1sSGZIb0NuRUdwOGRNcEIwY0dQZzdwT3dfa0I1dWVKbW8?oc=5",
-   "image": "",
-   "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview) | Amazon Web Services",
-   "summary_en": "",
-   "title_mn": "Amazon Bedrock дээр Claude Managed Agents урьдчилсан хувилбараар гарлаа",
-   "summary_mn": "AWS платформын Amazon Bedrock үйлчилгээнд Claude загваруудыг бүрэн удирдлагатай орчинд агент болгон ажиллуулах Claude Managed Agents боломж preview төлөвт нэвтэрлээ.",
-   "body_mn": "Amazon Web Services компани өөрийн Amazon Bedrock платформдоо Claude Managed Agents үйлчилгээний урьдчилсан (preview) хувилбарыг нэвтрүүлснээ зарлалаа. Энэхүү шинэ боломж нь Claude моделиудыг ашиглан бие даасан agent системүүдийг үүлэн дэд бүтцэд найдвартай ажиллуулах үйл явцыг хялбарчилж байна.\n\nХөгжүүлэгчид өөрсдөө агентын ажиллах давталт (agent loop), нөөцийн хуваарилалт болон алдаа зохицуулалтыг эхнээс нь бүтээх шаардлагагүй болж, AWS-ийн найдвартай, удирдлагатай орчинд агентуудаа шууд байршуулан хэрэгсэл, өгөгдлийн сантай холбох боломж бүрдэж байна.",
-   "published": "2026-12-11T16:12:47Z",
-   "added": "2026-12-11T19:01:08Z",
-   "ai": "gemini:gemini-3.8-flash",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "9c7dc65f63d96237",
-   "subtopic": "qwen",
-   "source": "Qwen (Google News)",
-   "source_label": "Brief IA",
-   "url": "https://www.briefia.fr/en/article/alibaba-presente-qwen-svg-pour-creer-des-medias-en-code",
-   "image": "https://uknohvstpdmdzjugegft.supabase.co/storage/v1/object/public/article-images/articles/alibaba-presente-qwen-svg-pour-creer-des-medias-en-code.jpg",
-   "title": "Alibaba unveils Qwen-SVG for coding media creation",
-   "summary_en": "Alibaba introduces Qwen-SVG to represent images, animations, text, and sound in code. The examples are downloadable in SVG, but the model weights are not…",
-   "title_mn": "Alibaba компани код хбөربөр медиа бүтээх Qwen-SVG загва хрөннилөө",
-   "summary_mn": "Alibaba компани дүрс, хөдөлгөөн, текст, дууг код хэлбэрээр бүтээдэг Qwen-SVG загварыг танилцууллаа. Энэхүү арга нь медиа контент үүсгэх ажлыг нэг програмчлалын даалгавар болгон хувиргаж байна.",
-   "body_mn": "Alibaba компани дүрс, анимаци, текст болон дууг кодоор гаргаж авах чадвартай Qwen-SVG загварыг танилцууллаа. Эдгээр контент нь нэг файл дотор нэгдэж, хөтөч дээр шууд тоглуулах боломжтой субтитртэй байхаар бүтээгджээ. Компани уг загвараараа дамжуулан уламжлалт латент орон зайг ашиглахын оронд код дүрслэлийг сонгосон нь медиа контент үүсгэх шинэ арга суурийг тавина гэж үзэж байна.\n\nУг загвар нь каллиграф, зураг, анимаци болон дуу чимээг тайлбараас үндэслэн гаргах зэрэг олон төрлийн даалгаврыг гүйцэтгэх чадвартай. Тухайлбал гэрэл зураг болон видеог хөдөлгөөнт вектор график болгон хувиргах, анимацийг дууны орон зайтай хослуулах зэрэг үзүүлбэрүүдийг харуулсан байна. Объектуудыг зам (path) болон үндсэн дүрсүүдээр зурах ба градиент нь гэрэл сүүдэр, материалыг илэрхийлдэг.\n\nМөн дууны бүрэлдэхүүн хэсэг болох CodeAudio хэлбэрийг боловсруулсан бөгөөд дуу хоолой, хөгжим, эффектүүдийг богино давхацсан цагийн цонхонд хувааж, косинус долгионуудын нийлбэр хэлбэрээр илэрхийлдэг. Энэхүү технологи нь хөгжүүлэгчдэд вектор график болон мультимедиа контент бүтээх шинэ боломжийг нээж өгч байгаагаараа онцлог юм.",
-   "published": "2026-12-11T18:27:05Z",
-   "added": "2026-12-11T19:30:51Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "498c606036e2c52b",
-   "subtopic": "openai",
-   "source": "Hacker News",
-   "source_label": "Hacker News",
-   "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-   "image": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/2766c59a-c71a-435d-959a-b8255c4e31a1.6ec9b1fa.jpg",
-   "title": "GPT-6.3 Astra",
-   "summary_en": "Article URL: https://openai.com/index/introducing-gpt-6-3-astra/ Comments URL: https://news.ycombinator.com/item?id=50857431 Points: 214 # Comments: 84",
-   "title_mn": "OpenAI компани шинэ флагман загвар GPT-6.3 Astra-г танилцуулла",
-   "summary_mn": "OpenAI компани код бичих, дизайн хийх болон мэргэжлийн ажилд зориулсан шинэ флагман загвар GPT-6.3 Astra-г танилцууллаа. Энэхүү загвар нь илүү хурдан, ухаалаг бөгөөд хөдөлгөөн, дуу авиаг шууд хүлээж авдаг.",
-   "body_mn": "OpenAI компани хөгжүүлэлтийн явцад тулгардаг хүндхэн ажлуудыг шийдвэрлэх шинэ флагман загвар болох GPT-6.3 Astra-г албан ёсоор танилцууллаа. Энэхүү загвар нь програмчлал, визуаль дизайн болон мэргэжлийн ажлын чиглэлээр шинэ түвшинг тогтоож байгаа бөгөөд Terminal-Bench 4.1 тест дээр өмнөх загваруудаас өндөр оноо авчээ.\n\nGPT-6.3 Astra нь хөдөлгөөн болон дуу авиаг шууд хүлээж авч ойлгох чадвартай анхны загвар юм. Энэ нь яриа, аудио болон үйлдэл хэрхэн холбогдож байгааг мэдэрч, энгийн текст эсвэл зургаар илэрхийлэгдэхгүй нарийн детийг олж харах боломжийг олгодог. Түүнчлэн ChatGPT Plus, Pro болон Business хэрэглэгчдэд зориулж хэрэглээний хязгаарыг 3 дахин нэмэгдүүлсэн байна.\n\nAPI хэрэглэгчдийн хувьд стандарт болон хурдан горимын ажиллах хурдыг 25 хувиар өсгөсөн нь уг загварыг компаниудын өдөр тутмын инженерчлэлийн ажилд хамгийн түгээмэл ашиглагдах хэрэгсэл болгож байна. Тухайлбал AMD-ийн инженерүүд үүнийг туршиж үзээд техник хангамжийн нарийн төвөгтэй ажлуудыг хурдан шуурхай гүйцэтгэхэд тусалсныг онцолжээ.",
-   "published": "2026-12-11T18:57:48Z",
-   "added": "2026-12-11T19:30:51Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 5
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "328b24380207852e",
-   "subtopic": "gh-oss",
-   "source": "Open Source Projects",
-   "source_label": "Open Source Projects",
-   "url": "https://www.opensourceprojects.dev/post/dsh-superagent-prototype",
-   "image": "https://opengraph.githubassets.com/1/deepseek-ai/dsh-superagent-prototype",
-   "title": "A proactive coding agent that acts only when asked",
-   "summary_en": "You've probably seen what happens when a coding agent gets a little too eager. It comments on every issue, opens pull requests nobody asked for, and fills your notifications with updates that require a human to read, triage, and then ignore. Attention is the scarcest resource on a team, and an auton... GitHub Repository: https://github.com/deepseek-ai/dsh-superagent-prototype",
-   "title_mn": "dsh-superagent: GitHub дээр хүссэн үед л ажилладаг кодыг автоматжуулах агент",
-   "summary_mn": "DeepSeek-ийн гаргасан судалгааны прототип болох dsh-superagent нь хөгжүүлэгчийн анхаарлыг хамгийн багаар сарниулж, зөвхөн хүссэн үед эсвэл дүрэм зөвшөөрсөн үед л ажилладаг код бичих ухаалаг агент юм.",
-   "body_mn": "Ихэнх код бичих агентууд хэт идэвхтэй байж, шаардлагагүй pull request нээх эсвэл мэдэгдлээр бусдыг залхаадаг бол dsh-superagent нь энэ хандлагыг өөрчилжээ. Энэ нь GitHub болон Feishu-г ашиглан зөвхөн хүн шаардсан үед эсвэл урьдчилан тогтоосон дүрэмд зааснаар ажилладаг бөгөөд тусдаа сесс, лавлах дээр үүргээ гүйцэтгэдэг.\n\nЭнэхүү хэрэгсэл нь хүний анхаарлыг хязгаарлагдмал нөөц гэж үзэн оновчлогдсоноороо онцлог юм. Агент нь хүн заавал оролцох ёстой эсвэл үр дүнг ашиглах боломжтой болсон үед л мэдээлэл өгдөг. Зөвшөөрлийн систем нь маш тодорхой бөгөөд командыг хэн ажиллуулж болохыг нарийн тогтоож өгдөг.\n\nСуулгах болон тохируулах явц нь мөн агент өөрөө удирдах зарчим дээр суурилсан байна. Хөгжүүлэгчид SETUP.md файлыг агентаар уншуулж, шаардлагатай алхмуудыг харилцан ярианы горимоор хийлгэх боломжтой. pnpm check командаар төрөл шалгах, тест болон бүтээх үйл явцыг шалгах боломжтой.\n\nDeepSeek багийн энэхүү судалгааны прототип нь албан ёсны бүтээгдэхүүн биш боловч багийнхаа цагийг хэмнэхийг хүссэн хөгжүүлэгчдэд маш хэрэгтэй шийдэл юм.",
-   "published": "2026-12-11T18:40:24Z",
-   "added": "2026-12-11T20:01:11Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "be477085855c1a68",
-   "subtopic": "gh-oss",
-   "source": "Open Source Projects",
-   "source_label": "Open Source Projects",
-   "url": "https://www.opensourceprojects.dev/post/rustyfiles",
-   "image": "https://opengraph.githubassets.com/1/gelenmedya/rustyfiles",
-   "title": "A file manager in Rust that doesn't wait on the disk",
-   "summary_en": "You click into a folder with a hundred thousand files and your file manager just... sits there. The spinner turns, the window goes white, and for a second or two you're reminded that the tool you use most on your computer is often the slowest thing on it. rustyfiles is an attempt to fix that, writte... GitHub Repository: https://github.com/gelenmedya/rustyfiles",
-   "title_mn": "rustyfiles: Диск хүлээдэггүй, Rust хэлээр бичигдсэн хурдан файлын менежер",
-   "summary_mn": "Windows болон macOS үйлдлийн системд зориулж Rust хэлээр шинээр бүтээсэн rustyfiles файлын менежер нь 100,000 файлыг 0.1 секундийн дотор нээж, хэрэглэгчийн интерфейсийн хурдыг дээд зэргээр хангана.",
-   "body_mn": "Компьютер дээр олон файлтай хавтас нээхэд гаוцирдаг буюу гацаж ачаалдаг асуудлыг шийдэхээр бүтээгдсэн rustyfiles нь дискний үйлдлийг хэзээ ч хүлээдэггүй зарчмаар ажилладаг. Rust хэлээр эхнээс нь бичигдсэн уг програм нь Windows 11 болон macOS үйлдлийн системүүдийг дэмждэг.\n\nГүйцэтгэлийн үзүүлэлтүүд нь маш өндөр бөгөөд 100,000 файлтай хавтас нээхэд ердөө 0.1 секунд зарцуулдаг нь Windows File Explorer-оос даруй хурдан байна. Мөн 10,000 жижиг файлыг хуулахад 1 секунд, Recycle Bin руу 20,000 файлыг устгахад 0.02 секунд зарцуулдаг. Түүнчлэн rarchive хэмээх тусгай архивчлалын хөдөлгүүрийн ачаар RAR файлыг задлах хурд албан ёсны UnRAR-аас 10 дахин хурдан байна.\n\nИнтерфейсийн хувьд таб систем, хоёр цонхны горим, Space товчоор шууд урьдчилан харах зэрэг шаардлагатай боломжуудыг багтаасан. Electron болон бусад завсрын сан ашиглаагүй, цэвэрネイтив программ тул санах ойн ашиглалт багатай.\n\nШинэ төсөл учраас Microsoft Defender зэрэг антивирус програм анхааруулга өгч болзошгүйг хөгжүүлэгч анхааруулсан байна. GitHub дээрээс эх кодыг нь татаж аваад туршиж үзэх боломжтой.",
-   "published": "2026-12-11T18:40:46Z",
-   "added": "2026-12-11T20:01:11Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "6f76143909a87e3f",
-   "subtopic": "gh-oss",
-   "source": "Open Source Projects",
-   "source_label": "Open Source Projects",
-   "url": "https://www.opensourceprojects.dev/post/llm-asm",
-   "image": "https://opengraph.githubassets.com/1/alesha-pro/llm.asm",
-   "title": "A 35B model running bare metal on an RTX 3090, no Linux or CUDA",
-   "summary_en": "You've probably spent more time than you'd like debugging CUDA version mismatches, kernel modules, or a Python environment that broke overnight. What if the entire stack between the silicon and the model just... wasn't there? That's the premise behind `llm.asm`, a project that boots straight onto an... GitHub Repository: https://github.com/alesha-pro/llm.asm",
-   "title_mn": "llm.asm: Linux болон CUDA шаардалгүйгээр шууд ажилладаг 35B загварын Ring-0 OS",
-   "summary_mn": "RTX 3090 график карт дээр Linux болон CUDA ашиглалгүйгээр шууд UEFI-аас ачаалж Qwen4-35B-A3B загварыг ажиллуулдаг x86-64 NASM ассемблер хэлээр бичигдсэн хувьсгалт төсөл.",
-   "body_mn": "Орчин үеийн хиймэл оюун ухааны стек маш олон давхарга, хамааралтай болсон үед llm.asm төсөл нь эдгээр бүх шаардлагыг үгүйсгэж, шууд техник хангамж дээр ажиллах боломжийг харуулж байна. Энэ нь ямар ч Linux үйлдлийн систем, CUDA болон NVIDIA драйвергүйгээр RTX 3090 карт дээр шууд ажилладаг Ring-0 AI үйлдлийн систем болон GPU дүгнэлтийн хөдөлгүүр юм.\n\nЭнэхүү төсөл нь NASM ассемблер хэл болон NVIDIA Ampere SASS руу гараар хөрвүүлсэн GPU цөмүүдийг ашигладаг. Qwen4-35B-A3B MoE загварыг 64K контексттэйгээр нэг ширхэг RTX 3090 картын 22 GB VRAM багтааж, секундийг 149 token хурдтайгаар ажиллуулдаг байна. Мөн дотроо жижиг C хэлний хөрвүүлэгч болон RAM файлын системтэй тул загвар нь өөрийнхөө ажиллаж буй орчинд програмыг шууд бичиж, хөрвүүлэн ажиллах чадвартай.\n\nЯмар ч гадаад хамаарал буюу zero-dependency зарчмаар бүтээгдсэн нь AI болон системийн програм хангамжийн хөгжүүлэгчдэд GPU-ийн дотоод ажиллагааг гүнзгий ойлгоход гайхалтай жишээ болж байна. GitHub дээрх эх кодоос дэлгэрэнгүйг судлах боломжтой.",
-   "published": "2026-12-11T18:41:19Z",
-   "added": "2026-12-11T20:01:11Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 5
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "c4846ef9c4784afe",
-   "subtopic": "gh-oss",
-   "source": "Open Source Projects",
-   "source_label": "Open Source Projects",
-   "url": "https://www.opensourceprojects.dev/post/anubis",
-   "image": "https://opengraph.githubassets.com/1/techarohq/anubis",
-   "title": "A bot-filtering tool with a smiling jackal mascot, sponsored by Raptor and Databento",
-   "summary_en": "You've probably noticed the web getting noisier. Scrapers, crawlers, and automated traffic hammering your endpoints, eating your bandwidth, and skewing your analytics. Most bot-filtering solutions are either heavyweight enterprise products or DIY scripts held together with regex. Anubis is an open-s... GitHub Repository: https://github.com/techarohq/anubis",
-   "title_mn": "Anubis: Go хэлээр бичигдсэн, вэб сайтын ботуудыг шүүх нээлттэй эх сурвалжтай хэрэгсэл",
-   "summary_mn": "TecharoHQ байгууллагын бүтээсэн Anubis нь вэб сайтын урсгалыг шалгаж, хүний хэрэглэгч болон автоматаар ханддаг ботуудыг ялган шүүх Go хэлний нээлттэй эх сурвалжтай хаалт юм.",
-   "body_mn": "Вэб сайт руу ханддаг автомат сканер, бот болон хортой урсгал ихсэж байгаа өнөө үед Anubis нь үүнийг хялбар бөгөөд үр дүнтэй шийдвэрлэх зорилготой нээлттэй эх сурвалжтай төсөл юм. Go хэлээр бичигдсэн уг хэрэгсэл нь таны вэб үйлчилгээний өмнө байрлаж, хүсэлт програмын серверт хүрэхээс өмнө хүн эсвэл бот болохыг ялган шүүдэг.\n\nУг төслийг Raptor Computing Systems, Databento зэрэг томоохон байгууллагууд ивээн тэтгэдэг бөгөөд энэ нь төслийн тогтвортой байдал, бодит хэрэглээ байгааг илтгэнэ. Төслийн бэлгэ тэмдэг болгон инээмсэглэсэн шакалын дүрс ашигласан нь аюулгүй байдлын хэрэгслүүдийн албан ёсны уйтгартай хэв маягийг эвджээ.\n\nGo хэлээр бүтээгдсэн тул ажиллах хурд өндөр, нөөц бага зарцуулдаг бөгөөд нэг файл хэлбэрээр хялбар байрлуулах боломжтой. Вэб үйлчилгээ ажиллуулж буй хөгжүүлэгчид SaaS үйлчилгээ ашиглалгүйгээр бот шүүх нээлттэй шийдэл хайж байгаа бол Anubis-ийг туршиж үзэхэд тохиромжтой.",
-   "published": "2026-12-11T18:41:47Z",
-   "added": "2026-12-11T20:01:11Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "be19897ab0d46d8f",
-   "subtopic": "gh-oss",
-   "source": "Open Source Projects",
-   "source_label": "Open Source Projects",
-   "url": "https://www.opensourceprojects.dev/post/panel-19",
-   "image": "https://opengraph.githubassets.com/1/pterodactyl/panel",
-   "title": "Pterodactyl v2: game servers in isolated Docker containers, now with an extension SDK",
-   "summary_en": "If you've ever run a game server for a community, you know the drill. You find a management panel, you hack it to pieces to make it look and behave how you want, and then the next update wipes out every custom change you made. Pterodactyl has been a solid answer to the \"how do I run game servers wit... GitHub Repository: https://github.com/pterodactyl/panel",
-   "title_mn": "Pterodactyl v2: Docker контейнерт тоглоомын сервер удирдах шинэчилсэн панел",
-   "summary_mn": "Тоглоомын сервер удирдах Pterodactyl v2 систем нь PHP, React, Go технологи дээр шинэчлэгдэн бүтээгдэж, шинэ Extension SDK болон дизайн токеноор өргөтгөх боломжийг олгож байна.",
-   "body_mn": "Тоглоомын серверүүдийг тусгаарлагдсан Docker контейнерт ажиллуулах боломжийг олгодог Pterodactyl менежментийн панелын v2 хувилбар хөгжүүлэлтийн шатандаа явж байна. Шинэ хувилбар нь хуучин хувилбарын гол сул тал болох системийн шинэчлэлт хийхэд өөрчлөлтүүд устдаг асуудлыг Extension SDK ашиглан бүрэн шийджээ.\n\nТехнологийн стек нь React 19, Vite, Tailwind 4, Laravel 13 зэрэг орчин үеийн хэрэгслүүдээр бүрэн шинэчлэгдсэн байна. Админ болон хэрэглэгчийн хэсгийг нэгтгэн нэгдсэн React аппликейшн болгосноор хэрэглэгчийн туршлага сайжирсан. Мөн дизайн токен ашиглан панелын өнгө үзэмжийг өөрчлөх боломжтой болжээ.\n\nТөсөл одоогоор хөгжүүлэлтийн шатанд (2.0-develop салбар) байгаа тул шууд продүкшнд ашиглахдаа анхаарах шаардлагатай. Сервер удирдлага болон хостинг чиглэлээр ажилладаг хөгжүүлэгчдэд зориулсан маш чухал нээлттэй эх сурвалжтай төсөл юм.",
-   "published": "2026-12-11T18:42:36Z",
-   "added": "2026-12-11T20:01:11Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "28144b0654a3b0ef",
-   "subtopic": "gh-oss",
-   "source": "Open Source Projects",
-   "source_label": "Open Source Projects",
-   "url": "https://www.opensourceprojects.dev/post/langbot",
-   "image": "https://opengraph.githubassets.com/1/langbot-app/langbot",
-   "title": "Open-source AI agents that plug into Slack, Discord, Telegram, and more",
-   "summary_en": "You've probably built or at least played with an AI agent by now. Maybe it lives in a terminal, maybe it's a chatbot on some web page you never visit. Meanwhile, your actual conversations—the questions from customers, the routine requests from teammates, the new members asking where to start—all hap... GitHub Repository: https://github.com/langbot-app/langbot",
-   "title_mn": "LangBot: Slack, Discord, Telegram зэрэгт хиймэл оюун ухааны агент холбох платформ",
-   "summary_mn": "LangBot нь Slack, Discord, Telegram болон WeChat зэрэг олон төрлийн чат аппликейшнд AI агентуудыг хялбархан холбож, олон нийтийн болон харилцагчийн үйлчилгээг автоматжуулах нээлттэй эх сурвалжтай платформ юм.",
-   "body_mn": "Хиймэл оюун ухааны агентуудыг хүмүүсийн өдөр тутмын харилцаа явагддаг чат аппуудад нэгтгэх зорилготой LangBot нээлттэй эх сурвалжтай платформ гарлаа. Энэ нь Discord, Slack, Telegram төдийгүй WeChat, QQ, Lark, DingTalk зэрэг олон платформыг дэмждэгээрээ онцлог юм.\n\nУг платформ нь вэб хяналтын самбараар дамжуулан ажлын урсгал (workflow) редактор, шууд дебаг хийх чат, мониторинг зэргийг нэг дор төвлөрүүлжээ. Хөгжүүлэгчид визуаль канвас дээр алхмуудыг холбох эсвэл өөрийн n8n урсгалыг холбож ашиглах боломжтой. Мөн Dify дээр бүтээсэн агентуудыг шууд чат сувгууд руу холбох боломжтой.\n\nӨөрийн сервер дээр (self-hosted) байрлуулах эсвэл LangBot Cloud ашиглах боломжтой бөгөөд олон хэлний дэмжлэгтэй. Олон нийтийн суваг болон харилцагчийн үйлчилгээндээ хиймэл оюун ухааны туслах нэвтрүүлэх хүсэлтэй багуудад маш хэрэгтэй хэрэгсэл юм.",
-   "published": "2026-12-11T18:43:01Z",
-   "added": "2026-12-11T20:01:11Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
    "id": "64772fb7c4783ce8",
    "subtopic": "gh-oss",
    "source": "Open Source Projects",
@@ -357,6 +157,26 @@
    "added": "2026-12-11T23:30:55Z",
    "ai": "gemini:gemini-3.8-flash",
    "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "cd89d36208094247",
+   "subtopic": "ai-devtools",
+   "source": "GitHub Changelog",
+   "source_label": "GitHub Changelog",
+   "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/",
+   "image": "https://blog.github.com/changelog-social/improvements.jpg",
+   "title": "Improvements to GitHub Copilot usage reporting",
+   "summary_en": "We fixed a bug that counted Copilot code review as Copilot cloud agent activity. We also changed how code review sessions are counted, so each review now counts once. You may see lower cloud agent co…",
+   "title_mn": "GitHub Copilot ашиглалтын тайланд гарсан сайжруулалтууд",
+   "summary_mn": "GitHub Copilot код хяналтын тооцооллын алдааг засаж, ашиглалтын тайлагналтыг шинэчиллээ.",
+   "body_mn": "GitHub компани Copilot-ийн код хяналт болон үүлэн агент (cloud agent) үйл ажиллагааны тооцоололд гарсан алдааг засварласнаа зарлалаа. Өмнө нь код хяналтыг үүлэн агентийн идэвхжилтэй андуурч тоолдог байсан ба үүнийг тус бүрээр нь салгаж тооцдог болжээ. Мөн ирэх нэгдүгээр сараас эхлэн AI нэвтрүүлэлтийн үе шатуудыг шинэчилж, хөгжүүлэгчдийн агентуудтай ажиллах арга барилыг илүү бодитойгоор тусгах ажээ. Багуудын хувьд ашиглалтын бодит хэмжээ өөрчлөгдөөгүй бөгөөд зөвхөн тайлагнах аргачлал сайжирч байгаа юм.",
+   "published": "2026-12-12T00:11:13Z",
+   "added": "2026-12-12T00:31:01Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 3
   }
  }
 ]

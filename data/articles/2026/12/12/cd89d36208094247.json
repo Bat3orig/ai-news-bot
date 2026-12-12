@@ -1,0 +1,17 @@
+{
+ "id": "cd89d36208094247",
+ "subtopic": "ai-devtools",
+ "source": "GitHub Changelog",
+ "source_label": "GitHub Changelog",
+ "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/",
+ "image": "https://blog.github.com/changelog-social/improvements.jpg",
+ "title": "Improvements to GitHub Copilot usage reporting",
+ "summary_en": "We fixed a bug that counted Copilot code review as Copilot cloud agent activity. We also changed how code review sessions are counted, so each review now counts once. You may see lower cloud agent co…",
+ "title_mn": "GitHub Copilot ашиглалтын тайланд гарсан сайжруулалтууд",
+ "summary_mn": "GitHub Copilot код хяналтын тооцооллын алдааг засаж, ашиглалтын тайлагналтыг шинэчиллээ.",
+ "body_mn": "GitHub компани Copilot-ийн код хяналт болон үүлэн агент (cloud agent) үйл ажиллагааны тооцоололд гарсан алдааг засварласнаа зарлалаа. Өмнө нь код хяналтыг үүлэн агентийн идэвхжилтэй андуурч тоолдог байсан ба үүнийг тус бүрээр нь салгаж тооцдог болжээ. Мөн ирэх нэгдүгээр сараас эхлэн AI нэвтрүүлэлтийн үе шатуудыг шинэчилж, хөгжүүлэгчдийн агентуудтай ажиллах арга барилыг илүү бодитойгоор тусгах ажээ. Багуудын хувьд ашиглалтын бодит хэмжээ өөрчлөгдөөгүй бөгөөд зөвхөн тайлагнах аргачлал сайжирч байгаа юм.",
+ "published": "2026-12-12T00:11:13Z",
+ "added": "2026-12-12T00:31:01Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}
