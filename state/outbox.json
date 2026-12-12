@@ -18,5 +18,25 @@
    "ai": "gemini:gemini-3.8-flash",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "6abbd9bee3052337",
+   "subtopic": "gh-rust",
+   "source": "GitHub Trending Rust",
+   "source_label": "GitHub Trending Rust",
+   "url": "https://github.com/horizon-rust/horizon",
+   "image": "https://repository-images.githubusercontent.com/1403446451/71a474f6-14eb-4789-875b-e7dea1b4f238",
+   "title": "horizon-rust/horizon",
+   "summary_en": "Minecraft 26.3 rewritten in Rust. https://playhorizon.dev Minecraft 26.3, rewritten from scratch in Rust. Play on existing worlds and servers. You need your own copy of Minecraft: Java Edition. Download Horizon only from playhorizon.dev or this repository's Releases . Other sources are not Horizon. See official download sources . Install guide · Docs · Mods · Discord *Against Java Edition with Sodium, Lithium, FerriteCore and ImmediatelyFast on a Ryzen 7 9800X3D with an RTX 5080. More computers on the benchmarks page . What you get Vanilla Minecraft: survival, creative and hardcore in every…",
+   "title_mn": "horizon: Minecraft 26.3-ыг Rust-аар эхнээс нь дахин бичсэн төсөл",
+   "summary_mn": "Horizon нь Minecraft Java Edition-ийн 26.3 хувилбарыг Rust-аар эхнээс нь дахин бичсэн нээлттэй төсөл юм. Хэрэглэгч өөрийн Minecraft хуулбартай байх шаардлагатай.",
+   "body_mn": "Horizon нь Minecraft 26.3-ыг Rust хэл дээр бүрэн дахин бичсэн, одоо дээрх ертөнц болон серверүүдэд холбогдож тоглох боломжтой гэж зохиогчид дурджээ. Төслийн лицензийг GNU LGPL v3 болон түүнээс дээш хувилбараар тараасан бөгөөд өмнө нь MIT лицензтэй байсан кодууд хэвээр MIT-ээр үлдэнэ.\n\nТөсөл нь Mojang болон Microsoft-оос албан ёсны бүтээгдэхүүн биш гэдгийг тод заасан. Суулгахдаа зөвхөн playhorizon.dev эсвэл репозиторийн Releases хэсгээс татахыг зөвлөж байна. README-д Java Edition-ийн тодорхой mod-уудтай харьцуулсан бенчмарк үзүүлэлт байгаа боловч энэ нь тодорхой тестийн нөхцөлд хамаарна.\n\nПрограм хөгжүүлэгчдэд Rust дээр том, нарийн төвөгтэй game client хэрхэн бүтээгдсэнийг судлах сонирхолтой жишээ болно. Гэхдээ хуулбарлагдсан контент, лиценз, албан бус байдлын асуудлыг анхаарах хэрэгтэй.",
+   "published": "2026-12-12T16:00:56Z",
+   "added": "2026-12-12T16:00:56Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 3
+  }
  }
 ]
