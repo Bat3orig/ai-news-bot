@@ -1,0 +1,17 @@
+{
+ "id": "6429a670cedb4a05",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/macos-vs-linux/",
+ "image": "https://images.flaviocopes.com/macos-vs-linux/og.jpg?v=cb4f26cd",
+ "title": "macOS vs Linux as a personal computer for developers",
+ "summary_en": "What macOS does better than Linux on a laptop or desktop, where Linux still wins, and how the differences show up when you work with AI coding agents.",
+ "title_mn": "Хөгжүүлэгчдэд зориулсан харьцуулалт: AI агент ажиллуулахад macOS яагаад давуу талтай вэ?",
+ "summary_mn": "Код бичих болон AI агентуудыг зэрэг ажиллуулахад Apple Silicon-ий нэгдсэн санах ой (unified memory), APFS хуулбарлалт болон macOS-ийн native апп автоматжуулалт хэрхэн давуу тал олгодог болохыг туршжээ.",
+ "body_mn": "Серверийн орчинд Linux тэргүүлдэг хэдий ч AI агентуудтай өдөр тутам ажиллах хувийн компьютерийн хувьд macOS бодитой давуу талуудтай болохыг практик туршилтаар харуулжээ. Apple Silicon-ий нэгдсэн санах ойн (unified memory) архитектур нь CPU болон GPU-д 48 ГБ эсвэл түүнээс дээш багтаамжийг дундаа хуваалцах боломж олгодог тул MLX сан ашиглан том загварууд, Whisper хөрвүүлэлтийг GPU санах ойн хязгаарлалтгүйгээр сэнсний чимээгүй, хөнгөн ажиллуулах нөхцөлийг бүрдүүлдэг.\n\nТүүнчлэн macOS дээрх программууд XML бүтцийн тодорхойлолт бүхий sdef толь, URL схем болон Accessibility системийн тусламжтай стандарт автоматжуулалтын интерфэйсийг дэмждэг. Үүний үр дүнд AI агентууд дэлгэцийн координатаар тааж ажиллахын оронд Apple Notes, Terminal, Ghostty зэрэг аппуудыг AppleScript болон системийн тушаалаар алдаагүй, шууд удирдах боломжтой болдог байна.\n\nМөн APFS файлын системийн Copy-on-Write чадварыг cp -c тушаалаар ашигласнаар 256 МБ файлыг ердөө 0.01 секундэд шинэ зай ашиглалгүйгээр хуулбарлаж, агент олон төсөл дээр зэрэг ажиллах хурдыг эрс нэмэгдүүлдэг. Хөгжүүлэгчид өөрсдийн vibe-coding урсгалдаа орон нутгийн загваруудыг MLX дээр турших, аппуудыг скриптээр удирдуулах зэрэг эдгээр бэлэн боломжуудыг нэвтрүүлэх боломжтой.",
+ "published": "2026-12-12T11:00:00Z",
+ "added": "2026-12-12T11:30:48Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}
