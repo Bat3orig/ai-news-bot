@@ -1,0 +1,17 @@
+{
+ "id": "c85cb84eb802a04e",
+ "subtopic": "tauri",
+ "source": "tauri-apps/tauri",
+ "source_label": "tauri-apps/tauri",
+ "url": "https://github.com/tauri-apps/tauri/releases/tag/tauri-v2.13.1",
+ "image": "https://opengraph.githubassets.com/1879ad92b4684652c7569a5e48f3807f995dc05e2607357106735ec9f0472aa7/tauri-apps/tauri/releases/tag/tauri-v2.13.1",
+ "title": "tauri v2.13.1",
+ "summary_en": "Cargo Audit Fetching advisory database from `https://github.com/RustSec/advisory-db.git` Loaded 1641 security advisories (from /home/runner/.cargo/advisory-db) Updating crates.io index Scanning Cargo.lock for vulnerabilities (1055 crate dependencies) Crate: chrono Version: 0.4.41 Warning: unmaintained Title: chrono is unmaintained Date: 2026-09-14 ID: RUSTSEC-2026-0543 URL: https://rustsec.org/advisories/RUSTSEC-2026-0543 Solution: No fixed upgrade is available! Crate: fxhash Version: 0.2.1 Warning: unmaintained Title: fxhash - no longer maintained Date: 2025-09-05 ID: RUSTSEC-2025-0057 URL…",
+ "title_mn": "Tauri v2.13.1 хувилбар гарч, түгжрэл болон stack overflow алдаануудыг засав",
+ "summary_mn": "Tauri 2.13.1 засварын хувилбар гарч, цонхны зохицуулалтын deadlock, олон команд бүртгэх үед үүсдэг stack overflow зэрэг эгзэгтэй алдаануудыг заслаа. Мөн олон дэд санг шинэчилсэн байна.",
+ "body_mn": "Хөнгөн жинтэй десктоп болон гар утасны апп бүтээх фрэймворк Tauri-ийн v2.13.1 хувилбар албан ёсоор гарлаа. Энэхүү засварын хувилбараар хөгжүүлэгчдэд бодитоор тулгарч байсан хэд хэдэн системийн болон санах ойн алдааг бүрэн шийдвэрлэжээ.\n\nТухайлбал, арын thread-ээс Manager::get_focused_window дуудах үед үндсэн thread цонхны жагсаалт руу хандсанаас үүсдэг байсан deadlock (гацалт)-ийг арилгасан байна. Мөн Windows систем дээр олон команд бүртгэх үед #[tauri::command] макроноос шалтгаалж үүсдэг байсан release-build-ийн stack overflow алдааг inline хязгаарлалт хийх замаар засжээ.\n\nТүүнчлэн Android дээр зарим орчны хувьсагч өөрчлөгдөхөд build скриптийг дахин ажиллуулдаг болгосон, MSI суулгагчийн бүртгэлийн алдаа болон TrayIcon-ийг өөр thread дээр устгах үед гардаг сүйрлийг зассан байна. Үүнтэй зэрэгцэн tauri-macros, tauri-runtime зэрэг хамааралтай сангуудыг шинэчилсэн тул хөгжүүлэгчид шинэчлэлтийг хийхийг зөвлөж байна.",
+ "published": "2026-12-12T22:29:09Z",
+ "added": "2026-12-12T22:30:49Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}
