@@ -38,5 +38,65 @@
    "ai": "claude:claude-haiku-5-5",
    "score": 3
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "b2ffc8500ff7a230",
+   "subtopic": "gh-js",
+   "source": "GitHub Trending JavaScript",
+   "source_label": "GitHub Trending JavaScript",
+   "url": "https://github.com/is-a-dev/register",
+   "image": "https://opengraph.githubassets.com/840618e07769ed15faf2dca9e1e48c518939cfc9cc753ed66273089f3fb5cf72/is-a-dev/register",
+   "title": "is-a-dev/register",
+   "summary_en": "Grab your own sweet-looking '.is-a.dev' subdomain. https://is-a.dev is-a.dev is-a.dev is a service that allows developers to get a sweet-looking .is-a.dev subdomain for their personal websites. 📕 Documentation • 📜 Terms of Service • 💖 Donate 📢 Announcements Please join our Discord server for announcements, service updates, and downtime notifications regarding the service. Only critical announcements are posted on GitHub, everything else is posted on our Discord server. Note We've launched another free subdomain service! Claim your .is-a.bot subdomain here . ✏️ Register If you want a visual…",
+   "title_mn": "is-a.dev/register: Хөгжүүлэгчдэд үнэгүй .is-a.dev дэд домэйн олгох үйлчилгээ",
+   "summary_mn": "is-a.dev нь хөгжүүлэгчдэд хувийн вэб сайтдаа зориулж үнэгүй .is-a.dev дэд домэйн авах боломж олгодог нээлттэй үйлчилгээ юм. Cloudflare-ийн Project Alexandria хөтөлбөрөөр DNS удирдлагыг дэмжиж байна.",
+   "body_mn": "is-a.dev/register нь GitHub-ийн TypeScript болон JavaScript-ийн трендэд гарсан репозиторио юм. Үйлчилгээ нь хөгжүүлэгчдэд хувийн вэб сайтдаа зориулсан .is-a.dev дэд домэйн үнэгүй авах боломж олгодог. Баримт бичиг, үйлчилгээний нөхцөл, хандивын хуудас зэрэг тусдаа хэсэгтэй.\n\nТайлбарт дурдсанаар үйлчилгээ нь Cloudflare-ийн Project Alexandria хөтөлбөрийн дэмжлэгтэй DNS удирдлагыг ашигладаг. Мөн шинэ үйлчилгээ болох .is-a.bot дэд домэйн нэмэгдсэн гэж мэдээлсэн байна. Домэйнээ авахын тулд GitHub дээр issue нээж бүртгүүлэх ёстой гэж README-д заасан.\n\nЭнэ нь хөгжүүлэгч болон суралцагчдад хувийн портфолио сайт хурдан гаргах боломжтой хэрэгсэл юм. Хуурамч эсвэл үйлчилгээний нөхцлийг зөрчсөн домэйн мэдээлэх механизмтай. Хэрэглэхээсээ өмнө үйлчилгээний нөхцөлтэй танилцах нь зүйтэй.",
+   "published": "2026-12-12T16:30:47Z",
+   "added": "2026-12-12T16:30:47Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "97b126ef802080f2",
+   "subtopic": "gh-python",
+   "source": "GitHub Trending Python",
+   "source_label": "GitHub Trending Python",
+   "url": "https://github.com/NVIDIA/Megatron-LM",
+   "image": "https://opengraph.githubassets.com/e15e0ce9e57e2b3d390feafddadb71703a84fb40c8677b2466e9d8d050253b30/NVIDIA/Megatron-LM",
+   "title": "NVIDIA/Megatron-LM",
+   "summary_en": "Framework for distributed pre-training and post-training of generative AI models. https://docs.nvidia.com/megatron/quickstart Megatron-LM and Megatron Core GPU-optimized library for training transformer models at scale About This repository contains two components: Megatron-LM and Megatron Core . Megatron-LM is a reference example that includes Megatron Core plus pre-configured training scripts, ideal for research teams, learning distributed training, and quick experimentation. Megatron Core is a composable library with GPU-optimized building blocks for custom training frameworks. It…",
+   "title_mn": "Megatron-LM: NVIDIA-ийн том загварын гүнзгий сургалтын фреймворк",
+   "summary_mn": "NVIDIA-ийн Megatron-LM нь Megatron Core санг ашиглан том generative AI загваруудыг hajimlt сургах, тохируулах фреймворк юм. TP, PP, DP, EP, CP зэрэг олон төрлийн параллелизмыг дэмжинэ.",
+   "body_mn": "Megatron-LM нь NVIDIA-ийн GitHub-ийн Python трендэд гарсан репозиторио юм. Энэ нь хоёр хэсгээс бүрдэнэ. Megatron-LM нь жишээ скрипттэй, Megatron Core нь өөрийн сургалтын фреймворк бүтээхэд зориулсан GPU-д оновчтой блокуудын сан юм.\n\nMegatron Core нь трансформерийн блок, TP, PP, DP, EP, CP зэрэг параллелизмын стратеги, FP16, BF16, FP8, FP4 зэрэг холимог нарийвчлалыг дэмжинэ. Мөн Megatron Bridge нь Hugging Face болон Megatron checkpoint-ийн хооронд хөрвүүлэлт хийдэг. Python 3.12+ болон PyTorch 2.6.0+ хувилбарыг санал болгож байна.\n\nЭнэ төсөл нь том загвар сургадаг судлаачид болон ML инженерүүдэд зориулагдсан. Суулгахдаа санах ойн хэрэглээ өндөр байж болохоор MAX_JOBS тохируулж болно. NGC контейнер ашиглан суулгах заавар баримт бичигт байна.",
+   "published": "2026-12-12T16:30:47Z",
+   "added": "2026-12-12T16:30:47Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "5f44af132b759edd",
+   "subtopic": "gh-python",
+   "source": "GitHub Trending Python",
+   "source_label": "GitHub Trending Python",
+   "url": "https://github.com/datahub-project/datahub",
+   "image": "https://repository-images.githubusercontent.com/46398090/6eab4c80-5005-11ea-9953-a9b699abe985",
+   "title": "datahub-project/datahub",
+   "summary_en": "The Context Platform for your Data and AI Stack https://datahub.com Quickstart · Live Demo · Product Tours · Docs · Slack Community Built with ❤️ by DataHub and LinkedIn · ⭐ Star us on GitHub DataHub DataHub transforms enterprise data into trusted context, enabling intelligent decision making by humans and AI agents. The company was founded by the creators of the popular DataHub open source product that has more than 16,000 community members and 750+ contributors and is used by thousands of organizations. The company’s flagship product, DataHub Cloud, is the leading context management…",
+   "title_mn": "DataHub: Өгөгдлийн каталог, lineage болон AI агентуудад зориулсан контекст платформ",
+   "summary_mn": "DataHub нь LinkedIn-д үндэслэгдсэн, Apache 2.0 лицензтэй нээлттэй өгөгдлийн metadata платформ юм. 150 гаруй интеграц, багана түвшний lineage, MCP серверийг дэмжинэ.",
+   "body_mn": "DataHub нь GitHub-ийн Python трендэд гарсан репозиторио бөгөөд байгууллагын өгөгдлийг AI агент болон хүмүүст итгэмжтэй контекст болгон хөрвүүлдэг платформ юм. Үндсэн нээлттэй бүтээгдэхүүнийг LinkedIn-ийн хамт бүтээсэн бөгөөд 16,000 гаруй хамтран оролцогчтой. Apache 2.0 лицензтэй.\n\nГол боломжууд нь 150 гаруй интеграц, багана түвшний lineage, засаглал, хайлт юм. Төслийн тайлбарт 10 сая гаруй хөрөнгийг удирдаж буйг дурдсан. MCP серверээр Claude Desktop, Cursor зэрэг клиентэд холбогдож болно. Харин IDC-ийн судалгаа гэж дурдсан тоо баримтууд нь бие даасан баталгаа шаардана.\n\nДата инженер болон платформын багуудад зориулагдсан. Локал ажиллуулахдаа Docker (8GB RAM) болон Python 3.10+ шаардлагатай. Өөрийн дэд бүтцэд суулгах эсвэл managed Cloud хувилбар сонгож болно. Хамтран оролцохыг хүсвэл CONTRIBUTING.md-г уншина уу.",
+   "published": "2026-12-12T16:30:47Z",
+   "added": "2026-12-12T16:30:47Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
  }
 ]

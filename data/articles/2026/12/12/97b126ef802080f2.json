@@ -1,0 +1,17 @@
+{
+ "id": "97b126ef802080f2",
+ "subtopic": "gh-python",
+ "source": "GitHub Trending Python",
+ "source_label": "GitHub Trending Python",
+ "url": "https://github.com/NVIDIA/Megatron-LM",
+ "image": "https://opengraph.githubassets.com/e15e0ce9e57e2b3d390feafddadb71703a84fb40c8677b2466e9d8d050253b30/NVIDIA/Megatron-LM",
+ "title": "NVIDIA/Megatron-LM",
+ "summary_en": "Framework for distributed pre-training and post-training of generative AI models. https://docs.nvidia.com/megatron/quickstart Megatron-LM and Megatron Core GPU-optimized library for training transformer models at scale About This repository contains two components: Megatron-LM and Megatron Core . Megatron-LM is a reference example that includes Megatron Core plus pre-configured training scripts, ideal for research teams, learning distributed training, and quick experimentation. Megatron Core is a composable library with GPU-optimized building blocks for custom training frameworks. It…",
+ "title_mn": "Megatron-LM: NVIDIA-ийн том загварын гүнзгий сургалтын фреймворк",
+ "summary_mn": "NVIDIA-ийн Megatron-LM нь Megatron Core санг ашиглан том generative AI загваруудыг hajimlt сургах, тохируулах фреймворк юм. TP, PP, DP, EP, CP зэрэг олон төрлийн параллелизмыг дэмжинэ.",
+ "body_mn": "Megatron-LM нь NVIDIA-ийн GitHub-ийн Python трендэд гарсан репозиторио юм. Энэ нь хоёр хэсгээс бүрдэнэ. Megatron-LM нь жишээ скрипттэй, Megatron Core нь өөрийн сургалтын фреймворк бүтээхэд зориулсан GPU-д оновчтой блокуудын сан юм.\n\nMegatron Core нь трансформерийн блок, TP, PP, DP, EP, CP зэрэг параллелизмын стратеги, FP16, BF16, FP8, FP4 зэрэг холимог нарийвчлалыг дэмжинэ. Мөн Megatron Bridge нь Hugging Face болон Megatron checkpoint-ийн хооронд хөрвүүлэлт хийдэг. Python 3.12+ болон PyTorch 2.6.0+ хувилбарыг санал болгож байна.\n\nЭнэ төсөл нь том загвар сургадаг судлаачид болон ML инженерүүдэд зориулагдсан. Суулгахдаа санах ойн хэрэглээ өндөр байж болохоор MAX_JOBS тохируулж болно. NGC контейнер ашиглан суулгах заавар баримт бичигт байна.",
+ "published": "2026-12-12T16:30:47Z",
+ "added": "2026-12-12T16:30:47Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}
