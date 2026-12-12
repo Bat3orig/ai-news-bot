@@ -98,5 +98,25 @@
    "ai": "claude:claude-haiku-5-5",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "946d55900a263591",
+   "subtopic": "openai",
+   "source": "Hacker News",
+   "source_label": "Hacker News",
+   "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+   "image": "https://opengraph.githubassets.com/948d16f2b729beb71dec22c74dbeacd05a9763091486ee5794dd560c525fad85/openai/math",
+   "title": "OpenAI proves the abc conjecture [pdf]",
+   "summary_en": "Article URL: https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50867875 Points: 131 # Comments: 81",
+   "title_mn": "OpenAI математикийн алдарт «abc» таамгийг баталснаа зарлалаа",
+   "summary_mn": "OpenAI-ийн судалгааны баг GitHub сан дахь «openai/math» хуудсаараа дамжуулан математикийн хамгийн хэцүү бодлогуудын нэг болох «abc» таамгийг баталсан тухай preprint нийтлэлийг дэлгэлээ.",
+   "body_mn": "OpenAI компани албан ёсны GitHub хаягийнхаа «openai/math» репозиторт шинэ судалгааны ажил байршуулж, тооны онолын хамгийн алдартай, олон жилийн турш маргаан дагуулсан «abc» таамгийг (abc conjecture) бүрэн баталснаа зарлалаа. Уг баримт бичиг нь урьдчилсан хэлбэрээр (preprint) нийтлэгдсэн бөгөөд одоогоор эрдэм шинжилгээний хүрээнийхний анхаарлын төвд байна.\n\nЭнэхүү таамаг нь бүхэл тоонуудын нийлбэр ба үржвэрийн харилцан хамаарлыг тодорхойлдог бөгөөд батлагдвал математикийн маш олон нээлттэй асуудлыг шийдвэрлэх боломж бүрддэг юм. Хиймэл оюуны судалгааны лабораториуд сүүлийн үед математикийн нарийн төвөгтэй нотолгоонуудыг гаргахад загваруудаа туршиж буй бөгөөд уг судалгаа үүний тод илрэл боллоо.\n\nХөгжүүлэгчид болон судлаачдын хувьд хиймэл оюун зөвхөн код бичих, текст үүсгэхээс гадна шинжлэх ухааны суурь нотолгоо, формаль логик сэтгэлгээний түвшинд бодит ахиц гаргаж буйг энэхүү нийтлэл харуулж байна.",
+   "published": "2026-12-12T18:11:14Z",
+   "added": "2026-12-12T19:00:56Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 3
+  }
  }
 ]
