@@ -1,0 +1,17 @@
+{
+ "id": "4ca15f7e8dffbdeb",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/serena",
+ "image": "https://opengraph.githubassets.com/1/oraios/serena",
+ "title": "Give your coding agent IDE-level semantic tools via MCP",
+ "summary_en": "You've probably watched your coding agent do something painful: rename a function by hunting through files with text search, or \"refactor\" a class by guessing at line numbers. It works, mostly, until it doesn't. Serena is an open-source project that gives your agent the kind of semantic, symbol-leve... GitHub Repository: https://github.com/oraios/serena",
+ "title_mn": "Serena: Кодын агентад MCP-ээр IDE түвшний семантик хэрэгсэл өгдөг нээлттэй төсөл",
+ "summary_mn": "Serena нь coding agent-д symbol түвшний хайлт, засвар, refactor хийх семантик хэрэгслүүдийг MCP протоколоор өгдөг GPL-3.0 лицензтэй нээлттэй төсөл юм. v2 нь REPL-д суурилсан агентын интерфейстэй.",
+ "body_mn": "Serena нь coding agent-д IDE-ийн шинж чанартай семантик, symbol түвшний хэрэгслүүд өгдөг нээлттэй төсөл юм. Агент текст хайлт, мөрийн дугаараар ажиллахын оронд функц, класс зэрэг symbol-оор ажиллана.\n\nХэрэгслүүд MCP протоколоор холбогддог тул аль ч client болон LLM-тэй нийцнэ. v2 хувилбар нь REPL-д суурилсан агентын интерфейстэй болсон гэж README-д дурджээ.\n\nТөслийн README-д гурван өөр агент, гурван кодын сангаар (Python, Java, олон хэлтэй монорепо) 20 орчим даалгавар гүйцэтгүүлсэн үнэлгээ байгаа. Агентууд семантик хэрэгслүүд текст засвараас илүү болохыг хэлсэн гэж бичжээ. Жишээ нь хэд хэдэн файл дамнасан нэрийг солих ажил 8-12 алхмаас нэг дуудлага болж хувирна гэжээ.\n\nМэдээлэл README-ээс авсан тул дүгнэлтийг бие даан шалгах хэрэгтэй. Том олон файлтай төслүүд дээр ашиглавал ач холбогдол илүү тодорхой харагдана.\n\nСуулгах заавар нь эх сурвалжид орсонгүй тул repository болон баримтаас харна уу.",
+ "published": "2026-12-13T01:47:56Z",
+ "added": "2026-12-13T03:00:55Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}

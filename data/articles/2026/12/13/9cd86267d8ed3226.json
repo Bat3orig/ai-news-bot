@@ -1,0 +1,17 @@
+{
+ "id": "9cd86267d8ed3226",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/cosmopolitan",
+ "image": "https://opengraph.githubassets.com/1/jart/cosmopolitan",
+ "title": "Build once, run on Linux, Mac, Windows, FreeBSD and BIOS",
+ "summary_en": "You've probably heard \"write once, run anywhere\" before—and you probably rolled your eyes, because in practice it usually means \"write once, run anywhere that has the right runtime installed.\" What if you could compile a C or C++ program once and have the resulting binary just run natively on Linux,... GitHub Repository: https://github.com/jart/cosmopolitan",
+ "title_mn": "Cosmopolitan Libc: C/C++ кодыг нэг удаа компайлдаад Linux, Mac, Windows дээр ажиллуулах",
+ "summary_mn": "Cosmopolitan Libc нь C/C++ программыг нэг binary болгон компайлдаж, Linux, Mac, Windows, FreeBSD болон BIOS дээр интерпретаторгүйгээр ажиллуулна гэж мэдэгджээ. Дебаг хийх --strace, --ftrace флаг бий.",
+ "body_mn": "Cosmopolitan Libc нь стандарт GCC болон Clang компайлерүүдийг POSIX-д зөвшөөрөгдсөн polyglot форматаар гаралт гаргахаар тохируулдаг. Ингэснээр нэг binary нь Linux, Mac, Windows, FreeBSD, OpenBSD 7.3, NetBSD болон BIOS дээр шууд ажиллана гэж README-д бичсэн байна.\n\nПроект нь cosmocc компайлер, autotools төслүүдэд тохирох toolchain болон монорепо агуулна. Жишээ нь CC=x86_64-unknown-cosmo-cc тохируулаад configure, make ажиллуулж болно.\n\nБинарийг m=tiny горимоор 12kb хүртэл жижигрүүлж болно, m=tinylinux горимоор Musl Libc-тай ойролцоо ажиллуулж болно. Дебаг хийхэд ./hello --strace болон --ftrace флаг ашиглана.\n\nХөгжүүлэгчдэд хэрэгтэй нь нэг файлыг олон платформд ажиллуулах боломж юм. Гэхдээ бүх платформын үр дүн, гүйцэтгэл README-ийн мэдэгдлээр л баталгаажсан тул өөрөө туршиж үзэх нь зүйтэй.\n\nДэлгэрэнгүйг repository болон README-ээс харна уу.",
+ "published": "2026-12-13T01:47:30Z",
+ "added": "2026-12-13T03:00:55Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 3
+}

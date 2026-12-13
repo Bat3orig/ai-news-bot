@@ -1,0 +1,17 @@
+{
+ "id": "5b1badcb904b5f7c",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/server-37",
+ "image": "https://opengraph.githubassets.com/1/gotify/server",
+ "title": "Self-hosted server for sending and receiving messages in real time",
+ "summary_en": "You've got a script that finishes a long job, a server that needs to tell you something went wrong, or a home automation setup that wants to ping your phone. The usual answer is some third-party push service with an API key and a pricing page. But what if you'd rather just run the thing yourself? Th... GitHub Repository: https://github.com/gotify/server",
+ "title_mn": "Gotify: Бодит цагийн мессеж хүлээн авч, илгээдэг өөрөө хостлох сервер",
+ "summary_mn": "Gotify нь REST API-аар мессеж илгээж, WebSocket-ээр хүлээн авдаг MIT лицензтэй self-hosted сервер юм. Web UI, CLI болон Android апп, plugin дэмжлэгтэй.",
+ "body_mn": "Gotify нь өөрийн серверт суулгаж ажиллуулдаг бодит цагийн мессежийн систем юм. Мессежийг REST API-аар илгээх бөгөөд скрипт, cron job, мониторингийн hook зэрэг HTTP хүсэлт гаргах аливаа зүйлээс илгээж болно.\n\nХүлээн авалт WebSocket-ээр явагдаж, клиентүүд мессежийг ирэх тэр мөчид авна. Хэрэглэгч, клиент, апп зэргийг удирдах боломжтой. Repo-д web UI, тусдаа CLI, Google Play болон F-Droid дээрх Android апп байна.\n\nПлагин дэмжлэгтэй тул серверийн талд нэмэлт үйлдэл хийж болно. Төсөл SemVer хувилбарын схемтэй, MIT лицензтэй.\n\nХөгжүүлэгчдэд энэ нь илгээх болон хүлээн авах бүтнийг нэг серверээр хангадаг, гадны push үйлчилгээнээс хамаарахгүй хялбар шийдэл юм. Суулгах заавар нь баримт бичигт байгаа тул тэндээс эхлэх нь зүйтэй.",
+ "published": "2026-12-13T01:48:26Z",
+ "added": "2026-12-13T03:00:55Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}

@@ -1,0 +1,17 @@
+{
+ "id": "6fbc4811f38c7d64",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/ace-music-v1-flash",
+ "image": "https://opengraph.githubassets.com/1/ace-music/ace-music-v1-flash",
+ "title": "A 2B model turned looped transformer that streams songs faster than they play",
+ "summary_en": "You've probably tried a music generation model at some point, waited two minutes for a 30-second clip, and wondered where the rest of the song went. ACE Music v1 Flash takes a different approach: it streams whole songs locally, faster than they play. The project is an open-weight model built on Qwen... GitHub Repository: https://github.com/ace-music/ace-music-v1-flash",
+ "title_mn": "ACE-Music-V1-Flash: Орон нутагт ажилладаг, бүх дууг урсгалаар гаргадаг нээлттэй загвар",
+ "summary_mn": "ACE Music v1 Flash нь 2B параметртэй, локалд ажиллах нээлттэй хөгжмийн загвар юм. Дууг дуусахаас өмнө урсгалаар гаргах чадвартай гэж README-д дурджээ.",
+ "body_mn": "ACE Music v1 Flash нь текст тайлбар болон сонголтоор үгтэй 10 минут хүртэлх 48 kHz стерео дуу үүсгэх нээлттэй загвар юм. Загвар Qwen3.5 2B дээр суурилсан бөгөөд looped transformer хэлбэрээр өөрчлөгдсөн байна.\n\nREADME-д RTX 5090 дээр эхний дуу 4.4 секундэд гарч, 3 минут 40 секундын дуу 55 секундэд дуусна гэж дурджээ. Apple silicon, NVIDIA, AMD, Vulkan болон CPU дээр ажиллана гэж мэдэгдсэн.\n\nЗагвар ABC нотацаар мелодийг эхлээд бичиж, засвар хийх боломжтой гэж тайлбарлагдсан. Нэг binary нь десктоп апп, веб, CLI, HTTP API болон agent skill хэлбэрээр ажиллана.\n\nХөгжүүлэгчдэд хурдан давтаж туршиж болох локал хөгжмийн үүсгэлтийн суурь хэрэгсэл гэж үзэж болно. Гэвч бенчмарк нь README-ийн өөрийн мэдээлэл тул бие даан шалгах хэрэгтэй.\n\nСонирхогчид болон программистууд repository-г github.com/ACE-Music/ACE-Music-V1-Flash хаягаас олж үзэх боломжтой.",
+ "published": "2026-12-13T01:46:58Z",
+ "added": "2026-12-13T03:00:55Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 3
+}

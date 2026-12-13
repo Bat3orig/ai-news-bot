@@ -1,0 +1,17 @@
+{
+ "id": "cf5f1cedd6dcf227",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/simbox",
+ "image": "https://opengraph.githubassets.com/1/anshpay/simbox",
+ "title": "Running iOS, iPadOS, watchOS and tvOS simulators on Linux without a macOS VM",
+ "summary_en": "You want to build for Apple platforms, but you're sitting at a Linux workstation. Maybe you've got an AMD Ryzen box with a solid GPU, or a headless CI runner in the cloud, and the only thing standing between you and testing an iOS app is the requirement of a macOS machine. What if you could boot an ... GitHub Repository: https://github.com/anshpay/simbox",
+ "title_mn": "simbox: Linux дээр macOS VM-гүйгээр iOS, watchOS, tvOS симулятор ажиллуулах хэрэгсэл",
+ "summary_mn": "simbox нь Python 3.12+ дээр бичигдсэн, Linux дээр Apple симулятор ажиллуулах MIT лицензтэй CLI юм. macOS VM хэрэггүй гэж мэдэгджээ. Apple-ийн лицензийн эрсдэлийг README анхааруулсан.",
+ "body_mn": "simbox нь Linux дээр Apple экосистемийн симулятор ажиллуулах Python-д суурилсан CLI юм. x86sim, reims-vgpu, xtool зэрэг төслүүдийг нэгтгэдэг.\n\nREADME-д iOS, iPadOS, watchOS, tvOS, visionOS симуляторыг macOS VM-гүйгээр ажиллуулна гэж бичжээ. SwiftUI, XCTest, React Native, Flutter build хийх боломжтой гэж дурджээ. Linux x86_64 болон ARM64 дээр ажиллана.\n\nАнхааруулга чухал: Apple нь Xcode болон SDK-г Apple төхөөрөмжид л ашиглахыг зөвшөөрдөг. Апп татгалзагдах, гэрчилгээ хүчингүй болох зэрэг эрсдэл байж болзошгүйг README-д дурджээ. Суулгахаасаа өмнө лицензийн мэдэгдлийг анхааралтай уншиж хэрэгтэй.\n\nApple-ийн нөхцөлтэй тааруулах эрсдэлтэй хөгжүүлэгчдэд хэрэгтэй төсөл юм. Зөвхөн өөрийн эрсдлийн үнэлгээгээр шийдэх хэрэгтэй. Суулгалт, нийцлийн матриксийг docs/MULTI_PLATFORM_NATIVE_SPEED.md-ээс харна уу.",
+ "published": "2026-12-13T01:50:33Z",
+ "added": "2026-12-13T03:00:55Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 3
+}
