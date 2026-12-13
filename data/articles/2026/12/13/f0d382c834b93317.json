@@ -1,0 +1,17 @@
+{
+ "id": "f0d382c834b93317",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/godoxy",
+ "image": "https://opengraph.githubassets.com/1/yusing/godoxy",
+ "title": "A lightweight reverse proxy that discovers Docker containers and sleeps idle ones",
+ "summary_en": "If you're running a handful of self-hosted services in Docker, you've probably felt the pull toward a reverse proxy—and then the friction of setting one up. GoDoxy is a lightweight reverse proxy with a WebUI that takes a different approach: it discovers your containers automatically and can put idle... GitHub Repository: https://github.com/yusing/godoxy",
+ "title_mn": "GoDoxy: Docker контейнеруудыг автоматаар илрүүлж, зогсоодог reverse proxy",
+ "summary_mn": "GoDoxy нь Docker болон Proxmox LXC контейнеруудын сүлжээний чиглүүлэлтийг автоматаар үүсгэж, ашиглагдаагүй үед нь унтуулан нөөц хэмнэдэг хөнгөн WebUI бүхий reverse proxy систем юм.",
+ "body_mn": "Сервер дээр олон тооны үйлчилгээ бие даан ажиллуулдаг хөгжүүлэгчдэд зориулсан GoDoxy нэртэй хөнгөн reverse proxy төсөл нээлттэй нийтлэгдлээ. Энэхүү систем нь Docker болон Podman дээрх контейнеруудыг шошго болон порт тохиргоогоор нь автоматаар илрүүлж, тохиргоог дахин эхлүүлэхгүйгээр шууд шинэчлэн маршрут үүсгэдэг.\n\nGoDoxy-ийн хамгийн онцлох шийдэл нь сүлжээний урсгал байхгүй үед контейнеруудыг автоматаар зогсоож (idle sleep), шинэ хандалт ирэхэд сэргээдэг онцлог юм. Энэ нь өдөр тутмын хэрэглээ багатай системүүдийн санах ой болон процессорын ачааллыг мэдэгдэхүйц бууруулдаг бөгөөд Docker-оос гадна Proxmox LXC контейнеруудыг ч дэмждэг.\n\nМөн орчин үеийн вэб интерфэйсээр дамжуулан бүртгэл хянах, Let's Encrypt сертификат авах, OpenID Connect SSO болон ForwardAuth тохируулах боломжтой. Системийг туршиж үзэхийг хүсвэл Docker Compose ашиглан host сүлжээний горимд түргэн асаах боломжтой юм.",
+ "published": "2026-12-13T06:50:46Z",
+ "added": "2026-12-13T08:00:56Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 3
+}

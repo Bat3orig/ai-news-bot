@@ -1,0 +1,17 @@
+{
+ "id": "98d8b5073fc9da04",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/gpui",
+ "image": "https://opengraph.githubassets.com/1/zed-industries/gpui",
+ "title": "Zed's GPU-accelerated Rust UI framework, now pre-1.0",
+ "summary_en": "You've probably noticed that most Rust UI toolkits ask you to learn their way of thinking before you can draw a rectangle. Some want a virtual DOM, others want you to wire up signals and hooks, and a few want you to buy into a whole ecosystem. GPUI takes a different route: it's a GPU-accelerated UI ... GitHub Repository: https://github.com/zed-industries/gpui",
+ "title_mn": "GPUI: Zed болон Delta-г ажиллуулдаг GPU хурдатгалтай Rust UI фрэймворк",
+ "summary_mn": "Zed кодын редактор болон Delta-г бүтээгчдийн хөгжүүлсэн GPU хурдатгалтай нээлттэй эхийн UI фрэймворк GPUI 1.0 хувилбарын өмнөх шатандаа орлоо. Metal, DirectX 11, wgpu дээр шууд ажиллаж 120fps үзүүлэлтийг чиглэдэг байна.",
+ "body_mn": "Zed редактор болон Delta төслийн ард байдаг баг өөрсдийн GPU хурдатгалтай GPUI нээлттэй эхийн UI санг 1.0 хувилбарын өмнөх шатанд олон нийтэд танилцууллаа. Энэхүү фрэймворк нь виртуал DOM эсвэл тусдаа reactivity систем шаардахгүйгээр Rust-ийн энгийн бүтцүүдийг (struct) ашиглан элементүүдийг зурах боломжийг олгодог.\n\nGPUI нь платформ бүрийн график API-г (macOS дээр Metal, Windows дээр DirectX 11, бусад систем болон вэб дээр wgpu/Wasm) шууд дуудаж ажилладаг тул 120fps хурдтайгаар интерфэйсийг зурах чадвартай. Загварчлалын хувьд Flexbox бүтэц ашигладаг бөгөөд арга (method) дуудах байдлаар Tailwind CSS-тэй тун төстэй код бичих боломжийг бүрдүүлсэн байна.\n\nТөсөл нь Apache-2.0 лицензтэйгээр crates.io дээр нийтлэгдсэн бөгөөд macOS, Windows, Linux болон вэб хөтөч дээр WebAssembly-аар бүрэн ажилладаг. Rust хэл дээр өндөр бүтээмжтэй десктоп аппликейшн бүтээхээр төлөвлөж буй хөгжүүлэгчид сүүлийн тогтвортой Rust хувилбарыг суулгаад жишээ төслүүдийг нь ажиллуулж турших боломжтой.",
+ "published": "2026-12-13T06:47:56Z",
+ "added": "2026-12-13T08:00:56Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}
