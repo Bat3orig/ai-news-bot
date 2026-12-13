@@ -1,0 +1,17 @@
+{
+ "id": "e778e8e8502a35e8",
+ "subtopic": "vibe-coding",
+ "source": "Simon Willison",
+ "source_label": "Simon Willison",
+ "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+ "image": "https://static.simonwillison.net/static/2026/triptych.jpg",
+ "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+ "summary_en": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2D animated AI mega-slop Matthew Berman shared his result for the prompt \"Make the most AI-slop video you possibly can\". I couldn't resist trying that exact prompt myself. I ran it using the ChatGPT iOS app, in a fresh \"Work\" session using GPT-6.3 Astra Ultra. Here's the resulting abomination…",
+ "title_mn": "GPT-6.3 Astra видео бүтээхдээ C++ болон Python кодоор хөдөлгөөнт дүрс үүсгэж байна",
+ "summary_mn": "Шинжээч Simon Willison шинэ GPT-6.3 Astra загварыг туршиж, статик зураг болон тусгайлан бичсэн C++ код ашиглан видео бүтээж буй аргачлалыг дэлгэлээ. Модель нь шингэний симуляци, хөдөлгөөнт эффектүүдийг кодоор өөрөө угсарч байна.",
+ "body_mn": "OpenAI саяхан танилцуулсан GPT-6.3 Astra загвар нь видео болон 3D анимаци бүтээхдээ ердийн видео үүсгэгч модель ашиглахын оронд шууд код бичиж шийдэж байгааг хөгжүүлэгч Simon Willison онцоллоо. Видео бүтээх даалгавар өгөхөд уг загвар статик зургууд үүсгэж, тэдгээрийг хөдөлгөөнд оруулах C++ болон Python скриптүүдийг бие даан бичсэн байна.\n\nТухайлбал, 30 секундийн бичлэг хийхийн тулд Astra нь 1,635 мөр C++, 660 мөр Python, 158 мөр JavaScript код агуулсан бүхэл бүтэн анимацийн хөдөлгүүр угсарчээ. Үүнд нулимсны урсацыг дүрслэх шингэний физик симуляци (tears.h), эргэлдэх зоос, хөдлөх хөлний деформаци зэргийг тус тусад нь файл болгон кодоор үүсгэсэн байна.\n\nХөгжүүлэгчид үүнтэй төстэй үр дүнд хүрэхийн тулд ChatGPT-ийн Work орчинд нарийн төвөгтэй prompt ашиглан, өөрийн хүссэн зураглалыг кодын аргаар хөдөлгөөнд оруулах, холбогдох C++ болон Python төслүүдийг zip хэлбэрээр татаж аван турших боломжтой юм.",
+ "published": "2026-12-13T22:16:51Z",
+ "added": "2026-12-13T22:30:50Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}
