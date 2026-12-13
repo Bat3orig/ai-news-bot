@@ -1,0 +1,17 @@
+{
+ "id": "4a34e0fd55feb4db",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/gcp-vps-firewall/",
+ "image": "https://images.flaviocopes.com/gcp-vps-firewall/og.jpg?v=b6c88e34",
+ "title": "How to lock down a Google Cloud VPS with VPC firewall rules and IAP SSH",
+ "summary_en": "How to put a Google Cloud Compute Engine Ubuntu VM behind a custom zero-port VPC firewall, connect over SSH through Google Identity-Aware Proxy with port 22 completely closed to the internet, and scope HTTPS rules to Cloudflare.",
+ "title_mn": "Google Cloud VPS-ийг VPC firewall болон IAP SSH-ээр хамгаалах нь",
+ "summary_mn": "Google Cloud дээр публик порт нээхгүйгээр Ubuntu VM үүсгэж, IAP дамжуулан аюулгүй холбогдох аргуудыг тайлбарлав. Custom VPC болон Cloud firewall ашиглан серверээ гадны халдлагаас хамгаалаарай.",
+ "body_mn": "DigitalOcean эсвэл Linode дээр сервер асаахад порт 22-ыг интернэтэд нээх шаардлагатай болдог бол Google Cloud Compute Engine нь үүнээс зайлсхийх боломжийг олгодог. Custom VPC сүлжээ болон Identity-Aware Proxy (IAP) ашигласнаар ямар ч публик порт нээхгүйгээр шинэ Ubuntu VM үүсгэж, Google-ийн баталгаажуулсан проксигоор дамжуулан SSH-ээр холбогдох боломжтой.\n\nGoogle Cloud проект үүсгэхэд 'default' гэсэн сүлжээ автоматаар үүсдэг бөгөөд гаднаас ирэх өргөн хүрээтэй хандалтуудыг зөвшөөрсөн байдаг. Үүний оронд тусгай custom VPC сүлжээ үүсгэх нь илүү цэвэр бөгөөд анхдагчаар бүх ирж буй урсгалыг хаасан (deny-all) байдлаар эхэлдэг. Зөвхөн таны тодорхой зааж өгсөн дүрмүүд л ажиллах юм.\n\nGoogle Cloud CLI суулгасны дараа project ID-гаа тохируулаад Compute Engine болон IAP API-уудыг идэвхжүүлнэ. Дараа нь 'vps-net' нэртэй custom VPC болон бүс нутгийн дэд сүлжээг үүсгэнэ. Ингэснээр ямар ч урсгал зөвшөөрөгдөөгүй цэвэр орчин бэлэн болно.\n\nЭцэст нь Google-ийн IAP TCP forwarding хүрээнээс (35.235.240.0/20) зөвхөн 22 порт руу TCP холбоо барих дүрэм нэмнэ. Энэ нь зөвхөн IAM эрхтэй хэрэглэгчдэд л туннел нээх эрх олгох тул таны сервер гадны халдлагаас бүрэн хамгаалагдах юм.",
+ "published": "2026-12-13T11:00:00Z",
+ "added": "2026-12-13T11:30:47Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

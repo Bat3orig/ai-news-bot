@@ -1,0 +1,17 @@
+{
+ "id": "7a55e916ebef06de",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/grok-bot-t3-code/",
+ "image": "https://images.flaviocopes.com/grok-bot-t3-code/og.jpg?v=8647cc5f",
+ "title": "How to pair Grok Bot with T3 Code to run other models",
+ "summary_en": "Connect Grok Bot to T3 Code over T3 Connect and MCP so Grok Bot can coordinate work across Claude Code, Codex, Antigravity, and local models on your own machine.",
+ "title_mn": "Grok Bot болон T3 Code-ыг хослуулан бусад AI модель ашиглах нь",
+ "summary_mn": "Grok Bot-ыг T3 Code-той холбож, Claude Code эсвэл орон нутгийн модель руу хөгжүүлэлтийн ажлыг шилжүүлэх боломжтой. Үүлэн дэх менежер болон локал ажлын байрыг хэрхэн холбохыг суралцаарай.",
+ "body_mn": "Grok Bot нь Grok модель дээр ажилладаг ч хөгжүүлэгчид түүнийг T3 Code-той хослуулан Claude Code, Codex эсвэл өөрийн сервер дээр ажиллаж буй локал модель руу ажлаа шилжүүлэн гүйцэтгүүлэх боломжтой. Энэхүү архитектур нь агентуудыг ажиллуулах арга барилыг цоо шинэ түвшинд гаргана.\n\nЭнэхүү тохиргоонд Grok Bot нь үүлэнд байршиж менежерийн үүрэг гүйцэтгэдэг бол T3 Code нь таны компьютер эсвэл сервер дээр ажиллаж локал Git репозитори болон бусад хөгжүүлэлтийн хэрэгслүүдтэй шууд харьцдаг. Тэдгээрийн хоорондох гүүр нь HTTPS дээрх MCP (Model Context Protocol) байх бөгөөд T3 Connect нь аюулгүй публик MCP төгсгөлийг үүсгэж өгдөг.\n\nТохируулахын тулд эхлээд T3 Code суулгаж, шаардлагатай код бичих агентуудаа локал орчинд бэлэн болгох хэрэгтэй. Дараа нь T3 Code Settings хэсгээс T3 Connect-ийг асааж, туннел идэвхжүүлсний дараа Grok Bot дээр custom MCP сервер болгон бүртгэнэ.\n\nИнгэснээр та гар утас эсвэл хөтөч дээрээсээ Grok Bot-оор ажлаа төлөвлүүлж, T3 Code-ийн тусламжтайгаар локал репозиториуд дээрээ Claude Code эсвэл бусад хэрэгслүүдийг ашиглан код бичих ажлыг автоматжуулах боломжтой болж байна.",
+ "published": "2026-12-13T11:00:00Z",
+ "added": "2026-12-13T11:30:47Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
