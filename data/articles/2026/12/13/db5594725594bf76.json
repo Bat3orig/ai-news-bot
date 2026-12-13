@@ -1,0 +1,17 @@
+{
+ "id": "db5594725594bf76",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/agent-workflows-in-ci/",
+ "image": "https://images.flaviocopes.com/agent-workflows-in-ci/og.jpg?v=4c1a4d6d",
+ "title": "Agent workflows in CI: safe automation, fork security, and cost guards",
+ "summary_en": "How to run AI agents inside GitHub Actions without leaking keys on fork PRs or blowing your budget, with copy-paste YAML, Node.js code, and real runs.",
+ "title_mn": "CI дээр AI агент ажиллуулах: Fork аюулгүй байдал ба нууц түлхүүр хамгаалах нь",
+ "summary_mn": "GitHub Actions дээр AI код шалгагч агент ажиллуулахад API түлхүүр алдагдах, prompt injection халдлага болон гэнэтийн зардлаас сэргийлэх практик аргууд. Гадаад fork-оос ирсэн PR-ийг хэрхэн аюулгүй шалгахыг энд тайлбарлажээ.",
+ "body_mn": "GitHub Actions дотор хиймэл оюун ухаант агент ажиллуулах нь энгийн мэт харагддаг ч хяналтгүй орчинд аюулгүй байдлын томоохон эрсдэл дагуулдаг. Нээлттэй төслүүдэд гаднын хөгжүүлэгчийн fork-оос илгээсэн PR дээр pull_request_target тохиргоог буруу хийснээр өөрийн API түлхүүр, репозиторийн нууц хувьсагчдыг алдах нийтлэг алдаа гардаг.\n\nХамгийн эхний дүрэм бол статик дүрмээр шийдэж болох зүйлс дээр LLM ашиглаж зардал бүү гарга. ESLint, Biome, tsc, Semgrep болон unit тестүүд ямар ч токен үрэлгүйгээр хэдхэн секундэд алдааг олдог. AI агентыг зөвхөн хэт уян хатан, статик дүрмээр дүгнэхэд хэцүү тусгай кодын логик, шинжилгээнд зориулах хэрэгтэй бөгөөд агентын дүгнэлтийг хэзээ ч main салбар руу автоматаар оруулах эсвэл merge-ийг шууд блоклох шалгуур болгож болохгүй.\n\nАюулгүй байдлыг хангахын тулд job-ийн эрхийг зөвхөн шаардлагатай түвшинд (жишээ нь contents: read, pull-requests: write) хязгаарлаж, үйлдлүүдээ (actions) бүрэн 40 тэмдэгттэй commit SHA-аар бэхлэх нь чухал. Мөн PR-ийн өгөгдөл доторх prompt injection-оос хамгаалахын тулд утгуудыг shell рүү шууд дамжуулахгүйгээр env хувьсагчаар дамжуулах, diff-ийн дээд хэмжээ болон API зардалд хатуу хязгаар тавих хэрэгтэй.",
+ "published": "2026-12-13T08:00:00Z",
+ "added": "2026-12-13T08:30:55Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}
