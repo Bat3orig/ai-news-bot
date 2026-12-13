@@ -1,0 +1,17 @@
+{
+ "id": "52a49b8215a214a6",
+ "subtopic": "gh-python",
+ "source": "GitHub Trending Python",
+ "source_label": "GitHub Trending Python",
+ "url": "https://github.com/google-research/timesfm",
+ "image": "https://opengraph.githubassets.com/55ce025b1878dfe967fd72bdc2d22194bfda6edfcabfca0b42dc0d91f5706218/google-research/timesfm",
+ "title": "google-research/timesfm",
+ "summary_en": "TimesFM (Time Series Foundation Model) is a pretrained time-series foundation model developed by Google Research for time-series forecasting. https://research.google/blog/a-decoder-only-foundation-model-for-time-series-forecasting/ TimesFM TimesFM (Time Series Foundation Model) is a pretrained time-series foundation model developed by Google Research for time-series forecasting. Paper: A decoder-only foundation model for time-series forecasting , ICML 2024. 🆕 TimesFM 3.0 Checkpoint: google/timesfm-3.0-pytorch . Checkpoints up to 2.5: TimesFM Hugging Face Collection . Google Reseach blog…",
+ "title_mn": "google-research/timesfm: Цаг хугацааны дарааллыг таамаглах суурь загварын 3.0 хувилбар",
+ "summary_mn": "Google Research цаг хугацааны цуваа таамаглах TimesFM загварынхаа 3.0 шинэчлэлийг танилцууллаа. Олон хувьсагчтай өгөгдлийг нэгэн зэрэг дэмжиж, Apple Silicon-д зориулсан MLX хувилбартай болжээ.",
+ "body_mn": "Google Research цаг хугацааны дараалал, цуваа өгөгдлийг (time-series) урьдчилан таамаглахад зориулагдсан суурь загвар TimesFM-ийн 3.0 хувилбарыг олон нийтэд хүргэлээ. Энэхүү загвар нь бүх төрлийн салбарын тоон цуваа өгөгдөл дээр zero-shot буюу урьдчилан нэмэлт сургалтгүйгээр таамаглал хийх өндөр чадвартай.\n\nTimesFM 3.0 нь олон хэмжээст (multivariate) таамаглалыг анхдагчаар дэмждэг болсон ба өнгөрсөн болон ирээдүйн ковариат (covariates) өгөгдлийг бүрэн тооцоолдог болжээ. Мөн Hugging Face Transformers болон PEFT (LoRA) ашиглан өөрийн өгөгдөл дээр fine-tuning хийх жишээнүүдийг репозиторт нэмсэн байна. Түүнчлэн Apple M цувралын чиптэй төхөөрөмжүүдэд зориулсан MLX-native дэмжлэгийг нэмж, PyTorch-гүйгээр хурдан ажиллуулах нөхцөлийг бүрдүүлжээ.\n\nЭх код нь Apache-2.0 лицензээр нээлттэй байгаа бол 3.0 хувилбарын жин (weights) нь зөвхөн арилжааны бус зорилготой шинэ лицензтэй болсон байна. Арилжааны зориулалтаар ашиглах хүсэлтэй байгууллагууд Google Cloud BigQuery ML үйлчилгээгээр дамжуулан үйлдвэрлэлийн орчинд нэвтрүүлэх боломжтой.",
+ "published": "2026-12-13T14:30:58Z",
+ "added": "2026-12-13T14:30:58Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

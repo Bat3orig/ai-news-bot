@@ -1,0 +1,17 @@
+{
+ "id": "356295a9363a8dff",
+ "subtopic": "gh-rust",
+ "source": "GitHub Trending Rust",
+ "source_label": "GitHub Trending Rust",
+ "url": "https://github.com/verus-lang/verus",
+ "image": "https://opengraph.githubassets.com/6bb1d5ae747f34179e0f522325e18dc50853738fd928e92fc25a63fb4240612b/verus-lang/verus",
+ "title": "verus-lang/verus",
+ "summary_en": "Verified Rust for low-level systems code Verus is a tool for verifying the correctness of code written in Rust. Developers write specifications of what their code should do, and Verus statically checks that the executable Rust code will always satisfy the specifications for all possible executions of the code. Rather than adding run-time checks, Verus instead relies on powerful solvers to prove the code is correct. Verus currently supports a subset of Rust (which we are working to expand), and in some cases, it allows developers to go beyond the standard Rust type system and statically check…",
+ "title_mn": "verus-lang/verus: Rust кодын зөв ажиллагааг статикаар батлах хэрэгсэл",
+ "summary_mn": "Verus нь Rust хэл дээр бичигдсэн кодын зөв ажиллагааг математикийн аргаар шалгаж нотолдог шинэ нээлттэй эхийн хэрэгсэл юм. Энэ нь ажиллах үеийн (runtime) шалгалтын оронд хүчирхэг solver ашиглан кодыг статикаар баталгаажуулдаг.",
+ "body_mn": "Verus төсөл нь Rust кодын зөв ажиллагааг бүх боломжит хувилбаруудад математик нотолгоо (formal verification) хийж шалгадаг хэрэгсэл юм. Хөгжүүлэгчид өөрсдийн код юу хийх ёстой талаарх тодорхойлолт (specification)-ийг бичих бөгөөд Verus нь кодын гүйцэтгэл тэдгээрт бүрэн нийцэж буйг статикаар шалгаж өгдөг байна.\n\nТус хэрэгсэл нь ажиллах үеийн нэмэлт шалгалтууд нэмэхийн оронд хүчирхэг баталгаажуулагч solver-уудыг ашигладаг. Одоогоор Rust хэлний тодорхой дэд хэсгийг дэмждэг хэдий ч энгийн үед Rust-ийн төрлийн системээс давсан тохиолдлууд, тухайлбал түүхий заагч (raw pointer) ашигласан кодыг ч алдаагүй болохыг нь шалгах боломж олгодог давуу талтай.\n\nТөсөл идэвхтэй хөгжүүлэлтийн шатандаа яваа бөгөөд хөгжүүлэгчид Verus Playground ашиглан вэб хөтөч дээрээ туршиж үзэх боломжтой. Системийн найдвартай ажиллагаа, аюулгүй байдал нэн чухал дэд бүтцийн төслүүд болон судалгааны байгууллагуудад Verus-ийг өргөнөөр ашиглаж эхлээд байна.",
+ "published": "2026-12-13T14:30:58Z",
+ "added": "2026-12-13T14:30:58Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

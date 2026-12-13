@@ -1,0 +1,17 @@
+{
+ "id": "234088bc43763aa2",
+ "subtopic": "gh-rust",
+ "source": "GitHub Trending Rust",
+ "source_label": "GitHub Trending Rust",
+ "url": "https://github.com/AlexsJones/llmfit",
+ "image": "https://opengraph.githubassets.com/79575f7cfed212b27c621c876864c6863c724377360d0edb528af79f5ac66617/AlexsJones/llmfit",
+ "title": "AlexsJones/llmfit",
+ "summary_en": "Hundreds of models & providers. One command to find what runs on your hardware. llmfit English · 中文 · 日本語 · Deutsch Find out which open-source Large Language Models (LLMs) your hardware can comfortably run. llmfit inspects your CPU, system RAM, GPU(s), VRAM, and accelerator configuration to recommend models across popular quantizations. 🖧 New: cluster mode — the biggest model your GPU cluster can serve. Point llmfit at a Kubernetes cluster ( llmfit cluster init --kubernetes ), a Ray dashboard, or a hand-written cluster.toml . It ranks a model family's vLLM-servable variants against the GPUs…",
+ "title_mn": "AlexsJones/llmfit: Компьютерт тохирох нээлттэй LLM загварыг сонгох Rust хэрэгсэл",
+ "summary_mn": "Rust дээр бүтээгдсэн llmfit хэрэгсэл нь таны CPU, GPU болон санах ойн үзүүлэлтэд яг тохирох LLM загваруудыг автоматаар хэмжиж, кластер болон локал горимд санал болгодог.",
+ "body_mn": "AlexsJones-ийн бүтээсэн llmfit нь таны компьютерын техник хангамжийн нөөцөд ямар нээлттэй эхийн том хэлний загвар (LLM) хамгийн сайн ажиллахыг тодорхойлж өгдөг терминалын хэрэгсэл юм. Энэ нь CPU, системийн RAM, график картууд болон VRAM-ын үзүүлэлтийг шинжлээд тохирох quantization түвшнүүдийг санал болгодог.\n\nШинэ хувилбарт Cluster горим нэмэгдсэн бөгөөд үүнийг Kubernetes кластер эсвэл Ray dashboard-тай холбож, vLLM орчинд хуваарилж болох загваруудын багтаамж, зэрэг ажиллах сүлжээний зурвасыг тооцоолох боломжтой. Мөн бодит токен/секундийг тестлэн (benchmark) бусад хэрэглэгчдийн үр дүнтэй харьцуулах боломжтой interactive TUI горимтой ирдэг.\n\nRust хэл дээр бичигдсэн тул ямар ч систем дээр маш хурдан ажиллах ба Linux, macOS, Windows-д зориулсан бэлэн binary хэлбэрээр эсвэл Homebrew, Docker, pip-ээр суулган шууд терминалаасаа ашиглаж болно. llama.cpp, Ollama, MLX, LM Studio зэрэг локал сангуудтай бүрэн зохицдог.",
+ "published": "2026-12-13T14:30:58Z",
+ "added": "2026-12-13T14:30:58Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

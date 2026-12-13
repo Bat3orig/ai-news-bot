@@ -1,0 +1,17 @@
+{
+ "id": "cc3eedd955ecc928",
+ "subtopic": "gh-js",
+ "source": "GitHub Trending TypeScript",
+ "source_label": "GitHub Trending TypeScript",
+ "url": "https://github.com/KeygraphHQ/shannon",
+ "image": "https://opengraph.githubassets.com/18e100e3325b742293e46e1976cddd70d14a7cbaa7faf21c84106ee7759986c3/KeygraphHQ/shannon",
+ "title": "KeygraphHQ/shannon",
+ "summary_en": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production. https://keygraph.io/ Note Git worktrees, run limits and OpenAI cyber access checks : scan a worktree directly, tune scans for slow model endpoints, and catch missing OpenAI access before a scan starts. Shannon is an autonomous, AI pentester for web applications and APIs. It analyzes your source code, identifies attack paths, and executes real exploits to prove vulnerabilities before they reach…",
+ "title_mn": "KeygraphHQ/shannon: Эх код болон бодит халдлага хослуулсан нээлттэй пентестинг агент",
+ "summary_mn": "Keygraph баг веб аппликейшн болон API-д автомат нэвтрэлтийн тест хийх Shannon нээлттэй эхийн агентийг танилцууллаа. Энэ нь кодод дүн шинжилгээ хийж, баталгаажсан exploit-той эмзэг байдлыг илрүүлдэг.",
+ "body_mn": "Хөгжүүлэгчид Claude Code, Cursor зэрэг хиймэл оюунт хэрэгслүүдээр кодыг өдөр бүр эрчимтэй гаргаж байгаа ч аюулгүй байдлын аудит буюу pentest ихэвчлэн жилд ганц л удаа хийгддэг. Үүнээс үүсэх эрсдэлийг бууруулахын тулд Keygraph багаас Shannon нэртэй бие даасан нээлттэй пентестинг агентийг бүтээжээ. Мэдээллийн онолын эцэг Клод Шенноны нэрээр нэрлэгдсэн уг төсөл нь эх код шинжилгээг шууд орчны халдлага шалгалттай хослуулдаг.\n\nShannon нь веб аппликейшны эх кодоос болзошгүй халдлагын замуудыг тодорхойлж, хөтөч автоматжуулалт болон CLI хэрэгслүүдээр дамжуулан ажиллаж буй API болон систем рүү бодит exploit гүйцэтгэдэг. Зөвхөн бодитоор ажиллаж байгааг нь нотолсон (PoC бүхий) эмзэг цэгүүдийг л тайланд оруулдаг нь хуурамч эерэг (false positive) дүгнэлтүүдийг бүрэн арилгадаг онцлогтой.\n\nЭнэхүү төсөл нь TypeScript дээр суурилсан бөгөөд Git worktree дэмжлэг, ажиллуулах хязгаарын тохиргоо, OpenAI-ийн хандалтыг шалгах зэрэг чадвартай ирдэг. Хөгжүүлэгчид өөрсдийн staging эсвэл release пайплайн дээрээ локалаар ажиллуулах боломжтой ба туршиж үзэхийн тулд репозитороос шууд интерактив launcher-ийг ашиглаж болно. Харин зөвшөөрөлгүй болон production орчинд ажиллуулахыг хатуу хоригложээ.",
+ "published": "2026-12-13T14:30:58Z",
+ "added": "2026-12-13T14:30:58Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

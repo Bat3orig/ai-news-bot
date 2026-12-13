@@ -1,0 +1,17 @@
+{
+ "id": "f36df30631aaa417",
+ "subtopic": "gh-js",
+ "source": "GitHub Trending JavaScript",
+ "source_label": "GitHub Trending JavaScript",
+ "url": "https://github.com/openai/plugins",
+ "image": "https://opengraph.githubassets.com/dd1d58f9f91f22e6f6dedfc6689b6d042f47634f52e9cfaf13b3fd3063ba2287/openai/plugins",
+ "title": "openai/plugins",
+ "summary_en": "OpenAI Plugins Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/<name>/ with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/ , .app.json , .mcp.json , plugin-level agents/ , commands/ , hooks.json , assets/ , and other supporting files. The default marketplace lives at .agents/plugins/marketplace.json and points at the standard plugins/ directory. API key login users have a separate marketplace at .agents/plugins/api_marketplace.json . Highlighted richer examples in this repo include…",
+ "title_mn": "openai/plugins: OpenAI Codex плагины загварууд болон бүтэц",
+ "summary_mn": "OpenAI албан ёсоор Codex плагины жишээ код, тохиргооны стандартуудыг багтаасан нээлттэй эхийн сангаа нийтэллээ. Үүнд skills, агентууд болон MCP холболтуудын загварууд багтсан байна.",
+ "body_mn": "OpenAI компани GitHub дээр өөрийн Codex системд зориулсан плагинуудын жишээ загваруудыг нээлттэй нийтэллээ. Энэхүү сангаар дамжуулан хөгжүүлэгчид кодчилолын агентуудад зориулсан нэмэлт хэрэгсэл, өргөтгөлүүдийг хэрхэн бичих архитектурын стандартыг суралцах боломжтой болж байна.\n\nПлагин бүр нь plugins/<нэр>/ фолдерт хадгалагдах бөгөөд заавал байх ёстой .codex-plugin/plugin.json манифест файлтай байна. Үүнээс гадна тухайн хэрэгслээсээ хамааран skills/, тусгай agents/, командыг тодорхойлох commands/, мөн Model Context Protocol-ийн холболтыг зохицуулах .mcp.json зэрэг бүтцийг дэмждэг.\n\nЭнэхүү төсөл нь AI кодчлолын экосистемд өөрийн бүтээгдэхүүнийг залгах, эсвэл дотоод ажлын урсгалаа Codex агенттай интеграцлах хүсэлтэй JavaScript/TypeScript хөгжүүлэгчдэд зориулсан чухал суурь загвар болж байна.",
+ "published": "2026-12-13T14:30:58Z",
+ "added": "2026-12-13T14:30:58Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 3
+}

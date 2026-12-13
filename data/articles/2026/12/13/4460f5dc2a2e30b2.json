@@ -1,0 +1,17 @@
+{
+ "id": "4460f5dc2a2e30b2",
+ "subtopic": "gh-python",
+ "source": "GitHub Trending Python",
+ "source_label": "GitHub Trending Python",
+ "url": "https://github.com/Wan-Video/Wan2.2",
+ "image": "https://opengraph.githubassets.com/175ad6a3405e2bce4a53e749600d244438b8a85f4450e73229b71a7c124f8820/Wan-Video/Wan2.2",
+ "title": "Wan-Video/Wan2.2",
+ "summary_en": "Wan: Open and Advanced Large-Scale Video Generative Models https://wan.video Wan2.2 💜 Wan ｜ 🖥️ GitHub | 🤗 Hugging Face | 🤖 ModelScope | 📑 Paper | 📑 Blog | 💬 Discord 📕 使用指南(中文) | 📘 User Guide(English) | 💬 WeChat(微信) Wan: Open and Advanced Large-Scale Video Generative Models We are excited to introduce Wan2.2 , a major upgrade to our foundational video models. With Wan2.2 , we have focused on incorporating the following innovations: 👍 Effective MoE Architecture : Wan2.2 introduces a Mixture-of-Experts (MoE) architecture into video diffusion models. By separating the denoising process cross…",
+ "title_mn": "Wan-Video/Wan2.2: Кино түвшний чанартай нээлттэй видео үүсгэгч загвар",
+ "summary_mn": "Wan видео үүсгэгч баг MoE архитектуртай Wan2.2 загвараа танилцууллаа. Энэ нь 720p@24fps хурдтай, өргөн хэрэглээний RTX 4090 график карт дээр ажиллах 5B хувилбарыг багтаажээ.",
+ "body_mn": "Wan баг нээлттэй эхийн суурь видео генератор загварынхаа томоохон шинэчлэл болох Wan2.2 хувилбарыг нийтэллээ. Шинэ хувилбарт Mixture-of-Experts (MoE) бүтцийг видео диффузийн загварт нэвтрүүлснээр тооцоолох зардал нэмэгдэхгүйгээр загварын багтаамж, чадварыг мэдэгдэхүйц өсгөсөн байна.\n\nСургалтын өгөгдлийн хэмжээг Wan2.1-ээс 65.6%-иар олон зураг, 83.2%-иар илүү видеогоор нэмэгдүүлж, киноны гэрэлтүүлэг, зохиомж, өнгөний нарийн шошготой өгөгдөл ашигласан нь дүрслэлийн гоо зүй болон хөдөлгөөний динамикийг дээд түвшинд хүргэжээ. Загвар нь текстийг видео болгох (T2V) болон зургийг видео болгох (I2V) горимуудад ажилладаг.\n\nХөгжүүлэгчдэд зориулан Wan2.2-VAE шахсан бүтэцтэй TI2V-5B загварыг нээлттэй болгосон ба энэ нь хэрэглэгчийн түвшний RTX 4090 зэрэг график карт дээр 720P нягтаршилтайгаар 24 кадр/сек хурдтай ажиллах боломжтой. Diffusers болон ComfyUI сангуудтай нэгдсэн тул туршиж үзэхэд тун хялбар болжээ.",
+ "published": "2026-12-13T14:30:58Z",
+ "added": "2026-12-13T14:30:58Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}
