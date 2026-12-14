@@ -1,0 +1,17 @@
+{
+ "id": "58acd7ebbe4ad587",
+ "subtopic": "xai",
+ "source": "xAI (Google News)",
+ "source_label": "TestingCatalog AI News",
+ "url": "https://www.testingcatalog.com/grok-bot-can-now-build-and-deploy-apps-with-hosting-and-sign-in/",
+ "image": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/12/HZh7AJ3boAAwVrW.jpeg",
+ "title": "Grok Bot can now build and deploy hosted web apps",
+ "summary_en": "Grok Bot can now build and deploy apps with hosting, a database and user sign-in built in, sharing them with teammates or publicly.",
+ "title_mn": "Grok Bot вэб аппликейшнийг бичихээс гадна хостинг, датабэйстэй нь шууд байршуулах чадвартай боллоо",
+ "summary_mn": "Grok Bot чатаар дамжуулан бүрэн ажиллагаатай вэб аппликейшн үүсгэж, Postgres датабэйс, хэрэглэгчийн бүртгэл, тусгаарлагдсан хостингтойгоор автоматаар байршуулах боломжтой боллоо.",
+ "body_mn": "xAI компани Grok Bot-д бүрэн ажиллагаатай вэб аппликейшнийг шууд үүсгэж, хостинг болон датабэйсийн хамт нэг дор нийтлэх боломжийг нэмлээ. Өмнө нь зөвхөн код бичдэг байсан бол одоо cloud agent-уудын тусламжтайгаар хэрэглэгчийн хүсэлтийн дагуу дашборд, портал эсвэл тусдаа бичил вэбсайтуудыг бэлэн ажиллах хэлбэрээр байршуулж өгч байна.\n\nУг шинэ боломж нь Grok Build дэд бүтцэд суурилсан бөгөөд апп бүрд автоматаар Postgres өгөгдлийн сан үүсгэж, хэрэглэгчийн нэвтрэх систем (auth) болон нууц түлхүүрүүдийг зохицуулдаг. Түүнчлэн нийтлэхээс өмнө preview харах, домайн нэрээ сонгох боломжтой бөгөөд аюулгүй байдлын үүднээс код дахь secret, .env файл, source map зэрэг эмзэг өгөгдлүүдийг шүүж, AI security review хийгддэг байна.\n\nGrok Bot v1.11.2 хувилбараас эхлэн десктоп апп болон үүлэн өрөөнүүдээс уг үйлдлийг эхлүүлэх боломжтой болсон бөгөөд хөгжүүлэгчид custom MCP серверүүдийг холбон өөрсдийн хэрэгцээнд нийцүүлэн ашиглах боломжтой. Төлбөртэй эрх бүхий хэрэглэгчид хувийн болон багийн хэрэгцээндээ түргэн прототайп хийж туршихад маш том давуу тал болж байна.",
+ "published": "2026-12-14T22:17:22Z",
+ "added": "2026-12-14T22:30:56Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 5
+}
