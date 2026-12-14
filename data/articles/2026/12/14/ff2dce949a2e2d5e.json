@@ -1,0 +1,17 @@
+{
+ "id": "ff2dce949a2e2d5e",
+ "subtopic": "ai-devtools",
+ "source": "Hacker News",
+ "source_label": "Hacker News",
+ "url": "https://github.com/gradiated/grad",
+ "image": "https://opengraph.githubassets.com/fe1f7e20cad9a507722f39632428dfe99458dac270b85f7a6a4e326306b04fd5/Gradiated/grad",
+ "title": "Show HN: Grad – open-source post-training stack for developers",
+ "summary_en": "for the last six months we've been training small open-weight models on anonymized llm traces from production environments, and they've been beating astra and fable on most narrowly scoped tasks we worked with. we'd already been reviewing traces every week for the last 2 years to improve ai features that we built, but it felt odd that the models we were using in production weren't learning from that experience and the whole process of training them felt awkward. we had the data we needed to train a model, but when we actually tried to do it there were tons of papers we needed to read to get…",
+ "title_mn": "Grad: жижиг загваруудыг өөрийн өгөгдөлд тохируулах нээлттэй post-training стек",
+ "summary_mn": "Grad нь хөгжүүлэгчдэд зориулсан нээлттэй эхтэй post-training стек бөгөөд 100M-27B параметртэй жижиг загваруудыг өөрийн өгөгдөл дээр сургах боломж олгоно. CLI, рецептүүд, Trainer API-тай бөгөөд Kubernetes дээр өөрөө суулгаж болно. Одоогоор бета шатанд байна.",
+ "body_mn": "Grad бол task-specific загвар бэлтгэх зориулалттай нээлттэй эхтэй post-training стек юм. Тус төслийн зохиогчид жижиг загварууд зөв контекст дээр сургавал фронтир загваруудаас хамаагүй хямд, хурдан ажиллах боломжтой гэж үзжээ. Жишээлбэл model-routing, safety classifier, decision model эсвэл embedding зэрэг хэрэгцээнд ашиглахад тохиромжтой.\n\nGrad нь CLI-р сургалтын ажлуудыг удирдах, өгөгдөл дээр хэрэглэх рецептүүдийг санал болгодог. Локал дээр grad local up командаар ажиллуулах, Kubernetes дээр өөрөө суулгах, эсвэл Gradiated үйлчилгээг ашиглах боломжтой. Өгөгдөл .jsonl, .parquet, Hugging Face болон Langfuse, Braintrust, PostHog зэрэг эх сурвалжаас татаж авна.\n\nЖишээ болгож 0.8B параметртэй Qwen 3.5 загварыг SFT рецептээр Yoda маягаар ярихаар сургах заавар өгсөн байна. --plan туг нь сургалтын тохиргоо болон тооцоолсон зардлыг харуулдаг. Мөн Trainer API-гаар захиалгат сургалтын loop бичих боломжтой бөгөөд Python SDK-д дэмжлэг үзүүлдэг.\n\nБета хувилбар учраас API, CLI флаг болон рецептүүд хувилбар бүрт өөрчлөгдөж болно гэдгийг зохиогчид анхааруулжээ. Өгөгдлөө өөрийн дэд бүтцэд хадгалах self-hosted горим нь Postgres, S3, Redis шаардлагатай.",
+ "published": "2026-12-14T17:25:06Z",
+ "added": "2026-12-14T21:30:50Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}
