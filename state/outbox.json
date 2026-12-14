@@ -1,1 +1,182 @@
-[]
+[
+ {
+  "kind": "article",
+  "article": {
+   "id": "a5e43b1572bfaf36",
+   "subtopic": "gh-js",
+   "source": "GitHub Trending TypeScript",
+   "source_label": "GitHub Trending TypeScript",
+   "url": "https://github.com/paperclipai/paperclip",
+   "image": "https://opengraph.githubassets.com/682a892975e8fa8c13caae1c4d1e7171d5683d29d550763434a55eb72ae8238b/paperclipai/paperclip",
+   "title": "paperclipai/paperclip",
+   "summary_en": "The open-source app everyone uses to manage agents at work https://paperclip.ing Quickstart · Docs · GitHub · Discord · Twitter · Website Sign up for the Paperclip Cloud waitlist → Paperclip is the app people use to manage AI agents for work. Open-source orchestration for teams of AI agents. If OpenClaw is an employee , Paperclip is the company . Paperclip is a Node.js server and React UI that orchestrates a team of AI agents to run a business. Bring your own agents, assign goals, and track work and costs from one dashboard. Choose models and harnesses per agent while keeping your team's…",
+   "title_mn": "paperclipai/paperclip: AI агентуудын багийг удирдах нээлттэй платформ",
+   "summary_mn": "Paperclip бол Node.js сервер ба React UI дээр суурилсан, AI агентуудын багийг бизнесийн зорилтоор удирдах нээлттэй платформ. Ажлын даалгавар, байгууллагын бүтэц, төсөв, хяналтыг нэг хяналтын самбараас удирддаг. Developer-ууд өөрсдийн агентуудаа холбож ашиглаж болно.",
+   "body_mn": "paperclipai/paperclip нь AI агентуудыг бизнесийн зорилгод зориулан зохион байгуулах нээлттэй эх кодтой систем юм. Үндсэн хэсэг нь Node.js сервер, React дээр бичсэн хяналтын UI юм. Хэрэглэгч өөрийн агентуудаа авчирч, зорилго тавьж, ажил болон зардлыг нэг самбараас хянана.\n\nСистем нь даалгаврын удирдлага, байгууллагын бүтэц (org chart), агент бүрийн эрх, үүрэг, төсөв, зөвшөөрлийн урсгал зэрэг олон боломжтой. Heartbeat гүйцэтгэлийн дараалал, токен болон зардлын бүртгэл, төсвийн hard-stop зэргийг мөн дэмжинэ. Claude Code, Codex, CLI агентууд, HTTP/webhook ботууд нэмэгдэх боломжтой.\n\nХөгжүүлэгчдэд энэ нь олон агентыг нэг системд найдвартай ажиллуулах бүтцийн суурь болж чадна. Туршихдаа docs болон quickstart-ыг ашиглаж болно. Experimental чатын функц нь Slack, Discord, Telegram зэрэг сувгуудтай холбогдох боломжтой гэж баримтжуулсан байна.",
+   "published": "2026-12-14T15:30:56Z",
+   "added": "2026-12-14T15:30:56Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "45470a916bf3020e",
+   "subtopic": "gh-js",
+   "source": "GitHub Trending TypeScript",
+   "source_label": "GitHub Trending TypeScript",
+   "url": "https://github.com/arjun988/blender-skills",
+   "image": "https://opengraph.githubassets.com/331080e3669311013cd6113ece3bae1b5d81d76332d10089e1a126c3c932f0af/arjun988/blender-skills",
+   "title": "arjun988/blender-skills",
+   "summary_en": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export. https://blender-skills.vercel.app Blender Skills 95 Specialized Skills for Blender Artists. Transform Cursor, Claude Code, Kiro, and Codex into your Senior Technical Art team — not a tutorial bot. Quick Start Marketplace listing is currently under review by Anthropic. Install directly from GitHub in the meantime. Works with Cursor , Claude Code , Kiro , and Codex — same skill pack, Blender MCP execution. Claude Code git clone…",
+   "title_mn": "arjun988/blender-skills: Cursor, Claude Code-д Blender-ийн 95 ур чадвар нэмнэ",
+   "summary_mn": "blender-skills нь Cursor, Claude Code, Kiro, Codex зэрэг AI кодын туслахад Blender-ийн 95 мэргэжлийн ур чадвар нэмдэг skill багц юм. Blender MCP-ээр дамжуулан шууд гүйцэтгэдэг. MIT лицензтэй.",
+   "body_mn": "blender-skills нь 3D уран бүтээлчид болон техник уран бүтээлийн багт зориулсан skill багц юм. Энэ нь Cursor, Claude Code, Kiro болон Codex зэрэг AI туслахуудад 95 мэргэжлийн ур чадвар нэмнэ. Ур чадварууд моделчлол, продакшн, техникийн дэд бүтэц, pipeline, урлагийн хэв маяг, тоглоомын жанрын чиглэлийг хамарна.\n\nSkill бүр Blender MCP-ээр дамжуулан Blender дотор шууд ажилладаг тул гараар UI-гаар алхах шаардлагагүй. blender-director skill нь хэрэглэгчийн хүсэлтийг шинжлээд автоматаар зохих ур чадварт чиглүүлдэг. Зураг эсвэл концепт урлагийг хавсаргахад агент таарах дүрсийг сонгоно.\n\nMeshy-3d skill нь Meshy API-аар 3D хөрөг үүсгэж эсвэл дахин будах боломжтой. Ашиглахын өмнө MESHY_API_KEY тохируулах шаардлагатай бөгөөд генерацид Meshy-ийн кредит зарцуулагдана. Суулгах заавар болон Quick Start гарын авлагаар дамжуулан эхлэх боломжтой. Marketplace жагсаалт Anthropic-ийн хянан шалгалтанд байгаа тул GitHub-аас шууд суулгана.",
+   "published": "2026-12-14T15:30:56Z",
+   "added": "2026-12-14T15:30:56Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "5d569250332f99f8",
+   "subtopic": "gh-js",
+   "source": "GitHub Trending JavaScript",
+   "source_label": "GitHub Trending JavaScript",
+   "url": "https://github.com/ANDRETRIPOL/OpenGhost",
+   "image": "https://repository-images.githubusercontent.com/1387462962/f17fedcd-e09c-4507-9931-cf39d698c86b",
+   "title": "ANDRETRIPOL/OpenGhost",
+   "summary_en": "Open desktop AI agent for Windows, macOS and Linux, written from scratch: its own agent engine, its own browser tooling and its own drawing engine that shows what it explains. https://andretripol.github.io/OpenGhost/ Visualize, explore and learn in a new way, with OpenGhost. OpenGhost v1.6.1 beta Windows version 1.6.1 Linux version 1.6.1 macOS version 1.6.1 What's new: Smart composer: the AI button in the message box fixes typos in one tap, or turns a rough thought into a clear request with the goal and the details. Add up to five ways of your own; Restore brings your words back. Files open…",
+   "title_mn": "ANDRETRIPOL/OpenGhost: Зураг, схем, график харуулдаг Electron агент",
+   "summary_mn": "OpenGhost нь Windows, macOS, Linux дээр ажилладаг, Electron ба Anthropic-ийн SDK дээр суурилсан нээлттэй desktop агент юм. Команд ажиллуулах, файл засах, git удирдах, дотоод браузер ашиглах боломжтой.",
+   "body_mn": "OpenGhost бол Windows, macOS болон Linux дээр ажилладаг нээлттэй desktop AI агент юм. Энэ нь команд ажиллуулах, файл засах, git удирдах, дотоод браузертэй ажиллах чадвартай. Хөгжүүлэгчид үүнийг Electron болон Anthropic-ийн албан ёсны SDK-аар Claude-тай холбогдсон гэж мэдэгдсэн. Бусад UI framework, Markdown эсвэл график сангүйгээр бүгдийг өөрсдийн код дээр бичсэн гэж зохиогчид тайлбарлажээ.\n\nОнцлог нь хариултыг текстээр бус схем, график, тоон карт хэлбэрээр харуулах чадвар юм. Агент эзэлсэн алхмуудын дэвшлийг чатын дээд хэсэгт харуулж, тестүүд болон build-ийг шалгасны дараа алхмыг хаадаг. Төлөвлөгөө гаргах, зорилгоо хэсэгчлэн биелүүлэх боломжтой.\n\nЭнэ нь агент, визуал тайлбарын хосолсон туршилт гэж үзэж болно. Програмыг вэб хөтчөөр суулгалгүйгээр туршиж үзэх боломжтой. Хөгжүүлэгчдэд нээлттэй эхийн desktop агентын бүтцийг судлахад сонирхолтой жишээ болно.",
+   "published": "2026-12-14T15:30:56Z",
+   "added": "2026-12-14T15:30:56Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "6242800a9b7187f9",
+   "subtopic": "gh-python",
+   "source": "GitHub Trending Python",
+   "source_label": "GitHub Trending Python",
+   "url": "https://github.com/k2-fsa/OmniVoice",
+   "image": "https://opengraph.githubassets.com/0dc3281ec63718a9464f8b3ee0854e0b72582d6ba4d319f299088d425a12ba1b/k2-fsa/OmniVoice",
+   "title": "k2-fsa/OmniVoice",
+   "summary_en": "High-Quality Voice Cloning TTS for 600+ Languages OmniVoice 🌍 OmniVoice is a state-of-the-art massively multilingual zero-shot text-to-speech (TTS) model supporting over 600 languages. Built on a novel diffusion language model-style architecture, it generates high-quality speech with superior inference speed, supporting voice cloning and voice design. Contents : Key Features | Installation | Quick Start | Python API | Command-Line Tools | Training & Evaluation | Discussion | Citation Key Features 600+ Languages Supported : The broadest language coverage among zero-shot TTS models ( full list…",
+   "title_mn": "k2-fsa/OmniVoice: 600 гаруй хэлтэй zero-shot TTS загвар",
+   "summary_mn": "OmniVoice бол 600 гаруй хэлийг дэмждэг, zero-shot дуу хоолойн клонинг болон дуу хоолойн дизайн хийх боломжтой TTS загвар юм. Python API, командын мөр, web UI-тай. Intel Arc GPU-г дэмждэг.",
+   "body_mn": "OmniVoice бол k2-fsa-ийн нээлттэй эх TTS загвар юм. Энэ нь 600 гаруй хэлийг дэмжиж, diffusion language model маягийн архитектурт суурилсан. Богино лавлах аудиогоор дуу хоолойг клонлох, эсвэл хүйс, нас, өндөр намуу, аялга зэрэг шинж чанараар дуу хоолойг загварчлах гурван горимтой.\n\nСуулгахдаа pip эсвэл uv ашиглана. Python API-ийн model.generate() функц нь гурван горимд нэг интерфэйс өгнө. Арабын тоонуудыг үгээр хөрвүүлэх normalize_text сонголт мөн бий. Intel Arc GPU-ийг XPU backend-ээр дамжуулан дэмжинэ. omnivoice-demo командаар локал web UI-г эхлүүлж болно.\n\nХөгжүүлэгчдэд энэ нь олон хэлтэй дуу гаргах апп бүтээхэд ашиглахад тохиромжтой. Гэхдээ voice design нь ихэвчлэн англи, хятад хэлний өгөгдөлд сургагдсан тул бага нөөцтэй хэлэнд тогтворгүй байж болно. HuggingFace татах асуудалтай бол HF_ENDPOINT тохируулах боломжтой.",
+   "published": "2026-12-14T15:30:56Z",
+   "added": "2026-12-14T15:30:56Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "11b86268bb2d567a",
+   "subtopic": "gh-python",
+   "source": "GitHub Trending Python",
+   "source_label": "GitHub Trending Python",
+   "url": "https://github.com/baidu/Unlimited-OCR",
+   "image": "https://opengraph.githubassets.com/667e152cf6bf5f9dd2b287101aa10ac6952e02ac220ca3241e4d5106ea984bda/baidu/Unlimited-OCR",
+   "title": "baidu/Unlimited-OCR",
+   "summary_en": "Unlimited OCR Works: Welcome the Era of One-shot Long-horizon Parsing. Unlimited OCR Works Welcome the Era of One-shot Long-horizon Parsing. Release [2026/12/01] 🚀 We present Unlimited-SVG , a multimodal model that redraws any image as a structured, editable SVG using just 0.5B activated parameters. [2026/11/16] Unlimited OCR 2 is now officially available on Baidu AI Cloud, with a web entry at TextMind . [2026/11/02] 📄 The paper of Unlimited OCR 2 is now available on arXiv . [2026/10/28] Thanks to the ms-swift community for supporting training of Unlimited OCR 2 . [2026/10/27] 🤝 Thanks to…",
+   "title_mn": "baidu/Unlimited-OCR: Урт баримтыг нэг хүсэлтээр бүхэлд нь задлах OCR",
+   "summary_mn": "Unlimited OCR 2 нь олон хуудсан баримтыг нэг хүсэлтээр бүхэлд нь задлах боломжтой OCR загвар юм. Transformers болон SGLang дээр ажиллах бөгөөд OpenAI-compatible API-г дэмждэг.",
+   "body_mn": "baidu-ийн Unlimited-OCR 2 нь урт баримтыг нэг хүсэлтээр задлах чадвартай OCR загвар юм. Олон хуудсыг дараалсан зургаар оруулахад загвар хуудсуудын хоорондын контекстийг ашиглан бүтэн текст гаргана. Гаралтад хуудас бүрт нэг <PAGE> тэмдэг орно. Нэг хуудсын горимд dynamic tiling (gundam) ашигладаг.\n\nТестийг Python 3.10, torch 2.13.0, transformers 4.52.1 дээр NVIDIA A800-80GB дээр хийсэн гэж бичсэн байна. Серверт SGLang-ийн тусгайлан зохицуулсан wheel болон PyMuPDF хэрэгтэй. SGLang-ийн тохиргооны хувьд санах ойн хэмжээг удирдах хувьсагчууд байдаг. OpenAI-compatible API-аар хүсэлт илгээх боломжтой.\n\nХөгжүүлэгчдэд энэ нь ном, гэрээ зэрэг урт баримтыг боловсруулах pipeline-д ашигтай. Харин GPU-ийн санах ой ихээр шаардана. MPDocBench болон MarathonDocBench дээрх үнэлгээний скриптүүдийг мөн нийтэлсэн байна.",
+   "published": "2026-12-14T15:30:56Z",
+   "added": "2026-12-14T15:30:56Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "333a219052df1982",
+   "subtopic": "gh-python",
+   "source": "GitHub Trending Python",
+   "source_label": "GitHub Trending Python",
+   "url": "https://github.com/Jakeschincariol/youtube-agent-skill",
+   "image": "https://opengraph.githubassets.com/852a918052ba9fe8ca3640bf4e4a3c3e1dba0499d8f97c9270d43ffff1c84a51/Jakeschincariol/youtube-agent-skill",
+   "title": "Jakeschincariol/youtube-agent-skill",
+   "summary_en": "Eleven Claude skills that run a YouTube channel: scripts off 21 hook formulas with a scored hook, title and thumbnail linted as one pairing, an edit decision list from your transcript, a retention reader that finds where viewers actually leave, a Shorts cutter, and a virality engine. Free, MIT. The YouTube agent skill Eleven Claude skills that run a YouTube channel. Free, MIT, no signup, no API key, nothing to connect. One of them writes your script off 21 hook formulas and scores the hook before you waste a take on it. One lints the title and the thumbnail as a single pairing, because…",
+   "title_mn": "Jakeschincariol/youtube-agent-skill: YouTube сувгийг Claude skill-ээр удирдах багц",
+   "summary_mn": "Арван нэгэн Claude skill бүхий нээлттэй багц бөгөөд скрипт бичих, title, thumbnail шалгах, retention шинжилгээ хийх, Shorts таслах зэрэг YouTube-ийн ажлыг дэмждэг. MIT лицензтэй, dependency-гүй Python.",
+   "body_mn": "youtube-agent-skill нь YouTube сувгийг удирдахад зориулсан арван нэгэн Claude skill-ийн багц юм. Скрипт бичих нь 21 hook томьёонд суурилж, hook-ийг оноолдог. Title болон thumbnail-ийг хамтад нь шалгадаг. Transcript-ээс edit decision list гаргадаг, viewer-үүд хаана гарч байгааг харуулдаг retention уншигч, урт видеоноос Shorts олдог хэрэгслүүд багтана.\n\nЭнэ багц нь видеог автоматаар нийтэлдэггүй. Skill бүр эцэст нь хуулах блок болон асуулт гаргана. Python скриптүүд нь хамааралгүй, цэвэр Python 3 дээр ажилладаг. /yt-viral нь нийтэд харагдах жагсаалтаас өгөгдөл уншдаг, логин хийдэггүй гэж зохиогчид тайлбарласан.\n\nЗохиогч hookscore нь эвристик бөгөөд урьдчилан таамаглах чадваргүй гэж анхаарууллаа. Хөгжүүлэгчдэд энэ нь агентын skill бүтцийг судлах, контент pipeline-ийн жишээ болгон ашиглахад сонирхолтой.",
+   "published": "2026-12-14T15:30:56Z",
+   "added": "2026-12-14T15:30:56Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "b680dd0cf49ae701",
+   "subtopic": "gh-rust",
+   "source": "GitHub Trending Rust",
+   "source_label": "GitHub Trending Rust",
+   "url": "https://github.com/cube-js/cube",
+   "image": "https://repository-images.githubusercontent.com/149026292/a2901cd6-298a-4285-a023-a23670ec6431",
+   "title": "cube-js/cube",
+   "summary_en": "📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics https://cube.dev Website • Docs • Examples • Blog • Slack • X Cube Core is the open-source semantic layer. Define metrics, dimensions, joins, and access rules once in code, then expose them through SQL, REST, and GraphQL APIs to anything downstream — BI tools, custom applications, or AI agents. Cube Core is headless: it doesn't ship a UI, so you can build the analytics experience that fits your product. Cube Core works with all SQL data sources, including cloud data warehouses like Snowflake, Databricks, and…",
+   "title_mn": "cube-js/cube: BI болон AI агентуудад зориулсан нээлттэй semantic layer",
+   "summary_mn": "Cube Core бол метрик, dimension, join, хандалтын дүрмийг кодод нэг удаа тодорхойлж, SQL, REST, GraphQL API-гаар илгээдэг нээлттэй semantic layer юм. Snowflake, BigQuery, Postgres зэрэг олон өгөгдлийн санг дэмждэг.",
+   "body_mn": "Cube Core бол нээлттэй эхийн semantic layer юм. Метрик, dimension, join, хандалтын дүрмийг кодод нэг удаа тодорхойлоод, SQL, REST болон GraphQL API-аар BI хэрэгсэл, өөрийн апп эсвэл AI агентад хүргэдэг. Энэ нь UI-гүй (headless) тул хэрэглэгч өөрийн аналитикийн туршлагыг бүтээнэ. Snowflake, Databricks, BigQuery, Presto, Athena, Postgres зэрэг бүх SQL эх сурвалжийг дэмждэг.\n\nДотооддоо relational caching engine байдаг тул API хүсэлтэд хэдхэн зуун миллисекундээс бага хугацаанд хариулж, өндөр ачаалалд тэсвэртэй гэж баримтжуулсан. Локал дээр Docker-ээр ажиллуулж, http://localhost:4000 хаягаар тохиргоог хийж эхэлнэ.\n\nАнхаарах зүйл: CUBEJS_DEV_MODE=true нь JWT шалгалтыг унтраадаг тул production дээр огт ашиглаж болохгүй гэж баримтжуулсан. Commercial бүтээгдэхүүн нь Cube Core дээр суурилсан бөгөөд data model нь хоёр талдаа нийцтэй. Rust хэлний гол хэсэг эсвэл SQL-ийн дэмжлэгтэй хөгжүүлэгчдэд сонирхолтой төсөл юм.",
+   "published": "2026-12-14T15:30:56Z",
+   "added": "2026-12-14T15:30:56Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "f9593f1f67353de2",
+   "subtopic": "gh-rust",
+   "source": "GitHub Trending Rust",
+   "source_label": "GitHub Trending Rust",
+   "url": "https://github.com/nautechsystems/nautilus_trader",
+   "image": "https://repository-images.githubusercontent.com/138552196/e0c7ff3a-dc3f-42ad-97a3-8460ef632068",
+   "title": "nautechsystems/nautilus_trader",
+   "summary_en": "Production-grade Rust-native trading engine with deterministic event-driven architecture https://nautilustrader.io Branch Version Status master nightly develop Platform Rust Python Linux (x86_64) 1.100.1 3.13-3.15 Linux (ARM64) 1.100.1 3.13-3.15 macOS (ARM64) 1.100.1 3.13-3.15 Windows (x86_64) 1.100.1 3.13-3.15 Docs : https://nautilustrader.io/docs/ Website : https://nautilustrader.io Support : support@nautilustrader.io Introduction NautilusTrader is an open-source, production-grade, Rust-native engine for multi-asset, multi-venue trading systems. The system spans research, deterministic…",
+   "title_mn": "nautechsystems/nautilus_trader: Rust-д бичигдсэн алгоритмт арилжааны нээлттэй платформ",
+   "summary_mn": "NautilusTrader бол Rust-д бичигдсэн, олон хөрөнгө болон олон биржийг дэмждэг нээлттэй эхийн арилжааны систем юм. Судалгаа, backtest болон бодит арилжааг нэг event-driven архитектурт нэгтгэж, стратегийн кодыг хоёр орчинд ижил ажиллуулна. Python-ийг удирдлагын давхарга болгон ашигладаг.",
+   "body_mn": "NautilusTrader бол нээлттэй эхийн, үйлдвэрлэлд ашиглахад бэлэн арилжааны систем юм. Үндсэн цөм нь Rust-р бичигдсэн бөгөөд стратегийн логик, тохиргоо, зохицуулалтыг Python-оор хийдэг. Ингэснээр хөрвүүлэгддэг движгийн гүйцэтгэл, аюулгүй байдлыг Python-ийн уян хатан байдлтай хослуулна.\n\nЭнэ төслийн гол онцлог нь судалгаа болон бодит арилжаанд ижил стратегийн код, ижил цагийн загвар ашиглах явдал юм. Тиймээс стратегийг судалгаанаас үйлдвэрлэл рүү дахин бичихгүйгээр шилжүүлж болно. REST API эсвэл WebSocket-тэй аливаа биржийг модуль адаптераар холбож болно. Одоогоор CEX, DEX криптовалютын биржүүд, FX, хувьцаа, фьючерс, опцион болон бооцооны биржүүд дэмжигдэж байна.\n\nХөгжүүлэгчдэд энэ нь олон хэлтэй, гүйцэтгэлд чувствительтэй санхүүгийн программ бичих жишээ хэрэгсэл юм. Гэвч төсөл нь нэг зангилаа дээрх backtest болон бодит арилжаанд төвлөрч, UI дашбоард болон тархсан зохион байгуулалтыг хамрахгүй. Мөн v2 руу шилжих үе шатанд v1 зөвхөн аюулгүй байдлын засвар авна гэж дурджээ.",
+   "published": "2026-12-14T15:30:56Z",
+   "added": "2026-12-14T15:30:56Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "58b2e49d92905719",
+   "subtopic": "css-web",
+   "source": "CSS-Tricks",
+   "source_label": "CSS-Tricks",
+   "url": "https://css-tricks.com/css-random-cache/",
+   "image": "https://css-tricks.com/wp-content/uploads/2026/11/dice-cube.webp",
+   "title": "Clarifying random() Cache",
+   "summary_en": "\"Cache\" is a loaded dev term and we have to put on a different mental hat to unpack what it means in the context of randomly-returned values in CSS, as opposed to say, serving a cached stylesheet. Clarifying random() Cache originally handwritten and published with love on CSS-Tricks . You should really get the newsletter as well.",
+   "title_mn": "CSS random() функцийн кэш гэж юу вэ: нэг удаагийн санамсаргүй утгын тайлбар",
+   "summary_mn": "CSS-Tricks сайт random() функцийн кэшлэлтийг тайлбарлав. Гол асуудал нь санамсаргүй утгууд хуудас дахин ачаалахаас илүү элемент болон дуудалтуудын хооронд хэрхэн хуваагдаж байгаа явдал юм. element-scoped түлхүүр ашиглан квадрат карт хийх аргыг танилцуулна.",
+   "body_mn": "CSS-Tricks сайтын нийтлэлд random() функцийн кэшлэлтийн талаар тайлбарлав. Энэ сэдэв нь Mat Marquis-ийн random() тухай нийтлэлийг хэлэлцэх үед гарч ирсэн юм. Кэш гэдэг нь хуудас ачаалах бүрт гарах утгуудаас илүү, элемент болон дуудалтуудын хооронд утгыг хэрхэн хуваалцаж байгаагаас хамаарна гэж зохиогч тайлбарлаж байна.\n\nНийтлэлд .card элементүүдийн өргөн, өндрийг санамсаргүй утгаар тохируулах жишээг ашиглана. Үндсэн горимд өргөн, өндөр тус бүр тусдаа эргэлт авч, карт бүр санамсаргүй тэгш өнцөгт болно. Харин element-scoped түлхүүр ашиглавал нэг элемент дээрх бүх дуудалт нэг эргэлтийг хуваалцана. Ингэснээр карт бүр өөрийн санамсаргүй хэмжээтэй, тэгш өнцөгт квадрат болно.\n\nЭнэ нь хөгжүүлэгчдэд CSS-д санамсаргүй утга ашиглах үед хэрхэн ажиллахыг ойлгоход чухал. Нийтлэлд CSS спецификаци одоогоор ноорог горимд байгаа гэдгийг анхаарууллаа. Тиймээс зан төлөв ирээдүйд өөрчлөгдөх боломжтой.",
+   "published": "2026-12-14T14:48:55Z",
+   "added": "2026-12-14T15:30:56Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
+ }
+]

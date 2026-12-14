@@ -1,0 +1,17 @@
+{
+ "id": "f9593f1f67353de2",
+ "subtopic": "gh-rust",
+ "source": "GitHub Trending Rust",
+ "source_label": "GitHub Trending Rust",
+ "url": "https://github.com/nautechsystems/nautilus_trader",
+ "image": "https://repository-images.githubusercontent.com/138552196/e0c7ff3a-dc3f-42ad-97a3-8460ef632068",
+ "title": "nautechsystems/nautilus_trader",
+ "summary_en": "Production-grade Rust-native trading engine with deterministic event-driven architecture https://nautilustrader.io Branch Version Status master nightly develop Platform Rust Python Linux (x86_64) 1.100.1 3.13-3.15 Linux (ARM64) 1.100.1 3.13-3.15 macOS (ARM64) 1.100.1 3.13-3.15 Windows (x86_64) 1.100.1 3.13-3.15 Docs : https://nautilustrader.io/docs/ Website : https://nautilustrader.io Support : support@nautilustrader.io Introduction NautilusTrader is an open-source, production-grade, Rust-native engine for multi-asset, multi-venue trading systems. The system spans research, deterministic…",
+ "title_mn": "nautechsystems/nautilus_trader: Rust-д бичигдсэн алгоритмт арилжааны нээлттэй платформ",
+ "summary_mn": "NautilusTrader бол Rust-д бичигдсэн, олон хөрөнгө болон олон биржийг дэмждэг нээлттэй эхийн арилжааны систем юм. Судалгаа, backtest болон бодит арилжааг нэг event-driven архитектурт нэгтгэж, стратегийн кодыг хоёр орчинд ижил ажиллуулна. Python-ийг удирдлагын давхарга болгон ашигладаг.",
+ "body_mn": "NautilusTrader бол нээлттэй эхийн, үйлдвэрлэлд ашиглахад бэлэн арилжааны систем юм. Үндсэн цөм нь Rust-р бичигдсэн бөгөөд стратегийн логик, тохиргоо, зохицуулалтыг Python-оор хийдэг. Ингэснээр хөрвүүлэгддэг движгийн гүйцэтгэл, аюулгүй байдлыг Python-ийн уян хатан байдлтай хослуулна.\n\nЭнэ төслийн гол онцлог нь судалгаа болон бодит арилжаанд ижил стратегийн код, ижил цагийн загвар ашиглах явдал юм. Тиймээс стратегийг судалгаанаас үйлдвэрлэл рүү дахин бичихгүйгээр шилжүүлж болно. REST API эсвэл WebSocket-тэй аливаа биржийг модуль адаптераар холбож болно. Одоогоор CEX, DEX криптовалютын биржүүд, FX, хувьцаа, фьючерс, опцион болон бооцооны биржүүд дэмжигдэж байна.\n\nХөгжүүлэгчдэд энэ нь олон хэлтэй, гүйцэтгэлд чувствительтэй санхүүгийн программ бичих жишээ хэрэгсэл юм. Гэвч төсөл нь нэг зангилаа дээрх backtest болон бодит арилжаанд төвлөрч, UI дашбоард болон тархсан зохион байгуулалтыг хамрахгүй. Мөн v2 руу шилжих үе шатанд v1 зөвхөн аюулгүй байдлын засвар авна гэж дурджээ.",
+ "published": "2026-12-14T15:30:56Z",
+ "added": "2026-12-14T15:30:56Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}

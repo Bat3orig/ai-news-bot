@@ -1,0 +1,17 @@
+{
+ "id": "11b86268bb2d567a",
+ "subtopic": "gh-python",
+ "source": "GitHub Trending Python",
+ "source_label": "GitHub Trending Python",
+ "url": "https://github.com/baidu/Unlimited-OCR",
+ "image": "https://opengraph.githubassets.com/667e152cf6bf5f9dd2b287101aa10ac6952e02ac220ca3241e4d5106ea984bda/baidu/Unlimited-OCR",
+ "title": "baidu/Unlimited-OCR",
+ "summary_en": "Unlimited OCR Works: Welcome the Era of One-shot Long-horizon Parsing. Unlimited OCR Works Welcome the Era of One-shot Long-horizon Parsing. Release [2026/12/01] 🚀 We present Unlimited-SVG , a multimodal model that redraws any image as a structured, editable SVG using just 0.5B activated parameters. [2026/11/16] Unlimited OCR 2 is now officially available on Baidu AI Cloud, with a web entry at TextMind . [2026/11/02] 📄 The paper of Unlimited OCR 2 is now available on arXiv . [2026/10/28] Thanks to the ms-swift community for supporting training of Unlimited OCR 2 . [2026/10/27] 🤝 Thanks to…",
+ "title_mn": "baidu/Unlimited-OCR: Урт баримтыг нэг хүсэлтээр бүхэлд нь задлах OCR",
+ "summary_mn": "Unlimited OCR 2 нь олон хуудсан баримтыг нэг хүсэлтээр бүхэлд нь задлах боломжтой OCR загвар юм. Transformers болон SGLang дээр ажиллах бөгөөд OpenAI-compatible API-г дэмждэг.",
+ "body_mn": "baidu-ийн Unlimited-OCR 2 нь урт баримтыг нэг хүсэлтээр задлах чадвартай OCR загвар юм. Олон хуудсыг дараалсан зургаар оруулахад загвар хуудсуудын хоорондын контекстийг ашиглан бүтэн текст гаргана. Гаралтад хуудас бүрт нэг <PAGE> тэмдэг орно. Нэг хуудсын горимд dynamic tiling (gundam) ашигладаг.\n\nТестийг Python 3.10, torch 2.13.0, transformers 4.52.1 дээр NVIDIA A800-80GB дээр хийсэн гэж бичсэн байна. Серверт SGLang-ийн тусгайлан зохицуулсан wheel болон PyMuPDF хэрэгтэй. SGLang-ийн тохиргооны хувьд санах ойн хэмжээг удирдах хувьсагчууд байдаг. OpenAI-compatible API-аар хүсэлт илгээх боломжтой.\n\nХөгжүүлэгчдэд энэ нь ном, гэрээ зэрэг урт баримтыг боловсруулах pipeline-д ашигтай. Харин GPU-ийн санах ой ихээр шаардана. MPDocBench болон MarathonDocBench дээрх үнэлгээний скриптүүдийг мөн нийтэлсэн байна.",
+ "published": "2026-12-14T15:30:56Z",
+ "added": "2026-12-14T15:30:56Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}

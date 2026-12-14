@@ -1,0 +1,17 @@
+{
+ "id": "b680dd0cf49ae701",
+ "subtopic": "gh-rust",
+ "source": "GitHub Trending Rust",
+ "source_label": "GitHub Trending Rust",
+ "url": "https://github.com/cube-js/cube",
+ "image": "https://repository-images.githubusercontent.com/149026292/a2901cd6-298a-4285-a023-a23670ec6431",
+ "title": "cube-js/cube",
+ "summary_en": "📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics https://cube.dev Website • Docs • Examples • Blog • Slack • X Cube Core is the open-source semantic layer. Define metrics, dimensions, joins, and access rules once in code, then expose them through SQL, REST, and GraphQL APIs to anything downstream — BI tools, custom applications, or AI agents. Cube Core is headless: it doesn't ship a UI, so you can build the analytics experience that fits your product. Cube Core works with all SQL data sources, including cloud data warehouses like Snowflake, Databricks, and…",
+ "title_mn": "cube-js/cube: BI болон AI агентуудад зориулсан нээлттэй semantic layer",
+ "summary_mn": "Cube Core бол метрик, dimension, join, хандалтын дүрмийг кодод нэг удаа тодорхойлж, SQL, REST, GraphQL API-гаар илгээдэг нээлттэй semantic layer юм. Snowflake, BigQuery, Postgres зэрэг олон өгөгдлийн санг дэмждэг.",
+ "body_mn": "Cube Core бол нээлттэй эхийн semantic layer юм. Метрик, dimension, join, хандалтын дүрмийг кодод нэг удаа тодорхойлоод, SQL, REST болон GraphQL API-аар BI хэрэгсэл, өөрийн апп эсвэл AI агентад хүргэдэг. Энэ нь UI-гүй (headless) тул хэрэглэгч өөрийн аналитикийн туршлагыг бүтээнэ. Snowflake, Databricks, BigQuery, Presto, Athena, Postgres зэрэг бүх SQL эх сурвалжийг дэмждэг.\n\nДотооддоо relational caching engine байдаг тул API хүсэлтэд хэдхэн зуун миллисекундээс бага хугацаанд хариулж, өндөр ачаалалд тэсвэртэй гэж баримтжуулсан. Локал дээр Docker-ээр ажиллуулж, http://localhost:4000 хаягаар тохиргоог хийж эхэлнэ.\n\nАнхаарах зүйл: CUBEJS_DEV_MODE=true нь JWT шалгалтыг унтраадаг тул production дээр огт ашиглаж болохгүй гэж баримтжуулсан. Commercial бүтээгдэхүүн нь Cube Core дээр суурилсан бөгөөд data model нь хоёр талдаа нийцтэй. Rust хэлний гол хэсэг эсвэл SQL-ийн дэмжлэгтэй хөгжүүлэгчдэд сонирхолтой төсөл юм.",
+ "published": "2026-12-14T15:30:56Z",
+ "added": "2026-12-14T15:30:56Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}

@@ -1,0 +1,17 @@
+{
+ "id": "6242800a9b7187f9",
+ "subtopic": "gh-python",
+ "source": "GitHub Trending Python",
+ "source_label": "GitHub Trending Python",
+ "url": "https://github.com/k2-fsa/OmniVoice",
+ "image": "https://opengraph.githubassets.com/0dc3281ec63718a9464f8b3ee0854e0b72582d6ba4d319f299088d425a12ba1b/k2-fsa/OmniVoice",
+ "title": "k2-fsa/OmniVoice",
+ "summary_en": "High-Quality Voice Cloning TTS for 600+ Languages OmniVoice 🌍 OmniVoice is a state-of-the-art massively multilingual zero-shot text-to-speech (TTS) model supporting over 600 languages. Built on a novel diffusion language model-style architecture, it generates high-quality speech with superior inference speed, supporting voice cloning and voice design. Contents : Key Features | Installation | Quick Start | Python API | Command-Line Tools | Training & Evaluation | Discussion | Citation Key Features 600+ Languages Supported : The broadest language coverage among zero-shot TTS models ( full list…",
+ "title_mn": "k2-fsa/OmniVoice: 600 гаруй хэлтэй zero-shot TTS загвар",
+ "summary_mn": "OmniVoice бол 600 гаруй хэлийг дэмждэг, zero-shot дуу хоолойн клонинг болон дуу хоолойн дизайн хийх боломжтой TTS загвар юм. Python API, командын мөр, web UI-тай. Intel Arc GPU-г дэмждэг.",
+ "body_mn": "OmniVoice бол k2-fsa-ийн нээлттэй эх TTS загвар юм. Энэ нь 600 гаруй хэлийг дэмжиж, diffusion language model маягийн архитектурт суурилсан. Богино лавлах аудиогоор дуу хоолойг клонлох, эсвэл хүйс, нас, өндөр намуу, аялга зэрэг шинж чанараар дуу хоолойг загварчлах гурван горимтой.\n\nСуулгахдаа pip эсвэл uv ашиглана. Python API-ийн model.generate() функц нь гурван горимд нэг интерфэйс өгнө. Арабын тоонуудыг үгээр хөрвүүлэх normalize_text сонголт мөн бий. Intel Arc GPU-ийг XPU backend-ээр дамжуулан дэмжинэ. omnivoice-demo командаар локал web UI-г эхлүүлж болно.\n\nХөгжүүлэгчдэд энэ нь олон хэлтэй дуу гаргах апп бүтээхэд ашиглахад тохиромжтой. Гэхдээ voice design нь ихэвчлэн англи, хятад хэлний өгөгдөлд сургагдсан тул бага нөөцтэй хэлэнд тогтворгүй байж болно. HuggingFace татах асуудалтай бол HF_ENDPOINT тохируулах боломжтой.",
+ "published": "2026-12-14T15:30:56Z",
+ "added": "2026-12-14T15:30:56Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}
