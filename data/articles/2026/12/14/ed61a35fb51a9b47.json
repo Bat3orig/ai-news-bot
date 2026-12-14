@@ -1,0 +1,17 @@
+{
+ "id": "ed61a35fb51a9b47",
+ "subtopic": "gemini",
+ "source": "Google Developers Blog",
+ "source_label": "Google Developers Blog",
+ "url": "https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/",
+ "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/hero_y1_w2_cards_calm_icons_1600x.2e16d0ba.fill-1200x600.png",
+ "title": "Tuning evaluation metrics to your agent's domain",
+ "summary_en": "Built-in AutoRaters give you zero-setup triage across simulated and production agent traces, but hill-climbing prompt, tool, and harness fixes needs metrics tuned to your domain rules. This walkthrough shows how to inspect failing sessions with an open-source coding-agent skill, implement deterministic trace checks and multi-step judges in Gemini platform Evaluation Service, calibrate against human labels, and register pinned metric resources.",
+ "title_mn": "Агентын eval-үүдийг домэйндээ тааруулах арга: Gemini Evaluation Service",
+ "summary_mn": "Google Developers Blog нь кодлох агентуудад зориулсан eval (үнэлгээний) шалгуурыг домэйндээ тааруулж бичих аргыг тайлбарлав. Gemini платформын Evaluation Service-д шинэ StepBasedLLMMetric нэмэгдсэн нь олон агентын trace-үүдийг шүүж, үнэлэх боломж олгоно.",
+ "body_mn": "Кодлох агентууд prompt, tool болон harness-ийн засваруудыг минутын дотор боловсруулж чаддаг ч тэдгээрийн оновчлолын давталт зөвхөн ашигладаг eval-ийн чанараас хамаарна. Eval нь таны агентын \"сайн\" гэж юу болохыг тодорхойлдог спек юм. Хэрэв энэ нь домэйн дээрх алдааны хэв маягийг алдвал давталт буруу засварыг үлдээж, зөв засварыг хаяж магадгүй.\nGemini платформын Evaluation Service-ийн суурилуулсан AutoRater нь rubric эсвэл хариулт бэлдэх шаардлагагүй LLM judge бөгөөд яриа бүрээс шалгах жагсаалт гаргадаг. Үүнийг домэйнд тохирсон grader-уудтай хослуулбал засварыг найдвартай оновчлох боломжтой. Evaluation Service одоо multi-agent trace-д зориулсан StepBasedLLMMetric-ийг дэмжиж байна.\nБаримтад travel-concierge жишээ агентыг ашигласан бөгөөд booking_agent нь create_reservation, payment_choice, process_payment гэсэн гурван mock tool-тэй. Тестэд 24 симуляцийн захиалга оролцсон бөгөөд 19 нь дор хаяж нэг алдаатай, 5 нь цэвэр байв. Суурилуулсан AutoRater гурван удаагийн ажиллагаанд 19-өөс 13-18 алдаатай сессийг олсон ба бүх 8 захиалгын дундах крашийг илрүүлсэн.\nЭнэ нь triage хийхэд хангалттай боловч домэйны тусгай шалгалтууд шаардлагатай хэвээр байна. Skill нь агентын код дотор trace-уудыг шинжилж, grader код бичиж, шалгалтуудыг дахин ажиллуулахад тусална. Хэрэглэгч гурван алхамд зөвшөөрөл өгнө.\nАгентыг автоматаар сайжруулахаасаа өмнө үйлдвэрлэлийн trace-уудыг сонгохдоо AutoRater-ийн оноо эсвэл хэрэглэгчийн санал хүсэлтийг ашиглаж болно.",
+ "published": "2026-12-14T18:00:57Z",
+ "added": "2026-12-14T18:00:57Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}

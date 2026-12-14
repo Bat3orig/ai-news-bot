@@ -1,0 +1,17 @@
+{
+ "id": "f06896a7c364ba4e",
+ "subtopic": "anthropic",
+ "source": "Anthropic (Google News)",
+ "source_label": "The Next Web",
+ "url": "https://thenextweb.com/news/anthropic-auto-model-router-claude-enterprise",
+ "image": "https://media.thenextweb.com/2026/10/anthropic-wordmark-3d-render-purple-glass.jpg",
+ "title": "Anthropic’s new Auto router picks the Claude model for each work chat",
+ "summary_en": "Anthropic’s Auto, in beta for Claude Enterprise, picks Haiku, Sonnet or Opus for each chat. In its tests it was roughly cost neutral, not cheaper.",
+ "title_mn": "Anthropic Auto router: Claude Enterprise-д чатад тохирох загварыг автоматаар сонгоно",
+ "summary_mn": "Anthropic Claude Enterprise-д Auto хэмээх beta функцээ нээлээ. Энэ нь чат бүрийн эхний мессежийг уншаад Haiku 5.5, Sonnet 5.5 эсвэл Opus 5.5 загвар болон effort түвшинг сонгоно. Router нь үнэгүй бөгөөд админы хязгаарыг давж тохируулагдана.",
+ "body_mn": "Anthropic өнөөдөр Claude Enterprise хэрэглэгчдэд зориулсан Auto функцээ beta хэлбэрээр нэвтрүүллээ. Администратор асаасны дараа Claude шинэ чат бүрийн эхний мессежийг уншин Haiku 5.5, Sonnet 5.5 эсвэл Opus 5.5 загвар болон effort түвшинг өөрөө сонгоно. Богино ажлыг Haiku, өдөр тутмын баримт бичгийг Sonnet, нарийн төвөгтэй шинжилгээ, төлөвлөлтийг Opus хариуцна. Хэрэглэгч хүсвэл өөр загвар сонгож болно.\nАнтропик компанийн хэлснээр олон компани нэг загварыг default болгож эсвэл хамгийн үнэтэй загваруудад хандалтыг хязгаарладаг. Auto нь хамгийн дээд зэрэглэлийн загварын зардлыг зөвхөн шаардлагатай ажилд зарцуулах зорилготой. Туршилтанд Auto \"ерөнхийдөө зардалд бараг неитрал\" байсан ч жижиг загвараар ажиллаж байсан фирмүүд бага зэрэг илүү төлсөн. Router нь үнэгүй боловч чат бүр сонгогдсон загварын үнээр тооцогдоно.\nАсаасны дараа Auto нь admin-ийн тогтоосан загвар болон effort хязгаарыг давж үйлчилнэ. Zero data retention, HIPAA-ready тохиргоо, эсвэл өөрийн encryption key ашигладаг байгууллагад одоогоор боломжгүй байна.\nЧат нэг загвар дээр эхэлсний дараа ихэвчлэн тэр загвартаа үлддэг, учир нь загвар бүр өөрийн prompt cache-тэй. Тиймээс чатын дундуур солих нь илүү үнэтэй байдаг.\nЭнэ функц нь загвар сонголтын зардлын асуудлыг шийдэх оролдлого юм. Гэхдээ хөгжүүлэгчид API-гаар ашиглаж буй бол тухайн байгууллагын admin тохиргоо, cache болон зардлын нөлөөг тооцох хэрэгтэй.",
+ "published": "2026-12-14T17:57:43Z",
+ "added": "2026-12-14T18:00:57Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}
