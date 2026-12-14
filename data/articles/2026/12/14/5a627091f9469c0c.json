@@ -1,0 +1,17 @@
+{
+ "id": "5a627091f9469c0c",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/mac-mini-agent-server/",
+ "image": "https://images.flaviocopes.com/mac-mini-agent-server/og.jpg?v=86181679",
+ "title": "How to set up a Mac mini or Mac Studio as a 24/7 home server for AI agents",
+ "summary_en": "How to run a headless Mac mini or Mac Studio at home instead of a VPS, keep FileVault enabled, survive power outages with a UPS and smart plug, unlock it remotely with JetKVM or alternatives, and connect from anywhere over Tailscale.",
+ "title_mn": "Mac mini эсвэл Mac Studio төхөөрөмжийг хиймэл оюуны агент болон скриптүүдэд зориулсан 24/7 сервер болгон тохируулах нь",
+ "summary_mn": "Linux VPS серверээс ялгаатай нь Mac төхөөрөмж нь macOS орчин, орон нутгийн модель болон Xcode тестүүдийг ажиллуулахад шаардлагатай их хэмжээний шуурхай санах ойг олгодог бөгөөд гэрийн сервер болгон тохируулах боломжтой.",
+ "body_mn": "Хэрэв таны хиймэл оюуны агентууд зөвхөн Git репозитор болон вэб API-тай ажилладаг бол хямд Linux VPS хангалттай байдаг. Харин та Mac апп хөгжүүлэх, Xcode тест ажиллуулах эсвэл 32GB-аас 128GB хүртэлх санах ой шаардсан орон нутгийн LLM модель ажиллуулах шаардлагатай бол Linux VPS хязгаарлалтад ордог.\n\nҮүний оронд Mac mini эсвэл Mac Studio төхөөрөмжийг гэртээ 24/7 ажиллах сервер болгон ашиглах нь үр дүнтэй шийдэл юм. Жишээ нь M4 Mac mini нь сул зогсолтын үедээ ердөө 4 ватт цахилгаан зарцуулдаг нь жилийн турш ажиллуулахад харьцангуй бага зардалтай байдаг. Гэвч цахилгаан тасрах эсвэл систем шинэчлэгдсэний дараа автоматаар асаж, FileVault шифрлэлтийг алсаас тайлах тохиргоог зөв хийх шаардлагатай.\n\nАлсаас дахин асаах болон аюулгүй байдлыг хадгалахын тулд ухаалаг залгуур (smart plug), UPS зай хураагуур ашиглаж, macOS-ийн pmset болон fdesetup тохиргоонуудыг ашиглан алсын удирдлагын горимыг бүрдүүлэх боломжтой. Энэ нь сар бүр үнэтэй үйлчилгээ төлөхгүйгээр өөрийн агентуудыг найдвартай ажиллуулах боломжийг олгоно.",
+ "published": "2026-12-14T11:00:00Z",
+ "added": "2026-12-14T11:31:04Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
