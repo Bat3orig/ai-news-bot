@@ -1,0 +1,17 @@
+{
+ "id": "0ed54d883b099856",
+ "subtopic": "ai-devtools",
+ "source": "ollama/ollama",
+ "source_label": "ollama/ollama",
+ "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc0",
+ "image": "https://opengraph.githubassets.com/dc9964062c032883cbfa626b12ac0095c9aa27f862d05fc37feab4fd1929aa0f/ollama/ollama/releases/tag/v0.40.23-rc0",
+ "title": "ollama v0.40.23",
+ "summary_en": "What's Changed docs: add 5 additional errors and improve context by @anra8571 in #20368 mlxrunner: stage Qwen4 and 3.8 flash next PLE rows from host files off the MLX thread by @dhiltgen in #20343 docs: add missing fields to ChatStreamEvent in openapi.yaml by @ltianyi992 in #16218 docs: adding Teams documentation by @anra8571 in #20395 docs: adding Audio capability page by @anra8571 in #20369 mlxrunner: Qwen MoE routed-expert Metal kernels by @dhiltgen in #20340 gemma4: support Nemotron Bolt by @pdevine in #20464 surface failed llama-server streams by @milennalim in #20107 mlxrunner: QSA…",
+ "title_mn": "Ollama v0.40.23 гарлаа: MLX сайжруулалт ба шинэ загваруудын дэмжлэг",
+ "summary_mn": "Ollama-ийн v0.40.23 хувилбарт Apple Silicon-д зориулсан MLX кернелүүдийн сайжруулалт, Qwen MoE болон 3.8 Flash дэмжлэг орлоо. Мөн Nemotron Bolt, Inkling 2 Small зэрэг загварууд нэмэгдэж, llama.cpp-ийг шинэчилсэн байна.",
+ "body_mn": "Хиймэл оюуны нээлттэй эхийн загваруудыг локал орчинд ажиллуулах зориулалттай Ollama төслийн v0.40.23 хувилбар албан ёсоор гарлаа. Энэхүү хувилбарт Mac (Apple Silicon) дээр MLX хөдөлгүүрийн гүйцэтгэлийг сайжруулахад чиглэсэн хэд хэдэн томоохон засварууд багтжээ.\n\nТухайлбал, mlxrunner дээр Qwen MoE загварт зориулсан Metal кернелүүд, мөн Qwen4 болон 3.8 flash sparse attention-д зориулсан QSA fused кернелүүдийг нэмсэн байна. Үүнээс гадна Gemma4 дээр Nemotron Bolt-ийг дэмжих, Inkling 2 Small загварыг шинээр дэмжих өөрчлөлтүүд хийгджээ.\n\nМөн llama.cpp-ийн b13269 хувилбар болон MLX санг шинэчилж, алдаа заасан llama-server урсгалыг илрүүлэх засваруудыг тусгасан байна. Баримт бичгийн хувьд Teams болон Audio боломжуудын шинэ хуудсууд нэмэгджээ.",
+ "published": "2026-12-14T20:48:44Z",
+ "added": "2026-12-14T21:01:01Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 3
+}

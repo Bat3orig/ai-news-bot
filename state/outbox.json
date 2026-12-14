@@ -338,5 +338,45 @@
    "ai": "claude:claude-haiku-5-5",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "d9835248cfcb5100",
+   "subtopic": "design-systems",
+   "source": "Figma Blog",
+   "source_label": "Figma Blog",
+   "url": "https://www.figma.com/blog/workflow-lab-mcp/",
+   "image": "https://cdn.sanity.io/images/599r6htc/regionalized/ace7862f7de9feadc42de0badfed1ff5bd90e980-1056x594.jpg?w=1200&q=70&fit=max&auto=format",
+   "title": "Workflow lab: From existing code to editable designs with MCP",
+   "summary_en": "Figma’s MCP server lets coding agents create and edit designs on the canvas. See how one engineer uses it to bring an existing app into Figma and guide Codex through an onboarding redesign.",
+   "title_mn": "Figma MCP сервер: Кодноос шууд засварлах боломжтой загвар үүсгэх аргачлал",
+   "summary_mn": "Figma-ийн шинэ MCP серверийг ашиглан бэлэн кодноос шууд Figma канвас дээр бүтэн загвар татаж оруулах боломжтой боллоо. Codex болон бусад AI агентууд уг хэрэгслээр дамжуулан UX урсгалыг шинэчлэн бүтээж байна.",
+   "body_mn": "Figma өөрийн Model Context Protocol (MCP) серверийн бодит хэрэглээг харуулсан шинэ урсгалыг танилцууллаа. Хөгжүүлэгчид кодоор хийгдсэн бэлэн аппликейшний дэлгэцүүдийг Codex гэх мэт кодлогч агентаар дамжуулан Figma рүү шууд засварлаж болохуйц загвар болгон татаж оруулах боломжтой болов.\n\nНийтлэлд дурдсанаар, бүтээгдэхүүний onboarding урсгалыг шинэчлэхийн тулд Codex-ийг Figma MCP сервертэй холбож, програмын дэлгэцүүдийг дарааллаар нь Figma канвас дээр frame болгон байршуулахыг даалгажээ. Үүний үр дүнд код дотор салангид байсан хуудсууд нэг дор бүрэн дүрслэгдэж, дизайны алдаа болон сайжруулах хэсгүүдийг бүхэлд нь хянах нөхцөл бүрдсэн байна.\n\nОдоогоор Figma MCP сервер нь Codex, Cursor, Grok зэрэг нийт 30 орчим төрлийн агенттай холбогдох боломжтой. Энэ нь дизайнер, хөгжүүлэгчдийн хоорондын уялдааг сайжруулж, бодит код болон Figma дизайн үргэлж нэг түвшинд нийцэж явахад чухал дэвшил болж байна.",
+   "published": "2026-12-14T20:21:00Z",
+   "added": "2026-12-14T21:01:01Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "0ed54d883b099856",
+   "subtopic": "ai-devtools",
+   "source": "ollama/ollama",
+   "source_label": "ollama/ollama",
+   "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc0",
+   "image": "https://opengraph.githubassets.com/dc9964062c032883cbfa626b12ac0095c9aa27f862d05fc37feab4fd1929aa0f/ollama/ollama/releases/tag/v0.40.23-rc0",
+   "title": "ollama v0.40.23",
+   "summary_en": "What's Changed docs: add 5 additional errors and improve context by @anra8571 in #20368 mlxrunner: stage Qwen4 and 3.8 flash next PLE rows from host files off the MLX thread by @dhiltgen in #20343 docs: add missing fields to ChatStreamEvent in openapi.yaml by @ltianyi992 in #16218 docs: adding Teams documentation by @anra8571 in #20395 docs: adding Audio capability page by @anra8571 in #20369 mlxrunner: Qwen MoE routed-expert Metal kernels by @dhiltgen in #20340 gemma4: support Nemotron Bolt by @pdevine in #20464 surface failed llama-server streams by @milennalim in #20107 mlxrunner: QSA…",
+   "title_mn": "Ollama v0.40.23 гарлаа: MLX сайжруулалт ба шинэ загваруудын дэмжлэг",
+   "summary_mn": "Ollama-ийн v0.40.23 хувилбарт Apple Silicon-д зориулсан MLX кернелүүдийн сайжруулалт, Qwen MoE болон 3.8 Flash дэмжлэг орлоо. Мөн Nemotron Bolt, Inkling 2 Small зэрэг загварууд нэмэгдэж, llama.cpp-ийг шинэчилсэн байна.",
+   "body_mn": "Хиймэл оюуны нээлттэй эхийн загваруудыг локал орчинд ажиллуулах зориулалттай Ollama төслийн v0.40.23 хувилбар албан ёсоор гарлаа. Энэхүү хувилбарт Mac (Apple Silicon) дээр MLX хөдөлгүүрийн гүйцэтгэлийг сайжруулахад чиглэсэн хэд хэдэн томоохон засварууд багтжээ.\n\nТухайлбал, mlxrunner дээр Qwen MoE загварт зориулсан Metal кернелүүд, мөн Qwen4 болон 3.8 flash sparse attention-д зориулсан QSA fused кернелүүдийг нэмсэн байна. Үүнээс гадна Gemma4 дээр Nemotron Bolt-ийг дэмжих, Inkling 2 Small загварыг шинээр дэмжих өөрчлөлтүүд хийгджээ.\n\nМөн llama.cpp-ийн b13269 хувилбар болон MLX санг шинэчилж, алдаа заасан llama-server урсгалыг илрүүлэх засваруудыг тусгасан байна. Баримт бичгийн хувьд Teams болон Audio боломжуудын шинэ хуудсууд нэмэгджээ.",
+   "published": "2026-12-14T20:48:44Z",
+   "added": "2026-12-14T21:01:01Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 3
+  }
  }
 ]
