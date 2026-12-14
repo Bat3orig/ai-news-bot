@@ -1,0 +1,17 @@
+{
+ "id": "cde71314d381384b",
+ "subtopic": "qwen",
+ "source": "Qwen (Google News)",
+ "source_label": "Wccftech",
+ "url": "https://wccftech.com/researcher-runs-alibabas-massive-235b-ai-model-on-a-pc-with-just-32-gb-of-ram-and-no-gpu-acceleration-using-an-ordinary-ssd/",
+ "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Feature-Qwen.jpg",
+ "title": "Researcher Runs Alibaba’s Massive 235B AI Model On A PC With Just 32 GB Of RAM And No GPU Acceleration, Using An Ordinary SSD",
+ "summary_en": "A researcher ran Alibaba's massive 235B Qwen3 AI model on a PC with just 32 GB of RAM using an NVMe SSD and no GPU acceleration.",
+ "title_mn": "Энгийн SSD ашиглан 235B хэмжээтэй Qwen загварыг GPU-гүйгээр 32GB RAM-тай PC дээр ажиллуулжээ",
+ "summary_mn": "Судлаач 235 тэрбум параметртэй Qwen3-235B-A22B MoE загварыг ердийн NVMe SSD болон 32GB RAM-тай систем дээр амжилттай ажиллуулж туршжээ. Хэдийгээр ажиллах хурд 0.38 token/сек хүртэл удааширсан ч санах ойн оргил хэрэглээг 16.7 GiB түвшинд барьж чадсан байна.",
+ "body_mn": "Бие даасан судлаач Шринивас Рамеш Сурам асар том хэмжээтэй Qwen3-235B-A22B хиймэл оюуны загварыг GPU ашиглалгүйгээр зөвхөн Intel Core i9-12900 процессор, 32 GB RAM болон ердийн NVMe SSD бүхий Windows 11 компьютер дээр ажиллуулсан туршилтаа хуваалцжээ. 4-бит квантчилал хийсэн ч 133 GB хэмжээтэй уг файлуудыг GPU-ийн VRAM дутагдалтай үед ч ажиллуулах шийдлийг тэрээр боловсруулсан байна.\n\nЭнэхүү шийдлийн гол нууц нь Qwen3 загварын Mixture-of-Experts (MoE) архитектурт оршиж байна. Загвар нь нийт 235 тэрбум параметртэй хэдий ч токен бүрийг үүсгэхдээ ойролцоогоор 22 тэрбум параметрийг л идэвхжүүлдэг. Судлаач шаардлагатай дэд сүлжээнүүдийг SSD-ээс сонгон ачаалж, байнгын өгөгдлийг RAM дээр хадгалснаар хиймэл оюуны процессын санах ойн оргил ачааллыг 16.70 GiB түвшинд тогтоон барьж чаджээ.\n\nГэвч хурдны хувьд хязгаарлалттай хэвээр байгаа бөгөөд загвар секундэд хамгийн ихдээ 0.38 токен үүсгэсэн байна. Ийм хурдаар 500 үгтэй хариулт авахад хагас цаг зарцуулагдах тул өдөр тутмын хэрэглээнд тохиромжгүй ч техник хангамжийн нөөц хомс үед хэт том загваруудыг локал орчинд туршиж судлах сонирхолтой арга замыг харууллаа.",
+ "published": "2026-12-11T11:27:47Z",
+ "added": "2026-12-14T05:30:50Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}
