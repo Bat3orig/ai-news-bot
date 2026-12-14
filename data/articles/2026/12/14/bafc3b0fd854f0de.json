@@ -1,0 +1,17 @@
+{
+ "id": "bafc3b0fd854f0de",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/satori",
+ "image": "https://opengraph.githubassets.com/1/vercel/satori",
+ "title": "Convert HTML and CSS to SVG with JSX, no browser needed",
+ "summary_en": "You've probably been in this spot: you need to generate an image from markup—an Open Graph card, a social preview, a dynamic banner—and your first instinct is to spin up a headless browser. That works, but it's heavy, slow, and a lot of infrastructure for what should be a simple rendering task. Sato... GitHub Repository: https://github.com/vercel/satori",
+ "title_mn": "satori: Броузер ашиглалгүйгээр HTML болон CSS-ийг JSX-ээр SVG рүү хөрвүүлэх сан",
+ "summary_mn": "Satori нь headless хөтөч ашиглах шаардлагагүйгээр JSX бүтэц, HTML болон CSS-ийг шууд SVG болгон хувиргадаг хөнгөн JavaScript сан юм.",
+ "body_mn": "Satori нь JSX элементүүдийг шууд SVG стринг болгон хөрвүүлдэг JavaScript сан юм. Вэб хөгжүүлэгчид сошиал сүлжээний Open Graph карт эсвэл динамик зураг үүсгэхдээ Puppeteer зэрэг нүсэр headless броузер ажиллуулах шаардлагагүй болж, хүсэлт бүрд серверless орчинд ч бага зардлаар дүрслэл үүсгэх боломж бүрдэж байна.\n\nУг сан нь React төст JSX синтаксийг оролт болгон авч, өөрийн байршил тооцоолох системээр дамжуулан SVG 1.1 стандартад нийцсэн өгөгдөл болгодог. Үүссэн SVG файлыг Sharp зэрэг сантай хослуулан PNG болгож хадгалах боломжтой. Түүнчлэн Satori нь бүрэн төлөвгүй (stateless) байдлаар ажилладаг тул useState болон useEffect зэрэг React-ийн төлөвтэй холбоотой хукуудыг дэмждэггүй бөгөөд энэ нь найдвартай ажиллагааг хангадаг.\n\nЭнэхүү хэрэгсэл нь React суулгаагүй тохиолдолд ч өөрийн суурь JSX runtime-аар ажиллах боломжтой. Сервер талын динамик зураг үүсгэх дэд бүтцээ оновчлохыг зорьж буй хөгжүүлэгчид npm-ээр дамжуулан суулгаж, Node.js төслүүддээ ашиглах боломжтой юм.",
+ "published": "2026-12-14T05:33:09Z",
+ "added": "2026-12-14T07:00:58Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

@@ -1,0 +1,17 @@
+{
+ "id": "aef849fcc5266017",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/backrest",
+ "image": "https://opengraph.githubassets.com/1/garethgeorge/backrest",
+ "title": "A WebUI for restic that schedules backups and restores files",
+ "summary_en": "You've probably heard that restic is one of the best backup tools out there—fast, secure, reliable, and battle-tested. But if you've ever tried to set up scheduled backups, manage multiple repositories, and actually remember to run maintenance operations, you know the CLI can feel like a lot of manu... GitHub Repository: https://github.com/garethgeorge/backrest",
+ "title_mn": "backrest: Restic-д зориулсан хуваарьт нөөцлөлт хийх вэб интерфэйс",
+ "summary_mn": "Backrest нь restic CLI хэрэгслийг ашиглан хуваарьт нөөц хуулбар хийх, сэргээх болон засвар үйлчилгээний процессуудыг удирддаг Go хэл дээр бичигдсэн нээлттэй эхтэй WebUI шийдэл юм.",
+ "body_mn": "Backrest нь нөөц хуулбар үүсгэх найдвартай restic хэрэгслийн дээр суурилсан, вэбээр удирдах боломжтой систем юм. Go хэл дээр бичигдсэн энэхүү хөнгөн програм нь restic репозиторыг хялбар удирдах, снэпшотуудыг үзэх, файлуудыг сэргээх боломжийг график орчинд олгодог. Цорын ганц хамаарал нь restic өөрөө бөгөөд нэг бинар файл хэлбэрээр тархдаг тул суулгахад тун энгийн.\n\nУг хэрэгсэл нь зөвхөн интерфэйс төдийгүй хуваарьт нөөцлөлт (cron), prune болон check зэрэг засвар үйлчилгээний үйлдлүүдийг автоматаар удирдах боломжийг олгодог. Мөн өгөгдлийн бааз экспортлох зэрэг үйлдлийг хийхэд зориулсан pre болон post shell script hook-үүдийг дэмждэг бөгөөд Discord, Slack зэрэг платформууд руу амжилттай эсвэл алдаатай ажиллагааны мэдээллийг илгээх боломжтой.\n\nBackrest нь S3, Backblaze B2, Google Cloud Storage, SFTP зэрэг restic-ийн дэмждэг бүх хадгалах сан болон rclone-той бүрэн нийцдэг. Сервер болон NAS төхөөрөмж дээрээ нөөцлөлтийн найдвартай автоматжуулалт хийхийг хүссэн инженерүүдэд тохиромжтой бөгөөд Docker болон уугуул бинар хувилбараар ажиллуулж болно.",
+ "published": "2026-12-14T05:33:38Z",
+ "added": "2026-12-14T07:00:58Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 3
+}

@@ -1,0 +1,17 @@
+{
+ "id": "006110e15f728db3",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/rscode",
+ "image": "https://opengraph.githubassets.com/1/rokartur/rscode",
+ "title": "VS Code's workbench and editor rebuilt in Rust on GPUI, extensions unchanged",
+ "summary_en": "You've probably noticed that your editor takes a while to get going in the morning. You open a large project, and for a few seconds (or longer) the fans spin up, memory climbs, and you just wait. What if the workbench and editor underneath VS Code were rewritten in a systems language while keeping e... GitHub Repository: https://github.com/rokartur/rscode",
+ "title_mn": "rscode: VS Code-ын үндсэн бүтцийг Rust болон GPUI дээр дахин хөгжүүлсэн төсөл",
+ "summary_mn": "RSCode нь VS Code 1.150.0-ийн workbench болон засварлагчийг Zed-ийн GPUI фрэймворк ашиглан Rust хэл дээр шинэчлэн бүтээсэн төсөл бөгөөд нэмэлт өргөтгөлүүдийг Bun дээр бүрэн дэмждэг.",
+ "body_mn": "RSCode нь VS Code засварлагчийн workbench болон editor хэсгийг Zed-ийн хурдасгуур бүхий GPUI фрэймворк дээр тулгуурлан Rust хэлээр дахин бичсэн уугуул (native) аппликейшн юм. Төслийн гол давуу тал нь өргөтгөлүүдийн дэд бүтцийг өөрчлөлгүйгээр хэвээр үлдээж, VS Code-ийн албан ёсны extension host-ийг Bun дээр ажиллуулснаар одоо байгаа бүх extension, тохиргоо, товчлолуудтай 1:1 нийцтэй байдлыг хадгалжээ.\n\nТөслийн хөгжүүлэгчид 21,627 файл бүхий кодын сан дээр хийсэн бенчмаркийн үр дүнгээ нийтэлсэн байна. Кэш цэнэглэгдсэн үеийн ачааллах хугацаа болон санах ойн зарцуулалтаараа анхны VS Code-оос эрс хурдан үзүүлэлт үзүүлжээ. Түүнчлэн уг төсөл нь fork биш бөгөөд эх кодын өөрчлөлтийг хянасан тусгай бүртгэл хөтөлж, дэмжигдсэн модулиуд нь 100% нийцэж буйг баталгаажуулсан байна.\n\nЭнэхүү шийдэл нь одоогийн экосистем болон өргөтгөлүүдээ орхихгүйгээр редакторынхоо санах ойн ачаалал, эхлэх хурдыг сайжруулахыг хүссэн инженерүүдэд зориулагдсан. macOS, Linux, Windows системүүдэд зориулсан хувилбаруудыг github.com/rokartur/rscode репозитороос татаж ашиглах боломжтой.",
+ "published": "2026-12-14T05:32:45Z",
+ "added": "2026-12-14T07:00:58Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}
