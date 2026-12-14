@@ -1,0 +1,17 @@
+{
+ "id": "39ec17aa07e03900",
+ "subtopic": "anthropic",
+ "source": "Anthropic (Google News)",
+ "source_label": "Cloud Wars",
+ "url": "https://cloudwars.com/ai/anthropic-builds-on-mcp-with-standard-governing-agent-access-to-enterprise-data/",
+ "image": "https://cloudwars.com/wp-content/uploads/2026/12/admin-ajax-5-1.jpeg",
+ "title": "Anthropic Builds on MCP With Standard Governing Agent Access to Enterprise Data",
+ "summary_en": "Workload Authorization Grant (WAG) ensures agentic AI platforms, MCP servers, and identity management platforms work together to manage access at scale.",
+ "title_mn": "Anthropic AI агентуудын enterprise өгөгдөлд хандах эрхийг зохицуулах WAG стандартыг санал болгов",
+ "summary_mn": "Anthropic болон бусад технологийн компаниуд хамтран AI агентуудад зориулсан Workload Authorization Grant (WAG) нэртэй шинэ стандартыг танилцууллаа.",
+ "body_mn": "Anthropic компани OpenAI, Okta болон бусад түншүүдтэй хамтран Workload Authorization Grant (WAG) хэмээх IETF draft стандартыг боловсруулснаа зарлалаа. Энэхүү стандарт нь Model Context Protocol (MCP) технологи дээр суурилж, AI агентууд байгууллагын систем болон өгөгдөлд аюулгүйгээр хандах эрхийн удирдлагыг шийдэх зорилготой юм.\n\nОдоогийн хэрэглэгдэж буй аргачлалууд нь агент бүрийн ард хүн байгаа гэж үзэх эсвэл хуваалцсан API түлхүүр ашигладаг сул талтай байдаг. WAG нь агент бүрт өвөрмөц, богино хугацааны эрх олгох бөгөөд ингэснээр агентын хийсэн үйлдэл бүрийг хянах, шаардлагатай үед бусад хандалтыг таслалгүйгээр тухайн агентын эрхийг цуцлах боломжийг олгодог.\n\nЭнэхүү шинэ стандарт нь Claude Managed Agents болон Claude Tag платформуудад публик болон привате бета хэлбэрээр нэвтэрч эхэлжээ. Байгууллагын түвшинд агентуудыг хөгжүүлж буй хөгжүүлэгчдийн хувьд аюулгүй байдал, хандалтын хяналтыг шинэ түвшинд гаргах чухал алхам болж байна.",
+ "published": "2026-12-14T15:00:00Z",
+ "added": "2026-12-14T16:30:52Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}
