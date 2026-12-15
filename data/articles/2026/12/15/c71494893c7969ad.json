@@ -1,0 +1,17 @@
+{
+ "id": "c71494893c7969ad",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/freefall/",
+ "image": "https://images.flaviocopes.com/freefall/og.jpg?v=b218555a",
+ "title": "How to control your Mac by voice with Freefall",
+ "summary_en": "Build Freefall, use OpenAI or a local model with Ollama, and see how a spoken request turns into a click. Try the Python code without giving it control of your Mac.",
+ "title_mn": "Freefall: Mac-ийг дуу хоолойгоор удирдах нээлттэй эхийн хэрэгсэл",
+ "summary_mn": "Flavio Copes Freefall нэрт нээлттэй эхийн macOS хэрэгслийг туršsан туршлагаа хуваалцлаа. Энэ нь ChatGPT Skydive-ийн нээлттэй эхийн хувилбар бөгөөд дуу хоолой болон дэлгэцийн агентаар Mac-ийг удирдана. Суулгах алхмууд болон Python хэсгийг туршиж үзсэн байна.",
+ "body_mn": "Flavio Copes нь Freefall гэх нээлттэй эхийн macOS хэрэгслийг туршсан тухайгаа бичжээ. Freefall нь ChatGPT Skydive-ийн нээлттэй эхийн хувилбар бөгөөд хэрэглэгчийн дуу хоолойгоор өгсөн даалгаврыг гүйцэтгэдэг. Зохиогч энэ хэрэгслийн хүсэлтийг гурван төрөлд хуваадаг: хулганы байрлалыг мэдэх, дэлгэц дээрээс товч олох, мөн GitHub зэрэг вэбсайтын бүтцийг ойлгох шаардлагатай хүсэлт.\n\nСуулгахад macOS 14 эсвэл түүнээс дээш, Swift 6 бүхий Xcode Command Line Tools, мөн Python 3.11 эсвэл дээш хувилбар шаардагдана. Суулгах скрипт нь Swift апп болон Python \"brain\" хэсгийг бүтээдэг. Апп нь цэсний мөрөнд суугаад микрофон болон дэлгэцийг ашиглана, харин Python хэсэг нь AI загвартай харилцаж шийдвэр гаргана. Хоёр хэсэг WebSocket-ээр холбогддог. Хэрэглэгч Screen Recording болон Accessibility зөвшөөрлийг өгөх шаардлагатай.\n\nЗохиогч TextEdit-д жагсаалтад бараа нэмэх туршилт хийсэн бөгөөд сүүлийн зүйлийг асуухад хамгийн хэцүү хэсэг нь энэ байсан гэжээ. Туршилтанд 93 тест ажиллуулсан байна. Энэ хэрэгсэл AI агентуудыг өөрийн компьютер дээр ажиллуулах сонирхолтой жишээ боловч өргөн хэрэглээний бүтээгдэхүүн биш тул зөвхөн туршилтын түвшинд авч үзэх нь зүйтэй. Хөгжүүлэгчид эх кодыг нь уншиж, дэлгэцийн агентын ажиллах зарчмыг судлах боломжтой.",
+ "published": "2026-12-15T12:34:00Z",
+ "added": "2026-12-15T13:01:03Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 3
+}
