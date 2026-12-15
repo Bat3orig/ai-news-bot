@@ -1,0 +1,17 @@
+{
+ "id": "4e8d7ac29fe69b03",
+ "subtopic": "openai",
+ "source": "OpenAI News",
+ "source_label": "OpenAI News",
+ "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+ "image": "https://images.ctfassets.net/kftzwdyauwt9/1ZxLeBjivfDXeYCjecRiM5/97480570d4b4c9a6afa77ecb7b76e762/meesho-vellum-seo-layout-proof.png?w=1600&h=900&fit=fill",
+ "title": "How Meesho lets AI clear low-risk pull requests",
+ "summary_en": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+ "title_mn": "Meesho компани код review-д GPT-6.1 Sol болон Codex SDK ашиглан багажийг автоматаар шалгаж байна",
+ "summary_mn": "Indian e-commerce платформ Meesho өөрийн mReview систем дээр GPT-6.1 Sol болон Codex SDK ашиглаж, pull request-ийн алдааг урьдчилан илрүүлдэг. Эрсдэл багатай өөрчлөлтийг автоматаар зөвшөөрч, харин эрсдэлтэйг инженерт шилжүүлдэг.",
+ "body_mn": "Meesho нь Энэтнийн цахим худалдааны платформ бөгөөд түүний mReview систем GPT-6.1 Sol загвар болон Codex SDK-д суурилдаг. Систем нь зөвхөн өөрчлөгдсөн кодыг бус, түүний хажуугийн кодыг уншиж, алдаа, аюулгүй байдал, гүйцэтгэлийн асуудлыг тус тусад нь шалгах агентуудтай.\n\nШинэ систем нь олдсон асуудлыг өөр нэг агентаар баталгаажуулдаг. Хэрэв дэмжих код олдохгүй бол сэтгэгдэл pull request дээр гарахгүй. Харин blocker болон warning түвшний асуудал л хөгжүүлэгчид хүрдэг.\n\nТүүний нэг жишээнд шинэ тест бүх барааг нэг үнээр шалгаж байсан бөгөөд ингэснээр бараа, үнийн дараалал буруу байсан ч тест амжилттай өнгөрч болно байв. mReview үүнийг blocker гэж тэмдэглэсэн. Инженер засварласан нь merge хийхээс өмнө шуурхай хийгдсэн байна.\n\nЭнэ нь AI-аар код илүү их бичигдэж буй үед тестийн чанар чухал гэдгийг харуулж байна. Мөн эрсдэлийн түвшинг үнэлэх, бага эрсдэлтэй өөрчлөлтийг хурдан зөвшөөрөх арга нь том код санд ажиллаж буй багуудад ашигтай туршлага юм.",
+ "published": "2026-12-15T08:00:00Z",
+ "added": "2026-12-15T17:30:51Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}
