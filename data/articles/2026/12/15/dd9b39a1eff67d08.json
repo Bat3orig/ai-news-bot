@@ -1,0 +1,17 @@
+{
+ "id": "dd9b39a1eff67d08",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/model-parameters-distillation/",
+ "image": "https://images.flaviocopes.com/model-parameters-distillation/og.jpg?v=24708098",
+ "title": "Model parameters and knowledge distillation: dense, MoE, and student models",
+ "summary_en": "Where weights live in dense and MoE models, why newer small models beat older big ones, and how distillation cuts API costs by 81%.",
+ "title_mn": "Моделийн параметр ба жингийн хуваарилалт: Dense, MoE болон нэрмэл загваруудын ялгаа",
+ "summary_mn": "Хиймэл оюуны загварын хэмжээг зөвхөн параметрийн тоогоор дүгнэх нь учир дутагдалтай болжээ. Тэжээгдэх FFN давхаргууд, GQA бүтэц болон MoE загварын ажиллах зарчмыг задалж харуулав.",
+ "body_mn": "Хөгжүүлэгчид өмнө нь 7B эсвэл 70B гэсэн тоогоор загварын хурд, хүчин чадлыг багцаалддаг байсан бол орчин үед архитектурын ялгаа шийдвэрлэх үүрэгтэй болжээ. Тухайлбал, 30 тэрбум параметртэй Qwen3-30B-A3B загвар нь VRAM-ийн хувьд Qwen2.5-32B-тэй ижил зай эзлэх ч токен тутамд ердөө 3.35 тэрбум жинг ашигладаг тул хамаагүй хурдан ажилладаг.\n\nЗагварын дотоод бүтцийг шинжлэхэд нийт жингийн 70-83 хувь нь attention бус харин feed-forward (FFN) давхаргад байрлаж, мэдлэг ба баримтыг хадгалдаг. Харин MoE загваруудад энэ үзүүлэлт 95 хувийг давдаг байна. Сүүлийн үеийн загваруудад Grouped-Query Attention (GQA) нэвтрүүлснээр attention давхаргын жинг бууруулж, KV-cache санах ойн хэрэглээг даруй 4 дахин багасгажээ.\n\nЭдгээр ялгааг өөрийн загваруудын config.json файлаас тооцоолж, хэрэгцээндээ тааруулан авсаархан нэрмэл (distilled) загвар эсвэл MoE ашигласнаар API зардал болон серверийн техник хангамжийн ачааллыг олон дахин бууруулах боломжтой юм.",
+ "published": "2026-12-15T08:00:00Z",
+ "added": "2026-12-15T08:30:52Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}
