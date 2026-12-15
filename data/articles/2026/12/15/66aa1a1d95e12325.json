@@ -1,0 +1,17 @@
+{
+ "id": "66aa1a1d95e12325",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/vercel-terraform-provider-supports-oidc-token-exchange",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/1F8xrqn6r1riuGfql8QMpk/58beec39cb0c473e97702400a47869bf/vercel_terraform_oidc.png",
+ "title": "Vercel Terraform provider supports OIDC token exchange",
+ "summary_en": "You can now run Terraform against Vercel without storing a long-lived Vercel API token. With version 5.32.1 or later, the Vercel Terraform provider supports exchanging an OIDC token issued to your workload, such as a GitHub Actions job, for a short-lived Vercel access token. To authenticate with OIDC, create a Vercel CLI OIDC policy that matches your workload and grants the permissions Terraform needs. Set team in the provider and pass the OIDC token with oidc_token or oidc_token_file_path . See the provider’s OIDC documentation for setup details. Read more",
+ "title_mn": "Vercel Terraform provider OIDC token солилцох боломжтой боллоо",
+ "summary_mn": "Vercel Terraform provider 5.32.1 хувилбараас эхлэн урт хугацааны API token хадгалахгүйгээр OIDC token ашиглан холбогдох боломжтой боллоо. Энэ нь GitHub Actions болон бусад ажлын ачаалалд аюулгүй байдлыг сайжруулна.",
+ "body_mn": "Vercel платформын хувьд хөгжүүлэгчид Terraform ашиглах үедээ урт хугацаанд үйлчлэх Vercel API token хадгалах шаардлагагүй боллоо. Шинэ 5.32.1 болон түүнээс хойшхи хувилбаруудад ажлын ачаалалд олгогдсон OIDC token-ийг богино хугацааны Vercel access token болгон солих боломжийг дэмждэг болсон байна.\n\nЭнэхүү шинэчлэлтийн тусламжтайгаар GitHub Actions гэх мэт CI/CD орчинд аюулгүй байдлыг илүү өндөр түвшинд хангаж, token алдагдах эрсдэлээс сэргийлэх боломжтой болж байна. Хөгжүүлэгчид өөрсдийн ажлын орчинд тохирсон Vercel CLI OIDC бодлого үүсгэж, шаардлагатай эрхүүдийг олгох хэрэгтэй юм.\n\nТохиргоог хийхдээ provider дотор team утгыг зааж өгөн, OIDC token-ийг oidc_token эсвэл oidc_token_file_path параметрээр дамжуулах шаардлагатай. Дэлгэрэнгүй заавар болон тохиргооны мэдээллийг албан ёсны баримт бидрүүлгээс үзэх боломжтой ажээ.",
+ "published": "2026-12-14T16:49:00Z",
+ "added": "2026-12-15T00:01:02Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}
