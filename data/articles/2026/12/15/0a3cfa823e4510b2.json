@@ -1,0 +1,17 @@
+{
+ "id": "0a3cfa823e4510b2",
+ "subtopic": "nextjs",
+ "source": "Next.js Blog",
+ "source_label": "Next.js Blog",
+ "url": "https://nextjs.org/blog/december-2026-security-release",
+ "image": "https://h8dxkfmaphn8o0p3.public.blob.vercel-storage.com/static/blog/december-2026-security-release/twitter-card.png",
+ "title": "December 2026 Security Release",
+ "summary_en": "The December 2026 security release for Next.js is now available",
+ "title_mn": "Next.js-ийн 2026 оны 12-р сарын аюулгүй байдлын шинэчлэлт гарлаа",
+ "summary_mn": "Next.js фрэймворк v16.5.2 болон v15.5.31 хувилбаруудаа гаргаж, Server Action болон санах ойн алдагдал зэрэг аюулгүй байдлын хэд хэдэн цоорхойг заслаа. Мөн цаашид Proxy (middleware)-ийг хамгаалалтын шугам гэж үзэхгүй болжээ.",
+ "body_mn": "Next.js баг v16.5.2 (Active LTS) болон v15.5.31 (Maintenance LTS) хувилбаруудыг нийтэлж, төслийн хамаарлуудаа яаралтай шинэчлэхийг хөгжүүлэгчдэд уриаллаа. Энэхүү шинэчлэлтээр Server Action-ийн чиглүүлэлтээс платформ итгэмжлэл задрах, буруу distDir тохиргооноос болж шифрлэлтийн түлхүүр алдагдах, стрийминг Route Handler руу илгээсэн HEAD хүсэлтээс үүдэн хязгааргүй санах ой ашиглагдах зэрэг ноцтой асуудлуудыг шийджээ.\n\nҮүнээс гадна App Router дотор cross-origin холбоосыг prefetch хийх үеийн XSS эмзэг байдал, Image Optimization модулийг гэмтээх TIFF болон өндөр харьцаатай PNG зургийн DoS цоорхойнууд, мөн Turbopack-ийн фонт таталтын гэрчилгээтэй холбоотой эрсдэлүүдийг арилгасан байна.\n\nХамгийн чухал өөрчлөлт нь Next.js цаашид Proxy буюу middleware-ийг алгасах тохиолдлуудыг аюулгүй байдлын эмзэг байдалд тооцохгүй гэж мэдэгдэв. Тэд Proxy-г зөвшөөрөл шалгах үндсэн хилийн шугам биш гэж үзэж байгаа тул баталгаажуулалт, шалгалтуудыг Server Components, Server Actions, Route Handlers эсвэл өгөгдөлд хандах давхаргадаа хийхийг хөгжүүлэгчдэд зөвлөж байна.",
+ "published": "2026-12-15T18:00:00Z",
+ "added": "2026-12-15T21:30:51Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 5
+}
