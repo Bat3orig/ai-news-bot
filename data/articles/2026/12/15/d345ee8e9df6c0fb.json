@@ -1,0 +1,17 @@
+{
+ "id": "d345ee8e9df6c0fb",
+ "subtopic": "css-web",
+ "source": "CSS-Tricks",
+ "source_label": "CSS-Tricks",
+ "url": "https://css-tricks.com/almanac/properties/f/frame-sizing/",
+ "image": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp",
+ "title": "frame-sizing",
+ "summary_en": "The frame-sizing CSS property makes the horizontal or vertical size of an <iframe< that of its embedded document. frame-sizing originally handwritten and published with love on CSS-Tricks . You should really get the newsletter as well.",
+ "title_mn": "CSS frame-sizing шинэ өмч: iframe-ийн хэмжээг агуулгаар нь тодорхойлох боломж",
+ "summary_mn": "frame-sizing нь iframe-ийн хэвтээ эсвэл босоо хэмжээг доторх баримт бичгийн агуулгын хэмжээтэй тэнцүүлдэг туршилтын CSS өмч юм. Одоогоор зөвхөн Chrome дээр ажиллана. Ашиглахын өмнө хөтчийн дэмжлэгийг шалгах хэрэгтэй.",
+ "body_mn": "CSS-Tricks сайт frame-sizing гэдэг туршилтын CSS өмчийн талаар тайлбарлав. Энэ өмч нь iframe-ийн хэвтээ эсвэл босоо хэмжээг доторлогдсон баримт бичгийн агуулгын хэмжээтэй адилтгадаг. Ингэснээр маягт болон бусад виджетийг хатуу утгаар хэмжээ тогтоохгүйгээр байгаа хэмжээгээрээ үзүүлэх боломжтой болно.\n\nЗохиолч агуулгын хэмжээ гэдгийг тодорхой тайлбарлав. Body-д margin нэмэхэд дээд болон зүүн margin нь iframe-д багтдаг боловч доод болон баруун margin тасрах асуудал гардаг. Үүнийг баримт бичгийн талд тохируулж засах боломжтой. Мөн frame-sizing нь нэг хэмжээсийг л зэрэг тохируулдаг тул content-width эсвэл content-height-ийн аль нэгийг сонгох хэрэгтэй.\n\nResponsive болгохын тулд баримт бичигт тусгай meta tag нэмэх шаардлагатай. Агуулгын хэмжээ өөрчлөгдөхөд iframe шинэчлэгдэхийн тулд window.requestResize() функцийг дуудах ёстой. Өмч нь CSS Box Sizing Module Level 4 сая Editor's Draft төлөвт байгаа тул өөрчлөгдөх магадлалтай.\n\nХөгжүүлэгчдэд энэ нь embed хийсэн маягт, виджетийг илүү цэвэрхэн байрлуулах боломж олгоно. Гэхдээ хөтчийн дэмжлэг хязгаарлагдмал тул үйлдвэрлэлд хэрэглэхээс өмнө шалгаарай.",
+ "published": "2026-12-15T14:50:05Z",
+ "added": "2026-12-15T15:01:01Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}

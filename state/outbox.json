@@ -58,5 +58,45 @@
    "ai": "claude:claude-haiku-5-5",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "d345ee8e9df6c0fb",
+   "subtopic": "css-web",
+   "source": "CSS-Tricks",
+   "source_label": "CSS-Tricks",
+   "url": "https://css-tricks.com/almanac/properties/f/frame-sizing/",
+   "image": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp",
+   "title": "frame-sizing",
+   "summary_en": "The frame-sizing CSS property makes the horizontal or vertical size of an <iframe< that of its embedded document. frame-sizing originally handwritten and published with love on CSS-Tricks . You should really get the newsletter as well.",
+   "title_mn": "CSS frame-sizing шинэ өмч: iframe-ийн хэмжээг агуулгаар нь тодорхойлох боломж",
+   "summary_mn": "frame-sizing нь iframe-ийн хэвтээ эсвэл босоо хэмжээг доторх баримт бичгийн агуулгын хэмжээтэй тэнцүүлдэг туршилтын CSS өмч юм. Одоогоор зөвхөн Chrome дээр ажиллана. Ашиглахын өмнө хөтчийн дэмжлэгийг шалгах хэрэгтэй.",
+   "body_mn": "CSS-Tricks сайт frame-sizing гэдэг туршилтын CSS өмчийн талаар тайлбарлав. Энэ өмч нь iframe-ийн хэвтээ эсвэл босоо хэмжээг доторлогдсон баримт бичгийн агуулгын хэмжээтэй адилтгадаг. Ингэснээр маягт болон бусад виджетийг хатуу утгаар хэмжээ тогтоохгүйгээр байгаа хэмжээгээрээ үзүүлэх боломжтой болно.\n\nЗохиолч агуулгын хэмжээ гэдгийг тодорхой тайлбарлав. Body-д margin нэмэхэд дээд болон зүүн margin нь iframe-д багтдаг боловч доод болон баруун margin тасрах асуудал гардаг. Үүнийг баримт бичгийн талд тохируулж засах боломжтой. Мөн frame-sizing нь нэг хэмжээсийг л зэрэг тохируулдаг тул content-width эсвэл content-height-ийн аль нэгийг сонгох хэрэгтэй.\n\nResponsive болгохын тулд баримт бичигт тусгай meta tag нэмэх шаардлагатай. Агуулгын хэмжээ өөрчлөгдөхөд iframe шинэчлэгдэхийн тулд window.requestResize() функцийг дуудах ёстой. Өмч нь CSS Box Sizing Module Level 4 сая Editor's Draft төлөвт байгаа тул өөрчлөгдөх магадлалтай.\n\nХөгжүүлэгчдэд энэ нь embed хийсэн маягт, виджетийг илүү цэвэрхэн байрлуулах боломж олгоно. Гэхдээ хөтчийн дэмжлэг хязгаарлагдмал тул үйлдвэрлэлд хэрэглэхээс өмнө шалгаарай.",
+   "published": "2026-12-15T14:50:05Z",
+   "added": "2026-12-15T15:01:01Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "10547ab6dd6e97e8",
+   "subtopic": "vibe-coding",
+   "source": "Builder.io Blog",
+   "source_label": "Builder.io Blog",
+   "url": "https://www.builder.io/blog/coding-agent-cant-see-your-app",
+   "image": "https://cdn.builder.io/api/v1/image/assets/YJIGb4i01jvw0SRdL5Bt/96c8499f65a047668a5dc3d39fcf40f4?width=1200",
+   "title": "Your coding agent can't see what your app is doing",
+   "summary_en": "I gave Claude Code the same tools as my admin console. It diagnosed 70 failed jobs and fixed a bug. What happened when it needed my approval?",
+   "title_mn": "Coding agent аппын асуудлыг олж засах уу: админ үйлдлүүдийг MCP-ээр холбох арга",
+   "summary_mn": "Builder.io блогт coding agent-д админ консолын үйлдлүүдийг MCP-ээр холбож, алдаатай ажлуудыг олж засуулсан туршлага хуваалцжээ. @agent-native/actions багц нь Retry гэх мэт функцийг нэг удаа тодорхойлж, хуудас болон агент хоёуланд ашиглуулдаг.",
+   "body_mn": "Builder.io блогт зохиолч Claude Code-ийг өөрийн туршилтын Fernhill Ops аппын админ консолтой холбож, алдаатай ажлуудыг олж засуулсан туршлагаа хуваалцжээ. Агент нь эхлээд list-job-runs үйлдлээр сүүлийн 24 цагийн 70 алдаатай ажлыг олж, бүх алдааны мэдээллийг нь авсан байна. Зохиолч агентад алдааны мэдээлэл өгөөгүй, зөвхөн асуулт асуусан гэдгээ онцолжээ.\n\nAgent нь ойролцоогоор хагас минутын дотор зохиолчийн суулгасан дөрвөн асуудлыг олжээ. Үүний нэг нь trial хэрэглэгчдэд billing period байхгүйтэй холбоотой байв. Тайлангийн генератор null утгатай .end-ийг уншихдаа унадаг байсан тул агент trial дуусах огноог харуулахаар засварлав. Дараа нь алдаатай зургаан ажлыг дахин ажиллуулж, бүгд амжилттай болсон гэжээ.\n\nМөн @agent-native/actions багц нь Retry гэх мэт үйлдлийг нэг л удаа тодорхойлдог. Хуудас болон MCP-ээр холбогдсон агент хоёулаа ижил үйлдлийг ашигладаг тул хязгаарыг өөрчлөхөд хоёр талд нь шууд нөлөөлнө. Жишээлбэл, 20 гэсэн хязгаарыг 5 болгоход хоёулаа шинэ хязгаараар ажиллана.\n\nХөгжүүлэгчдэд энэ нь агентад зөвхөн унших эрх биш, харин аппын үйлдлийг ашиглуулах практик арга юм. Эхлээд доод хэмжээний админ үйлдлүүдийг тодорхойлж, MCP-ээр холбож туршаарай. Гэхдээ давтан илгээгдсэн имэйл зэрэг давхардлын асуудлыг анхаарч, идемпотент байдлыг хангах хэрэгтэй.",
+   "published": "2026-12-15T19:00:00Z",
+   "added": "2026-12-15T15:01:01Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
  }
 ]
