@@ -1,0 +1,17 @@
+{
+ "id": "d4f489df885427cb",
+ "subtopic": "ai-devtools",
+ "source": "GitHub Changelog",
+ "source_label": "GitHub Changelog",
+ "url": "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/",
+ "image": "https://blog.github.com/media/changelog/agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/header.png",
+ "title": "Agent Merge in the cloud adds review fixes and easier rollout",
+ "summary_en": "With Agent Merge, Copilot watches your pull request and automatically fixes blockers that stand in the way of merging, so pull requests merge more quickly. Agent Merge is available in the cloud, and…",
+ "title_mn": "Agent Merge cloud дээр review санал болон code scanning алдааг автоматаар засна",
+ "summary_mn": "Agent Merge одоо review-ийн санал болон code scanning анхааруулгыг автоматаар шийдэж, pull request-ийг хурдан нэгтгэхэд туслана. Байгууллагын түвшинд автоматаар идэвхжүүлэх боломжтой.",
+ "body_mn": "GitHub Copilot-ийн Agent Merge функц pull request-ийг харж, нэгтгэхэд саад болж буй асуудлыг автоматаар засдаг. Одоо cloud дээр Actions workflow-ийн алдаа, merge conflict-оос гадна review-ийн санал болон code scanning анхааруулгыг мөн засч чадна.\n\nХэрэглэгч аль асуудлыг Copilot автоматаар засахыг сонгож болно. Асуудал гарах үед Copilot cloud development environment дээр ажиллаж эхэлж, pull request-ийн timeline дээр шинэчлэлт бичдэг. Pull request policy-оор байгууллагын бүх repository-д автоматаар идэвхжүүлэх боломжтой.\n\nAgent Merge-ийн хэрэглээний төлбөрийг pull request-ийг нээсэн хэрэглэгчид бичнэ. Copilot лиценз байхгүй хэрэглэгч болон ботуудын pull request-ууд автоматаар орохгүй. Бүх төлбөртэй Copilot план дээр боломжтой.",
+ "published": "2026-12-15T15:42:40Z",
+ "added": "2026-12-15T16:31:11Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}

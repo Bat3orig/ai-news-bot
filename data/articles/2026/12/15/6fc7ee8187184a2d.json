@@ -1,0 +1,17 @@
+{
+ "id": "6fc7ee8187184a2d",
+ "subtopic": "ai-devtools",
+ "source": "GitHub Changelog",
+ "source_label": "GitHub Changelog",
+ "url": "https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud/",
+ "image": "https://blog.github.com/media/changelog/new-ways-to-build-and-test-with-copilot-in-the-cloud/image_32.jpg",
+ "title": "New ways to build and test with Copilot in the cloud",
+ "summary_en": "You can now work more directly with GitHub Copilot agent sessions running in cloud sandboxes. With filesystem access, a terminal, port forwarding, and Tailscale connectivity, you can inspect Copilot'…",
+ "title_mn": "Copilot cloud session дээр файлын систем, terminal, port forwarding болон Tailscale боломж ерөнхийдөө гарлаа",
+ "summary_mn": "Copilot cloud sandbox дээр файл удирдах, terminal нээх, портыг хувийн URL-аар нээх, Tailscale сүлжээнд холбогдох боломж ерөнхий хүртээмжтэй боллоо. Хөгжүүлэгч агентын орчинд шууд туршиж болно.",
+ "body_mn": "GitHub Copilot-ийн cloud session-д хөгжүүлэгчид илүү шууд хянах боломжтой боллоо. Cloud sandbox-ийн файлын системд бүрэн хандах, файл оруулах, татах боломжтой. Мөн sandbox дотор terminal нээж тест ажиллуулах, алдааг шалгах боломжтой.\n\nPort forwarding-ээр sandbox дотор ажиллаж буй веб апп болон API-д хувийн URL-аар хандаж, өөрөө туршиж, санал өгч болно. URL-д зөвхөн GitHub-аар нэвтэрсэн эзэн хандана. Энэ функц Copilot App, Visual Studio Code, github.com болон GitHub Mobile дээр боломжтой бөгөөд бүх төлбөртэй планд аажмаар нэвтрүүлж байна.\n\nCOPILOT_TAILSCALE_AUTH_KEY нууцыг repository эсвэл байгууллагын түвшинд тохируулснаар агент Tailscale сүлжээгээр дотоод package registry болон staging орчинд хандаж чадна. Tailscale grants-аар ямар нөөцөд хандахыг хязгаарлаж болно.",
+ "published": "2026-12-15T15:42:40Z",
+ "added": "2026-12-15T16:31:11Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}

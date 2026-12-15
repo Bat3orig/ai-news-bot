@@ -1,0 +1,17 @@
+{
+ "id": "e329233cc38e60b6",
+ "subtopic": "ai-devtools",
+ "source": "GitHub Blog",
+ "source_label": "GitHub Blog",
+ "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+ "image": "https://blog.github.com/media/blog/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/header.jpg",
+ "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+ "summary_en": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1.",
+ "title_mn": "GitHub Copilot Fusion нь кодлох агентын энергийн зарцуулалтыг 41% бууруулсан гэж шинжилгээ харуулав",
+ "summary_mn": "GitHub нь Microsoft-ийн AI for Good Lab-тай хамтран хийсэн шинжилгээгээр Copilot Fusion Terminal-Bench 4.1 дээр оролдлого тутамд тооцоолсон энергийг 41%-иар бага зарцуулсан гэж мэдэгджээ. Зардал нь 58% бага байв. Энэ нь даалгавар бүрт тохирох загваруудыг ухаалгаар сонгож ажилладаг арга барилтай холбоотой.",
+ "body_mn": "GitHub Copilot Fusion нь урт хугацааны кодлох сесс дээр ижил загварыг бүх даалгаварт ашиглахын оронд аль загварыг хэзээ дуудахыг өөрөө шийддэг. Зарим даалгаврыг нэг загвар бүрэн гүйцэтгэдэг бол зарим үед эхний загварын гаргасан шийдлийг хоёр дахь загвар шалгаж, шаардлагатай бол илүү хүчтэй загварт дахин оролдуулдаг.\n\nAI for Good Lab-ийн шинжилгээнд Terminal-Bench 4.1-ийн 66 даалгаврыг тус бүр таван удаа, нийт 330 оролдлогоор ажиллуулсан байна. Copilot Fusion Max 71.2% амжилттай гүйцэтгэж, оролдлого тутамд дунджаар 6.02 доллар, ойролцоогоор 471 ватт-цаг энерги зарцуулжээ. Харин шинжилгээ хийх үеийн хоёрдугаар байрт орсон Claude Code (Opus 5.5 Max) 65.8% амжилттай, 14.30 доллар, 800 ватт-цаг зарцуулсан байна.\n\nЭнэ тоо нь загварын энергийг шууд хэмжсэн утга биш, токен ашиглалт дээр тооцоолсон үнэлгээ гэдгийг GitHub тодорхой заасан. Мөн нээлттэй жинтэй загваруудын дунд Claude Code, Kimi K3.1 Pro хамгийн сайн үр дүн үзүүлсэн бөгөөд 197 амжилттай оролдлого, 3.29 доллар, оролдлого тутамд 258 ватт-цаг гэж дурджээ.\n\nХөгжүүлэгчдэд энэ нь агентын ажлын зардал болон тооцооллын нөөцийг бууруулах боломжийг харуулж байна. Загваруудыг даалгаврын хүндрэлээр нь хуваарилах архитектур ойрын хугацаанд илүү түгээмэл болж магадгүй юм.",
+ "published": "2026-12-15T16:00:00Z",
+ "added": "2026-12-15T16:31:11Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 3
+}
