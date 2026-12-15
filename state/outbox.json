@@ -438,5 +438,45 @@
    "ai": "gemini:gemini-3.8-flash",
    "score": 3
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "c9356ff1accd3744",
+   "subtopic": "vercel-cloud",
+   "source": "Vercel",
+   "source_label": "Vercel",
+   "url": "https://vercel.com/changelog/vercel-blocks-more-malicious-npm-packages-with-openssf-reports",
+   "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/428Q4xqDl8N7EJfjpMUH9P/497d75eda2ab9c77775ed9b361a6727c/openssf_npm_packages_og.png",
+   "title": "Vercel blocks more malicious npm packages with OpenSSF reports",
+   "summary_en": "Vercel now blocks more malicious npm package versions using reports from the OpenSSF Malicious Packages dataset . Newly reported versions are typically blocked in new builds within minutes of appearing in the dataset. The reports are used in Vercel’s existing checks before and during installation and before deployment. This protection applies automatically across all plans, with no configuration required. If a blocked version is detected, the deployment fails with an error naming the package, version, and malware report ID. Vercel also attempts to invalidate the affected build cache. To fix…",
+   "title_mn": "Vercel хортой npm пакетуудыг OpenSSF тайлангаар илүү олноор блоклож эхлэв",
+   "summary_mn": "Vercel OpenSSF Malicious Packages датасетийн тайлан ашиглан хортой npm пакетийн хувилбаруудыг блоклох боллоо. Шинэ тайлагнасан хувилбарууд ихэвчлэн хэдхэн минутын дотор шинэ build-үүдэд блоклогдоно. Энэ хамгаалалт бүх төлөвлөгөөнд автоматаар ажиллах бөгөөд тохиргоо шаардахгүй.",
+   "body_mn": "Vercel хортой npm пакетын хувилбаруудыг илүү олон тоогоор блоклох шинэ хамгаалалтаа зарлав. Энэ нь OpenSSF Malicious Packages датасетэд тайлагдсан хувилбаруудад тулгуурлана. Шинэ тайлагнасан хувилбарууд ихэвчлэн датасетэд гарснаас хойш хэдхэн минутын дотор шинэ build-үүдэд блоклогдоно.\n\nХамгаалалт суулгахаас өмнө, суулгах явцад болон deploy хийхээс өмнө хийгддэг шалгалтуудын нэг хэсэг болно. Энэ нь бүх төлөвлөгөөнд автоматаар ажиллаж, хэрэглэгчээс ямар ч тохиргоо шаардахгүй.\n\nХэрэв блоклогдсон хувилбар илрэвэл deployment алдаатай дуусах бөгөөд алдаа мэдэгдэлд пакетын нэр, хувилбар болон хортой кодын тайлангийн ID харагдана. Vercel мөн холбогдох build cache-ийг устгахыг оролддог.\n\nАлдааг засахын тулд хамаарлыг устгах эсвэл аюулгүй хувилбар руу шинэчилж, lockfile-аа шинэчлээд дахин deploy хийх хэрэгтэй. Хөгжүүлэгчдэд энэ нь npm хамаарлуудаа байнга шалгах шаардлагыг дахин сануулж байна.",
+   "published": "2026-12-15T00:00:00Z",
+   "added": "2026-12-15T20:01:04Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "cb2b8995787267d9",
+   "subtopic": "ai-devtools",
+   "source": "Hacker News",
+   "source_label": "Hacker News",
+   "url": "https://jo3-l.dev/posts/chonky-sdk/",
+   "image": "",
+   "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+   "summary_en": "Article URL: https://jo3-l.dev/posts/chonky-sdk/ Comments URL: https://news.ycombinator.com/item?id=50906767 Points: 100 # Comments: 37",
+   "title_mn": "Anthropic болон OpenAI SDK-ууд Go binary-ийн хэмжээг 75 MB-аар нэмэгдүүлсэн нь",
+   "summary_mn": "Нэг Go төслийн binary 100 MB-аас давсан бөгөөд үүний 75 MB нь Anthropic болон OpenAI SDK-нуудаас гарч байжээ. Зохиогч Go-ийн dead-code elimination яагаад ажиллаагүйг шинжилжээ. Шалтгаан нь reflection болон SDK-уудын загвар зохион байгуулалт юм.",
+   "body_mn": "Нэг хөгжүүлэгч энгийн LLM API дуудлага хийдэг Go төслөө компайлдахад binary-ийн хэмжээ 100 MB-аас давсан байна. Шинжилгээгээр 75 MB нь Anthropic болон OpenAI SDK-нуудаас ирж байжээ. Зохиогч SDK-уудын кодын сангийн хэмжээ, тухайлбал Anthropic SDK-г build хийхэд 2 GB шаардагддаг гэх мэт асуудлыг шүүмжилжээ.\n\nГол техник шалтгаан нь Go линкерийн хязгаарлалт юм. Runtime reflection-ийг төслийн аль нэг хэсэгт ашиглавал reflect.Value.MethodByName-ийг статикаар мэдэх боломжгүй үед линкер бүх exported method-уудын dead-code elimination-ийг глобал байдлаар идэвхгүй болгодог. Зохиогчийн төсөл html/template ашигласан тул ~500 OpenAI болон Anthropic сервисийн method линкд орсон байна.\n\nhtml/template-ийг түр хасахад Anthropic SDK-ийн хэмжээ 25 MB-аас 8 MB, OpenAI SDK-ийн хэмжээ 51 MB-аас 25 MB болж буурчээ. Гэхдээ үлдсэн 12 MB ба 29 MB нь зохиогчийн хэлснээр SDK-уудын кодын бүтцээс шалтгаална. Жишээлбэл OpenAI SDK-ийн union хэлбэрийн response төрлүүд нь олон вариантыг агуулдаг.\n\nЭнэ нь Go төсөлд AI SDK-г нэмэхдээ binary-ийн хэмжээ, reflection ашиглалт хэрхэн нөлөөлөхийг анхааруулж байна. Хөгжүүлэгчид зөвхөн хэрэгтэй хэсгээ ашиглах эсвэл SDK-гүй энгийн HTTP дуудлага хийх талаар бодох нь зүйтэй.",
+   "published": "2026-12-15T16:19:24Z",
+   "added": "2026-12-15T20:01:04Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
  }
 ]

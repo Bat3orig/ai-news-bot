@@ -1,0 +1,17 @@
+{
+ "id": "c9356ff1accd3744",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/vercel-blocks-more-malicious-npm-packages-with-openssf-reports",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/428Q4xqDl8N7EJfjpMUH9P/497d75eda2ab9c77775ed9b361a6727c/openssf_npm_packages_og.png",
+ "title": "Vercel blocks more malicious npm packages with OpenSSF reports",
+ "summary_en": "Vercel now blocks more malicious npm package versions using reports from the OpenSSF Malicious Packages dataset . Newly reported versions are typically blocked in new builds within minutes of appearing in the dataset. The reports are used in Vercel’s existing checks before and during installation and before deployment. This protection applies automatically across all plans, with no configuration required. If a blocked version is detected, the deployment fails with an error naming the package, version, and malware report ID. Vercel also attempts to invalidate the affected build cache. To fix…",
+ "title_mn": "Vercel хортой npm пакетуудыг OpenSSF тайлангаар илүү олноор блоклож эхлэв",
+ "summary_mn": "Vercel OpenSSF Malicious Packages датасетийн тайлан ашиглан хортой npm пакетийн хувилбаруудыг блоклох боллоо. Шинэ тайлагнасан хувилбарууд ихэвчлэн хэдхэн минутын дотор шинэ build-үүдэд блоклогдоно. Энэ хамгаалалт бүх төлөвлөгөөнд автоматаар ажиллах бөгөөд тохиргоо шаардахгүй.",
+ "body_mn": "Vercel хортой npm пакетын хувилбаруудыг илүү олон тоогоор блоклох шинэ хамгаалалтаа зарлав. Энэ нь OpenSSF Malicious Packages датасетэд тайлагдсан хувилбаруудад тулгуурлана. Шинэ тайлагнасан хувилбарууд ихэвчлэн датасетэд гарснаас хойш хэдхэн минутын дотор шинэ build-үүдэд блоклогдоно.\n\nХамгаалалт суулгахаас өмнө, суулгах явцад болон deploy хийхээс өмнө хийгддэг шалгалтуудын нэг хэсэг болно. Энэ нь бүх төлөвлөгөөнд автоматаар ажиллаж, хэрэглэгчээс ямар ч тохиргоо шаардахгүй.\n\nХэрэв блоклогдсон хувилбар илрэвэл deployment алдаатай дуусах бөгөөд алдаа мэдэгдэлд пакетын нэр, хувилбар болон хортой кодын тайлангийн ID харагдана. Vercel мөн холбогдох build cache-ийг устгахыг оролддог.\n\nАлдааг засахын тулд хамаарлыг устгах эсвэл аюулгүй хувилбар руу шинэчилж, lockfile-аа шинэчлээд дахин deploy хийх хэрэгтэй. Хөгжүүлэгчдэд энэ нь npm хамаарлуудаа байнга шалгах шаардлагыг дахин сануулж байна.",
+ "published": "2026-12-15T00:00:00Z",
+ "added": "2026-12-15T20:01:04Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 3
+}
