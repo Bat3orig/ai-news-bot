@@ -1,0 +1,17 @@
+{
+ "id": "531c7968331cd567",
+ "subtopic": "gh-rust",
+ "source": "GitHub Trending Rust",
+ "source_label": "GitHub Trending Rust",
+ "url": "https://github.com/danieldaeschle/rusty-teams",
+ "image": "https://opengraph.githubassets.com/abe40d1bedf6c991edc9db451c8169b807c6704e7663c1b5fb2111819c963f40/danieldaeschle/rusty-teams",
+ "title": "danieldaeschle/rusty-teams",
+ "summary_en": "A fast, native Microsoft Teams chat client. https://danieldaeschle.github.io/rusty-teams/ Rusty Teams A native Microsoft Teams client, written in Rust. Runs on Windows, Linux and macOS. Just sign in. Install · Features · How it works · Roadmap · Discord https://github.com/user-attachments/assets/64a73c8e-b39c-4b4b-9c9c-74acef432cda Note Unofficial, not affiliated with Microsoft. It uses the same web APIs as the Teams web app, which can change at any time. Install Download the build for your platform from Releases and sign in with your work account. Works in company tenants: just sign in with…",
+ "title_mn": "rusty-teams: Rust-аар бичсэн Microsoft Teams-ийн native клиент",
+ "summary_mn": "rusty-teams бол Windows, Linux, macOS дээр ажилладаг Rust-аар бичсэн Microsoft Teams-ийн native клиент юм. Төсөл нь албан ёсны бус бөгөөд Teams веб-ийн API-г ашигладаг. Google Calendar токеныг OS keyring-д хадгална.",
+ "body_mn": "rusty-teams нь Microsoft Teams чат клиентийг Rust-аар native байдлаар хөгжүүлсэн төсөл юм. Хэрэглэгч ажлын бүртгэлээрээ нэвтэрч ашиглана. Төслийн зохиогчид энэ нь Microsoft-тэй холбоогүй гэдгийг тодорхой заасан.\n\nТөсөл нь Teams веб аппын ашигладаг web API-уудыг ашигладаг тул эдгээр API өөрчлөгдөх эрсдэлтэй. Нэвтрэлт нь далд Teams веб хуудсаар токен авдаг. Google Calendar-ийн refresh токеныг OS keyring-д хадгалж, access токеныг санах ойд байлгана.\n\nHөгжүүлэгчдэд энэ нь Rust-аар desktop апп бичих жишээ болж чадна. Гэхдээ албан ёсны API биш тул production орчинд найдах нь эрсдэлтэй. Build хийхдээ clang 21+ болон mold шаардлагатай.",
+ "published": "2026-12-15T20:30:50Z",
+ "added": "2026-12-15T20:30:50Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 3
+}

@@ -1,0 +1,17 @@
+{
+ "id": "9c90fe0639aa43be",
+ "subtopic": "gh-rust",
+ "source": "GitHub Trending Rust",
+ "source_label": "GitHub Trending Rust",
+ "url": "https://github.com/cjpais/Handy",
+ "image": "https://repository-images.githubusercontent.com/931888694/1519efb0-ade3-433a-913a-ee7ddd8519a6",
+ "title": "cjpais/Handy",
+ "summary_en": "A free, open source, and extensible speech-to-text application that works completely offline. https://handy.computer Handy A free, open source, and extensible speech-to-text application that works completely offline. Handy is a cross-platform desktop application that provides simple, privacy-focused speech transcription. Press a shortcut, speak, and have your words appear in any text field. This happens on your own computer without sending any information to the cloud. Why Handy? Handy was created to fill the gap for a truly open source, extensible speech-to-text tool. As stated on…",
+ "title_mn": "Handy: Интернэтгүй ажилладаг, нээлттэй эхийн яриаг текст болгох desktop апп",
+ "summary_mn": "Handy бол товчлуур дарж яриагаа бичдэг, бүхэлдээ өөрийн компьютер дээр ажилладаг нээлттэй эхийн speech-to-text апп юм. Cross-platform, Rust-аар бичигдсэн. Hook скриптээр текстийг өөрчлөх боломжтой.",
+ "body_mn": "Handy нь товчлуур дарж яриагаа бичээд, текстийг аль ч текст талбарт оруулдаг desktop апп юм. Бүх боловсруулалт өөрийн компьютер дээр явагдаж, мэдээлэл үүлэнд илгээгдэхгүй. Энэ нь хувийн нууцлалд анхаарах хэрэглэгчдэд чухал.\n\nХөгжүүлэгчдэд сонирхолтой нь hooks/transcription гэсэн скриптээр текстийг боловсруулах боломж юм. Скрипт stdin-ээр текст авч stdout-оор буцаана. Хугацаа 30 секундээс хэтэрвэл эх текст нь шууд хуулагдана. Мөн CLI flag-ээр аль хэдийн ажиллаж буй instance-ийг удирдах боломжтой.\n\nТөсөл нь beta шатанд байгаа бөгөөд macOS дээрх Bluetooth микрофон, fn товчлуурын хязгаарлалт зэрэг мэдэгдэж буй асуудлууд бий. Rust болон өргөтгөх боломжтой desktop апп сонирхдог хөгжүүлэгчдэд тохиромжтой.",
+ "published": "2026-12-15T20:30:50Z",
+ "added": "2026-12-15T20:30:50Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}

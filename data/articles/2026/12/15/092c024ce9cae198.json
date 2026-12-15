@@ -1,0 +1,17 @@
+{
+ "id": "092c024ce9cae198",
+ "subtopic": "ai-devtools",
+ "source": "anthropics/claude-code",
+ "source_label": "anthropics/claude-code",
+ "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
+ "image": "https://opengraph.githubassets.com/4c8873bd0a5e8c98347f8535ec908440d4910153f7a18fe941e0df597da9a02f/anthropics/claude-code/releases/tag/v2.1.348",
+ "title": "claude-code v2.1.348",
+ "summary_en": "What's changed Added attachments to the input of UserPromptSubmit hooks: the images and documents sent with the prompt, with a file path for each image Added keys to select text and open links in fullscreen mode: Shift+Left at an empty prompt shows a cursor to select from, and Ctrl+] opens the link under it Added CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP : with it set, claude -p restores a damaged ~/.claude.json from its newest good backup instead of exiting Added a warning on stderr when claude -p continues although a managed hook couldn't run, timed out or returned invalid JSON (on Windows…",
+ "title_mn": "claude-code v2.1.348: HTTP MCP серверийн алдаа, auto mode болон gh-ийн асуудлууд засагдлаа",
+ "summary_mn": "Claude Code v2.1.348 хувилбарт UserPromptSubmit hook-д хавсралт нэмэгдэж, claude -p командын хэрэглэгчийн тохиргоог сэргээх боломж гарлаа. Мөн HTTP MCP сервер, auto mode, gh CLI-ийн нэвтрэлттэй холбоотой хэд хэдэн регресс засагдсан.",
+ "body_mn": "Claude Code v2.1.348 хувилбарт UserPromptSubmit hook-д хэрэглэгчийн явуулсан зураг болон баримт бичгийг оролтын хавсралт болгон дамжуулах боломж нэмэгдсэн. Зурагт файлын зам харагдана. Мөн терминал дотор текст сонгох, холбоос нээх товчлуур нэмэгдсэн. claude -p командад CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP тохиргоо нэмэгдэж, эвдэрсэн ~/.claude.json файлыг хамгийн сүүлийн зөв нөөц хувилбараас сэргээнэ.\n\nХамгийн чухал засваруудын нэг нь 2.1.347 хувилбарын регресс юм. HTTP MCP серверүүд сүлжээ түр тасарсны дараа tool-оо алддаг байсан, шинэ загвартай gateway орчинд бүх мессеж 403 алдаатай унадаг байсан асуудлыг засав. Auto mode дээр төлөвлөгөөг зөвшөөрсний дараа блоклодог, package.json зэрэг файлыг хөнджиж хориглодог алдаа, мөн gateway-ээр 400 эсвэл 422 алдаа өгөхөд мессежийг 13 удаа илгээдэг асуудал засагдсан.\n\nМөн gh 2.103+ хувилбар дээр Claude Code таны GitHub CLI нэвтрэлтээс гаргадаг асуудал засагдсан ч Linux дээр CLAUDE_CODE_SUBPROCESS_ENV_SCRUB ашиглах үед gh 2.104+ рүү шинэчлэх хэрэгтэй. Хөгжүүлэгчдэд энэ нь хэрэглэгчийн өгөгдөл болон git ажлын урсгалд шууд нөлөөлөх тул шинэчлэх нь ухаалаг.",
+ "published": "2026-12-15T20:07:02Z",
+ "added": "2026-12-15T20:30:50Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}

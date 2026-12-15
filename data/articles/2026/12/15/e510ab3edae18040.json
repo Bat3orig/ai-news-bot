@@ -1,0 +1,17 @@
+{
+ "id": "e510ab3edae18040",
+ "subtopic": "gh-python",
+ "source": "GitHub Trending Python",
+ "source_label": "GitHub Trending Python",
+ "url": "https://github.com/beenuar/AiSOC",
+ "image": "https://opengraph.githubassets.com/861772c680c5729cf3b673cbba873ebd68c1c54b567412f494ef29db34dc2c1d/beenuar/AiSOC",
+ "title": "beenuar/AiSOC",
+ "summary_en": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue. https://beenuar.github.io/AiSOC/ AiSOC An open-source, self-hostable AI Security Operations Center. It ingests your security telemetry, detects and correlates threats, investigates them with AI agents whose reasoning is fully auditable, and proposes responses a human approves. Technical Guide (PDF) · Docs · Architecture · What…",
+ "title_mn": "AiSOC: AI дээр суурилсан нээлттэй эхийн аюулгүй байдлын төв (SOC) платформ",
+ "summary_mn": "AiSOC бол аюулгүй байдлын телеметрийг хүлээн авч, дүрмээр илрүүлж, AI агентаар шинжилдэг өөрөө суулгах боломжтой Python төсөл юм. Ажиллагааны шийдвэрийг хүн батлана. Docker Compose-оор хөнгөн суулгаж болно.",
+ "body_mn": "AiSOC нь аюулгүй байдлын телеметрийг хэвийн болгож, 3027 ажиллах дүрмээр илрүүлэлт хийж, олон сэрэмжлүүлгийг нэг incident болгон нэгтгэдэг. Дараа нь AI агент incident-ийг шинжилж, агентын бүх prompt болон tool call-ийг бүртгэдэг нь шийдвэрийг хянах боломж олгоно. Үйлдлийг хүн батлах шаардлагатай.\n\nСуулгах хэд хэдэн арга байна: Windows дээр install.ps1, Linux/macOS дээр install.sh, эсвэл pip install aisoc-sandbox ба aisoc-sandbox demo командаар Docker-гүй туршиж болно. Docker Compose v2, 8 GB санах ой, 20 GB диск шаардлагатай. Анхны ажиллуулалтад ~2 GB загвар татагдана.\n\nHөгжүүлэгчдэд энэ нь аюулгүй байдлын ажлын урсгалыг туршихад хэрэгтэй төсөл боловч өргөн хэрэглээний бүтээгдэхүүн гэхээсээ илүү туршилтын шатанд байгаа төсөл гэж харагдана. Python дээр бичигдсэн нь өргөтгөхөд хялбар.",
+ "published": "2026-12-15T20:30:50Z",
+ "added": "2026-12-15T20:30:50Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 3
+}

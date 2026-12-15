@@ -1,0 +1,17 @@
+{
+ "id": "2009754ac5551070",
+ "subtopic": "gh-python",
+ "source": "GitHub Trending Python",
+ "source_label": "GitHub Trending Python",
+ "url": "https://github.com/oraios/serena",
+ "image": "https://opengraph.githubassets.com/232cd52368252edf780d763df01cab8bd8e7c41b01acb728e4f88b0d5704ad68/oraios/serena",
+ "title": "oraios/serena",
+ "summary_en": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities - the IDE for your agent https://oraios.github.io/serena The IDE for Your Coding Agent Serena provides essential semantic code retrieval, editing, refactoring and debugging tools that are akin to an IDE's capabilities, operating at the symbol level and exploiting relational structure. It integrates with any client/LLM via the model context protocol ( MCP ). Serena's agent-first tool design involves robust high-level abstractions, distinguishing it from approaches that rely on low-level concepts like line…",
+ "title_mn": "serena: AI агентад IDE-ийн семантик кодын хэрэгслүүдийг өгдөг MCP сервер",
+ "summary_mn": "Serena бол AI кодын агентад symbol, reference, cross-file rename зэрэг IDE түвшний хэрэгслүүдийг MCP-ээр өгдөг Python төсөл юм. Claude Code, Codex CLI зэрэг клиентүүдэд холбогддог. Зохиогчдын үнэлгээгээр агентын ажил илүү хурдан, найдвартай болдог.",
+ "body_mn": "Serena нь мөр дугаар эсвэл энгийн текст хайлтад суурилах бус, symbol дээр суурилсан өндөр түвшний хэрэгслүүдийг AI агентад санал болгодог. Ингэснээр том, олон хэлтэй repository-д cross-file rename, reference хайлт, move зэрэг үйлдлийг нэг дуудлагаар хийх боломжтой. Хэрэгслүүд нь language server protocol (LSP) эсвэл JetBrains хоёр backend-ээр ажиллана.\n\nЗохиогчдын үнэлгээнд Opus 4.6, GPT 5.4 зэрэг загваруудыг ~20 өдөр тутмын кодын ажилд туршсан. Claude Code, Codex CLI, Copilot CLI дээр дүгнэлт ижил гарсан гэж тэд мэдээлсэн. Гэхдээ энэ нь зохиогчийн хийсэн үнэлгээ тул бие даасан баталгаа биш юм.\n\nMCP клиент ашигладаг хөгжүүлэгчид Serena-г нэмснээр агентын чадварыг нэмэгдүүлж болно. Баримтжуулалт болон Quick Start зааврыг README-д байрлуулсан.",
+ "published": "2026-12-15T20:30:50Z",
+ "added": "2026-12-15T20:30:50Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}

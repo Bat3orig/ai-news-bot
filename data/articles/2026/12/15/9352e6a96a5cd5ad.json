@@ -1,0 +1,17 @@
+{
+ "id": "9352e6a96a5cd5ad",
+ "subtopic": "gh-js",
+ "source": "GitHub Trending TypeScript",
+ "source_label": "GitHub Trending TypeScript",
+ "url": "https://github.com/pmndrs/react-three-fiber",
+ "image": "https://opengraph.githubassets.com/e575bfe470c44deed3a6013980326270983b9ad4b1bbb6a3970adb743bbfc616/pmndrs/react-three-fiber",
+ "title": "pmndrs/react-three-fiber",
+ "summary_en": "🇨🇭 A React renderer for Three.js https://docs.pmnd.rs/react-three-fiber @react-three/fiber react-three-fiber is a React renderer for threejs. Build your scene declaratively with re-usable, self-contained components that react to state, are readily interactive and can participate in React's ecosystem. npm install three @types/three @react-three/fiber Warning Three-fiber is a React renderer, it must pair with a major version of React, just like react-dom, react-native, etc. @react-three/fiber@8 pairs with react@18, @react-three/fiber@9 pairs with react@19. Does it have limitations? None…",
+ "title_mn": "react-three-fiber: React дээр Three.js 3D сценийг декларатив байдлаар бичих сан",
+ "summary_mn": "react-three-fiber бол Three.js-ийн 3D сценийг React компонентоор бичих renderer юм. Three.js-ийн бүх функц ажиллана гэж зохиогчид хэлсэн. @react-three/fiber@9 нь react@19-тэй хамт ажилладаг.",
+ "body_mn": "react-three-fiber нь Three.js-ийн 3D сценийг React компонент болгон бичих боломж олгодог renderer сан юм. <mesh /> зэрэг JSX элемент нь дотроо шууд new THREE.Mesh() үүсгэдэг тул Three.js-ийн шинэ функц нэмэгдэхэд тусдаа шинэчлэлт хүлээлгүй ашиглах боломжтой.\n\nБаримтжуулалтад заасанаар, хувилбарууд React-ийн мажор хувилбартай таарч байх ёстой. @react-three/fiber@8 нь react@18-тай, харин @react-three/fiber@9 нь react@19-тэй хамт ажилладаг. Зохиогчид React-ийн scheduling чадварын ачаар том сценд гүйцэтгэл алдагдахгүй гэж мэдэгджээ.\n\nWeb болон React Native-ийн 3D апп хөгжүүлэгчдэд энэ сан тохиромжтой. Хэрэглэхээс өмнө React болон Three.js-ийн үндсийг мэдсэн байх шаардлагатай. Ecosystem нь Drei зэрэг туслах сангуудаар баялаг.",
+ "published": "2026-12-15T20:30:50Z",
+ "added": "2026-12-15T20:30:50Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}

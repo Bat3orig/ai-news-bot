@@ -1,0 +1,17 @@
+{
+ "id": "a634d845b04e9754",
+ "subtopic": "gh-js",
+ "source": "GitHub Trending JavaScript",
+ "source_label": "GitHub Trending JavaScript",
+ "url": "https://github.com/amElnagdy/delegate-skills",
+ "image": "https://opengraph.githubassets.com/3fb428749cf6c244c3f4e0ce6285308f0858c58d4dbeec9aa16df1db12811af2/amElnagdy/delegate-skills",
+ "title": "amElnagdy/delegate-skills",
+ "summary_en": "Delegate a coding task to a separate coding agent CLI, review the diff, land the commit yourself — one per implementer. https://www.skills.sh/amelnagdy/delegate-skills delegate-skills Create your fleet of lanes. One orchestrator, the right implementer for every job. Discover the implementer CLIs already installed on your machine, organize them into lanes like feature , tests , and ui , then delegate by lane — or choose one implementer directly. Either way, you keep the review and the commit. npx skills add amElnagdy/delegate-skills Then ask your orchestrating agent to create the fleet: Use…",
+ "title_mn": "delegate-skills: AI агентын ажлыг өөр CLI хэрэгслүүдэд хуваарилах skill багц",
+ "summary_mn": "delegate-skills нь орchestrator AI агент ажлыг суулгасан CLI хэрэгслүүдэд lane-аар хуваарилах skill багц юм. Ажлын үр дүнг хүн шалгаж, commit хийх боломжтой. Hошгүй төлөвлөгөөтэй dispatch loop-тай.",
+ "body_mn": "delegate-skills нь нэг orchestrator агент ажлаа өөр суулгасан CLI хэрэгслүүдэд (жишээ нь feature, tests, ui гэх мэт lane-ээр) хуваарилах боломжийг олгодог. Тохиргоо нь глобал эсвэл тухайн repository-д хамаарч, lane бүр нэг implementer болон model, effort зэрэг тохиргоотой холбогддог.\n\nAjlyn loop нь dispatch, poll, review, land гэсэн дарааллаар явагддаг. Бүх relay нь delegate-relay.result.v1 гэсэн нэг contract-ийг ашиглаж, touchedFiles болон session id-г буцаадаг. Ингэснээр хэрэглэгч diff-ийг шалгаад тестүүдийг өөрөө дахин ажиллуулж commit хийнэ.\n\nЭнэ нь AI агентын ажлыг бүтэцтэй, хянагдах боломжтой болгох хэрэгтэй хөгжүүлэгчдэд сонирхолтой. Суулгахдаа Skills CLI ашиглана.",
+ "published": "2026-12-15T20:30:50Z",
+ "added": "2026-12-15T20:30:50Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}

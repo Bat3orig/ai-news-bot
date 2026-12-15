@@ -478,5 +478,205 @@
    "ai": "claude:claude-haiku-5-5",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "9352e6a96a5cd5ad",
+   "subtopic": "gh-js",
+   "source": "GitHub Trending TypeScript",
+   "source_label": "GitHub Trending TypeScript",
+   "url": "https://github.com/pmndrs/react-three-fiber",
+   "image": "https://opengraph.githubassets.com/e575bfe470c44deed3a6013980326270983b9ad4b1bbb6a3970adb743bbfc616/pmndrs/react-three-fiber",
+   "title": "pmndrs/react-three-fiber",
+   "summary_en": "🇨🇭 A React renderer for Three.js https://docs.pmnd.rs/react-three-fiber @react-three/fiber react-three-fiber is a React renderer for threejs. Build your scene declaratively with re-usable, self-contained components that react to state, are readily interactive and can participate in React's ecosystem. npm install three @types/three @react-three/fiber Warning Three-fiber is a React renderer, it must pair with a major version of React, just like react-dom, react-native, etc. @react-three/fiber@8 pairs with react@18, @react-three/fiber@9 pairs with react@19. Does it have limitations? None…",
+   "title_mn": "react-three-fiber: React дээр Three.js 3D сценийг декларатив байдлаар бичих сан",
+   "summary_mn": "react-three-fiber бол Three.js-ийн 3D сценийг React компонентоор бичих renderer юм. Three.js-ийн бүх функц ажиллана гэж зохиогчид хэлсэн. @react-three/fiber@9 нь react@19-тэй хамт ажилладаг.",
+   "body_mn": "react-three-fiber нь Three.js-ийн 3D сценийг React компонент болгон бичих боломж олгодог renderer сан юм. <mesh /> зэрэг JSX элемент нь дотроо шууд new THREE.Mesh() үүсгэдэг тул Three.js-ийн шинэ функц нэмэгдэхэд тусдаа шинэчлэлт хүлээлгүй ашиглах боломжтой.\n\nБаримтжуулалтад заасанаар, хувилбарууд React-ийн мажор хувилбартай таарч байх ёстой. @react-three/fiber@8 нь react@18-тай, харин @react-three/fiber@9 нь react@19-тэй хамт ажилладаг. Зохиогчид React-ийн scheduling чадварын ачаар том сценд гүйцэтгэл алдагдахгүй гэж мэдэгджээ.\n\nWeb болон React Native-ийн 3D апп хөгжүүлэгчдэд энэ сан тохиромжтой. Хэрэглэхээс өмнө React болон Three.js-ийн үндсийг мэдсэн байх шаардлагатай. Ecosystem нь Drei зэрэг туслах сангуудаар баялаг.",
+   "published": "2026-12-15T20:30:50Z",
+   "added": "2026-12-15T20:30:50Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "d74d1932dfb44056",
+   "subtopic": "gh-js",
+   "source": "GitHub Trending TypeScript",
+   "source_label": "GitHub Trending TypeScript",
+   "url": "https://github.com/konvajs/konva",
+   "image": "https://opengraph.githubassets.com/02fbfc6352d9e036ea699c9f32e6b8910c31cf4950d285a03d9daacc70f2b60d/konvajs/konva",
+   "title": "konvajs/konva",
+   "summary_en": "Konva.js is an HTML5 Canvas JavaScript framework for interactive graphics, design editors, whiteboards, and diagrams. Scene graph with events, drag and drop, transforms, animations, and export. https://konvajs.org/ Konva Build interactive graphics, editors, and diagrams for the web. Konva is an open-source 2D canvas framework for interactive graphics. Its scene graph gives each shape its own events, drag behavior, transforms, animation, cache, and export controls. Use Konva for design editors, whiteboards, diagrams, annotations, maps, and other visual tools. Konva is MIT licensed and does…",
+   "title_mn": "konva: Вэб дээр интерактив график, редактор бүтээх HTML5 Canvas сан",
+   "summary_mn": "Konva бол HTML5 Canvas дээр суурилсан 2D графикийн фреймворк юм. Объект бүрт тусдаа event, drag, transform, анимэйшн болон export боломж бий. MIT лицензтэй.",
+   "body_mn": "Konva нь scene graph бүтэцтэй 2D canvas фреймворк бөгөөд дизайн редактор, whiteboard, диаграм, аннотаци зэрэг визуал хэрэгслүүдэд зориулагдсан. Харин объект бүр өөрийн event, drag, transform болон анимэйшнтэй байдаг нь DOM-д суурилсан шийдлээс илүү уян хатан байдлыг өгдөг.\n\nСанд Node.js орчинд server-side rendering хийх, Web Worker дотор OffscreenCanvas ашиглах боломж бий. Node.js дээр canvas, skia-canvas эсвэл @napi-rs/canvas багцыг гараар суулгах шаардлагатай. Worker дотор toDataURL ажиллахгүй тул toBlob ашиглана.\n\nKonva нь MIT лицензтэй бөгөөд лиценз түлхүүр шаардахгүй. Зохиогчид tests болон TDD-г чухалд тооцдог. Хөгжүүлэгчид canvas дээрх интерактив харагдац хэрэгтэй бол энэ сан сонирхолтой сонголт.",
+   "published": "2026-12-15T20:30:50Z",
+   "added": "2026-12-15T20:30:50Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "a634d845b04e9754",
+   "subtopic": "gh-js",
+   "source": "GitHub Trending JavaScript",
+   "source_label": "GitHub Trending JavaScript",
+   "url": "https://github.com/amElnagdy/delegate-skills",
+   "image": "https://opengraph.githubassets.com/3fb428749cf6c244c3f4e0ce6285308f0858c58d4dbeec9aa16df1db12811af2/amElnagdy/delegate-skills",
+   "title": "amElnagdy/delegate-skills",
+   "summary_en": "Delegate a coding task to a separate coding agent CLI, review the diff, land the commit yourself — one per implementer. https://www.skills.sh/amelnagdy/delegate-skills delegate-skills Create your fleet of lanes. One orchestrator, the right implementer for every job. Discover the implementer CLIs already installed on your machine, organize them into lanes like feature , tests , and ui , then delegate by lane — or choose one implementer directly. Either way, you keep the review and the commit. npx skills add amElnagdy/delegate-skills Then ask your orchestrating agent to create the fleet: Use…",
+   "title_mn": "delegate-skills: AI агентын ажлыг өөр CLI хэрэгслүүдэд хуваарилах skill багц",
+   "summary_mn": "delegate-skills нь орchestrator AI агент ажлыг суулгасан CLI хэрэгслүүдэд lane-аар хуваарилах skill багц юм. Ажлын үр дүнг хүн шалгаж, commit хийх боломжтой. Hошгүй төлөвлөгөөтэй dispatch loop-тай.",
+   "body_mn": "delegate-skills нь нэг orchestrator агент ажлаа өөр суулгасан CLI хэрэгслүүдэд (жишээ нь feature, tests, ui гэх мэт lane-ээр) хуваарилах боломжийг олгодог. Тохиргоо нь глобал эсвэл тухайн repository-д хамаарч, lane бүр нэг implementer болон model, effort зэрэг тохиргоотой холбогддог.\n\nAjlyn loop нь dispatch, poll, review, land гэсэн дарааллаар явагддаг. Бүх relay нь delegate-relay.result.v1 гэсэн нэг contract-ийг ашиглаж, touchedFiles болон session id-г буцаадаг. Ингэснээр хэрэглэгч diff-ийг шалгаад тестүүдийг өөрөө дахин ажиллуулж commit хийнэ.\n\nЭнэ нь AI агентын ажлыг бүтэцтэй, хянагдах боломжтой болгох хэрэгтэй хөгжүүлэгчдэд сонирхолтой. Суулгахдаа Skills CLI ашиглана.",
+   "published": "2026-12-15T20:30:50Z",
+   "added": "2026-12-15T20:30:50Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "e510ab3edae18040",
+   "subtopic": "gh-python",
+   "source": "GitHub Trending Python",
+   "source_label": "GitHub Trending Python",
+   "url": "https://github.com/beenuar/AiSOC",
+   "image": "https://opengraph.githubassets.com/861772c680c5729cf3b673cbba873ebd68c1c54b567412f494ef29db34dc2c1d/beenuar/AiSOC",
+   "title": "beenuar/AiSOC",
+   "summary_en": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue. https://beenuar.github.io/AiSOC/ AiSOC An open-source, self-hostable AI Security Operations Center. It ingests your security telemetry, detects and correlates threats, investigates them with AI agents whose reasoning is fully auditable, and proposes responses a human approves. Technical Guide (PDF) · Docs · Architecture · What…",
+   "title_mn": "AiSOC: AI дээр суурилсан нээлттэй эхийн аюулгүй байдлын төв (SOC) платформ",
+   "summary_mn": "AiSOC бол аюулгүй байдлын телеметрийг хүлээн авч, дүрмээр илрүүлж, AI агентаар шинжилдэг өөрөө суулгах боломжтой Python төсөл юм. Ажиллагааны шийдвэрийг хүн батлана. Docker Compose-оор хөнгөн суулгаж болно.",
+   "body_mn": "AiSOC нь аюулгүй байдлын телеметрийг хэвийн болгож, 3027 ажиллах дүрмээр илрүүлэлт хийж, олон сэрэмжлүүлгийг нэг incident болгон нэгтгэдэг. Дараа нь AI агент incident-ийг шинжилж, агентын бүх prompt болон tool call-ийг бүртгэдэг нь шийдвэрийг хянах боломж олгоно. Үйлдлийг хүн батлах шаардлагатай.\n\nСуулгах хэд хэдэн арга байна: Windows дээр install.ps1, Linux/macOS дээр install.sh, эсвэл pip install aisoc-sandbox ба aisoc-sandbox demo командаар Docker-гүй туршиж болно. Docker Compose v2, 8 GB санах ой, 20 GB диск шаардлагатай. Анхны ажиллуулалтад ~2 GB загвар татагдана.\n\nHөгжүүлэгчдэд энэ нь аюулгүй байдлын ажлын урсгалыг туршихад хэрэгтэй төсөл боловч өргөн хэрэглээний бүтээгдэхүүн гэхээсээ илүү туршилтын шатанд байгаа төсөл гэж харагдана. Python дээр бичигдсэн нь өргөтгөхөд хялбар.",
+   "published": "2026-12-15T20:30:50Z",
+   "added": "2026-12-15T20:30:50Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "2009754ac5551070",
+   "subtopic": "gh-python",
+   "source": "GitHub Trending Python",
+   "source_label": "GitHub Trending Python",
+   "url": "https://github.com/oraios/serena",
+   "image": "https://opengraph.githubassets.com/232cd52368252edf780d763df01cab8bd8e7c41b01acb728e4f88b0d5704ad68/oraios/serena",
+   "title": "oraios/serena",
+   "summary_en": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities - the IDE for your agent https://oraios.github.io/serena The IDE for Your Coding Agent Serena provides essential semantic code retrieval, editing, refactoring and debugging tools that are akin to an IDE's capabilities, operating at the symbol level and exploiting relational structure. It integrates with any client/LLM via the model context protocol ( MCP ). Serena's agent-first tool design involves robust high-level abstractions, distinguishing it from approaches that rely on low-level concepts like line…",
+   "title_mn": "serena: AI агентад IDE-ийн семантик кодын хэрэгслүүдийг өгдөг MCP сервер",
+   "summary_mn": "Serena бол AI кодын агентад symbol, reference, cross-file rename зэрэг IDE түвшний хэрэгслүүдийг MCP-ээр өгдөг Python төсөл юм. Claude Code, Codex CLI зэрэг клиентүүдэд холбогддог. Зохиогчдын үнэлгээгээр агентын ажил илүү хурдан, найдвартай болдог.",
+   "body_mn": "Serena нь мөр дугаар эсвэл энгийн текст хайлтад суурилах бус, symbol дээр суурилсан өндөр түвшний хэрэгслүүдийг AI агентад санал болгодог. Ингэснээр том, олон хэлтэй repository-д cross-file rename, reference хайлт, move зэрэг үйлдлийг нэг дуудлагаар хийх боломжтой. Хэрэгслүүд нь language server protocol (LSP) эсвэл JetBrains хоёр backend-ээр ажиллана.\n\nЗохиогчдын үнэлгээнд Opus 4.6, GPT 5.4 зэрэг загваруудыг ~20 өдөр тутмын кодын ажилд туршсан. Claude Code, Codex CLI, Copilot CLI дээр дүгнэлт ижил гарсан гэж тэд мэдээлсэн. Гэхдээ энэ нь зохиогчийн хийсэн үнэлгээ тул бие даасан баталгаа биш юм.\n\nMCP клиент ашигладаг хөгжүүлэгчид Serena-г нэмснээр агентын чадварыг нэмэгдүүлж болно. Баримтжуулалт болон Quick Start зааврыг README-д байрлуулсан.",
+   "published": "2026-12-15T20:30:50Z",
+   "added": "2026-12-15T20:30:50Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "531c7968331cd567",
+   "subtopic": "gh-rust",
+   "source": "GitHub Trending Rust",
+   "source_label": "GitHub Trending Rust",
+   "url": "https://github.com/danieldaeschle/rusty-teams",
+   "image": "https://opengraph.githubassets.com/abe40d1bedf6c991edc9db451c8169b807c6704e7663c1b5fb2111819c963f40/danieldaeschle/rusty-teams",
+   "title": "danieldaeschle/rusty-teams",
+   "summary_en": "A fast, native Microsoft Teams chat client. https://danieldaeschle.github.io/rusty-teams/ Rusty Teams A native Microsoft Teams client, written in Rust. Runs on Windows, Linux and macOS. Just sign in. Install · Features · How it works · Roadmap · Discord https://github.com/user-attachments/assets/64a73c8e-b39c-4b4b-9c9c-74acef432cda Note Unofficial, not affiliated with Microsoft. It uses the same web APIs as the Teams web app, which can change at any time. Install Download the build for your platform from Releases and sign in with your work account. Works in company tenants: just sign in with…",
+   "title_mn": "rusty-teams: Rust-аар бичсэн Microsoft Teams-ийн native клиент",
+   "summary_mn": "rusty-teams бол Windows, Linux, macOS дээр ажилладаг Rust-аар бичсэн Microsoft Teams-ийн native клиент юм. Төсөл нь албан ёсны бус бөгөөд Teams веб-ийн API-г ашигладаг. Google Calendar токеныг OS keyring-д хадгална.",
+   "body_mn": "rusty-teams нь Microsoft Teams чат клиентийг Rust-аар native байдлаар хөгжүүлсэн төсөл юм. Хэрэглэгч ажлын бүртгэлээрээ нэвтэрч ашиглана. Төслийн зохиогчид энэ нь Microsoft-тэй холбоогүй гэдгийг тодорхой заасан.\n\nТөсөл нь Teams веб аппын ашигладаг web API-уудыг ашигладаг тул эдгээр API өөрчлөгдөх эрсдэлтэй. Нэвтрэлт нь далд Teams веб хуудсаар токен авдаг. Google Calendar-ийн refresh токеныг OS keyring-д хадгалж, access токеныг санах ойд байлгана.\n\nHөгжүүлэгчдэд энэ нь Rust-аар desktop апп бичих жишээ болж чадна. Гэхдээ албан ёсны API биш тул production орчинд найдах нь эрсдэлтэй. Build хийхдээ clang 21+ болон mold шаардлагатай.",
+   "published": "2026-12-15T20:30:50Z",
+   "added": "2026-12-15T20:30:50Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "9c90fe0639aa43be",
+   "subtopic": "gh-rust",
+   "source": "GitHub Trending Rust",
+   "source_label": "GitHub Trending Rust",
+   "url": "https://github.com/cjpais/Handy",
+   "image": "https://repository-images.githubusercontent.com/931888694/1519efb0-ade3-433a-913a-ee7ddd8519a6",
+   "title": "cjpais/Handy",
+   "summary_en": "A free, open source, and extensible speech-to-text application that works completely offline. https://handy.computer Handy A free, open source, and extensible speech-to-text application that works completely offline. Handy is a cross-platform desktop application that provides simple, privacy-focused speech transcription. Press a shortcut, speak, and have your words appear in any text field. This happens on your own computer without sending any information to the cloud. Why Handy? Handy was created to fill the gap for a truly open source, extensible speech-to-text tool. As stated on…",
+   "title_mn": "Handy: Интернэтгүй ажилладаг, нээлттэй эхийн яриаг текст болгох desktop апп",
+   "summary_mn": "Handy бол товчлуур дарж яриагаа бичдэг, бүхэлдээ өөрийн компьютер дээр ажилладаг нээлттэй эхийн speech-to-text апп юм. Cross-platform, Rust-аар бичигдсэн. Hook скриптээр текстийг өөрчлөх боломжтой.",
+   "body_mn": "Handy нь товчлуур дарж яриагаа бичээд, текстийг аль ч текст талбарт оруулдаг desktop апп юм. Бүх боловсруулалт өөрийн компьютер дээр явагдаж, мэдээлэл үүлэнд илгээгдэхгүй. Энэ нь хувийн нууцлалд анхаарах хэрэглэгчдэд чухал.\n\nХөгжүүлэгчдэд сонирхолтой нь hooks/transcription гэсэн скриптээр текстийг боловсруулах боломж юм. Скрипт stdin-ээр текст авч stdout-оор буцаана. Хугацаа 30 секундээс хэтэрвэл эх текст нь шууд хуулагдана. Мөн CLI flag-ээр аль хэдийн ажиллаж буй instance-ийг удирдах боломжтой.\n\nТөсөл нь beta шатанд байгаа бөгөөд macOS дээрх Bluetooth микрофон, fn товчлуурын хязгаарлалт зэрэг мэдэгдэж буй асуудлууд бий. Rust болон өргөтгөх боломжтой desktop апп сонирхдог хөгжүүлэгчдэд тохиромжтой.",
+   "published": "2026-12-15T20:30:50Z",
+   "added": "2026-12-15T20:30:50Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "c36486aaeadda049",
+   "subtopic": "gemini",
+   "source": "Google Developers Blog",
+   "source_label": "Google Developers Blog",
+   "url": "https://developers.googleblog.com/publish-more-apps-google-ai-studio/",
+   "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Hero_Image.2e16d0ba.fill-1200x600.png",
+   "title": "Google AI Studio: Publish more, see your data, track usage",
+   "summary_en": "Google AI Studio is rolling out three upgrades for building apps: publish up to 10 apps at no cost, inspect and edit live data with a built-in Firestore Database Viewer, and monitor real-time traffic with automatic Published App Analytics.",
+   "title_mn": "Google AI Studio: Cloud Run дээр 10 апп үнэгүй нийтлэх, Firestore өгөгдөл болон аналитик нэмэгдлээ",
+   "summary_mn": "Google AI Studio гурван шинэчлэл гаргалаа. Starter Tier бүртгэлтэй хэрэглэгчид одоо Cloud Run дээр 10 идэвхтэй аппыг үнэгүй нийтэлж болно. Мөн Firestore өгөгдлийг Build орчноос шууд харах, нийтлэгдсэн аппуудын бодит цагийн хэрэглээг Analytics таб дээр хянах боломжтой боллоо.",
+   "body_mn": "Google AI Studio хөгжүүлэгчдэд зориулсан гурван шинэчлэл гаргалаа. Хамгийн чухал өөрчлөлт нь эligible Google Cloud Starter Tier бүртгэлтэй хэрэглэгчид өмнөх 2 аппын оронд одоо 10 идэвхтэй аппыг Cloud Run дээр үнэгүй нийтлэх боломжтой болсон явдал юм. Нийтлэх товчийг дарахад апп Cloud Run дээр байршиж, шууд холбоос авна.\n\nХоёрдахь шинэчлэлд Cloud Firestore-д холбогдсон аппуудад Build орчин дотроо Database харагдац нэмэгдсэн. Хөгжүүлэгч бодит бичлэгүүдийг харах, маягтын илгээмжийг шалгах, өгөгдлийг кодтойгоо зэрэг засах боломжтой. Гурав дахь нь хуваалцсан эсвэл нийтэлсан аппуудад бодит цагийн хэрэглээний статистик бүхий Analytics таб нэмэгдсэн. Хяналт аппыг нийтлэх мөчөөс автоматаар эхэлж, 24 цаг, 7, 14 болон 30 хоногийн харагдац байна.\n\nЭдгээр шинэчлэл өнөөдрөөс бүх хэрэглэгчдэд нээлттэй болсон. Жижиг прототип болон туршилтын аппуудыг үнэгүй хадгалах боломж нэмэгдсэн нь хөгжүүлэгчдэд ашигтай. Харин Firestore өгөгдөлд хандах эрх, аналитикийн мэдээлэл хэр нарийвчлалтай вэ гэдгийг баримтаас дэлгэрэнгүй шалгах хэрэгтэй.",
+   "published": "2026-12-15T20:30:50Z",
+   "added": "2026-12-15T20:30:50Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "dff4a96095fecfe2",
+   "subtopic": "openai",
+   "source": "Hacker News",
+   "source_label": "Hacker News",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "image": "https://help.openai.com/og-image.png",
+   "title": "ChatGPT: Chat, Work and Codex now share usage limits",
+   "summary_en": "Article URL: https://help.openai.com/en/articles/6825453-chatgpt-release-notes Comments URL: https://news.ycombinator.com/item?id=50906936 Points: 105 # Comments: 72",
+   "title_mn": "ChatGPT болон Codex нэг хэрэглээний хязгаартай болж, Chat ба Work таб нэгдлээ",
+   "summary_mn": "ChatGPT-ийн Chat ба Work табуудыг нэгтгэж, ChatGPT болон Codex нэг хэрэглээний хязгаартай болгосон. Instant горимын текст чат хязгааргүй хэвээр байна. Шинэчлэл Plus, Pro болон Business хэрэглэгчдэд өнөөдрөөс нээгдэж, Enterprise хэрэглэгчид бета хугацаанд холбогдоно.",
+   "body_mn": "OpenAI ChatGPT-ийн интерфейсийг хялбарчилж, Chat болон Work гэсэн тусдаа табуудыг хасав. Одоо нэг чат дотор энгийн асуултаас эхлээд том төсөл хүртэл бүгдийг хийх боломжтой. Илүү төвөгтэй ажлын үед ChatGPT Instant горимоос өндөр reasoning рүү автоматаар шилжиж, medium болон түүнээс дээш түвшинд ямар ч загвар файл үүсгэх, засах болон дотоод браузераар вебэд ажиллах боломжтой боллоо.\n\nХамгийн чухал өөрчлөлт бол ChatGPT болон Codex нэг хэрэглээний хязгаарыг хуваалцах болсон явдал юм. Instant дээрх текст чат хязгааргүй хэвээр байна. Үлдэгдэл хязгаар болон дахин эхлэх хугацааг Settings → Usage хэсгээс харж болно. Codex desktop апп дотроо тусдаа туршлагаараа үргэлжлэх бөгөөд Enterprise хэрэглэгчид бета хугацаанд шинэ туршлагыг ашиглана. Админууд аль эрхтэй рольд хандах эрхийг сонгож болно.\n\nМөн Read Aloud-ийн дууны шинэчлэл гарч, хуучин загварыг 21 хоногийн турш сонгох боломжтой. 2027 оны 1 дүгээр сарын 5-нд Legacy загвар хасагдах тул үлдсэн хэрэглэгчид автоматаар шинэ загварт шилжинэ. Хөгжүүлэгчдэд хамгийн чухал нь Codex-ийн хэрэглээ ChatGPT-ийн хязгаартай нэгэн зэрэг тооцогдох тул ажлын ачааллаа төлөвлөх хэрэгтэй.",
+   "published": "2026-12-15T16:30:49Z",
+   "added": "2026-12-15T20:30:50Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "092c024ce9cae198",
+   "subtopic": "ai-devtools",
+   "source": "anthropics/claude-code",
+   "source_label": "anthropics/claude-code",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
+   "image": "https://opengraph.githubassets.com/4c8873bd0a5e8c98347f8535ec908440d4910153f7a18fe941e0df597da9a02f/anthropics/claude-code/releases/tag/v2.1.348",
+   "title": "claude-code v2.1.348",
+   "summary_en": "What's changed Added attachments to the input of UserPromptSubmit hooks: the images and documents sent with the prompt, with a file path for each image Added keys to select text and open links in fullscreen mode: Shift+Left at an empty prompt shows a cursor to select from, and Ctrl+] opens the link under it Added CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP : with it set, claude -p restores a damaged ~/.claude.json from its newest good backup instead of exiting Added a warning on stderr when claude -p continues although a managed hook couldn't run, timed out or returned invalid JSON (on Windows…",
+   "title_mn": "claude-code v2.1.348: HTTP MCP серверийн алдаа, auto mode болон gh-ийн асуудлууд засагдлаа",
+   "summary_mn": "Claude Code v2.1.348 хувилбарт UserPromptSubmit hook-д хавсралт нэмэгдэж, claude -p командын хэрэглэгчийн тохиргоог сэргээх боломж гарлаа. Мөн HTTP MCP сервер, auto mode, gh CLI-ийн нэвтрэлттэй холбоотой хэд хэдэн регресс засагдсан.",
+   "body_mn": "Claude Code v2.1.348 хувилбарт UserPromptSubmit hook-д хэрэглэгчийн явуулсан зураг болон баримт бичгийг оролтын хавсралт болгон дамжуулах боломж нэмэгдсэн. Зурагт файлын зам харагдана. Мөн терминал дотор текст сонгох, холбоос нээх товчлуур нэмэгдсэн. claude -p командад CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP тохиргоо нэмэгдэж, эвдэрсэн ~/.claude.json файлыг хамгийн сүүлийн зөв нөөц хувилбараас сэргээнэ.\n\nХамгийн чухал засваруудын нэг нь 2.1.347 хувилбарын регресс юм. HTTP MCP серверүүд сүлжээ түр тасарсны дараа tool-оо алддаг байсан, шинэ загвартай gateway орчинд бүх мессеж 403 алдаатай унадаг байсан асуудлыг засав. Auto mode дээр төлөвлөгөөг зөвшөөрсний дараа блоклодог, package.json зэрэг файлыг хөнджиж хориглодог алдаа, мөн gateway-ээр 400 эсвэл 422 алдаа өгөхөд мессежийг 13 удаа илгээдэг асуудал засагдсан.\n\nМөн gh 2.103+ хувилбар дээр Claude Code таны GitHub CLI нэвтрэлтээс гаргадаг асуудал засагдсан ч Linux дээр CLAUDE_CODE_SUBPROCESS_ENV_SCRUB ашиглах үед gh 2.104+ рүү шинэчлэх хэрэгтэй. Хөгжүүлэгчдэд энэ нь хэрэглэгчийн өгөгдөл болон git ажлын урсгалд шууд нөлөөлөх тул шинэчлэх нь ухаалаг.",
+   "published": "2026-12-15T20:07:02Z",
+   "added": "2026-12-15T20:30:50Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
  }
 ]
