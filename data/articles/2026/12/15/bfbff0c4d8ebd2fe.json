@@ -1,0 +1,17 @@
+{
+ "id": "bfbff0c4d8ebd2fe",
+ "subtopic": "css-web",
+ "source": "web.dev",
+ "source_label": "web.dev",
+ "url": "https://web.dev/blog/web-platform-11-2026?hl=en",
+ "image": "https://web.dev/static/blog/web-platform-11-2026/image/cover.png",
+ "title": "New to the web platform in November",
+ "summary_en": "Discover some of the interesting features that have landed in stable and beta web browsers during November 2026.",
+ "title_mn": "Chrome 158 ба Firefox 161 шинэ CSS боломжуудыг нэвтрүүлж байна",
+ "summary_mn": "2026 оны 11-р сард Chrome 157, Chrome 158, Firefox 160, Firefox 161 стабил хувилбарууд гарлаа. Медиа элементийн pseudo-class, CSS Typed Object Model, random() функц зэрэг шинэ боломжууд Baseline Newly available болжээ. Safari-н шинэ стабил хувилбар энэ сард гараагүй.",
+ "body_mn": "Web.dev сайтын 2026 оны 11-р сарын тойм нийтлэлд Chrome 157, Chrome 158, Firefox 160 болон Firefox 161 хувилбаруудад нэмэгдсэн шинэ боломжуудыг авч үзжээ. Chrome 158 нь audio болон video элементийн төлөвөөс хамаарсан :playing, :paused, :seeking, :buffering, :stalled, :muted, :volume-locked pseudo-class-уудыг дэмждэг болсон.\n\nFirefox 161 нь CSS Typed Object Model API-г болон CSS.px(), CSS.em() зэрэг numeric factory функцүүдийг нэмжээ. Энэ API-р CSS утгуудыг мөр биш JavaScript объект хэлбэрээр уншиж, бичиж болно. Харин CSSColorValue болон CSSRGB зэрэг өнгөний интерфэйсүүд хараахан ямар ч браузерт дэмжигдээгүй байна.\n\nМөн Firefox 161 random() CSS функцийг нэвтрүүлсэн бөгөөд Chrome болон Safari-тай адил гурван гол браузерын хөдөлгүүрт дэмжлэг үзүүлэх боломжтой боллоо. Chrome 157 нь text-decoration-inset болон text-overflow-д мөр утга, position-visibility-д anchor-valid болон anchor-visible утгуудыг нэмсэн.\n\nХөгжүүлэгчдэд энэ нь JavaScript-гүйгээр UI төлөвийг CSS-ээр илэрхийлэх, бүтээмжтэй код бичих боломжийг нэмэгдүүлнэ. Compression Dictionary Transport-ийг Firefox 161 дэмжсэнээр сервер талын шахалтыг илүү үр дүнтэй болгох боломж нээгдэж байна.",
+ "published": "2026-12-14T08:00:00Z",
+ "added": "2026-12-15T14:30:58Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}
