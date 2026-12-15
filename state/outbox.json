@@ -398,5 +398,25 @@
    "ai": "claude:claude-haiku-5-5",
    "score": 3
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "5dbc6b8b69214ab8",
+   "subtopic": "design-systems",
+   "source": "Figma Blog",
+   "source_label": "Figma Blog",
+   "url": "https://www.figma.com/blog/9-figma-agent-updates/",
+   "image": "https://cdn.sanity.io/images/599r6htc/regionalized/50fb81dcb5af1ec7758423054fd8083ad94c5f20-1892x1034.png?w=1200&q=70&fit=max&auto=format",
+   "title": "9 updates that change how you work with the Figma agent",
+   "summary_en": "From remembering your preferences across chats to acting on feedback in comments, our latest updates make the Figma agent a better collaborator on the canvas.",
+   "title_mn": "Figma agent шинэчлэгдлээ: Санах ой, видео дэмжлэг болон загвар сонгогчтой болов",
+   "summary_mn": "Figma өөрийн AI agent-ийг албан ёсоор нийтэд нээлттэй болгож, файлын тохиргоог цээжлэх санах ой, видеоноос хөдөлгөөнт загвар гаргах, коммент дээрээс шууд даалгавар гүйцэтгэх болон OpenAI, Anthropic-ийн загварыг сонгох боломжуудыг танилцууллаа.",
+   "body_mn": "Figma компани өөрийн платформ дээрх AI agent-ийг албан ёсоор нийтэд нээлттэй болгож, багийн ажлын явцыг хурдасгах цуврал шинэчлэлтийг зарлалаа. Шинэ боломжуудын дунд тухайн файлын хүрээнд өмнөх яриа, загварын сонголт, хязгаарлалтуудыг санаж хадгалдаг санах ойн (Memory) функц багтаж байна. Энэ нь олон хуудастай том төслүүд дээр ажиллах үед нэг заавраа байнга давтаж тайлбарлах шаардлагагүй болгож байгаа юм.\n\nМөн Figma agent нь MP4 видео файлын дүрс болон аудиог уншиж боловсруулах чадвартай болжээ. Ингэснээр хэрэглэгчид аливаа хөдөлгөөн, UI-ийн шилжилтийг текстээр тайлбарлахын оронд бичлэг оруулж, Figma Motion дээр шууд дахин амилуулах боломжтой. Түүнчлэн багийн гишүүд коммент дотор @Figma гэж бичин шууд даалгавар өгөх боломжтой болсон бөгөөд agent хэлэлцүүлгийг уншиж canvas дээр дизайны хувилбаруудыг шууд үүсгэнэ.\n\nХиймэл оюуны кредит зарцуулалтыг оновчтой удирдах зорилгоор шинэ model picker нэмэгдсэн байна. Энгийн ажлуудад хурдан загварыг бага ачааллаар ажиллуулж болох бол дизайн систем нийцэж буйг шалгах, нарийн flow гаргахад OpenAI болон Anthropic-ийн хүчирхэг моделиудыг сонгох боломжтой боллоо.",
+   "published": "2026-12-15T18:00:00Z",
+   "added": "2026-12-15T19:01:01Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 4
+  }
  }
 ]
