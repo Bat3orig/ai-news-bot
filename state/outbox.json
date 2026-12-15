@@ -418,5 +418,25 @@
    "ai": "gemini:gemini-3.8-flash",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "bbcbb657cf85222a",
+   "subtopic": "vercel-cloud",
+   "source": "Vercel",
+   "source_label": "Vercel",
+   "url": "https://vercel.com/changelog/security-review-now-supports-scheduled-deep-scans",
+   "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/4S1QVqyIYKSkYniUD8hEXs/1c84ff47aa7dcc084acd105dc987be31/security-review-scheduled-deep-scans-og.png",
+   "title": "Security Review now supports scheduled Deep Scans",
+   "summary_en": "Vercel Security Review can now run Deep Scans on a schedule. A scheduled scan can cover an entire GitHub repository or just one Vercel project connected to it. Deep Scans skip groups of files that haven’t changed since their last review, so repeat runs can cost less. Managing schedules Pro and Enterprise teams can have up to 20 schedules. Timing: Scans run daily, weekly, or monthly at a time you choose. Scan history: Scheduled runs appear alongside manual runs under Scans . Schedule changes: You can edit or delete a schedule in the Scheduled tab. Pricing Scheduled Deep Scans use the same…",
+   "title_mn": "Vercel Security Review-д Deep Scans-ийг хуваарийн дагуу ажиллуулах боломжтой боллоо",
+   "summary_mn": "Vercel Security Review одоо Deep Scans шалгалтыг өдөр, долоо хоног эсвэл сарын давтамжтай автоматаар ажиллуулах боломжийг нэвтрүүллээ. Өөрчлөгдөөгүй файлуудыг алгасдаг тул зардлыг хэмнэх бөгөөд Pro болон Enterprise багууд 20 хүртэлх хуваарь үүсгэж болно.",
+   "body_mn": "Vercel платформ Security Review үйлчилгээндээ хуваарийн дагуу ажиллах Deep Scans шалгалтыг нэмлээ. Хөгжүүлэгчид бүтэн GitHub репозитор эсвэл зөвхөн холбогдсон тодорхой Vercel төсөлд зориулан шалгалтыг өдөр бүр, долоо хоног тутам эсвэл сар бүр товлосон цагтаа автоматаар ажиллахаар тохируулах боломжтой болсон байна.\n\nЭнэхүү шинэчлэл нь хамгийн сүүлийн шалгалтаас хойш өөрчлөгдөөгүй файлуудын бүлгийг алгасдаг тул давтан шалгалтын зардлыг бууруулдаг онцлогтой. Pro болон Enterprise багууд нийт 20 хүртэлх хуваарь үүсгэж болох бөгөөд хийгдсэн шалгалтуудын түүх Scans хэсэгт гараар ажиллуулсантай хамт харагдана.\n\nХуваарьт Deep Scans нь ердийн гараар ажиллуулах шалгалттай ижил үнэ тарифтай байх бөгөөд автоматаар эхлэхдээ урьдчилж зардлын тооцоог батлуулах шаардлагагүйгээр шууд явагдах тул хөгжүүлэгчид зардлын хяналтаа сайтар төлөвлөх хэрэгтэй.",
+   "published": "2026-12-15T00:00:00Z",
+   "added": "2026-12-15T19:30:52Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 3
+  }
  }
 ]
