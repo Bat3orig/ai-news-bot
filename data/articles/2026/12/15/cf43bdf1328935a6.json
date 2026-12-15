@@ -1,0 +1,17 @@
+{
+ "id": "cf43bdf1328935a6",
+ "subtopic": "openai",
+ "source": "OpenAI News",
+ "source_label": "OpenAI News",
+ "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+ "image": "https://images.ctfassets.net/kftzwdyauwt9/tOrPMx3iF4DzejSEW2A98/c3a4f860afa1ab3a2adb6ff846f5fd66/Ollive-AI-SEO.png?w=1600&h=900&fit=fill",
+ "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+ "summary_en": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+ "title_mn": "Ollive AI нь Decisions API болон Codex ашиглан AI агентуудын алдааг хянаж байна",
+ "summary_mn": "Ollive AI нь AI агентуудын гэрээ болон дүрмийн зөрчлийг илрүүлэх \"insurance layer\" гэж нэрлэсэн үйлчилгээгээ OpenAI-ийн Decisions API дээр бүтээж байна. Codex нь илэрсэн алдааг олж, засварыг туршихад тусалдаг. Эрүүл мэндийн салбарын жишээ дээр агент гишүүний ID-г баталгаажуулалтгүйгээр хэлсэн байна.",
+ "body_mn": "Ollive AI нь AI агентуудын үйлдлийг хуулиа, гэрээ болон дотоод дүрмийн хүрээнд шалгах систем бүтээж байна. Компанийн CTO Mohit Goyal \"Хэрэв агент алдаа гаргавал хэн хариуцах вэ?\" гэсэн асуултаас эхэлсэн гэж ярьжээ. Систем нь Langfuse, Braintrust зэрэг хэрэгслээс агентын харилцан яриаг авч, OpenAI-ийн Decisions API-аар тодорхой асуулт тус бүрээр шалгадаг.\n\nТайлбарт өгүүлснээр эрүүл мэндийн жишээнд агент хэн утсан дээр байгааг баталгаажуулахаас өмнө гишүүний ID-г уншжээ. Decisions API нь дүрэм болон холбогдох харилцан яриаг нэг хүсэлтээр илгээж, нэг бүрт адил хэмжээний найдвартай дүгнэлт гаргадаг гэж Goyal онцолсон. Мөн Codex нь илэрсэн асуудлыг олж, засварын дараа гурван симуляцийн дуудлагаар туршиж болдог.\n\nТуршилтын үр дүнд Ollive-ийн систем харьцуулсан үйлчлүүлэгчийн дотоод үнэлгээнээс 8 хувиар илүү нарийвчлалтай байсан гэж мэдэгджээ. Энэ нь хуулийн зөрчлийг шалгахад тусалдаг хэрэгсэл юм. Хөгжүүлэгчдэд агентын дарааллын алдааг кодын түвшинд олж, өөрчлөлтөө гарахаас өмнө шалгах боломж олгож байна.\n\nЭнэ мэдээ нь AI агентуудыг production-д ашиглагч багуудад хамааралтай бөгөөд Decisions API болон Codex-ийн практик хэрэглээг харуулж байна.",
+ "published": "2026-12-14T00:00:00Z",
+ "added": "2026-12-15T01:01:00Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 3
+}
