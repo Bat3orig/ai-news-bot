@@ -1,0 +1,17 @@
+{
+ "id": "5efddc4eda891ef0",
+ "subtopic": "gemini",
+ "source": "Google DeepMind",
+ "source_label": "Google DeepMind",
+ "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+ "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png",
+ "title": "Gemini Decision 2: A frontier decision model",
+ "summary_en": "Gemini Decision 2: a faster, frontier Decisions API upgrade with big gains in long-context, multimodal, and routing tasks.",
+ "title_mn": "Google Gemini Decision 2 шинэ шийдвэрийн загвар гаргалаа: хурдан, олон төрлийн оролттой",
+ "summary_mn": "Google Gemini Decision 2 загварыг гаргаж, Artificial Analysis Decision Index-д 79 оноотой дээд байранд орлоо. Текст, зураг, аудио, видео болон PDF-ийг дэмжих бөгөөд 1 сая input токенд 0.10 доллараар үнэлэгдэж, output токенд төлбөр гарахгүй.",
+ "body_mn": "Google Gemini Decision 2 нь уламжлалт генератив загвар шиг текст үг бүрээр бичдэггүй, харин оролт (текст, зураг, аудио, видео, PDF) болон тодорхой асуултуудыг авч, хариулт бүрт магадлалын оноо буцаадаг шийдвэрийн загвар юм. Нэг оролтод олон зуун асуулт нэг дуудлагаар хариулж болох бөгөөд Gemini Decisions API-г Google AI Studio болон Gemini for business-д ашиглах боломжтой.\n\nЗагварын гол үзүүлэлтүүд: Artificial Analysis Decision Index-д 79 оноо авч дээд байранд гарсан, өмнөх Gemini Decision 1-ээс илүү хурдтай, API-ийн хоцрогдол 120-170 мс байна. Олон алхамт анхаарал, 256K урт контекст, rubric оноолт, олон хэлний ойлголт болон native multimodal даалгавруудад хамгийн их сайжирсан гэж тайлагнасан. Үнэ нь 1 сая input токенд 0.10 доллар, output токенд $0, нэг хүсэлтэд оролтыг нэг удаа л төлнө.\n\nХөгжүүлэгчдэд энэ нь гүйцэтгэл, зардлын хувьд ач холбогдолтой. Гэрээ шалгах, дуудлага чиглүүлэх, видео дээрх нөхцөл шалгах зэрэг ажлыг удаан generative шалгалтын оронд нэг дуудлагаар хийх боломжтой. Google өмнө нь Gemini Decisions API-г сарын өмнө нээсэн бөгөөд хөгжүүлэгчид 30 тэрбумаас олон шийдвэр боловсруулсан гэжээ. Өөрийн classifier-уудыг солих гэж буй багууд энэ загварыг туршиж үзэх боломжтой.",
+ "published": "2026-12-15T09:55:26Z",
+ "added": "2026-12-15T22:01:11Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 5
+}
