@@ -738,5 +738,45 @@
    "ai": "claude:claude-haiku-5-5",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "972e6f00db5c7be5",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "Crypto Briefing",
+   "url": "https://cryptobriefing.com/anthropic-claude-science-beta-paid-plans/",
+   "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/15161333/library-anthropic-brings-claude-science-beta-to-paid-claude-plan.jpg",
+   "title": "Anthropic brings Claude Science beta to paid Claude plans",
+   "summary_en": "Anthropic integrates Claude Science into its main platform, enabling researchers to run GPU workloads, analyze data and collaborate.",
+   "title_mn": "Anthropic компани Claude Science хэрэгслээ төлбөртэй багцуудад нэгтгэлээ",
+   "summary_mn": "Anthropic шинжлэх ухааны судалгаанд зориулсан Claude Science хэрэгслээ вэб болон десктоп аппликейшнүүддээ нэгтгэж эхэлснийг зарлалаа. Судлаачид өөрсдийн кластер дээр GPU ажлын ачааллыг ажиллуулж, өгөгдөлд дүн шинжилгээ хийх боломжтой болжээ.",
+   "body_mn": "Anthropic компани шинжлэх ухааны судалгаа хийх тусгай зориулалтын хиймэл оюун ухааны хэрэгслүүдийг багтаасан Claude Science системийг үндсэн вэб болон десктоп аппликейшнүүддээ нэгтгэж байгаагаа зарлалаа. Ингэснээр судлаачид шинжлэх ухааны мэдээллийн сангуудаас хайлт хийх, олон цагаар үргэлжлэх тооцоолол хийх, өөрсдийн тооцооллын кластер дээр GPU ачааллыг гүйцэтгэх боломж бүрдэж байна.\n\nЭнэхүү шинэчлэлтийн хүрээнд Team болон Enterprise хэрэглэгчид судалгааны төслүүдээ хамтран ажиллагсадтайгаа хуваалцаж, явагдаж буй тооцооллыг Claude мобайл аппаар дамжуулан алсаас хянах боломжтой. Астрофизик, хими, онолын физикийн салбарт Claude хэдийнэ өндөр үр дүнтэй ажиллаж эхэлсэн бөгөөд астрофизикийн хэт ягаан туяаны газрын зураг бүтээхэд хугацааг хэдэн долоо хоногоос хэдхэн хоног болгон богиноруулжээ. Химийн салбарт лабораторийн өгөгдлийг 25 минутаас бага хугацаанд боловсруулж өндөр нарийвчлалтай үр дүн гаргасан байна.\n\nТүүнчлэн амьдрах ухааны чиглэлээр ажилладаг судлаачид PubMed, UniProt, GEO зэрэг мэдээллийн сангуудыг тусгай плагинаар дамжуулан Claude-тай холбох боломжтой. Claude Science одоогоор бета шатанд яваа бөгөөд ямар нэгэн нэмэлт төлбөргүйгээр төлбөртэй багцуудад дагалдаж байгаа аж. Бие даасанClaude Science аппликейшн нь Pro, Max, Ultra болон Team хэрэглэгчдийн хувьд 12 дугаар сарын 16-нд хаагдах юм.",
+   "published": "2026-12-15T21:13:38Z",
+   "added": "2026-12-15T22:30:55Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "dc51ba5fe899cd54",
+   "subtopic": "ai-devtools",
+   "source": "GitHub Changelog",
+   "source_label": "GitHub Changelog",
+   "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/",
+   "image": "https://blog.github.com/media/changelog/github-copilot-models-deprecated-on-december-14-2026/social.jpg",
+   "title": "GitHub Copilot models deprecated on December 14, 2026",
+   "summary_en": "As of December 14, 2026, we have deprecated the following models across most GitHub Copilot experiences, including Copilot Chat, inline edits, ask and agent modes, and code completions. Claude Haiku…",
+   "title_mn": "GitHub Copilot зарим загваруудыг албан ёсоор ашиглахаа зогсоолоо",
+   "summary_mn": "GitHub Copilot систем дэх зарим загварууд 2026 оны 12 дугаар сарын 14-өөс эхлэн хөгжүүлэгчийн туршлагаас хасагдаж, дэмжлэг нь дуусгавар боллоо. Хөгжүүлэгчид ажлын урсгал болон интеграцчилалаа дэмжигдсэн өөр хувилбарууд руу шилжүүлэх шаардлагатай байна.",
+   "body_mn": "GitHub Copilot нь Copilot Chat, inline edits, agent mode болон код автоматаар гүйцээх зэрэг үндсэн турслгуудад ашиглагдаж байсан зарим загваруудынхаа дэмжлэгийг 2026 оны 12 дугаар сарын 14-ний өдрөөс эхлэн зогсоолоо. Эдгээр загваруудыг хасах тухай мэдээллийг өмнө нь 11 дүгээр сарын 13-нд хөгжүүлэгчдэд урьдчилан мэдэгдэж байсан юм. Мөн Kimi K3 загварын дэмжлэг 12 дугаар сарын 18-нд дуусахаар төлөвлөгдсөн байна.\n\nХөгжүүлэгчид болон багууд эдгээр хуучирсан загваруудыг ашиглаж буй ажлын урсгал, интеграцчилалаа дэмжигдсэн өөр хувилбарууд руу яаралтай шилжүүлэх шаардлагатай. Copilot Business болон Copilot Enterprise хэрэглэгчдийн хувьд санал болгож буй өөр хувилбарууд автоматаар идэвхждэг байна. Хэрэв админууд тусгай загваруудыг гараар идэвхгүй болгоогүй бол систем өөрөө шинэчлэлтийг хийх бөгөөд шаардлагатай тохиолдолд Copilot тохиргооноос модель бодлогыг удирдах боломжтой.\n\nЭнэхүү өөрчлөлт нь хөгжүүлэгчдэд хамгийн сүүлийн үеийн, илүү өндөр гүйцэтгэлтэй хиймэл оюун ухааны загваруудыг ашиглах нөхцөлийг бүрдүүлэх зорилготой юм. Дэлгэрэнгүй мэдээлэл болон боломжит загваруудын жагсаалтыг GitHub-ийн албан ёсны баримт бичгээс шалгах боломжтой.",
+   "published": "2026-12-15T21:59:30Z",
+   "added": "2026-12-15T22:30:55Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 5
+  }
  }
 ]
