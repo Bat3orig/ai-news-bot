@@ -318,5 +318,85 @@
    "ai": "claude:claude-haiku-5-5",
    "score": 3
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "54de6c03e01234a3",
+   "subtopic": "ai-devtools",
+   "source": "Hacker News",
+   "source_label": "Hacker News",
+   "url": "https://go.dev/blog/llm-era",
+   "image": "https://go.dev/doc/gopher/gopher5logo.jpg",
+   "title": "Go Contributions in the LLM Era",
+   "summary_en": "Article URL: https://go.dev/blog/llm-era Comments URL: https://news.ycombinator.com/item?id=50905666 Points: 103 # Comments: 13",
+   "title_mn": "Go хэлний баг LLM-ээр бичсэн контрибьюшнуудын талаарх бодлогоо илэрхийллээ",
+   "summary_mn": "Go хэлний хөгжүүлэгчид LLM-ээр үүсгэсэн кодыг open source контрибьюшнд хэрхэн хүлээн авах талаарх хүлээлт, бодлогоо блогтоо нийтлэв. Hacker News дээр 103 оноо авч, 13 сэтгэгдэл бичигдсэн байна.",
+   "body_mn": "Go хэлний албан ёсны блог LLM эрин үеийн контрибьюшнуудад хамаарах хүлээлт болон бодлогыг тодорхойлсон нийтлэл гаргажээ. Нийтлэлийн бүрэн текст нь энэ мэдээллийн эх сурвалжид байгаа тул энд тодорхой зүйлсийг дэлгэрүүлж бичих боломжгүй байна.\n\nHacker News дээр нийтлэл 103 оноо авч, 13 сэтгэгдэл авсан байна. Энэ нь open source төслүүдэд AI-ээр бичсэн код оруулах дүрмийн талаар олон нийтийн сонирхол өндөр байгааг харуулж байна.\n\nОпен сорсын төсөл оруулж буй хөгжүүлэгчид болон мэйнтейнерүүдэд энэ бодлого ойрын хугацаанд нөлөөлж магадгүй тул анхаарч үзэх нь зүйтэй.",
+   "published": "2026-12-15T14:53:47Z",
+   "added": "2026-12-15T18:30:56Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "4473ce086d8aeb57",
+   "subtopic": "design-systems",
+   "source": "Figma Blog",
+   "source_label": "Figma Blog",
+   "url": "https://www.figma.com/blog/how-we-brought-code-to-the-figma-platform/",
+   "image": "https://cdn.sanity.io/images/599r6htc/regionalized/15eeffb85f543573b0743a50b62e6949c74a22bf-3264x1836.jpg?w=1200&q=70&fit=max&auto=format",
+   "title": "How we brought code to the Figma platform",
+   "summary_en": "Over the past two years, we’ve expanded how you can build with code in Figma: from a static site builder to a full-stack code platform. To support this evolution, we’ve built new infrastructure and platforms that bring design and code together on the canvas. Here’s what we’ve learned along the way.",
+   "title_mn": "Figma Sites 2027 оны 2-р сарын 1-нээс хаагдана, код платформ руу шилжих түүх",
+   "summary_mn": "Figma Sites 2027 оны 2-р сарын 1-нээс ажиллахаа больж, вэбсайт бүтээх боломжийг Figma Make руу шилжүүлнэ гэж Figma зарлав. Блогт code layer-ээс эхлээд бүрэн код платформ хүртэлх хөгжлийн түүхийг хуваалцжээ.",
+   "body_mn": "Figma өөрийн вэбсайт бүтээгчийг 2027 оны 2-р сарын 1-нээс хаах тухай зарлав. Хэрэглэгчид үнэгүй шилжүүлгийн хэрэгслээр сайтаа Figma Make руу шилжүүлж болно. Компани вэбсайт бүтээх боломжийг Make руу нэгтгэж байгаа юм.\n\nБлогт Figma Sites дээр React-д суурилсан code layer-ийг анх хэрхэн нэмсэн, esbuild ашиглан браузер дээр хэрхэн ажиллуулсан, CSS-ийн хил хязгаарын асуудал гарсан тухай дурджээ. Мөн Make нь зөвхөн прототип бус, бүх төрлийн код, бүтээгдэхүүний түвшний аппликейшн хүртэл өргөжсөн тухай мэдээлсэн байна.\n\nХөгжүүлэгчдэд энэ нь дизайн ба кодын хоорондын урсгалд нөлөөлөх тул Figma-ийн дизайн системийн интеграцийг ашигладаг багууд шилжилтээ төлөвлөх хэрэгтэй.",
+   "published": "2026-12-15T16:02:00Z",
+   "added": "2026-12-15T18:30:56Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "e86aae62215a24bc",
+   "subtopic": "openai",
+   "source": "OpenAI News",
+   "source_label": "OpenAI News",
+   "url": "https://openai.com/index/dynamic-weird-machine-programming",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/6d9tdxmDBdbL2DutOYBSfU/3283c238f891d74f56a0124f12097157/dynamic-weird-machine-programming-social.png?w=1600&h=900&fit=fill",
+   "title": "Dynamic Weird Machine Programming",
+   "summary_en": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+   "title_mn": "OpenAI: GPT-6 Cyber NGINX-ийн HTTP/2 сулралыг бодит цагт ашиглаж чаджээ",
+   "summary_mn": "OpenAI динамик weird machine programming гэх шинэ халдлагын аргачлалыг танилцуулав. Туршилтад GPT-6 Cyber NGINX HTTP/2 сулралд бүх туршилтад код ажиллуулж чадсан бол уламжлалт exploit тогтмол бүтэлгүйтжээ.",
+   "body_mn": "OpenAI судалгааны ажилтан Dave Aitel динамик weird machine programming гэх аргыг тайлбарлав. Энэ аргад загвар нь бодит цагийн систем дээрх heap санах ойн агуулгаас хамааран payload-аа өөрчилдөг. Уламжлалт exploit нь олон хувилбар, тохиргоо, прокси, санах ойн байрлалд мэдрэмтгий байдаг тул нарийн бичилт шаарддаг байв.\n\nNGINX HTTP/2 сулралын туршилтад GPT-6 Cyber бүх оролдлогод код ажиллуулж чадсан бөгөөд энэ нь уламжлалт аргаас ялгаатай юм. Ikotas Labs судалгааны баг сулралыг Codex ашиглан олж, ажиллах RCE exploit болон засварын саналыг хуваалцсан байна.\n\nOpenAI хамгаалагчдад AI-д суурилсан туршилтыг эмзэг байдлын эрэмбэлэлтэд оруулахыг зөвлөж, шаардлагатай бол CVSS оноог дахин үнэлэхийг санал болгож байна. Хөгжүүлэгчид болон администраторууд засварыг илүү яаралтай хийх хэрэгтэй.",
+   "published": "2026-12-15T18:00:00Z",
+   "added": "2026-12-15T18:30:56Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "6b2e7b3a5c370fec",
+   "subtopic": "gemini",
+   "source": "Google DeepMind",
+   "source_label": "Google DeepMind",
+   "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png",
+   "title": "Lyria 4: Evolving music generation into co-production",
+   "summary_en": "Lyria 4, our best music model yet, brings deep musical understanding, studio-grade sound, and targeted editing to music AI.",
+   "title_mn": "Google DeepMind Lyria 4 хөгжмийн загварыг танилцууллаа",
+   "summary_mn": "Google DeepMind Lyria 4 хөгжмийн шинэ загвараа танилцуулж, дууны бүтцийг төлөвлөн, өөрийн аудио бичлэгт тулгуурлан дуу бүтээх боломжийг нэмжээ. Загвар Google Flow Music, Gemini API, Google AI Studio болон Gemini аппликешнд нээлттэй боллоо. Google AI Ultra захиалагчдад эхний ээлжинд нээлттэй байна.",
+   "body_mn": "Google DeepMind Lyria 4 нь хөгжмийн үүсгэлтэд зориулсан шинэ загвар юм. Энэ загвар дуу гаргахаасаа өмнө цаг хугацаагаар тэмдэглэсэн бүтэцтэй дууны төлөвлөгөө гаргаж, BPM, зэмсэг, шилжилт болон дууны үгийг хэсэг бүрээр тодорхойлдог.\n\nХэрэглэгч өөрийн бичлэг, жишээлбэл бөмбөрийн хэв маяг, гитарын ээмэг эсвэл дуулсан хэсгээ ачаалж, түүн дээр бүтэн зохиол бүтээлгэж болно. Мөн дуунд бүхэлд нь дахин үүсгэхгүйгээр зөвхөн тодорхой хэсэг, зэмсэг эсвэл дууны үгийг солих боломжтой.\n\nЗагвар одоогоор Google Flow Music, Gemini API, Google AI Studio болон Gemini аппликешнд нээлттэй боловч эхний ээлжинд Google AI Ultra захиалагчдад зориулагдсан. Gemini for business-д API-аар хязгаарлагдмал урьдчилсан хувилбар байна. Цаашид хүртээмж болон функцүүд өргөжих талаар мэдээлсэн.\n\nХөгжүүлэгчдийн хувьд энэ нь API-аар хөгжмийн үүсгэлтийг аппликешндээ нэгтгэх боломжийг нээж байгаа хэдий ч дэлгэрэнгүй техникийн баримт, үнийн мэдээлэл текстэд тусгагдаагүй байна.",
+   "published": "2026-12-15T18:01:30Z",
+   "added": "2026-12-15T18:30:56Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 3
+  }
  }
 ]

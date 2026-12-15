@@ -1,0 +1,17 @@
+{
+ "id": "e86aae62215a24bc",
+ "subtopic": "openai",
+ "source": "OpenAI News",
+ "source_label": "OpenAI News",
+ "url": "https://openai.com/index/dynamic-weird-machine-programming",
+ "image": "https://images.ctfassets.net/kftzwdyauwt9/6d9tdxmDBdbL2DutOYBSfU/3283c238f891d74f56a0124f12097157/dynamic-weird-machine-programming-social.png?w=1600&h=900&fit=fill",
+ "title": "Dynamic Weird Machine Programming",
+ "summary_en": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+ "title_mn": "OpenAI: GPT-6 Cyber NGINX-ийн HTTP/2 сулралыг бодит цагт ашиглаж чаджээ",
+ "summary_mn": "OpenAI динамик weird machine programming гэх шинэ халдлагын аргачлалыг танилцуулав. Туршилтад GPT-6 Cyber NGINX HTTP/2 сулралд бүх туршилтад код ажиллуулж чадсан бол уламжлалт exploit тогтмол бүтэлгүйтжээ.",
+ "body_mn": "OpenAI судалгааны ажилтан Dave Aitel динамик weird machine programming гэх аргыг тайлбарлав. Энэ аргад загвар нь бодит цагийн систем дээрх heap санах ойн агуулгаас хамааран payload-аа өөрчилдөг. Уламжлалт exploit нь олон хувилбар, тохиргоо, прокси, санах ойн байрлалд мэдрэмтгий байдаг тул нарийн бичилт шаарддаг байв.\n\nNGINX HTTP/2 сулралын туршилтад GPT-6 Cyber бүх оролдлогод код ажиллуулж чадсан бөгөөд энэ нь уламжлалт аргаас ялгаатай юм. Ikotas Labs судалгааны баг сулралыг Codex ашиглан олж, ажиллах RCE exploit болон засварын саналыг хуваалцсан байна.\n\nOpenAI хамгаалагчдад AI-д суурилсан туршилтыг эмзэг байдлын эрэмбэлэлтэд оруулахыг зөвлөж, шаардлагатай бол CVSS оноог дахин үнэлэхийг санал болгож байна. Хөгжүүлэгчид болон администраторууд засварыг илүү яаралтай хийх хэрэгтэй.",
+ "published": "2026-12-15T18:00:00Z",
+ "added": "2026-12-15T18:30:56Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 3
+}
