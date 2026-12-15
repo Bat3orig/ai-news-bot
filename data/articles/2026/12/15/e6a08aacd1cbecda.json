@@ -1,0 +1,17 @@
+{
+ "id": "e6a08aacd1cbecda",
+ "subtopic": "ai-devtools",
+ "source": "Hacker News",
+ "source_label": "Hacker News",
+ "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+ "image": "https://sebastianraschka.com/llm-architecture-gallery/images/hero/memory-calculator.webp",
+ "title": "LLM Memory Calculator",
+ "summary_en": "Article URL: https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/ Comments URL: https://news.ycombinator.com/item?id=50891904 Points: 102 # Comments: 14",
+ "title_mn": "LLM санах ойн тооцоолуур: Жин болон KV cache-ийг хэрхэн тооцох вэ?",
+ "summary_mn": "Локал LLM загваруудыг ажиллуулахад шаардагдах санах ойн хэмжээ болон KV cache-ийг нарийвчлан тооцоолох аргачлалыг тайлбарлав. Жингийн бит болон GQA архитектур санах ойд хэрхэн нөлөөлдгийг харуулжээ.",
+ "body_mn": "Локал LLM загваруудыг өөрийн GPU эсвэл CPU дээр ажиллуулахад шаардагдах санах ойн хэмжээг тооцоолох нь хөгжүүлэгчдийн хувьд чухал асуудал юм. Энэхүү нийтлэлд загварын жин болон KV cache-ийн санах ойн хэрэглээг математик байдлаар хэрхэн тооцохыг энгийн жишээн дээр тайлбарласан байна.\n\nТухайлбал, Qwen3 8B загварыг BF16 форматаар ашиглахад жингийн хэмжээг тооцоолохдоо параметрийн тоог 2 байтаар үржүүлж GiB нэгж рүү хөрвүүлдэг. Мөн prompt болон генерацийн уртаас шалтгаалан KV cache (Keys and Values cache) хэрхэн өсөхийг Grouped-Query Attention (GQA) архитектурын онцлогтой холбон авч үзжээ.\n\nЖишээлбэл, 32K контекст болон 8 багцын хэмжээтэй үед KV cache нь загварын жинтэйгээ дүйцэхүйц эсвэл түүнээс ч их санах ой шаардаж болзошгүй юм. Жингийн нарийвчлалыг 4-бит рүү бууруулахад KV cache нь загварын жингээсээ ч том зай эзэлж болохыг тооцооллоор харуулжээ.\n\nЭнэхүү тооцоолох арга нь хөгжүүлэгчдэд өөрсдийн техник хангамжид (GPU) тохирох загвар болон параметрүүдийг зөв сонгоход чухал тус болох юм. Ялангуяа локал дэд бүтэц дээр AI загвар байршуулж буй инженерүүдэд санах ойн менежментээ оновчлох боломжийг олгоно.",
+ "published": "2026-12-14T16:01:18Z",
+ "added": "2026-12-15T08:01:02Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
