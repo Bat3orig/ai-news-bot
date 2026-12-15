@@ -1,0 +1,17 @@
+{
+ "id": "d61fe9243cb983e1",
+ "subtopic": "packages",
+ "source": "JavaScript Weekly",
+ "source_label": "JavaScript Weekly",
+ "url": "https://javascriptweekly.com/issues/815",
+ "image": "https://res.cloudinary.com/cpress/image/upload/w_1280,e_sharpen:60,q_auto/nquddolksyfztgor61yh.jpg",
+ "title": "Vite finally beats webpack in the State of JS",
+ "summary_en": "#​815 — December 15, 2026 Read on the Web JavaScript Weekly 📊 The State of JavaScript 2026 Results The results of this year's State of JavaScript survey are out , and there's a lot more change than usual. Highlights in the results include: Vite has leapfrogged webpack . For the first time in a decade, webpack isn't the most used build tool . Vite now wins for usage, while Rolldown leads on 'satisfaction'. 🤖 AI is now writing more code than ever. The median share developers say is AI-generated has leapt from 25% to 75% this year. They also say the effect of this on their mental state is…",
+ "title_mn": "Vite webpack-ийг давж State of JS-д тэргүүлж, Rolldown 1.5, pnpm 13 Alpha гарлаа",
+ "summary_mn": "State of JS судалгаагаар Vite нь ашиглалтаар webpack-ийг давж, Rolldown сэтгэл ханамжаар тэргүүлжээ. Мөн Astro 7.5, ESLint 10.17, pnpm 13 Alpha, Rolldown 1.5 зэрэг шинэчлэлтүүд гарчээ.",
+ "body_mn": "JavaScript Weekly-ийн энэ дугаарт State of JavaScript судалгааны үр дүн, мөн долоо хоногийн гол сан, хэрэгслийн шинэчлэлтүүд багтжээ. Судалгаагаар Vite анх удаа webpack-ийг ашиглалтаар давсан байна. Rolldown сэтгэл ханамжаар тэргүүлж байгаа бол Next.js хамгийн их ашигладаг мета-фреймворк боловч хамгийн бага дуртай фреймворк гэж тодорсон.\n\nAstro 7.5 нь CI дээр сайтаа бүтээж, dist/ фолдерыг өөр газар зөөх боломжтой \"portable build output\" горимыг нэвтрүүлж, Rust-д суурилсан шинэ зургийн үйлчилгээтэй болжээ. ESLint 10.17 нь suppression файлд тохируулсан дүрмүүдэд eslint --fix засвар хэрэглэхгүй болгож, хэд хэдэн гүйцэтгэлийн сайжруулалт хийсэн.\n\npnpm 13 Alpha-д global virtual store анхдагч болж, pnpm нь Node шаардахгүй native executable болсон. Rolldown 1.5 нь 1.4-тэй харьцуулахад CLI build-ийг 13-20% хурдан гэж мэдэгдсэн. Мөн React Native 0.89, Jasmine 7.1, jsdom 31.3, eslint-plugin-unicorn 81 зэрэг хувилбарууд гарчээ.\n\nХөгжүүлэгчдэд энэ нь build хэрэгсэл сонгох, pnpm-ийг шинэчлэх, ESLint-ийн тохиргоогоо шалгах зэрэгт шууд хамаатай мэдээ юм. Ялангуяа pnpm 13 нь Alpha шатандаа байгаа тул бүтээгдэхүүний орчинд шууд ашиглахаас өмнө туршиж үзэх нь зүйтэй.",
+ "published": "2026-12-15T00:00:00Z",
+ "added": "2026-12-15T17:01:01Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}
