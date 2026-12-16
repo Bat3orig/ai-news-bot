@@ -638,5 +638,25 @@
    "ai": "claude:claude-haiku-5-5",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "18d4f049776febce",
+   "subtopic": "vercel-cloud",
+   "source": "Vercel",
+   "source_label": "Vercel",
+   "url": "https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents",
+   "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/6BqNoY3b1vQhGEMxHvCkC2/99293864fd92289c81acca336a7a802b/agent-plugins-1-1-brings-portable-hooks-to-agents.png",
+   "title": "Agent Plugins 1.1 brings portable hooks to agents",
+   "summary_en": "Agent Plugins 1.1 is now available, bringing portable hooks to agents. Plugin authors can package hooks alongside skills and MCP server configurations to run checks, supply context, and automate steps across compatible clients. Version 1.1 launches with support in ChatGPT and Codex , GitHub Copilot , Google Antigravity , Grok Build (formerly Cursor) , and Kiro . Portable hooks Agent Plugins defines a shared package format for plugins that work across compatible agent clients. A plugin can combine skills that explain how to approach a task with MCP server configuration for the tools needed to…",
+   "title_mn": "Agent Plugins 1.1 гарлаа: AI агентуудад зориулсан зөөврийн hook систем нэвтрэв",
+   "summary_mn": "Vercel болон хамтрагчид Agent Plugins 1.1 стандартыг танилцууллаа. Шинэ хувилбар нь олон төрлийн клиент дээр код шалгах, контекст дамжуулах боломжтой зөөврийн hook механизмуудыг нэмсэн байна.",
+   "body_mn": "Хөгжүүлэгчид өөр өөр AI код бичих агентуудад зориулан нэгдсэн заавар, MCP серверүүдийг түгээх боломжийг олгодог Agent Plugins стандартын 1.1 хувилбар албан ёсоор гарлаа. Энэхүү хувилбараар агентын ажлын явцад автоматаар дуудагдах зөөврийн hook зохицуулагчдыг багцалж өгөх боломж бүрдэж байна.\n\nТухайлбал, агент кодын файлд өөрчлөлт оруулсны дараа төслийн linter-ийг автоматаар ажиллуулж, алдааг нь агентад сануулах үйлдлийг hook болгон тохируулж болно. Клиент бүр файлын засварыг өөр өөр форматтай илгээдэг асуудлыг шийдэхийн тулд 1.1 хувилбарт file.modify зэрэг зөөврийн хэрэгслийн профайлуудыг нэвтрүүлжээ. Ингэснээр нэгдсэн логик бүхий шалгалтууд бүх дэмжигдсэн клиент дээр адилхан ажиллана.\n\nШинэ стандартыг ChatGPT, Codex, GitHub Copilot, Google Antigravity, Grok Build, Kiro зэрэг 14 платформ дэмжиж байна. Түүнчлэн Google DeepMind баг техникийн удирдах хороонд шинээр нэгдсэн бөгөөд одоогоор тус хороонд Amazon, Microsoft, OpenAI, Vercel тэргүүтэй томоохон технологийн компаниудын төлөөллүүд ажиллаж байна.",
+   "published": "2026-12-16T21:00:00Z",
+   "added": "2026-12-16T21:31:00Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 4
+  }
  }
 ]
