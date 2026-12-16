@@ -1,0 +1,17 @@
+{
+ "id": "c0aac1e1db6365a1",
+ "subtopic": "gh-js",
+ "source": "GitHub Trending JavaScript",
+ "source_label": "GitHub Trending JavaScript",
+ "url": "https://github.com/jonobr1/two.js",
+ "image": "https://repository-images.githubusercontent.com/5694937/c230f18d-aa36-47cd-911a-2722414d7ec6",
+ "title": "jonobr1/two.js",
+ "summary_en": "A renderer agnostic two-dimensional drawing api for the web http://two.js.org/ Two.js A two-dimensional drawing api meant for modern browsers. It is renderer agnostic enabling the same api to render in multiple contexts: webgl, canvas2d, and svg. Home • Releases • Examples • Documentation • Changelog • Help Usage Download the latest minified library and include it in your html. <script src=\"js/two.min.js\"></script> It can also be installed via npm , Node Package Manager: npm install --save two.js Alternatively see how to build the library yourself . Here is boilerplate html in order to draw…",
+ "title_mn": "jonobr1/two.js: WebGL, Canvas2D, SVG дээр ижил API-аар зурах 2D сан",
+ "summary_mn": "Two.js нь орчин бүрт ижил API-г ашиглан WebGL, Canvas2D, SVG дээр зурах боломжтой хоёр хэмжээст зурах сан юм. npm-ээр суулгаж, ES6 импорт болон Node Canvas-ээр серверт ажиллуулж болно.",
+ "body_mn": "Two.js нь орчин бүрт ижил API ашиглан дүрслэх боломжийг олгодог renderer-agnostic 2D зурах сан юм. Дэмжигдэх renderer нь webgl, canvas2d болон svg. 2012 оноос хойш хөгжиж ирсэн бөгөөд v0.7.5-аас хойш ES6 импортыг дэмждэг.\n\nХөгжүүлэгч зөвхөн хэрэгтэй renderer-ээ үлдээж build файлын хэмжээг багасгах боломжтой. Мөн тодорхой модулиудыг шууд импортлож bundle хийх боломжтой ч гол Two импорт бүх модулийг оруулдаг тул tree shaking одоогоор хэрэгжээгүй гэж тайлбарлажээ. Node Canvas ашиглан серверт ч кадр гаргах боломжтой.\n\nSVG импортын хувьд two.load() нь стиль болон идэвхтэй агуулгыг цэвэрлэдэг бөгөөд гадаад зураг тусгай сонголтоор л зөвшөөрөгддөг. Баримтжуулалтын сайт Node 24 LTS дээр ажилладаг гэж дурджээ.",
+ "published": "2026-12-16T13:01:32Z",
+ "added": "2026-12-16T13:01:32Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}
