@@ -1,0 +1,17 @@
+{
+ "id": "c706dfed28deda2d",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/blog/making-the-web-agent-native-with-webmcp",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/5QOAF4KJGgLaZj2SgP5f47/2f84f6db897c4db9aa7b1c3b66870f36/image.png",
+ "title": "Making the web agent-native with WebMCP",
+ "summary_en": "WebMCP is a proposed browser API that lets a web page expose its features as tools that AI agents can call directly. Each tool has a name, a natural-language description, and an optional JSON Schema for its inputs and outputs, so an agent calls search , contact_support , or add_to_cart instead of guessing which button to click. As of December 2026, WebMCP is experimental and available through origin trials in Chrome and Edge. What is WebMCP? WebMCP tools run in the active tab's JavaScript runtime, using the visitor's existing session and app state without handing that data to the agent…",
+ "title_mn": "WebMCP: Вэб хуудсыг AI агентуудад зориулсан хэрэгсэл болгох шинэ стандарт",
+ "summary_mn": "Вэб хуудасны үйлдлүүдийг хиймэл оюуны агентуудад шууд дуудах боломж олгодог WebMCP туршилтын API танилцуулагдлаа. Chrome болон Edge хөтөч дээр origin trial байдлаар туршиж эхэлсэн байна.",
+ "body_mn": "WebMCP нь вэб хуудас өөрийн функцуудээ хиймэл оюуны агентуудад зориулсан бүтэцлэгдсэн хэрэгсэл (tools) болгон бүртгүүлэх шинэ хөтчийн API санал юм. Агентууд дэлгэцийн аль нэг товчлуур дээр дарахыг таахын оронд хайлт хийх, сагсанд нэмэх зэрэг үйлдлүүдийг шууд JavaScript түвшинд функц хэлбэрээр дуудаж ажиллуулна.\n\nЭнэхүү стандарт нь тухайн нээлттэй хуудасны JavaScript орчинд, хэрэглэгчийн идэвхтэй сэшн болон күүки дотор шууд ажилладгаараа давуу талтай. Google болон Microsoft-ын инженерүүдийн W3C Web Machine Learning ажлын хэсэгт санал болгосон энэхүү шийдэл нь одоогоор Chrome болон Edge дээр туршилтын origin trial горимоор гарчээ.\n\nShopify-ын хийсэн тестээр WebMCP ашиглахад агентын гүйцэтгэх хугацаа 27.4 секундээс 10.3 секунд болж буурч, зардал 58 хувиар хэмнэгдсэн байна. Уламжлалт DOM унших, дэлгэцийн зураг шинжлэх арга барилыг бодвол дизайнерууд UI өөрчилсөн ч агентын ажиллагаа эвдрэхгүй тогтвортой байх боломж бүрдэж байна.",
+ "published": "2026-12-15T13:00:00Z",
+ "added": "2026-12-16T20:00:56Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}
