@@ -1,0 +1,17 @@
+{
+ "id": "76f1d56e1817421c",
+ "subtopic": "nestjs",
+ "source": "nestjs/nest",
+ "source_label": "nestjs/nest",
+ "url": "https://github.com/nestjs/nest/releases/tag/v12.7.1",
+ "image": "https://opengraph.githubassets.com/5fb2581e992b71bd494bc2d09ae7479947f27ed7285a8eda8c0b1ff015ce8436/nestjs/nest/releases/tag/v12.7.1",
+ "title": "nest v12.7.1",
+ "summary_en": "v12.7.1 (2026-12-16) Notable changes Regression fix Behind a middleware that replaces res.end() , such as express-session or compression , a complete response is no longer cut off when its request fails right after it was sent. In 12.7.0 such a response was destroyed: a guard that redirects to a login page and returns false , for example, sent an incomplete 302. The response now gets up to 5 seconds to end before it is destroyed – #18907 Fastify A setHeaders callback of useStaticAssets() that throws fails only its own response, which is destroyed, and the error is logged; a rejection of an…",
+ "title_mn": "NestJS v12.7.1: response таслагдах регрессийг засч, процесс унах алдаануудыг арилгалаа",
+ "summary_mn": "NestJS-ийн v12.7.1 хувилбар 12.7.0-д гарсан регрессийг засч, хариу дутуу очдог асуудлыг арилгасан. Мөн useStaticAssets() болон enableCors()-ийн алдааны үед процесс унадаг байсан бугыг засчээ.",
+ "body_mn": "NestJS v12.7.1 хувилбар нь 12.7.0-д гарсан регрессийн засвар юм. res.end()-ийг солих middleware-ийн ард, жишээлбэл express-session эсвэл compression ашиглаж байхад, хүсэлт амжилтгүй болсон үед бүтэн хариу таслагдаж байсан. Жишээлбэл, нэвтрэх хуудас руу чиглүүлдэг guard нь 302 хариуг дутуу илгээдэг байв.\n\nFastify дээр useStaticAssets()-ийн setHeaders callback алдаа заавал зөвхөн тэр хариуг устгаж, алдааг лог руу бичдэг болсон. Өмнө нь энэ нь процессыг унагадаг байв. Мөн upload interceptor-ууд NUL тэмдэгт агуулсан файлын нэрийг 400 алдаагаар татгалздаг боллоо. enableCors()-ийн async origin функц reject хийвэл одоо 500 алдаатай хүсэлт болдог. Node платформд ч ижил төстэй засвар орсон.\n\nХамаарлуудаас @fastify/middie 9.4.0 болон light-my-request 6.8.4 руу шинэчлэгдсэн. Хөгжүүлэгчдэд хэрэгтэй гол зүйл бол @nestjs/core болон платформын пакетуудыг хамт шинэчлэх шаардлагатай гэдэг. Хэрэв таны апп 12.7.0 дээр middleware эсвэл static файлтай ажиллаж байсан бол энэ хувилбарыг шинэчлэх нь үнэтэй алдаанаас сэргийлнэ.",
+ "published": "2026-12-16T07:38:38Z",
+ "added": "2026-12-16T08:01:02Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}
