@@ -618,5 +618,25 @@
    "ai": "gemini:gemini-3.8-flash",
    "score": 5
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "fc949c15edcdafcf",
+   "subtopic": "gemini",
+   "source": "Google Developers Blog",
+   "source_label": "Google Developers Blog",
+   "url": "https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/",
+   "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Figure-0-Social-1200x630.2e16d0ba.fill-1200x600.png",
+   "title": "Evaluating sandbox agents with Harbor on Gemini platform",
+   "summary_en": "When an agent modifies files, databases, or services, checking only its final reply or trajectory cannot prove the resulting state is right. Managed Harbor sandbox evaluation, now in Public Preview in Gemini platform's evaluation service, runs open-source Harbor tasks inside gVisor sandboxes in your Google Cloud project and pairs deterministic test scripts with trajectory metrics, versioned datasets, and leaderboards. This walkthrough shows how to package tasks, run a skill ablation across dataset revisions, and inspect both outcomes and trajectories in the console and over the REST API.",
+   "title_mn": "Gemini платформ дээр Harbor-оор sandbox агентуудыг үнэлэх боломж нээгдлээ",
+   "summary_mn": "Google Gemini платформын агент үнэлгээний үйлчилгээ Public Preview хэлбэрээр гарлаа. Нээлттэй эхийн Harbor framework-ийг таны Google Cloud төсөлд удирдаж буй sandbox дээр ажиллуулж, агентын төлөв болон trajectory-г хамт үнэлнэ.",
+   "body_mn": "Агент зөвхөн хариултаараа биш, файл, өгөгдлийн сан болон үйлчилгээний төлөвөөрөө буруу ажиллаж болно. Жишээ нь тайлангийн JSON файл буруу байсан ч бүх команд амжилттай байж болно. Тиймээс Google энэ асуудлыд зориулж төлөв болон явцыг хамт шалгах аргыг санал болгож байна.\n\nHarbor бол Apache-2.0 лицензтэй нээлттэй эхийн framework бөгөөд нэг даалгаврыг Dockerfile, instruction.md, test.sh зэрэг хавтас хэлбэрээр Git-д хадгална. Ажиллуулах бүрт шинэ контейнер үүсгэж, агентын явцыг ATIF форматаар бүртгэнэ. Gemini платформын шинэ үйлчилгээ нь ижил Harbor-ийг удирдлагатай sandbox дээр ажиллуулна.\n\nМөн блог нь skill-ийн ablation судалгааны аргыг тайлбарлана. Ижил даалгаварыг skill-тэй болон skill-гүй ажиллуулж, хамгийн цөөн өөрчлөлтөөр үр дүнг харьцуулна. Ингэснээр загвар сайжрах тусам компанийн дүрэм, SKILL.md зэрэг заавар хэрэгтэй хэвээр байгаа эсэхийг шалгах боломжтой.\n\nХөгжүүлэгчдэд энэ нь агентуудыг үйлдвэрлэлд гаргахаас өмнө үнэлэх стандарт арга болж байна. Харин үйлчилгээний үнэ, хязгаарын талаар мэдээлэлд бичигдээгүй тул эдгээрийг албан ёсны баримтаас шалгах хэрэгтэй.",
+   "published": "2026-12-16T21:00:57Z",
+   "added": "2026-12-16T21:00:57Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
  }
 ]
