@@ -1,0 +1,17 @@
+{
+ "id": "a96ca6a0de753b1c",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/deepseek-ocr-2",
+ "image": "https://opengraph.githubassets.com/1/deepseek-ai/deepseek-ocr-2",
+ "title": "DeepSeek-OCR 2: visual causal flow for human-like visual encoding",
+ "summary_en": "You've probably fed a scanned PDF to an OCR tool and gotten back a wall of text that technically matches the pixels but loses all the structure — the tables, the headings, the reading order that made the original document make sense. DeepSeek-OCR 2 is an open-source attempt at a different approach: ... GitHub Repository: https://github.com/deepseek-ai/deepseek-ocr-2",
+ "title_mn": "DeepSeek-OCR 2: бүтцийг хадгалсан баримтаас markdown хөрвүүлэх нээлттэй OCR загвар",
+ "summary_mn": "DeepSeek-OCR 2 нь баримтын зургаас бүтэцтэй markdown гаргадаг, Hugging Face дээр жинтэй нь нээлттэй OCR загвар юм. vLLM болон Transformers хоёр замтай, grounding токеноор бүтцийг хадгална. CUDA 11.8, torch 2.6.0 шаардлагатай.",
+ "body_mn": "Ихэнх OCR нь текст гаргадаг ч хүснэгт, гарчиг, уншлагын дарааллыг алддаг. DeepSeek-OCR 2 нь \"visual causal flow\" арга барилаар бүтцийг хадгалах зорилготой. Prompt-д <|grounding|> токен нэмэхэд загвар баримтыг markdown болгон хөрвүүлнэ. RAG болон баримтын хайлтад ашиглахад ашигтай.\n\nvLLM зам нь зэрэгцээ PDF боловсруулалт, OmniDocBench v1.5 benchmark скриптүүдтэй. Transformers зам нь trust_remote_code=True, bfloat16 ачаалалт, model.infer() дуудалтаар ~10 мөрөөр ажиллана. base_size, image_size, crop_mode параметрүүдээр нарийвчлал ба зардлыг тохируулж болно.\n\nSuулгалтад CUDA 11.8, torch 2.6.0, Python 3.12.9, vLLM 0.8.5, flash-attn 2.7.3 шаардлагатай гэж README-д заасан. Баримт болон эх код Hugging Face болон GitHub-д байна.",
+ "published": "2026-12-16T12:22:38Z",
+ "added": "2026-12-16T13:30:52Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}

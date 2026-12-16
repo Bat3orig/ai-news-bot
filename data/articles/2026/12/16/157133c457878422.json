@@ -1,0 +1,17 @@
+{
+ "id": "157133c457878422",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/edithere",
+ "image": "https://opengraph.githubassets.com/1/inginnng/edithere",
+ "title": "Annotate screenshots directly so AI knows what to change",
+ "summary_en": "You've got a working interface, but the button's in the wrong spot and the third card doesn't line up. So you write a paragraph describing exactly what you mean — and the AI still moves the wrong thing. EditHere takes a different approach: it lets you mark up the screenshot directly, then hands the ... GitHub Repository: https://github.com/inginnng/edithere",
+ "title_mn": "EditHere: дэлгэцийн зургийг тэмдэглэж AI-д засвар хийх зааврыг өгдөг хэрэгсэл",
+ "summary_mn": "EditHere нь веб, desktop, тоглоомын дэлгэц болон видеон дээр тэмдэглэгээ хийж, координат болон байрлалын өөрчлөлтийг бүтэцтэй санамж болгон AI-д дамжуулдаг нээлттэй эхийн хэрэгсэл юм. 0.13 хувилбарт 64 хуудастай төслийн хуудас болон текст жагсаалтын урьдчилан харах боломж нэмэгдсэн.",
+ "body_mn": "Интерфейсийн алдааг тайлбарлахад текст хангалтгүй байдаг. EditHere нь дэлгэцийн зургийг шууд тэмдэглэх боломжийг олгож, тэмдэглэгээ, координат, байрлалын өөрчлөлтийг AI-д бүтэцтэй мэдээлэл болгон өгдөг. Windows, macOS, Linux дээр desktop апп болон веб хувилбараар ажиллана.\n\nШинэ 0.13 хувилбарт нэг цуглуулгад 64 хуудас хүртэл хянах төслийн хуудас, бүлгийн түвшний тайлбар нэмэгдсэн. Мөн AI parsing урьдчилан харах функц нь тэмдэглэгээг засах боломжтой текст жагсаалт болгон хөрвүүлдэг нь текст-only загвартай ажиллахад ашигтай. Видео дээр тэмдэглэгээ хийхэд цагийн тэмдэг хадгална.\n\nDrag-ээр байрлал өөрчлөхөд өмнөх ба дараах байрлал, хэмжээ хадгалагдана. Энэ нь AI-д илүү баялаг мэдээлэл өгнө. Хэрэглэх нөхцөл нь screenshot авч, файл засах чадвартай агент шаардана. Repo: github.com/ (README-д заасан төсөл)",
+ "published": "2026-12-16T12:20:47Z",
+ "added": "2026-12-16T13:30:52Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}
