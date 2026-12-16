@@ -498,5 +498,25 @@
    "ai": "gemini:gemini-3.8-flash",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "34c249545b18382e",
+   "subtopic": "ai-devtools",
+   "source": "GitHub Blog",
+   "source_label": "GitHub Blog",
+   "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+   "image": "https://blog.github.com/media/blog/how-to-use-evals-to-make-github-copilot-more-effective/header.png",
+   "title": "How to use evals to make GitHub Copilot more effective",
+   "summary_en": "This step-by-step guide will help you make and improve the skills you use every day.",
+   "title_mn": "GitHub Copilot Evals ашиглан AI чадвараа сайжруулах нь",
+   "summary_mn": "GitHub Copilot-ын тусламжтайгаар өдөр тутмын давтагддаг ажлуудыг гүйцэтгэх чадвараа eval буюу үнэлгээний аргаар шалгаж, сайжруулах алхамчилсан заавар гарлаа. Хөгжүүлэгчид өөрсдийн ажлын даалгаврыг үнэлгээнд хувиргаж, янз бүрийн загваруудын гүйцэтгэлийг харьцуулах боломжтой болжээ.",
+   "body_mn": "Хөгжүүлэгчид өдөр тутмын давтагддаг ажлуудаа GitHub Copilot-оор хийлгэх үед тухайн үр дүн яг хүссэн хэлбэрээр гарч байгаа эсэхийг шалгах шаардлага гардаг. GitHub Copilot Evals нь энэхүү шалгалтыг автоматжуулж, үр дүнг хүлээгдэж буй утгатай харьцуулах боломжийг олгож байна. Энэхүү заавраар хөгжүүлэгчид өөрийн хийдэг ажлаа сонгож, тодорхой шалгуур үзүүлэлтүүдийг үүсгэн, Copilot Evals Canvas ашиглан шалгах боломжтой юм.\n\nШинэ функцийн тусламжтайгаар хуучин сессүүдээс даалгавар хайх эсвэл тусгай SKILL.md файл үүсгэн тест бичих боломжтой. Энэ нь Copilot-ын гүйцэтгэлийг бодит жишээн дээр суурилан сайжруулах, ямар загвар тухайн ажилд илүү тохирохыг олж мэдэхэд хөгжүүлэгчдэд маш хэрэгтэй хэрэгсэл болж байна.",
+   "published": "2026-12-16T17:31:44Z",
+   "added": "2026-12-16T18:00:54Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
  }
 ]
