@@ -598,5 +598,25 @@
    "ai": "gemini:gemini-3.8-flash",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "f2fa605e58ec3ccf",
+   "subtopic": "gemini",
+   "source": "Google DeepMind",
+   "source_label": "Google DeepMind",
+   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png",
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "summary_en": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.",
+   "title_mn": "Google зэрэг сонсож, харж, ярьдаг Gemini Live 1 ба Live Duplex 1 загваруудаа танилцуулав",
+   "summary_mn": "Google DeepMind бодит цагийн аудио болон дүрсний Gemini Live 1 болон Live Duplex 1 загваруудыг зарлалаа. Live Duplex 1 нь ээлж хүлээх шаардлагагүйгээр нэгэн зэрэг ярьж, сонсож, камераар харах чадвартай full-duplex архитектуртай.",
+   "body_mn": "Google DeepMind бодит цагийн аудио-видео харилцаанд зориулсан Gemini Live 1 болон Gemini Live Duplex 1 загваруудаа танилцууллаа. Эдгээр загвар нь Gemini 4 Live суурин дээр бүтээгдсэн бөгөөд илүү байгалийн өнгө аястай ярих, видео болон дэлгэцийг бодит цагт шууд ойлгох чадвартай болжээ. Шинэ загваруудыг Google AI Studio болон Live Interactions API ашиглан туршиж, хөгжүүлэлтэд нэвтрүүлэх боломжтой.\n\nGemini Live Duplex 1 нь харилцан ярианд ээлж хүлээх шаардлагагүй, яг л хүнтэй ярьж буй мэт нэг зэрэг харж, сонсож, ярих full-duplex боломжийг олгож байна. Хэрэглэгч ярианы дундуур үг хавчуулах эсвэл камераараа зүйл харуулан бодлоо шууд хуваалцах үед яриа тасалдахгүй үргэлжилнэ. Харин Gemini Live 1 нь дэлхий даяарх масс хэрэглээнд зориулагдсан сайжруулсан суурь систем бөгөөд Gemini аппликейшнд шууд ашиглагдаж эхэллээ.\n\nХөгжүүлэгчдэд зориулан уг хоёр загварт implicitly context caching дэмжлэгийг нэмсэн бөгөөд кэшлэгдсэн оролтын токенд 95 хувийн хөнгөлөлт олгож байна. Энэ нь дуут агентын урт хугацааны, олон ээлжтэй ярианы өртгийг үлэмж хэмжээгээр бууруулах ач холбогдолтой юм. Түүнчлэн Gemini Live Duplex 1 нь Artificial Analysis Speech-to-Speech индексээр нэгдүгээрт эрэмбэлэгдсэн байна.",
+   "published": "2026-12-16T20:03:38Z",
+   "added": "2026-12-16T20:31:00Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 5
+  }
  }
 ]
