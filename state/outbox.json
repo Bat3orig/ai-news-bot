@@ -538,5 +538,25 @@
    "ai": "gemini:gemini-3.8-flash",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "0cd7d15303d7328a",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "The Next Web",
+   "url": "https://thenextweb.com/news/anthropic-sign-in-with-claude-beta-plugins-apps",
+   "image": "https://media.thenextweb.com/2026/11/claude-website-thinking-partner-screen.jpg",
+   "title": "Anthropic launches Sign in with Claude, but it won’t share your plan",
+   "summary_en": "Anthropic’s Sign in with Claude beta lets people sign up for plugins like Airtable and Zapier with their Claude account. It covers login only, not usage.",
+   "title_mn": "Anthropic компанииас Sign in with Claude нэвтрэх боломжийг зарлалаа",
+   "summary_mn": "Anthropic компани хэрэглэгчдэд гадны залгаас болон веб аппуудад Claude дансаараа нэвтрэх боломжийг олгох Sign in with Claude функцийг бета хэлбэрээр гаргалаа. Хөгжүүлэгчид өөрсдийн апп болон веб сайтад энэхүү нэвтрэх сонголтыг Claude Console ашиглан нэмэх боломжтой.",
+   "body_mn": "Anthropic компани хэрэглэгчид болон хөгжүүлэгчдэд зориулсан шинэ боломж болох Sign in with Claude функцийг бета хувилбараар албан ёсоор танилцууллаа. Энэхүү функцийг ашигласнаар хэрэглэгчид Airtable, Zapier, Vercel, Supabase зэрэг дэмжигдсэн залгаасууд болон веб аппуудад тусдаа бүртгэл үүсгэлгүйгээр өөрийн Claude дансаар нэвтрэх боломжтой болж байна.\n\nХөгжүүлэгчид өөрсдийн бүтээж буй апп эсвэл сайтын нэвтрэх хэсэгт Claude ашиглан нэвтрэх сонголтыг суулгах боломжтой бөгөөд үүнийг Claude Console дээр апп үүсгэх замаар тохируулах юм. Одоогоор энэхүү бета хувилбар нь Free, Pro, Max, Ultra болон Team багц хэрэглэгчдэд нээлттэй байгаа ажээ.\n\nЭнэхүү шинэчлэлт нь хэрэглэгчдийн залгаас ашиглах үеийн саад тотгорыг багасгах бөгөөд хөгжүүлэгчдэд бүтээгдэхүүн рүүгээ хандах урсгалыг сайжруулахад чухал ач холбогдолтой юм. Гэхдээ OpenAI-ийн Sign in with ChatGPT үйлчилгээнээс ялгаатай нь энэхүү нэвтрэх хэрэгсэл нь зөвхөн эрх үүсгэхэд зориулагдсан бөгөөд хэрэглэгчийн багц болон кредитийг гуравдагч талын апптай хуваалцахгүй.",
+   "published": "2026-12-16T18:00:59Z",
+   "added": "2026-12-16T19:00:58Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
  }
 ]
