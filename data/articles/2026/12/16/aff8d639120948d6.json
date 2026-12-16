@@ -1,0 +1,17 @@
+{
+ "id": "aff8d639120948d6",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/macos-local-ai/",
+ "image": "https://images.flaviocopes.com/macos-local-ai/og.jpg?v=9d84cd18",
+ "title": "How to use the local AI models on your Mac with macOS 27",
+ "summary_en": "Use Apple's local model from Shortcuts, the terminal, JavaScript and Swift. I searched screenshots, pulled a booking from a call and compared it with Gemini and GPT.",
+ "title_mn": "macOS 27 дээр Apple-ийн локал AI загварыг терминалаас API key-гүйгээр ашиглах заавар",
+ "summary_mn": "macOS 27 дээр шинэ fm командаар Apple Foundation Models загварт терминалаас асуулт асуух боломжтой болсон. Зохиогч энэ загварыг зурган файлыг тайлбарлаж хайхад ашигласан туршлагаа хуваалцжээ.",
+ "body_mn": "Flavio Copes-ийн туршлагаар macOS 27 дээр шинэ fm команд гарсан бөгөөд энэ нь Apple Foundation Models гэх загварт Mac дээрээс шууд асуулт асуух боломж олгоно. API key шаардахгүй тул локал хөгжүүлэлт, туршилтад тохиромжтой. Жишээлбэл, Италийн “apple” үгийг орчуулах гэх мэт энгийн асуултад хариулт авч болно.\n\nТэрээр 5 дэлгэцийн зургийг тус бүр нэг мөрийн тайлбартай болгож, дараа нь бусад загвараар тайлбаруудаас хайлт хийжээ. Хайлтын үр дүн тайлбарыг өөрчлөхөөс хамаарч дээшлэх, доошлох нь харагдсан. Мөн 20 блог постын таг сонгох туршилтад локал загвар хурдан бөгөөд ихэнх тохиолдолд зохиогчийн сонголттой таарсан гэжээ.\n\nТохиргооны хувьд эхлээд sudo fm license командаар лицензийг зөвшөөрөх шаардлагатай бөгөөд энэ нь нэг удаагийн админ үйлдэл юм. --model system нь on-device загварыг, --model pcc нь Private Cloud Compute-ийг сонгоно. Хэрэв Siri болон системийн хэл таарахгүй бол modelNotReady алдаа гарч болохыг зохиогч анхааруулжээ.\n\nЭнэ нь AI-тай хамт код бичдэг хөгжүүлэгчдэд локал загварыг скрипт, автоматжуулалтад холбох боломжийг харуулж байна. Харин загварын чанар, хязгаарлалтыг өөрийн ажлын даалгаварт тохируулан шалгах нь чухал.",
+ "published": "2026-12-16T11:00:00Z",
+ "added": "2026-12-16T11:30:58Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}
