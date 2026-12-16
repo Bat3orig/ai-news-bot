@@ -658,5 +658,25 @@
    "ai": "gemini:gemini-3.8-flash",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "6b6213e451924084",
+   "subtopic": "ai-devtools",
+   "source": "GitHub Changelog",
+   "source_label": "GitHub Changelog",
+   "url": "https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members/",
+   "image": "https://blog.github.com/changelog-social/improvements.jpg",
+   "title": "Enterprise teams now support up to 15,000 members",
+   "summary_en": "You can now manage access and assign GitHub Copilot seats to larger groups without splitting them across multiple enterprise teams. On GitHub Enterprise Cloud, the default limit has tripled from 5,00…",
+   "title_mn": "GitHub Enterprise багийн гишүүдийн дээд хязгаар 15,000 болж өслөө",
+   "summary_mn": "GitHub Enterprise Cloud дээр багийн гишүүдийн үндсэн хязгаар 5,000-аас 15,000 болж гурав дахин нэмэгдлээ. Ингэснээр том багууд Copilot суудлыг хуваарилахад илүү хялбар болж байна.",
+   "body_mn": "GitHub компани Enterprise Cloud хэрэглэгчдэд зориулсан багийн гишүүдийн болон Copilot суудлын менежментийг хялбарчлах шинэчлэлт хийлээ. Тодруулбал, багийн үндсэн гишүүдийн дээд хязгаар өмнөх 5,000-аас 15,000 болж гурав дахин өссөн бөгөөд ямар нэгэн тусгай зөвшөөрөл шаардахгүйгээр шууд ашиглах боломжтой боллоо. Хөгжүүлэгчид баг бүрийг 1,000 хүртэлх байгууллагад (organizations) хуваарилах боломжтой хэвээр үлджээ.\n\nЭнэхүү өөрчлөлт нь томоохон компаниуд болон аж ахуйн нэгжүүдэд GitHub Copilot болон бусад хөгжүүлэлтийн хэрэгслүүдийг олон багуудад хуваарилах үйл явцыг хялбарчилж байна. Олон жижиг багуудад хуваахын оронд нэгдсэн том баг хэлбэрээр удирдах боломж бүрдсэн нь том хэмжээний инженерчлэлийн багуудад чухал ач холбогдолтой юм.\n\nТүүнчлэн тун удахгүй гарах олон нийтийн урьдчилсан байдлаар (public preview) байгууллагын хуваарилалтыг цөөрүүлж, гишүүдийн тоог илүү өндөр байдлаар тохируулах шинэ сонголт нэмэгдэх юм. GitHub Enterprise Cloud хэрэглэгчид одооноос эхлэн шинэ баг үүсгэх эсвэл гишүүд нэмэх замаар уг боломжийг ашиглаж эхлэх боломжтой.",
+   "published": "2026-12-16T21:24:56Z",
+   "added": "2026-12-16T22:00:59Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 3
+  }
  }
 ]
