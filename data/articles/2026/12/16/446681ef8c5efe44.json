@@ -1,0 +1,17 @@
+{
+ "id": "446681ef8c5efe44",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/harnessagent-v2-durable-execution",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/1WupPNYDKA8bso5mSpK7WD/49bb1518ace3c5f13de162c7655977a5/harness-agent-v2-og.png",
+ "title": "HarnessAgent v2 adds durable execution",
+ "summary_en": "The AI SDK’s HarnessAgent v2 is now available, with native support for durable execution. With a durable backend, runs can recover from crashes and transient errors, and sessions can continue across processes. v2 includes adapters for Claude Code, Codex, fx, OpenCode, and Pi, plus a new AI SDK harness built on a configurable ToolLoopAgent . To enable durability, give the agent a stable id and pass a durable World to the world constructor option. Without world , runs remain non-durable. HarnessAgent v2 uses the lightweight World specification, not the full Workflow SDK. Available…",
+ "title_mn": "Vercel AI SDK-ийн HarnessAgent v2 найдвартай гүйцэтгэлийн дэмжлэгтэй гарлаа",
+ "summary_mn": "Vercel-ийн HarnessAgent v2 хувилбар гарч, тасралтгүй найдвартай ажиллагаа (durable execution), сесс сэргээх боломж болон Claude Code, Codex зэрэг шинэ адапторуудыг нэмлээ.",
+ "body_mn": "Vercel AI SDK-ийн HarnessAgent v2 албан ёсоор гарлаа. Шинэ хувилбарын гол давуу тал нь 'durable execution' буюу системийн алдаа, тасалдлын үед агентын гүйцэтгэлийг алдалгүйгээр процессоос хамааралгүйгээр үргэлжлүүлэх чадвар юм.\n\nЭнэ хувилбарт Claude Code, Codex, fx, OpenCode болон Pi зэрэг агентын орчны адапторууд шинээр багтсан бөгөөд ToolLoopAgent дээр суурилсан шинэ harness загварыг ашиглах боломжтой. Мөн олон процессийн хооронд сессийг удирдах, ажиллаж буй агентыг түр зогсоох эсвэл даалгавар нэмэх уян хатан командууд нэмэгджээ.\n\nАюулгүй байдлын үүднээс хэрэгсэл дуудах зөвшөөрлийн бодлого (builtinToolApprovalPolicy), ажлын орчны баталгаажуулалт болон хөтөч дотор шууд ажиллах дэмжлэг зэргийг багтаасан байна. v1-ээс v2 руу шилжихдээ багцын тохиргоонуудыг шинэчлэх шаардлагатай.",
+ "published": "2026-12-16T07:00:00Z",
+ "added": "2026-12-16T17:30:53Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

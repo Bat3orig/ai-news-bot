@@ -1,0 +1,17 @@
+{
+ "id": "07b6419c5b6db1f5",
+ "subtopic": "gemini",
+ "source": "Google Developers Blog",
+ "source_label": "Google Developers Blog",
+ "url": "https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/",
+ "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/adk-java-2-0-social-share.2e16d0ba.fill-1200x600.png",
+ "title": "Announcing ADK for Java 2.0: Graph-Based Workflows for Production JVM Agents",
+ "summary_en": "Agent Development Kit (ADK) for Java 2.0 brings graph-based workflow orchestration to Java with a fluent builder DSL, strongly typed function and tool nodes, ClassifierNode routing, declarative retries, and human-in-the-loop pause and resume. Alongside workflow graphs, the release builds on recent enterprise additions including Spring AI and Spring Boot integration that works both ways (use Spring AI models and tools inside ADK agents, and run ADK agents inside Spring Boot apps), Gemini context caching, MCP and A2A enhancements, and Dev UI workflow graph visualization.",
+ "title_mn": "Google ADK for Java 2.0 гарлаа: Граф суурьтай ажлын урсгал, агент хөгжүүлэлт",
+ "summary_mn": "Google Agent Development Kit (ADK) for Java 2.0 хувилбарыг танилцууллаа. Энэ нь Java 17+ хөгжүүлэгчдэд графт суурилсан найдвартай урсгал, ClassifierNode, parallel fan-out болон Spring AI дэмжлэг санал болгож байна.",
+ "body_mn": "Google-ийн баг Kotlin хувилбарын дараагаар Agent Development Kit (ADK) for Java 2.0 хувилбарыг албан ёсоор цацлаа. Анхны хувилбарт MCP хэрэгслүүд болон multi-agent системийг дэмжиж байсан бол шинэ хувилбараар график бүтцэд суурилсан урсгалуудыг нэвтрүүлж, LLM агентууд болон бизнесийн логикийг бүрэн хянах боломжийг бүрдүүлжээ.\n\nJava 2.0 хувилбар нь ClassifierNode, JoinNode болон зэрэгцээ ажиллах фасетуудыг санал болгож байна. Жишээлбэл, ирсэн хүсэлтийг текстийн шинжилгээгээр бус бүтэцлэгдсэн дүрэм, магадлалын босгоор ангилж, шаардлагатай дэд агент эсвэл функц рүү дамжуулах боломжтой болсон.\n\nМөн SINGLE_TURN төлөвтэй дэд агентуудыг нэвтрүүлснээр эцэг агент дэд агентаа төрөлжсөн хэрэгсэл (typed tool) болгон дуудах боломж нээгдлээ. Шинэ хувилбар нь Spring Boot болон Spring AI экосистемтэй бүрэн нийцтэй ажиллахаар зохион байгуулагджээ.",
+ "published": "2026-12-16T17:30:53Z",
+ "added": "2026-12-16T17:30:53Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 5
+}

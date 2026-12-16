@@ -398,5 +398,105 @@
    "ai": "claude:claude-haiku-5-5",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "07b6419c5b6db1f5",
+   "subtopic": "gemini",
+   "source": "Google Developers Blog",
+   "source_label": "Google Developers Blog",
+   "url": "https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/",
+   "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/adk-java-2-0-social-share.2e16d0ba.fill-1200x600.png",
+   "title": "Announcing ADK for Java 2.0: Graph-Based Workflows for Production JVM Agents",
+   "summary_en": "Agent Development Kit (ADK) for Java 2.0 brings graph-based workflow orchestration to Java with a fluent builder DSL, strongly typed function and tool nodes, ClassifierNode routing, declarative retries, and human-in-the-loop pause and resume. Alongside workflow graphs, the release builds on recent enterprise additions including Spring AI and Spring Boot integration that works both ways (use Spring AI models and tools inside ADK agents, and run ADK agents inside Spring Boot apps), Gemini context caching, MCP and A2A enhancements, and Dev UI workflow graph visualization.",
+   "title_mn": "Google ADK for Java 2.0 гарлаа: Граф суурьтай ажлын урсгал, агент хөгжүүлэлт",
+   "summary_mn": "Google Agent Development Kit (ADK) for Java 2.0 хувилбарыг танилцууллаа. Энэ нь Java 17+ хөгжүүлэгчдэд графт суурилсан найдвартай урсгал, ClassifierNode, parallel fan-out болон Spring AI дэмжлэг санал болгож байна.",
+   "body_mn": "Google-ийн баг Kotlin хувилбарын дараагаар Agent Development Kit (ADK) for Java 2.0 хувилбарыг албан ёсоор цацлаа. Анхны хувилбарт MCP хэрэгслүүд болон multi-agent системийг дэмжиж байсан бол шинэ хувилбараар график бүтцэд суурилсан урсгалуудыг нэвтрүүлж, LLM агентууд болон бизнесийн логикийг бүрэн хянах боломжийг бүрдүүлжээ.\n\nJava 2.0 хувилбар нь ClassifierNode, JoinNode болон зэрэгцээ ажиллах фасетуудыг санал болгож байна. Жишээлбэл, ирсэн хүсэлтийг текстийн шинжилгээгээр бус бүтэцлэгдсэн дүрэм, магадлалын босгоор ангилж, шаардлагатай дэд агент эсвэл функц рүү дамжуулах боломжтой болсон.\n\nМөн SINGLE_TURN төлөвтэй дэд агентуудыг нэвтрүүлснээр эцэг агент дэд агентаа төрөлжсөн хэрэгсэл (typed tool) болгон дуудах боломж нээгдлээ. Шинэ хувилбар нь Spring Boot болон Spring AI экосистемтэй бүрэн нийцтэй ажиллахаар зохион байгуулагджээ.",
+   "published": "2026-12-16T17:30:53Z",
+   "added": "2026-12-16T17:30:53Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 5
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "446681ef8c5efe44",
+   "subtopic": "vercel-cloud",
+   "source": "Vercel",
+   "source_label": "Vercel",
+   "url": "https://vercel.com/changelog/harnessagent-v2-durable-execution",
+   "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/1WupPNYDKA8bso5mSpK7WD/49bb1518ace3c5f13de162c7655977a5/harness-agent-v2-og.png",
+   "title": "HarnessAgent v2 adds durable execution",
+   "summary_en": "The AI SDK’s HarnessAgent v2 is now available, with native support for durable execution. With a durable backend, runs can recover from crashes and transient errors, and sessions can continue across processes. v2 includes adapters for Claude Code, Codex, fx, OpenCode, and Pi, plus a new AI SDK harness built on a configurable ToolLoopAgent . To enable durability, give the agent a stable id and pass a durable World to the world constructor option. Without world , runs remain non-durable. HarnessAgent v2 uses the lightweight World specification, not the full Workflow SDK. Available…",
+   "title_mn": "Vercel AI SDK-ийн HarnessAgent v2 найдвартай гүйцэтгэлийн дэмжлэгтэй гарлаа",
+   "summary_mn": "Vercel-ийн HarnessAgent v2 хувилбар гарч, тасралтгүй найдвартай ажиллагаа (durable execution), сесс сэргээх боломж болон Claude Code, Codex зэрэг шинэ адапторуудыг нэмлээ.",
+   "body_mn": "Vercel AI SDK-ийн HarnessAgent v2 албан ёсоор гарлаа. Шинэ хувилбарын гол давуу тал нь 'durable execution' буюу системийн алдаа, тасалдлын үед агентын гүйцэтгэлийг алдалгүйгээр процессоос хамааралгүйгээр үргэлжлүүлэх чадвар юм.\n\nЭнэ хувилбарт Claude Code, Codex, fx, OpenCode болон Pi зэрэг агентын орчны адапторууд шинээр багтсан бөгөөд ToolLoopAgent дээр суурилсан шинэ harness загварыг ашиглах боломжтой. Мөн олон процессийн хооронд сессийг удирдах, ажиллаж буй агентыг түр зогсоох эсвэл даалгавар нэмэх уян хатан командууд нэмэгджээ.\n\nАюулгүй байдлын үүднээс хэрэгсэл дуудах зөвшөөрлийн бодлого (builtinToolApprovalPolicy), ажлын орчны баталгаажуулалт болон хөтөч дотор шууд ажиллах дэмжлэг зэргийг багтаасан байна. v1-ээс v2 руу шилжихдээ багцын тохиргоонуудыг шинэчлэх шаардлагатай.",
+   "published": "2026-12-16T07:00:00Z",
+   "added": "2026-12-16T17:30:53Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "7cbc89274a5de7f8",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "R&D World",
+   "url": "https://www.rdworldonline.com/anthropic-arm-model-hardware-standard-ai-agents/",
+   "image": "https://www.rdworldonline.com/wp-content/uploads/2026/12/03_leica_claude_tracking_ui_07m28s.png",
+   "title": "Anthropic names Arm a leading co-developer of its Model Hardware Standard for AI agents",
+   "summary_en": "Arm is helping take Anthropic's Model Hardware Standard from single devices to networked fleets and low-power chips, widening what AI agents can operate.",
+   "title_mn": "Anthropic болон Arm тоног төхөөрөмж удирдах Model Hardware Standard дээр хамтарна",
+   "summary_mn": "Anthropic компани хиймэл оюун ухааны агентуудад төхөөрөмж удирдах боломж олгодог Model Hardware Standard стандартыг сүлжээний болон бага чадалтай Arm чипүүдэд зориулан хөгжүүлж байна.",
+   "body_mn": "Anthropic компани хиймэл оюун ухааны агентуудад физик болон лабораторийн тоног төхөөрөмжийг аюулгүй удирдах боломж олгодог Model Hardware Standard (MHS) стандартын хамтран хөгжүүлэгчээр Arm компанийг зарлалаа. Энэхүү стандарт нь олон үйлдвэрлэгчийн тоног төхөөрөмж, роботыг нэгдсэн интерфейсээр холбох зорилготой юм.\n\nArm-тай хамтарснаар уг стандартыг дан ганц нэг төхөөрөмж гэлтгүй томоохон сүлжээний төхөөрөмжүүдэд ашиглах, мөн санах ой болон цахилгаан бага зарцуулдаг жижиг чипүүд дээр (жишээлбэл температур мэдрэгч) шууд ажиллуулах боломжтой болжээ.\n\nОдоогоор туршилтын түвшинд байгаа ч уг стандартыг Infineon, NXP Semiconductors, AWS зэрэг салбарын томоохон байгууллагууд дэмжиж байна. Anthropic болон Arm уг стандартыг цаашид нээлттэй эх (open-source) болгон нийт хөгжүүлэгч, үйлдвэрлэгчдэд хүргэхээр төлөвлөж байна.",
+   "published": "2026-12-16T16:11:00Z",
+   "added": "2026-12-16T17:30:53Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "bc49ea63ef2e6feb",
+   "subtopic": "ai-devtools",
+   "source": "GitHub Changelog",
+   "source_label": "GitHub Changelog",
+   "url": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
+   "image": "https://blog.github.com/changelog-social/new-releases.jpg",
+   "title": "MCP Apps in the GitHub Copilot app",
+   "summary_en": "You can now use interactive Model Context Protocol (MCP) Apps in the GitHub Copilot app in public preview.",
+   "title_mn": "GitHub Copilot апп интерактив MCP Apps дэмждэг боллоо",
+   "summary_mn": "GitHub Copilot-д Model Context Protocol (MCP) дээр суурилсан интерактив аппликейшнуудыг ашиглах боломжийг public preview хэлбэрээр танилцууллаа.",
+   "body_mn": "GitHub Copilot аппликейшнд Model Context Protocol (MCP) Apps-ийг интерактив хэлбэрээр ажиллуулах public preview горим нэмэгдлээ. Энэхүү шинэчлэл нь MCP серверээс буцаасан хариуг зөвхөн текстээр бус график, диаграмм, маягт хэлбэрээр харуулах боломжийг олгож байна.\n\nХөгжүүлэгчид уг интерактив харагдацыг чат дотроо шууд ашиглах эсвэл хажуугийн самбарт (side panel) нээж, харилцан яриагаа үргэлжлүүлэнгээ зэрэгцүүлэн харах боломжтой. Жишээлбэл, Datadog MCP холбож хоцролтын график шалгах, эсвэл Excalidraw MCP холбож архитектурын диаграммыг чатаас гаралгүй засах боломжтой болсон.\n\nЭнэ функцийг ашиглахын тулд интерактив апп харуулах боломжтой MCP серверийг Copilot-той холбоход л хангалттай бөгөөд энгийн MCP хэрэгслүүд өмнөх хэвээрээ ажиллана.",
+   "published": "2026-12-16T16:50:08Z",
+   "added": "2026-12-16T17:30:53Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "1c467e8a0fba398e",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/16/sign-in-with-claude-apps-websites-plugins/",
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/sign-in-with-claude-plugins.png?resize=1200,628",
+   "title": "Sign in with Claude launches in beta for 22 plugins",
+   "summary_en": "Sign in with Claude works with 22 plugins, including WordPress.com. Developers can also add the login option to apps and websites.",
+   "title_mn": "Anthropic 'Sign in with Claude' нэвтрэх системийг танилцууллаа",
+   "summary_mn": "Anthropic гаднын залгаасууд болон аппликейшнуудад Claude хаягаар нэвтрэх 'Sign in with Claude' функцийг бета хувилбараар гаргалаа. 22 томоохон үйлчилгээ дэмжиж байна.",
+   "body_mn": "Anthropic компани хэрэглэгчдэд Claude хаягаараа дамжуулан гуравдагч талын апп, платформ болон залгаасуудад (plugins) шууд нэвтрэх боломжийг олгосон 'Sign in with Claude' шийдлээ танилцууллаа.\n\nЭхний ээлжинд тус боломжийг Airtable, WordPress.com, Wix, Zapier зэрэг нийт 22 томоохон залгаас дэмжиж эхэлсэн бөгөөд цаашид HubSpot, Plaud нэмэгдэхээр төлөвлөгджээ. Энэ нь Claude чат дотроосоо өөр платформтой холбогдох үед тухай бүр шинэ хаяг үүсгэх төвөгтэй үйлдлийг хөнгөвчилж байна.\n\nТүүнчлэн хөгжүүлэгчид уг нэвтрэх системийг өөрсдийн бие даасан вэб сайт болон аппликейшнууддаа нэвтрүүлэх боломжтой болсон бөгөөд одоогоор Free, Pro, Team зэрэг бүх төрлийн хэрэглэгчдэд бета хувилбараар нээлттэй байна.",
+   "published": "2026-12-16T16:59:00Z",
+   "added": "2026-12-16T17:30:53Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 4
+  }
  }
 ]
