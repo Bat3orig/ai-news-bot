@@ -318,5 +318,45 @@
    "ai": "claude:claude-haiku-5-5",
    "score": 3
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "ebba7d7b1d91adf3",
+   "subtopic": "gemini",
+   "source": "Google AI Blog",
+   "source_label": "Google AI Blog",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png",
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "summary_en": "Gemini Titanium logo on a metallic blue background",
+   "title_mn": "Google Gemini Titanium кибер хамгаалалтын загварыг танилцууллаа",
+   "summary_mn": "Google шинэ фронтир кибер хамгаалалтын загвар Gemini Titanium-ыг танилцуулж, зөвхөн батлагдсан түншүүдэд Fairwind Beacon түвшингээр нээлттэй болгожээ. Туршилтын үед судлаачид 100 гаруй zero-day эмзэг байдал илрүүлсэн гэв.",
+   "body_mn": "Google DeepMind Gemini Titanium гэдэг кибер хамгаалалтын зориулалттай фронтир загвараа танилцуулав. Google үүнийг аюулгүй байдлын туршилт, эмзэг байдлыг илрүүлэх, засварлах ажилд хамгийн өндөр гүйцэтгэлтэй гэж тодорхойлсон.\n\nЗагвар нь зөвхөн баталгаажсан хамтрагчдад шинэ Fairwind Beacon түвшингээр хүртээмжтэй. Энэ түвшин нь эрсдэлтэй ашиглалтаас сэргийлэхийн тулд илүү хатуу хяналт, нэмэлт шалгалттай. Хүртээмжтэй байгууллагад критик дэд бүтцийн операторууд, холбоотон засгийн газрууд болон red-team судалгааны компаниуд орно.\n\nТуршилтын явцад таван судлаач, судалгааны бүлэг 48 цагийн турш Titanium ашиглан 100 гаруй zero-day эмзэг байдлыг илрүүлж, хариуцлагатай мэдээллэх журмаар илгээжээ. Cloud, аюулгүй байдлын Armadin, CrowdStrike, Palo Alto Networks зэрэг компаниуд загварыг туршсан байна.\n\nХөгжүүлэгчдэд энэ нь шууд API-гаар боломжтой шинэ хэрэгсэл биш ч, кодын аюулгүй байдлын аудит болон засварын ажилд ашиглагдах AI-ийн чиглэлийг харуулж байна.",
+   "published": "2026-12-16T16:00:00Z",
+   "added": "2026-12-16T16:30:54Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "7bdd5a865789eb28",
+   "subtopic": "vibe-coding",
+   "source": "Flavio Copes",
+   "source_label": "Flavio Copes",
+   "url": "https://flaviocopes.com/framework-choice/",
+   "image": "https://images.flaviocopes.com/framework-choice/og.jpg?v=13ec7951",
+   "title": "Why I care a lot less about JavaScript frameworks now",
+   "summary_en": "I once gave my favorite web stack a name. Today I build most of my sites with Astro and I'd have to look at the code to tell you what handles the interactivity.",
+   "title_mn": "Кодлох агентуудтай ажиллахдаа фреймворкийн оронд өгөгдлийн формат, архитектурт анхаарах нь илүү чухал",
+   "summary_mn": "Flavio Copes кодлох агентууд ашиглан вэб төсөл хийхдээ фреймворкийн сонголтод бага анхаардаг болсноо бичжээ. Markdown, өгөгдлийн схем, URL, байршуулалтын бүтэц зэрэг хэцүү солигдох зүйлд илүү анхаарахыг зөвлөжээ.",
+   "body_mn": "Flavio Copes кодлох агентуудыг ашиглан ихэнх төслөө хийдэг болсноороо JavaScript фреймворкийн талаарх сонирхол буурсан гэж бичжээ. Тэрээр Astro-г ихэвчлэн ашигладаг ч өөрийн блогийн хувьд Markdown файлууд болон статик HTML гаралт чухал гэж үзэж байна.\n\nЗөвлөмж нь өгөгдлийн формат, өгөгдлийн сангийн схем, URL-ууд болон байршуулалтын арга зэрэг олон жил хадгалагдах зүйлд анхаарах явдал юм. Товч нь button-ийн төлөвийг React, Alpine эсвэл vanilla JavaScript-ээр хийх нь нэг өдрийн ажил гэж тэрээр үзэж байна.\n\nХөгжүүлэгчдэд практик талаас нь бол кодлох агентад боломжтой, сайн баримтжуулсан, энгийн хэрэгслүүдийг сонгох нь давуу талтай гэсэн санаа чухал. Мэдээний бүтэн текст тасархай тул цаашдын дэлгэрэнгүй зөвлөмжийг эх бичвэрээс шалгах нь зүйтэй.",
+   "published": "2026-12-16T16:00:00Z",
+   "added": "2026-12-16T16:30:54Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
  }
 ]
