@@ -1,0 +1,17 @@
+{
+ "id": "25de6729ade7132f",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/workflow-sdk-adds-concurrency-controls",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/5U9Fw3qZm5es6DcJiQqTeY/1de6db13649ede7ee96711b150e17195/workflow_sdk_concurrency_og.png",
+ "title": "Workflow SDK adds concurrency controls",
+ "summary_en": "The Workflow SDK now lets you limit how many workflow runs access a shared resource at once with experimental_lock() . Runs using the same key wait their turn instead of all hitting the same account or service at once. On Vercel, the limit is shared across workflows within a project and environment. Waiting runs suspend without using compute. By default, a lock allows one holder at a time: Set concurrency to allow multiple holders: On Vercel, concurrency supports values from 1 to 256. await using releases the slot at the end of its block. Slots also free automatically when their lease…",
+ "title_mn": "Workflow SDK дээр experimental_lock() нэмэгдлээ",
+ "summary_mn": "Vercel-ийн Workflow SDK-д experimental_lock() функц нэмэгдэж, нэг нөөцд хандах workflow run-уудын тоог хязгаарлах боломжтой боллоо. Энэ функц workflow 5.11.0 болон түүнээс дээш хувилбарт туршилтын горимд ажиллана. Vercel, Local, Postgres World-д дэмжигдэнэ.",
+ "body_mn": "Vercel-ийн Workflow SDK-д шинэ experimental_lock() функц нэмэгдлээ. Энэ нь нэг нөөц, жишээлбэл нэг Stripe дансанд эсвэл нэг сервис рүү нэгэн зэрэг олон workflow run хандахаас сэргийлж, ижил түлхүүртэй run-ууд ээлжлэн хүлээх замаар ажиллана.\n\nЭнэ функц анхдагчаар нэг л holder-т зөвшөөрдөг. Харин concurrency параметрээр олон holder-т зөвшөөрч болно. Vercel дээр concurrency-ийн утга 1-ээс 256 хүртэл байна. await using синтакс нь блокийн төгсгөлд slot-ыг автоматаар чөлөөлнө. Хугацаа дууссан эсвэл цуцлагдсан run-ийн slot мөн автоматаар чөлөөлөгдөнө.\n\nХугацаа дуусах нь in-flight алхмыг зогсоодоггүй тул lease-ийн хугацааг хамгаалж буй ажлаасаа урт болгож сонгох хэрэгтэй. Доод систем slot.fencingToken-ийг шалгаж, хуучин holder-ийн хуучирсан бичлэгийг татгалзаж болно.\n\nШинэ хувилбарыг npm install workflow@latest командаар суулгана. Хөгжүүлэгчдэд энэ нь нэгэн зэрэг хандалтын асуудлыг SDK-ийн түвшинд шийдэх боломж олгож байна.",
+ "published": "2026-12-15T07:00:00Z",
+ "added": "2026-12-16T01:30:49Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 3
+}
