@@ -1,0 +1,17 @@
+{
+ "id": "1a7df57f8498be67",
+ "subtopic": "ai-devtools",
+ "source": "GitHub Changelog",
+ "source_label": "GitHub Changelog",
+ "url": "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview/",
+ "image": "https://blog.github.com/media/changelog/code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview/weekly-scan-status-social.png",
+ "title": "Weekly scheduled AI scans for repositories",
+ "summary_en": "You can now schedule AI Scan for repositories to run weekly on the default branch, so you can keep scans running without manually starting each one. Weekly scans can be enabled in repository settings…",
+ "title_mn": "GitHub AI Scan репозиторуудыг долоо хоног бүр автоматаар шалгах боломжтой боллоо",
+ "summary_mn": "GitHub нь AI Scan-ийг репозиторуудад долоо хоног бүр автоматаар ажиллуулах боломжийг нэмлээ. Тохиргоог репозиторийн тохиргоо эсвэл REST API-аар хийж болно. Одоогоор public preview хэлбэрээр GitHub Team болон GitHub Enterprise Cloud хэрэглэгчдэд боломжтой.",
+ "body_mn": "GitHub-ийн шинэ функцээр AI Scan for repositories-ийг долоо хоног бүр, сонгосон өдөр, цагт automatically ажиллуулах боломж гарлаа. Репозиторийн администратор болон аюулгүй байдлын менежерүүд үүнийг repository settings-ээс асаах боломжтой. Мөн scheduled_repository_scan параметрийг enabled эсвэл disabled болгож REST API-аар удирдаж болно.\n\nЭхний товлосон скан нь шууд эхлэхгүй байж магадгүй, учир нь скануудыг долоо хоногийн турш тараан явуулдаг. Хэрвээ үр дүнг хурдан харах шаардлагатай бол code scanning alerts хуудаснаас гараар эхлүүлж болно. Гараар эхлүүлсэн скан нь долоо хоногийн товлолыг өөрчлөхгүй. Хэрэв гараар скан явж байхад товлосон скан ирвэл, товлосон скан алгасагдана.\n\nСкан бүр, товлосон эсвэл гараар эхэлсэн аль нь ч байсан, Code Security AI credits болон GitHub-ийн hosted runners дээрх GitHub Actions минут зарцуулна. Хэрэв та жижиг багийн хувьд тогтмол аюулгүй байдлын шалгалт хийхийг хүсвэл энэ нь CI-ийн зардал, цагийг төлөвлөхөд анхаарах зүйл юм.\n\nФункц нь одоогоор GitHub Enterprise Server дээр боломжгүй. Дэлгэрэнгүй мэдээлэл авахыг хүсвэл AI Scan for repositories баримт болон REST API-ийн лавлагааг үзнэ үү.\n\nDevelopers сонирхож болох бусад мэдээ, зөвлөмжүүдийг GitHub-ийн хоёр долоо хоног тутмын newsletter-ээс авах боломжтой.\n\nDisclaimer: Энэ мэдээ нь эх сурвалжийн текст дээр тулгуурласан бөгөөд дэлгэрэнгүй мэдээллийг албан ёсны баримтаас шалгана уу.",
+ "published": "2026-12-16T11:50:25Z",
+ "added": "2026-12-16T12:01:05Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 3
+}
