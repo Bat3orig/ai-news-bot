@@ -1,0 +1,17 @@
+{
+ "id": "e4f3a50b47982720",
+ "subtopic": "ai-devtools",
+ "source": "openai/openai-python",
+ "source_label": "openai/openai-python",
+ "url": "https://github.com/openai/openai-python/releases/tag/v3.71.0",
+ "image": "https://opengraph.githubassets.com/7155b17b0bc076448e954b0b2e33936cb0785c88dbe1be3a46e11a8d2991d8a6/openai/openai-python/releases/tag/v3.71.0",
+ "title": "openai-python v3.71.0",
+ "summary_en": "3.71.0 (2026-12-16) Features api: manage organization webhook endpoints ( #4431 ) ( 4084de6 ) Bug Fixes api: correct model choices in request documentation ( #4428 ) ( d0aebdd ) Chores api: clarify when a transcription update disables turn detection ( #4430 ) ( aa3cbbc )",
+ "title_mn": "openai-python v3.71.0 хувилбар гарлаа",
+ "summary_mn": "OpenAI Python сангийн v3.71.0 хувилбар гарч байгууллагын вебхүү төгсгөлийн цэгүүдийг удирдах боломжтой боллоо.",
+ "body_mn": "OpenAI-ийн албан ёсны Python хөгжүүлэлтийн сан v3.71.0 хувилбартаа шинэ боломж болон алдаа засваруудыг орууллаа. Энэхүү хувилбараар хөгжүүлэгчид байгууллагын вебхүү (webhook) төгсгөлийн цэгүүдийг програмчлалаар удирдах боломжтой болж байна.\n\nҮүнээс гадна хүсэлтийн баримтжуулалт дахь моделийн сонголтуудыг засаж, дуу хоолойг текстад хөрвүүлэх (transcription) шинэчлэлттэй холбоотой заавруудыг илүү тодорхой болгожээ. OpenAI API ашиглан програм хөгжүүлж буй багуудад энэхүү шинэчлэлт нь вебхүү интеграцийн тохиргоог хялбарчлах ач холбогдолтой юм.",
+ "published": "2026-12-16T06:52:09Z",
+ "added": "2026-12-16T07:01:05Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
