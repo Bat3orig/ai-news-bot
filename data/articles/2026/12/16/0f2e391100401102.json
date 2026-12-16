@@ -1,0 +1,17 @@
+{
+ "id": "0f2e391100401102",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/passenger",
+ "image": "https://opengraph.githubassets.com/1/zaneris/passenger",
+ "title": "Free C# IDE with step-back debugging, Hot Reload, and profilers built in",
+ "summary_en": "You've been there: an exception fires deep in a call stack, and you're left staring at the frame, trying to reverse-engineer how you got there. Normally you'd set a breakpoint earlier, rerun, and hope you catch it. Passenger takes a different approach—it records your program as it runs, so you can s... GitHub Repository: https://github.com/zaneris/passenger",
+ "title_mn": "Passenger: C# болон .NET-ийн үнэгүй IDE, step-back debugging болон Hot Reload-тай",
+ "summary_mn": "Passenger нь C# болон .NET-д зориулсан MIT лицензтэй, үнэгүй нээлттэй эхийн IDE юм. Программыг ажиллах явцад бичиж, алдаанаас буцаж алхах боломжтой. Hot Reload, профайлер, DB браузер зэргийг нэг дор агуулна.",
+ "body_mn": "Passenger нь C# болон .NET-д зориулсан нээлттэй эхийн IDE бөгөөд MIT лицензтэй, Windows, macOS, Linux дээр ажиллана. Энэ нь .NET 11 дээр бүтсэн бөгөөд C# 15-ыг дэмжинэ. Ихэнх debugging, профайлинг, hot reload хэрэгслүүдийг IDE-ийн дотор нэг дор өгдөг.\n\nГол онцлог нь step-back debugging юм. Программ ажиллах бүрт бичлэг хийгддэг бөгөөд exception гарсан үед тэр дуудалтаас буцаж алхаж, утгуудыг шалгах боломжтой. Энэ нь breakpoint-ыг урьдчилан тавьж дахин ажиллуулах шаардлагыг багасгана. Hot Reload нь засварыг ажиллаж буй программд шууд оруулдаг.\n\nМөн CPU болон санах ойн профайлинг, flame graph, heap snapshot харьцуулалт, SQLite, PostgreSQL, MySQL, MongoDB, Redis зэрэг олон өгөгдлийн сангийн браузер орсон. Windows Forms, WPF, .NET MAUI, Avalonia зэрэг UI framework-д дизайнер ба visual tree харагдана. Container болон Aspire дэмжлэг бас бий.\n\nТестийн хувьд xUnit, NUnit, MSTest, TUnit болон Godot-ийн GdUnit4 зэргийг ажиллуулж, coverage харуулна. Claude Code, Codex, GitHub Copilot зэрэг MCP-тэй AI agent-ээр удирдах боломжтой гэж заасан.\n\nAккаунт, лицензийн түлхүүр, телеметргүй гэж тодорхой бичсэн. C# хөгжүүлэгчдэд, ялангуяа төлбөртэй IDE-ийн онцлогийг үнэгүйгээр туршихыг хүсэгчдэд сонирхолтой хэрэгсэл юм. Суулгах бол GitHub-аас татна.",
+ "published": "2026-12-16T12:15:43Z",
+ "added": "2026-12-16T14:30:58Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}

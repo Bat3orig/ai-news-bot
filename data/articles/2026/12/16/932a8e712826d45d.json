@@ -1,0 +1,17 @@
+{
+ "id": "932a8e712826d45d",
+ "subtopic": "qwen",
+ "source": "Qwen (Google News)",
+ "source_label": "Pandaily",
+ "url": "https://pandaily.com/alibaba-open-sources-qwenpaw-data-2-0-enterprise-analytics-agent",
+ "image": "https://cms-image.pandaily.com/1/qwenpaw_14844fde17.png",
+ "title": "Alibaba Open-Sources QwenPaw-Data 2.0, an Agentic Data System for Enterprise Analytics",
+ "summary_en": "Alibaba released and open-sourced QwenPaw-Data 2.0, an agentic data system that handles enterprise analysis from clarifying requests to reports and review, under Apache-2.0.",
+ "title_mn": "Alibaba QwenPaw-Data 2.0 нээлттэй эх болгон гаргалаа: корпорацийн дата шинжилгээний agent систем",
+ "summary_mn": "Alibaba QwenPaw-Data 2.0 хэмээх agent-д суурилсан дата шинжилгээний системээ Apache-2.0 лицензтэйгээр нээлттэй эх болгон гаргажээ. Систем хүсэлтийг тодруулахаас эхлээд тайлан бичих хүртэл бүх алхмыг өөрөө гүйцэтгэнэ. Багцууд PyPI-д байрлана.",
+ "body_mn": "Alibaba QwenPaw-Data 2.0 нь корпорацийн өгөгдлийн шинжилгээнд зориулсан agent систем юм. Энэ нь нэг асуултад хариулахаас илүүтэй бүрэн шинжилгээний ажлыг гүйцэтгэдэг: хүсэлтээ тодруулах, метрикийн тодорхойлолтыг баталгаажуулах, төлөвлөх, олон эх сурвалжаас өгөгдөл татах, гажуудлыг илрүүлэх, хэмжээсээр нарийвчлах, шалтгааныг тодорхойлох, тайлан бэлтгэх, үр дүнг шалгах зэрэг алхмуудыг хамруулна.\n\nГазрын зураг дээрх мэдээлэлд дурдсанаар систем Apache-2.0 лицензтэйгээр GitHub дээр нээлттэй байрлаж, 2.0.0 хувилбар нь PyPI-д долоон Python багц хэлбэрээр бэлэн болсон. Хэрэглэгчид QwenPaw аппыг суулгаж, бүртгүүлэхгүйгээр тусдаа браузерийн консол дээр асуулт асуух, шинжилгээний алхмуудыг дагаж, тайлан нээх боломжтой.\n\nСистемийн гол бүрэлдэхүүн хэсгүүд нь DataBridge (семантик суурь ба өгөгдлийн lineage), Skill-Hub (дахин ашиглагдах аргууд), Host (төлөвлөлт ба agent-ийн зохицуулалт), Self-Judge (тусдаа контекстод шалгалт хийх) болон RSI (туршлагаас сайжрах механизм) юм. Төслийн хуудсанд Self-Judge нь алдааг эрт илрүүлэхэд тусална, харин үр дүнг баталгаажуулдаггүй гэж тодорхой заасан байна.\n\nТөслийн тоонуудаар QwenPaw-Data нь UC Berkeley-ийн DataAgentBench-ийн ерөнхий хэсэгт, BIRD-INTERACT-ийн a-Interact-ийн Lite хэсэгт тэргүүлсэн гэж мэдээлсэн. Мөн Alibaba Cloud-ийн MaxCompute Max Agent болон Hologres Agent-ийн суурь технологи болсон бөгөөд 2.0 хувилбарын техникийн тайлан arXiv-д 12-р сарын 13-нд илгээгдсэн байна.\n\nДата инженер болон analytics-ийн хөгжүүлэгчдэд энэ нь нээлттэй эхийн agent-ийн жишээ болж, өөрийн дата платформдоо туршиж үзэх боломжтой юм. Гэхдээ бенчмарк үр дүнг бие даан шалгах хэрэгтэй.",
+ "published": "2026-12-16T02:06:25Z",
+ "added": "2026-12-16T14:30:58Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}

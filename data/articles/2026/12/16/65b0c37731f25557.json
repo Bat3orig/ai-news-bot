@@ -1,0 +1,17 @@
+{
+ "id": "65b0c37731f25557",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/agentops",
+ "image": "https://opengraph.githubassets.com/1/agentops-ai/agentops",
+ "title": "An open-source observability and devtool platform for AI agents",
+ "summary_en": "You've got an agent running in production. It works fine in your notebook, then in the wild it starts calling the wrong tool, looping on the same step, or burning tokens on something you can't quite explain. Debugging that with print statements is a losing game. AgentOps is an open-source observabil... GitHub Repository: https://github.com/agentops-ai/agentops",
+ "title_mn": "AgentOps: AI agent-ийн observability болон devtool платформ",
+ "summary_mn": "AgentOps нь AI agent-ийг prototype-оос production хүртэл хянах, үнэлэх, мониторинг хийх нээлттэй эхийн платформ юм. Python багцаар суулгаж, олон agent framework-тэй интеграц хийдэг. Аппын код нь MIT лицензтэй.",
+ "body_mn": "AgentOps нь AI agent-ийг бүтээх, үнэлэх, хянах зориулалттай нээлттэй эхийн платформ юм. Агент production-д буруу tool дуудах, нэг алхмыг давтах, учрахгүй токен зарцуулах тохиолдолд хэрхэн ажиллаж байгааг харах боломж олгоно. Үндсэн санаа нь агентаа инструмент хийж, платформ нь түүний үйл ажиллагааг харуулах явдал юм.\n\nТөсөл нь PyPI-с суулгах Python багц болон app.agentops.ai хаягтай dashboard-тэй. Баримт бичгийн сайт болон \"Chat with Docs\" хэрэгсэл бас бий. README-д OpenAI Agents SDK, CrewAI, AG2 (AutoGen), LangChain, LlamaIndex, Cohere зэрэг олон framework-тэй интеграц дурдсан байна.\n\nОнцлог нь MIT лицензтэй аппын код нээлттэй байдаг явдал юм. Ихэнх observability хэрэгсэл SDK-г нээлттэй, dashboard-ыг хаалттай байлгадаг. Энэ нь трейсүүдээ хэрхэн боловсруулж байгааг шалгах, өөрийн серверт суулгах, dashboard-ыг өөрчлөх боломжийг олгоно.\n\nМөн MCP сервер байгаа нь агент өөрийн observability өгөгдлөө асуух боломжтойг илтгэнэ. Харин README нь ихэвчлэн badge болон холбоосоор дүүрсэн тул API-ийн дэлгэрэнгүйг баримт бичгээс харах хэрэгтэй.\n\nAgent-ийн хөгжүүлэгчдэд энэ нь тогтмол туршилт, мониторингийг нэг дор хийх боломжтой хэрэгсэл юм. Суулгах бол Python багцаар эхлээрэй.",
+ "published": "2026-12-16T12:14:47Z",
+ "added": "2026-12-16T14:30:58Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}

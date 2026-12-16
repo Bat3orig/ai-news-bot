@@ -238,5 +238,65 @@
    "ai": "claude:claude-haiku-5-5",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "932a8e712826d45d",
+   "subtopic": "qwen",
+   "source": "Qwen (Google News)",
+   "source_label": "Pandaily",
+   "url": "https://pandaily.com/alibaba-open-sources-qwenpaw-data-2-0-enterprise-analytics-agent",
+   "image": "https://cms-image.pandaily.com/1/qwenpaw_14844fde17.png",
+   "title": "Alibaba Open-Sources QwenPaw-Data 2.0, an Agentic Data System for Enterprise Analytics",
+   "summary_en": "Alibaba released and open-sourced QwenPaw-Data 2.0, an agentic data system that handles enterprise analysis from clarifying requests to reports and review, under Apache-2.0.",
+   "title_mn": "Alibaba QwenPaw-Data 2.0 нээлттэй эх болгон гаргалаа: корпорацийн дата шинжилгээний agent систем",
+   "summary_mn": "Alibaba QwenPaw-Data 2.0 хэмээх agent-д суурилсан дата шинжилгээний системээ Apache-2.0 лицензтэйгээр нээлттэй эх болгон гаргажээ. Систем хүсэлтийг тодруулахаас эхлээд тайлан бичих хүртэл бүх алхмыг өөрөө гүйцэтгэнэ. Багцууд PyPI-д байрлана.",
+   "body_mn": "Alibaba QwenPaw-Data 2.0 нь корпорацийн өгөгдлийн шинжилгээнд зориулсан agent систем юм. Энэ нь нэг асуултад хариулахаас илүүтэй бүрэн шинжилгээний ажлыг гүйцэтгэдэг: хүсэлтээ тодруулах, метрикийн тодорхойлолтыг баталгаажуулах, төлөвлөх, олон эх сурвалжаас өгөгдөл татах, гажуудлыг илрүүлэх, хэмжээсээр нарийвчлах, шалтгааныг тодорхойлох, тайлан бэлтгэх, үр дүнг шалгах зэрэг алхмуудыг хамруулна.\n\nГазрын зураг дээрх мэдээлэлд дурдсанаар систем Apache-2.0 лицензтэйгээр GitHub дээр нээлттэй байрлаж, 2.0.0 хувилбар нь PyPI-д долоон Python багц хэлбэрээр бэлэн болсон. Хэрэглэгчид QwenPaw аппыг суулгаж, бүртгүүлэхгүйгээр тусдаа браузерийн консол дээр асуулт асуух, шинжилгээний алхмуудыг дагаж, тайлан нээх боломжтой.\n\nСистемийн гол бүрэлдэхүүн хэсгүүд нь DataBridge (семантик суурь ба өгөгдлийн lineage), Skill-Hub (дахин ашиглагдах аргууд), Host (төлөвлөлт ба agent-ийн зохицуулалт), Self-Judge (тусдаа контекстод шалгалт хийх) болон RSI (туршлагаас сайжрах механизм) юм. Төслийн хуудсанд Self-Judge нь алдааг эрт илрүүлэхэд тусална, харин үр дүнг баталгаажуулдаггүй гэж тодорхой заасан байна.\n\nТөслийн тоонуудаар QwenPaw-Data нь UC Berkeley-ийн DataAgentBench-ийн ерөнхий хэсэгт, BIRD-INTERACT-ийн a-Interact-ийн Lite хэсэгт тэргүүлсэн гэж мэдээлсэн. Мөн Alibaba Cloud-ийн MaxCompute Max Agent болон Hologres Agent-ийн суурь технологи болсон бөгөөд 2.0 хувилбарын техникийн тайлан arXiv-д 12-р сарын 13-нд илгээгдсэн байна.\n\nДата инженер болон analytics-ийн хөгжүүлэгчдэд энэ нь нээлттэй эхийн agent-ийн жишээ болж, өөрийн дата платформдоо туршиж үзэх боломжтой юм. Гэхдээ бенчмарк үр дүнг бие даан шалгах хэрэгтэй.",
+   "published": "2026-12-16T02:06:25Z",
+   "added": "2026-12-16T14:30:58Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "65b0c37731f25557",
+   "subtopic": "gh-oss",
+   "source": "Open Source Projects",
+   "source_label": "Open Source Projects",
+   "url": "https://www.opensourceprojects.dev/post/agentops",
+   "image": "https://opengraph.githubassets.com/1/agentops-ai/agentops",
+   "title": "An open-source observability and devtool platform for AI agents",
+   "summary_en": "You've got an agent running in production. It works fine in your notebook, then in the wild it starts calling the wrong tool, looping on the same step, or burning tokens on something you can't quite explain. Debugging that with print statements is a losing game. AgentOps is an open-source observabil... GitHub Repository: https://github.com/agentops-ai/agentops",
+   "title_mn": "AgentOps: AI agent-ийн observability болон devtool платформ",
+   "summary_mn": "AgentOps нь AI agent-ийг prototype-оос production хүртэл хянах, үнэлэх, мониторинг хийх нээлттэй эхийн платформ юм. Python багцаар суулгаж, олон agent framework-тэй интеграц хийдэг. Аппын код нь MIT лицензтэй.",
+   "body_mn": "AgentOps нь AI agent-ийг бүтээх, үнэлэх, хянах зориулалттай нээлттэй эхийн платформ юм. Агент production-д буруу tool дуудах, нэг алхмыг давтах, учрахгүй токен зарцуулах тохиолдолд хэрхэн ажиллаж байгааг харах боломж олгоно. Үндсэн санаа нь агентаа инструмент хийж, платформ нь түүний үйл ажиллагааг харуулах явдал юм.\n\nТөсөл нь PyPI-с суулгах Python багц болон app.agentops.ai хаягтай dashboard-тэй. Баримт бичгийн сайт болон \"Chat with Docs\" хэрэгсэл бас бий. README-д OpenAI Agents SDK, CrewAI, AG2 (AutoGen), LangChain, LlamaIndex, Cohere зэрэг олон framework-тэй интеграц дурдсан байна.\n\nОнцлог нь MIT лицензтэй аппын код нээлттэй байдаг явдал юм. Ихэнх observability хэрэгсэл SDK-г нээлттэй, dashboard-ыг хаалттай байлгадаг. Энэ нь трейсүүдээ хэрхэн боловсруулж байгааг шалгах, өөрийн серверт суулгах, dashboard-ыг өөрчлөх боломжийг олгоно.\n\nМөн MCP сервер байгаа нь агент өөрийн observability өгөгдлөө асуух боломжтойг илтгэнэ. Харин README нь ихэвчлэн badge болон холбоосоор дүүрсэн тул API-ийн дэлгэрэнгүйг баримт бичгээс харах хэрэгтэй.\n\nAgent-ийн хөгжүүлэгчдэд энэ нь тогтмол туршилт, мониторингийг нэг дор хийх боломжтой хэрэгсэл юм. Суулгах бол Python багцаар эхлээрэй.",
+   "published": "2026-12-16T12:14:47Z",
+   "added": "2026-12-16T14:30:58Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "0f2e391100401102",
+   "subtopic": "gh-oss",
+   "source": "Open Source Projects",
+   "source_label": "Open Source Projects",
+   "url": "https://www.opensourceprojects.dev/post/passenger",
+   "image": "https://opengraph.githubassets.com/1/zaneris/passenger",
+   "title": "Free C# IDE with step-back debugging, Hot Reload, and profilers built in",
+   "summary_en": "You've been there: an exception fires deep in a call stack, and you're left staring at the frame, trying to reverse-engineer how you got there. Normally you'd set a breakpoint earlier, rerun, and hope you catch it. Passenger takes a different approach—it records your program as it runs, so you can s... GitHub Repository: https://github.com/zaneris/passenger",
+   "title_mn": "Passenger: C# болон .NET-ийн үнэгүй IDE, step-back debugging болон Hot Reload-тай",
+   "summary_mn": "Passenger нь C# болон .NET-д зориулсан MIT лицензтэй, үнэгүй нээлттэй эхийн IDE юм. Программыг ажиллах явцад бичиж, алдаанаас буцаж алхах боломжтой. Hot Reload, профайлер, DB браузер зэргийг нэг дор агуулна.",
+   "body_mn": "Passenger нь C# болон .NET-д зориулсан нээлттэй эхийн IDE бөгөөд MIT лицензтэй, Windows, macOS, Linux дээр ажиллана. Энэ нь .NET 11 дээр бүтсэн бөгөөд C# 15-ыг дэмжинэ. Ихэнх debugging, профайлинг, hot reload хэрэгслүүдийг IDE-ийн дотор нэг дор өгдөг.\n\nГол онцлог нь step-back debugging юм. Программ ажиллах бүрт бичлэг хийгддэг бөгөөд exception гарсан үед тэр дуудалтаас буцаж алхаж, утгуудыг шалгах боломжтой. Энэ нь breakpoint-ыг урьдчилан тавьж дахин ажиллуулах шаардлагыг багасгана. Hot Reload нь засварыг ажиллаж буй программд шууд оруулдаг.\n\nМөн CPU болон санах ойн профайлинг, flame graph, heap snapshot харьцуулалт, SQLite, PostgreSQL, MySQL, MongoDB, Redis зэрэг олон өгөгдлийн сангийн браузер орсон. Windows Forms, WPF, .NET MAUI, Avalonia зэрэг UI framework-д дизайнер ба visual tree харагдана. Container болон Aspire дэмжлэг бас бий.\n\nТестийн хувьд xUnit, NUnit, MSTest, TUnit болон Godot-ийн GdUnit4 зэргийг ажиллуулж, coverage харуулна. Claude Code, Codex, GitHub Copilot зэрэг MCP-тэй AI agent-ээр удирдах боломжтой гэж заасан.\n\nAккаунт, лицензийн түлхүүр, телеметргүй гэж тодорхой бичсэн. C# хөгжүүлэгчдэд, ялангуяа төлбөртэй IDE-ийн онцлогийг үнэгүйгээр туршихыг хүсэгчдэд сонирхолтой хэрэгсэл юм. Суулгах бол GitHub-аас татна.",
+   "published": "2026-12-16T12:15:43Z",
+   "added": "2026-12-16T14:30:58Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
  }
 ]
