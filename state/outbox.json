@@ -718,5 +718,25 @@
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "34dcd04415c41673",
+   "subtopic": "anthropic",
+   "source": "Hacker News",
+   "source_label": "Hacker News",
+   "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+   "image": "",
+   "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+   "summary_en": "Article URL: https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html Comments URL: https://news.ycombinator.com/item?id=50924467 Points: 107 # Comments: 50",
+   "title_mn": "Claude Code ашиглан Alpöge–Anon–Claude баталгаануудыг шалгав",
+   "summary_mn": "MIT-ийн судлаач Andrew Sutherland Claude Code хэрэгслийг ашиглан Alpöge–Anonymous–Claude Lean баталгаануудын нэмэлт теоремуудыг амжилттай шалгалаа.",
+   "body_mn": "MIT-ийн эрдэмтэн Andrew Sutherland Alpöge–Anonymous–Claude баталгаануудын хүрээнд Lean хэл дээрх баталгаануудыг Claude Code ашиглан нарийвчлан шалгаж дуусгажээ. Энэхүү шалгалтаар нийт 62 теоремыг хамруулсан бөгөөд үүнд олон нийтэд зарлагдаагүй байсан нэмэлт теоремууд болон Artin L-функцүүдийн нөхцөлт хэлбэрүүд багтаж байна.\n\nШалгалтын явцад бүх кодууд Mathlib болон бусад шаардлагатай санд амжилттай нийцэж, Lean-ийн стандарт аксиомуудыг зөрчөөгүй болох нь тогтоогджээ. Тус төслийн баталгаажуулалтын үр дүн болон логийн файл нь хөгжүүлэгчид болон судлаачдад математикийн автоматжуулсан баталгаажуулалтад AI хэрхэн тусалж байгааг харуулсан чухал жишээ болж байна.",
+   "published": "2026-12-16T19:15:05Z",
+   "added": "2026-12-16T22:50:28Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 3
+  }
  }
 ]
