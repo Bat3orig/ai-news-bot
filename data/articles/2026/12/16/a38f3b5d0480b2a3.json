@@ -1,0 +1,17 @@
+{
+ "id": "a38f3b5d0480b2a3",
+ "subtopic": "ai-devtools",
+ "source": "GitHub Changelog",
+ "source_label": "GitHub Changelog",
+ "url": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/",
+ "image": "https://blog.github.com/changelog-social/new-releases.jpg",
+ "title": "On-demand secret scanning expands to VS Code Chat",
+ "summary_en": "On-demand secret scanning now extends to VS Code Chat’s Copilot harness sessions, alongside existing support in Copilot CLI, the Copilot app, and supported Copilot SDK integrations. It remains opt-in…",
+ "title_mn": "VS Code Chat дахь Copilot хуралдаанд нууц үг илрүүлэх функц нэмэгдлээ",
+ "summary_mn": "GitHub Copilot-ын VS Code Chat дахь хуралдаануудад хүсэлтээр нууц үг илрүүлэх боломж нэмэгдлээ. 2027 оны 1 дүгээр сарын 29 хүртэл сонголттой ажиллах бөгөөд дараа нь автоматаар ажиллана.",
+ "body_mn": "GitHub Copilot ашиглан VS Code Chat доторх хуралдаануудад он-лайн горимоор нууц үг, креденциал илрүүлэх боломж өргөжиж эхэлснийг GitHub зарлалаа. Энэхүү функц нь Copilot CLI, Copilot app болон дэмжигдсэн SDK интеграциуд дээр өмнө нь ажилладаг байсан бөгөөд одоо VS Code 1.149 нийтийн урьдчилсан хувилбарт нэвтэрч байна.\n\nХөгжүүлэгчид тохиргоон дээрээ чатын тусгай кодыг идэвхжүүлснээр /security-review командын тусламжтайгаар тодорхой форматгүй нууц үг, түлхүүрүүдийг илрүүлэх боломжтой болно. Уг функц нь 2027 оны 1 дүгээр сарын 29 хүртэл зөвхөн хүссэн үедээ идэвхжүүлдэг байх бөгөөд үүнээс хойш дээрх бүх сувгуудад автоматаар ажиллаж эхлэх юм.\n\nЭнэхүү аюулгүй байдлын шалгалт нь репозиторын түүхийг биш харин зөвхөн хянуулж буй өөрчлөлтүүдийг шалгадаг бөгөөд Secret Protection AI Credits ашиглана. Lite хэлбэрийн шалгалтуудад энэхүү нууц үг илрүүлэх хэсэг хамаарахгүй бөгөөд хөгжүүлэгчид кодын аюулгүй байдлаа илүү хялбар хянах боломжтой болж байна.",
+ "published": "2026-12-16T02:12:13Z",
+ "added": "2026-12-16T02:30:51Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
