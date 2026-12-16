@@ -738,5 +738,25 @@
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 3
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "12dfd332f427e38f",
+   "subtopic": "vercel-cloud",
+   "source": "Vercel",
+   "source_label": "Vercel",
+   "url": "https://vercel.com/changelog/ecdsa-p-384-is-now-the-default-for-tls-certificates-on-vercel",
+   "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/1ALCzKJfSczJ9AnnOyevPd/6bc35b0910fd805ddb712fa2c65f9395/tls-ecdsa-p384-on-vercel-og.png",
+   "title": "ECDSA P-384 is now the default for TLS certificates on Vercel",
+   "summary_en": "We now use ECDSA P-384 signing keys by default when issuing and renewing TLS certificates for custom domains on Vercel. This move from RSA-2048 to P-384 is part of our response to the NSA’s guidance on post-quantum cryptography . Browsers use these certificates to verify your site’s identity during the TLS handshake. P-384 raises your certificate key’s classical security strength from 112 to 192 bits , making the signature harder to forge. Getting started To see whether your site already uses P-384, check the public key in your browser’s certificate viewer. You can also run this command in…",
+   "title_mn": "Vercel шинэ TLS сертификатууддаа анхдагчаар ECDSA P-384 ашиглаж эхэллээ",
+   "summary_mn": "Vercel платформ дээрх домэйнуудын TLS сертификатыг олгох болон шинэчлэхэд өмнөх RSA-2048 түлхүүрийн оронд ECDSA P-384-ийг анхдагч болгов. Энэ нь аюулгүй байдлын түвшинг 112-оос 192 бит болгон нэмэгдүүлж байна.",
+   "body_mn": "Vercel дээр холбогдсон домэйнуудын TLS сертификат шинээр авах болон хугацаа сунгахад ашиглагддаг анхдагч түлхүүрийн форматыг ECDSA P-384 болгож шинэчиллээ. Өмнө нь ашиглагдаж байсан RSA-2048 стандартыг сольсон энэхүү өөрчлөлт нь NSA-аас гаргасан пост-квант криптографын зөвлөмжийн дагуу хийгдсэн бөгөөд аюулгүй байдлын хүчин чадлыг 112-оос 192 бит болгон өсгөж байна.\n\nЭнэхүү шинэчлэл нь 2026 оны 12-р сарын 4-нөөс эхлэн бүх шинэ болон шинэчлэгдэж буй сертификатуудад үйлчилж эхэлсэн. Хэрэглэгчдийн хувьд ямар нэг тохиргоо гараар хийх шаардлагагүй бөгөөд одоогийн RSA сертификатууд хугацаа дуусахаас 14-30 хоногийн өмнө автоматаар шинэчлэгдэх үед P-384 рүү шилжинэ.\n\nVercel-ийн мэдээлснээр платформд холбогдож буй нийт төхөөрөмжүүдийн 99.99 гаруй хувь нь ECDSA P-384-ийг дэмждэг тул хэрэглэгчдэд ямар нэг нийцлийн асуудал үүсэхгүй. Харин зайлшгүй RSA эсвэл өөр төрлийн муруй бүхий сертификат шаардлагатай Enterprise хэрэглэгчид өөрсдийн сертификатыг гараар байршуулах боломжтой хэвээр байна.",
+   "published": "2026-12-16T00:00:00Z",
+   "added": "2026-12-16T23:30:50Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 3
+  }
  }
 ]
