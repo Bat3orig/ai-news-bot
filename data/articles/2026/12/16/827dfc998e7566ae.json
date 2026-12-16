@@ -1,0 +1,17 @@
+{
+ "id": "827dfc998e7566ae",
+ "subtopic": "ai-devtools",
+ "source": "Hacker News",
+ "source_label": "Hacker News",
+ "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+ "image": "https://www.requesty.ai/opengraph-image.png",
+ "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+ "summary_en": "Article URL: https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark Comments URL: https://news.ycombinator.com/item?id=50922254 Points: 119 # Comments: 40",
+ "title_mn": "DeepSeek V4.1 Flash 1214 кодын бенчмарк дээр Claude Sonnet 5.5-тай адил дөрөвдүгээр байрт орлоо",
+ "summary_mn": "Requesty Coding Benchmark дээр DeepSeek V4.1 Flash 1214 129 даалгавраас 113-ыг шийдэж 87.6%-ийн үр дүнтэй болсон байна. Нэг шийдэгдсэн даалгаврын өртөг ойролцоогоор 0.13 доллар бөгөөд энэ нь дээрээс орших загваруудаас хэдэн дахин хямд юм.",
+ "body_mn": "Requesty Coding Benchmark дээр DeepSeek V4.1 Flash 1214 129 даалгавраас 113-ыг шийдэж, 87.6%-ийн үр дүнтэй болсон байна. Энэ нь 36 загварын жагсаалтад Claude Sonnet 5.5 болон GPT-6 Astra-тай адил дөрөвдүгээр байр юм. Бүх ажиллуулалтын нийт зардал 14.86 доллар байсан бол нэг шийдэгдсэн даалгаврын өртөг ойролцоогоор 0.13 доллар.\n\nБенчмарк нь Requesty-ийн Go backend-ийн жинхэнэ өөрчлөлтүүд дээр суурилсан бөгөөд загвар нь хүлээн авдаггүй нуугдмал тестүүдээр шалгагдана. Даалгаврууд хүндрэлээр нь ангилагдсан ба бүх загвар ижил agent harness, ижил хэрэгслээр ажиллажээ.\n\nӨмнөх хувилбар 1017-тай харьцуулахад 1214 илүү олон даалгаврыг шийдэж, ялангуяа хүнд, олон файлын өөрчлөлтүүд дээр сайжирсан байна. Мөн шийдэлд хүрэхэд цөөн эргэлт шаарддаг бөгөөд гаралтын хурд секундэд медиан 261 токен байжээ. Харин 1017-д энэ нь 162 байсан.\n\nХөгжүүлэгчдэд энэ нь ач холбогдолтой, учир нь агентын кодын даалгавруудыг хямд өртгөөр ажиллуулах боломж нэмэгдэж байна. Гэхдээ энэ бол нэг бенчмаркийн үр дүн тул өөрийн ажлын ачаалалд тохируулан туршиж үзэх нь зүйтэй.",
+ "published": "2026-12-16T16:53:55Z",
+ "added": "2026-12-16T19:30:57Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}
