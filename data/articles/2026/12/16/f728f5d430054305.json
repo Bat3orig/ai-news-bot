@@ -1,0 +1,17 @@
+{
+ "id": "f728f5d430054305",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/imrad",
+ "image": "https://opengraph.githubassets.com/1/tpecholt/imrad",
+ "title": "A GUI builder for ImGui that parses and regenerates your C++ code",
+ "summary_en": "If you've ever built a nontrivial UI with ImGui, you know the drill: you sketch a dialog in your head, then spend an afternoon nudging `SameLine()` calls and `SetNextItemWidth()` values until it looks right. Then the designer changes their mind, and you do it all over again. ImRAD is a GUI builder f... GitHub Repository: https://github.com/tpecholt/imrad",
+ "title_mn": "ImRAD: C++ код үүсгэж, уншиж чадах ImGui GUI бүтээгч",
+ "summary_mn": "ImRAD нь ImGui хэрэглэгчийн интерфэйсийг визуал байдлаар бүтээж, C++ код үүсгэх болон уг кодыг буцааж унших чадвартай визуаль засварлагч юм.",
+ "body_mn": "ImRAD нь Dear ImGui сан ашиглан хэрэглэгчийн интерфэйс бүтээдэг хөгжүүлэгчдэд зориулсан визуаль GUI бүтээгч юм. Энэ нь цонх, виджетүүдийг чирж тавин загварчлах боломжийг олгохоос гадна уг дизайныг шууд C++ код болгон хөрвүүлдэг.\n\nГол онцлог нь хоёр талын хөрвүүлэлт буюу round-trip чадвар юм. ImRAD нь өөрийн үүсгэсэн C++ кодыг буцааж уншиж чаддаг тул код дээрээ гараар өөрчлөлт оруулах эсвэл UI загвараа дахин шинэчлэхэд код эвдрэхгүйгээр ажиллах боломжтой.\n\nWindows, Linux, macOS болон Android платформ дээр ажиллах ба GLFW интеграци, дата холболт (data binding), болон ImGui-д байдаггүй блок байрлал (box layout) зэрэг нэмэлт боломжуудыг агуулсан. ImGui ашиглан тоглоом эсвэл desktop програм хөгжүүлдэг хөгжүүлэгчдийн ажлыг хөнгөвчлөх хэрэгсэл юм.",
+ "published": "2026-12-16T01:53:34Z",
+ "added": "2026-12-16T03:00:58Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

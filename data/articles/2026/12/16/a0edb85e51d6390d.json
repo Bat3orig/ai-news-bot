@@ -1,0 +1,17 @@
+{
+ "id": "a0edb85e51d6390d",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/aisoc",
+ "image": "https://opengraph.githubassets.com/1/beenuar/aisoc",
+ "title": "A self-hostable SOC where every AI agent's reasoning is recorded",
+ "summary_en": "You've probably seen the pitch by now: AI agents that triage your security alerts for you. The obvious question is whether you can trust a model's verdict when you can't see the reasoning behind it. AiSOC is a self-hostable security operations center built around that question. It ingests your telem... GitHub Repository: https://github.com/beenuar/aisoc",
+ "title_mn": "AiSOC: AI агентуудын шийдвэрийн үндэслэлийг бүрэн бүртгэдэг нээлттэй эхийн SOC систем",
+ "summary_mn": "AiSOC нь өөрийн серверт суулгаж болох нээлттэй эхийн аюулгүй байдлын үйл ажиллагааны төв (SOC) юм. AI агентууд тохиолдлыг шалгаж, агент бүрийн prompt болон tool call-уудыг бүртгэдэг. Лицензийн нөхцөл AGPL-3.0.",
+ "body_mn": "AiSOC бол өөрийн дэд бүтцэд суулгаж болох нээлттэй эхийн аюулгүй байдлын үйл ажиллагааны төв юм. Систем нь аюулгүй байдлын хэрэгслүүдээс телеметр оруулж, нормчилж, 7409 дүрмийн сангийн 3027 ажиллах дүрмээр шалгадаг. Илэрсэн зүйлсийг тохиолдол болгон бүлэглэж, AI агент тус бүрийг судалдаг.\n\nГол онцлог нь агентын бүх prompt болон tool call-уудыг бүртгэж, шийдвэрийг аудит хийх боломжтой болгодог явдал юм. Агент хариу арга хэмжээ санал болгоно, харин хэрэгжүүлэхээс өмнө хүн зөвшөөрөх ёстой. Мөн шинэ threat intelligence нь цуглуулсан өмнөх телеметр дээр дахин шалгалт хийдэг.\n\nREADME-д 28 хуудастай техникийн гарын авлага, архитектурын баримт, \"What actually works\" аудит баримт холбогдсон байна. Суулгах заавар болон stack-ийн дэлгэрэнгүйг репозиториос шалгах шаардлагатай. Лиценз нь AGPL-3.0, одоогийн хувилбар 24.4.0.\n\nЭнэ төсөл нь SOC дээр AI-г ашиглахыг хүсч буй боловч \"шийдвэрийг тайлбарлах боломжгүй\" гэсэн асуудалтай тулгардаг багуудад хамаатай. Хэрэв та аюулгүй байдлын үйлчилгээ хөгжүүлж буй бол репозиторио шалгаж, өөрийн орчинд тест хийхийг зөвлөж байна.",
+ "published": "2026-12-16T01:50:40Z",
+ "added": "2026-12-16T03:00:58Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 3
+}

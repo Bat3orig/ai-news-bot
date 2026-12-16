@@ -1,0 +1,17 @@
+{
+ "id": "b83a3dae5309da9a",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/cozyclay",
+ "image": "https://opengraph.githubassets.com/1/had0yun/cozyclay",
+ "title": "Block the shot in 3D first, so the video model follows it",
+ "summary_en": "You've written the prompt. You've described the scene, the lighting, the camera movement, the mood. And the video model still put the wrong person in the wrong place, or cut two seconds too late, or turned your carefully worded camera move into something that resembles a security camera falling down... GitHub Repository: https://github.com/had0yun/cozyclay",
+ "title_mn": "CozyClay: AI видео загварт зориулсан 3D өмнөх тохиргооны хэрэгсэл",
+ "summary_mn": "CozyClay нь AI видео загваруудад зориулж кадр, хөдөлгөөн, байрлалыг 3 хэмжээст орчинд урьдчилан төлөвлөх нээлттэй эх сурвалжтай хэрэгсэл юм.",
+ "body_mn": "CozyClay нь хиймэл оюун ухааны видео үүсгэх загваруудад зориулсан нээлттэй эх сурвалжтай previs (урьдчилан төлөвлөх) хэрэгсэл юм. Видео загварууд текстэн сануулгыг буруу ойлгох эсвэл хүссэн үр дүнг гаргахгүй байх асуудлыг шийдэхийн тулд камераа шилжүүлэх, объект байрлуулах зэрэг ажлыг 3D орчинд эхлээд хийх боломжийг олгодог.\n\nЭнэхүү хэрэгсэл нь тайз засах, хөдөлгөөн оруулах, зураг авалт болон экспортлох гэсэн үе шатуудаар ажилладаг. Хөгжүүлэгч эсвэл бүтээгч агент руу хүссэн зүйлээ хэлж эсвэл өөрөө блокуудыг байрлуулан камерын өнцгийг тохируулаад лавлах видео болон сануулгыг экспортлох боломжтой.\n\nТөсөл нь Node.js орчинд ажилладаг бөгөөд npm дамжуулан суулгаж болно. AI видео үүсгэх явц дахь зардлыг бууруулах, хүссэн кадр болон хөдөлгөөнөө нарийвчлалтайгаар хянах зорилготой хөгжүүлэгчдэд зориулагдсан бүтээгдэхүүн юм.",
+ "published": "2026-12-16T01:52:10Z",
+ "added": "2026-12-16T03:00:58Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

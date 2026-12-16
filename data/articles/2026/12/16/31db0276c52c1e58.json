@@ -1,0 +1,17 @@
+{
+ "id": "31db0276c52c1e58",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/kops",
+ "image": "https://opengraph.githubassets.com/1/kubernetes/kops",
+ "title": "kops is basically kubectl for clusters—it provisions the cloud infrastructure too",
+ "summary_en": "Standing up a production-grade Kubernetes cluster is rarely the fun part of your week. You've got cloud infrastructure to provision, nodes to configure, and a whole lifecycle of upgrades and maintenance ahead of you—and that's before you've even touched a manifest. kops (short for Kubernetes Operati... GitHub Repository: https://github.com/kubernetes/kops",
+ "title_mn": "kops: Kubernetes кластер болон түүний cloud инфраstructure-ийг хамт удирдах хэрэгсэл",
+ "summary_mn": "kops нь production-grade, өндөр боломжтой Kubernetes кластер үүсгэх, устгах, шинэчлэх, засварлах хэрэгсэл юм. Cloud инфраструктурыг ч автоматаар бэлтгэдэг. AWS, GCP-д албан ёсоор дэмжигддэг, DigitalOcean, Hetzner, OpenStack бета, Azure альфа түвшинд байна.",
+ "body_mn": "kops (Kubernetes Operations) бол production-grade, өндөр боломжтой Kubernetes кластер үүсгэх, устгах, шинэчлэх, арчлах зориулалттай Go хэл дээр бичигдсэн нээлттэй эхийн хэрэгсэл юм. Зохиогчид үүнийг \"кластеруудад зориулсан kubectl\" гэж тодорхойлдог.\n\nОнцлох зүйл нь kops нь зөвхөн кластерын дотоод объектуудыг удирдахаас гадна VM, сүлжээ зэрэг cloud инфраструктурыг ч бэлтгэдэг. AWS болон GCP албан ёсоор дэмжигддэг бол DigitalOcean, Hetzner, OpenStack бета, Azure альфа түвшинд байна гэж README-д тодорхой заасан.\n\nБүтэн амьдралын мөчлөгийг нэг хэрэгсэлд багтаасан нь ашигтай. Үүсгэх, устгах, шинэчлэх, арчлах гэсэн үндсэн үйлдлүүд нэг дор байна. Долоо хоногт хоёр удаа нийгэмд нээлттэй office hours зохион байгуулдаг.\n\nAWS эсвэл GCP дээр production кластер удирдах хөгжүүлэгчид болон DevOps инженерүүдэд зориулагдсан. Бусад платформ дээр бета, альфа түвшний тул анхаарал хэрэгтэй. Суулгах заавар нь албан ёсны Getting Started баримтаас олдоно. Эх код: github.com/kubernetes/kops.",
+ "published": "2026-12-16T01:55:13Z",
+ "added": "2026-12-16T03:00:58Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 3
+}

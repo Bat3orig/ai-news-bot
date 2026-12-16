@@ -1,0 +1,17 @@
+{
+ "id": "f36e220c264f7c92",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/ddgs",
+ "image": "https://opengraph.githubassets.com/1/deedy5/ddgs",
+ "title": "A metasearch library that aggregates results from multiple web search backends",
+ "summary_en": "You've probably hit this wall before: you need search results inside a script or an agent, and you end up writing the same brittle scraping code against one provider until it breaks. DDGS (short for Dux Distributed Global Search) is a Python metasearch library that takes a different approach — it ag... GitHub Repository: https://github.com/deedy5/ddgs",
+ "title_mn": "ddgs: Олон хайлтын системээс үр дүн цуглуулах Python сан",
+ "summary_mn": "DDGS нь Bing, Google, Wikipedia зэрэг олон вэб хайлтын системээс үр дүн нэгтгэн авах боломжтой Python сан, CLI болон MCP сервер юм.",
+ "body_mn": "DDGS (Dux Distributed Global Search) нь хөгжүүлэгчдэд зориулсан Python metasearch сан бөгөөд олон төрлийн хайлтын системээс үр дүнг нэгдсэн интерфейсээр дамжуулан авах боломжийг олгодог. Энэ нь текст, зураг, видео, мэдээ, ном хайх болон URL-аас контент татах аргуудыг дэмждэг.\n\nУг төсөл нь зөвхөн Python сан хэлбэрээр зогсохгүй, FastAPI дээр суурилсан REST API сервер болон stdio дамжуулалтаар ажилладаг MCP серверийг хамтад нь санал болгодог. Ингэснээр Cursor эсвэл Claude Desktop зэрэг AI туслахуудад хайлтын чадамжийг хялбархан холбож өгөх боломжтой юм.\n\nМөн прокси тохируулах, хугацааны хязгаар тогтоох болон TLS сертификат удирдах боломжууд суурилагдсан байна. Нэг үйлчлүүлэгчээс хамааралгүйгээр программчлагдсан байдлаар вэбээс мэдээлэл хайх шаардлагатай хөгжүүлэгчдэд маш хэрэгтэй хэрэгсэл юм.",
+ "published": "2026-12-16T01:51:40Z",
+ "added": "2026-12-16T03:00:58Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

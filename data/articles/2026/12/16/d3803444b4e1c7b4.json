@@ -1,0 +1,17 @@
+{
+ "id": "d3803444b4e1c7b4",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/rusty-teams",
+ "image": "https://opengraph.githubassets.com/1/danieldaeschle/rusty-teams",
+ "title": "Someone wrote a native Teams client in Rust that runs on all three platforms",
+ "summary_en": "You probably know the feeling: your organization mandates Microsoft Teams, and you spend the day inside what's essentially a browser tab wearing a desktop app costume. It's slow, it eats RAM, and it reminds you that \"native\" has become a marketing word. So what would it take to actually build one? R... GitHub Repository: https://github.com/danieldaeschle/rusty-teams",
+ "title_mn": "Rusty Teams: Rust ба GPUI дээр бичсэн Microsoft Teams-ийн native клиент",
+ "summary_mn": "Rusty Teams нь Windows, Linux, macOS дээр ажилладаг, Rust болон GPUI дээр бичсэн Microsoft Teams-ийн албан бус native клиент юм. Local cache, realtime socket, офлайн хайлт, MCP сервер зэрэг боломжтой. Агентууд мессеж илгээхгүй, зөвхөн санал болгодог.",
+ "body_mn": "Rusty Teams бол Microsoft Teams-ийн browser дээр суурилаагүй, native desktop клиент гэж бичигдсэн нээлттэй эхийн төсөл юм. Rust хэлээр бичигдсэн бөгөөд UI нь GPUI фреймворк дээр суурилна. Зохиогч энэ нь Microsoft-тэй холбоогүй, Teams web APIs-ийг ашигладаг гэдгээ тодорхой заасан.\n\nАпп нь локал cache-ээс эхэлж, дараа нь Teams realtime socket-ээр шууд синк хийдэг. Нууц үгийг апп хадгалдаггүй; Microsoft session нь нэвтрэх browser profile-д, Google Calendar refresh token нь OS keyring-д хадгалагдана. Чат, суваг, ответ, reaction, офлайн full-text хайлт, Ctrl+K switcher зэрэг функц багтсан.\n\nОнцлох зүйл нь MCP сервер бөгөөд анхдагчаар унтраалттай. Тохируулсан үед агентууд таны зөвшөөрсөн чатуудыг уншиж, хариу эсвэл reaction санал болгож чадна. Гэхдээ илгээхийг хүн баталгаажуулах ёстой. Claude Code, Codex CLI, Copilot CLI, VS Code, Cursor-т нэг товчоор тохируулах боломжтой.\n\nХөгжүүлэгчдэд Rust болон GPUI-ийн хослол чат клиентэд ховор бөгөөд архитектурын хувьд сонирхолтой жишээ юм. Харин Teams-ийн гадаад API-д суурилсан тул өөрчлөгдөх эрсдэлтэй. Ашиглахаас өмнө хязгаарлалтаа сайтар шалгах хэрэгтэй.",
+ "published": "2026-12-16T01:54:43Z",
+ "added": "2026-12-16T03:00:58Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 3
+}
