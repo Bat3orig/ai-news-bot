@@ -1,0 +1,17 @@
+{
+ "id": "1161cd67cb4f9074",
+ "subtopic": "ai-devtools",
+ "source": "anthropics/claude-code",
+ "source_label": "anthropics/claude-code",
+ "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+ "image": "https://opengraph.githubassets.com/aa81799c54a57e31be911eb951663baffa12e0ae8b5d98df03d9faa3ca0d1b93/anthropics/claude-code/releases/tag/v2.1.349",
+ "title": "claude-code v2.1.349",
+ "summary_en": "What's changed Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp , and share feedback at https://github.com/anthropics/claude-code/issues Added Claude Platform, a built-in plugin that searches the Claude API docs as you build, on Pro, Max and Ultra in interactive terminal sessions; turn it off in /plugin Added a sign-in prompt when an MCP server or a claude.ai connector asks for authentication during a tool call Added CLAUDE_CODE_WEB_SEARCH_MODEL to choose the model that runs web searches and summarizes the results Fixed…",
+ "title_mn": "claude-code v2.1.349: MCP эвент захиалга болон баримт бичгийн плагин нэмэгдэв",
+ "summary_mn": "Claude Code хэрэгслийн 2.1.349 хувилбарт MCP серверүүдээс эвент хүлээн авах бета боломж болон Claude API баримт бичгийг шууд хайх плагин нэмэгдлээ. Мөн өмнөх хувилбаруудад гарсан хэд хэдэн регресс алдааг засварласан байна.",
+ "body_mn": "Anthropic компани Claude Code хөгжүүлэгчийн хэрэгслийн v2.1.349 хувилбарыг гаргалаа. Энэхүү хувилбараар Pro, Max, Ultra багцын хэрэглэгчдэд Model Context Protocol (MCP) серверүүдээс ирэх эвентүүдийг захиалан хүлээн авах туршилтын бета боломжийг нээж өгсөн байна. Мөн терминал дээр ажиллах зуураа Claude API-ийн баримт бичгээс шууд хайлт хийх Claude Platform нэртэй шинэ суурь плагин нэмэгджээ.\n\nТүүнчлэн MCP сервер эсвэл claude.ai connector нь tool call дуудах үед хэрэглэгчийн нэвтрэлт шаардвал шууд консол дээр нэвтрэх цонх гаргадаг болсон байна. Веб хайлт хийх болон хайлтын үр дүнг нэгтгэн боловсруулах загварыг хөгжүүлэгч өөрөө сонгох боломжтой CLAUDE_CODE_WEB_SEARCH_MODEL орчны хувьсагчийг нэмжээ.\n\nШинэ хувилбарт өмнөх v2.1.347 болон v2.1.348 дээр гарсан хэд хэдэн ноцтой регрессийг зассан байна. Тухайлбал, 10,000-аас дээш тэмдэгттэй Bash командууд heredoc текстээсээ болж блоклогддог байсан алдаа, Amazon Bedrock болон Google Cloud Agent Platform дээр Sonnet хориглогдсон үед хүсэлт унадаг асуудлыг бүрэн шийдвэрлэжээ. Үүнээс гадна сэндбокс горим дахь $PWD замын алдаа болон тасарсан сессийг үргэлжлүүлэх үед команд дахин ажиллах магадлалыг залруулсан байна.",
+ "published": "2026-12-16T18:15:07Z",
+ "added": "2026-12-16T18:30:59Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}
