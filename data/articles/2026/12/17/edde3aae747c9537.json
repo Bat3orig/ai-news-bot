@@ -1,0 +1,17 @@
+{
+ "id": "edde3aae747c9537",
+ "subtopic": "css-web",
+ "source": "Chrome for Developers",
+ "source_label": "Chrome for Developers",
+ "url": "https://developer.chrome.com/blog/new-in-webgpu-157-160?hl=en",
+ "image": "https://developer.chrome.com/static/blog/new-in-webgpu-157-160/image/new-in-webgpu-157-160.png",
+ "title": "What's new in WebGPU (Chrome 157-160)",
+ "summary_en": "64-bit atomic min and max, unsafe features in chrome://gpu, force WebGPU adapter flag, WebGPU opt-out for Android WebView apps, and more.",
+ "title_mn": "Chrome 157-160: WebGPU-д 64-bit atomic min/max, adapter UUID болон stable API шинэчлэлтүүд",
+ "summary_mn": "Chrome 157-160 хувилбаруудад WebGPU-д atomic<vec2u> дээр 64-bit atomicStoreMin/Max хийх боломж нэмэгдлээ. Мөн Dawn-ийн stable API, Vulkan UUID, Android WebView-ийн WebGPU унтраах сонголт орсон.",
+ "body_mn": "WebGPU-ийн шинэ atomic-vec2u-min-max feature нь WGSL дээр 64-bit unsigned integer-ийн atomic minimum болон maximum үйлдэл хийх боломж олгоно. WGSL нь 64-bit integer-ийг шууд дэмждэггүй ч энэ feature-ээр software rasterization-ийн visibility buffer зэрэг алгоритмыг хэрэгжүүлэх боломжтой. Зарим төхөөрөмж 64-bit atomic-ийг бүгдийг нь дэмждэггүй тул зөвхөн min болон max-ийг багтаасан.\n\nWGSL shader-т enable atomic_vec2u_min_max; заавал бичиж, atomicStoreMin() болон atomicStoreMax() функцийг ашиглана. Component 0 нь доод 32 бит, component 1 нь дээд 32 бит байна.\n\nБусад шинэчлэлүүд: chrome://flags дээрх \"Use WebGPU adapter\" тугаар WebGPU-г OpenGL ES backend дээр ажиллуулж, compatibility горимыг туршиж болно. Android WebView-д setWebGraphicsEnabled() шинэ WebSettings арга орсон бөгөөд WebGL-ийг хамт унтраана. Dawn нь stable API-гаа dawn_version.json файлаар тэмдэглэж, allow_experimental_apis тогтмол хувьсагч нэмсэн. Vulkan дээр adapter-ийн device болон driver UUID-г авах боломжтой боллоо.",
+ "published": "2026-12-15T08:00:00Z",
+ "added": "2026-12-17T17:01:09Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}

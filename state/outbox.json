@@ -118,5 +118,65 @@
    "ai": "gemini:gemini-3.8-flash",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "d44ac97a868c63db",
+   "subtopic": "css-web",
+   "source": "Chrome for Developers",
+   "source_label": "Chrome for Developers",
+   "url": "https://developer.chrome.com/blog/debug-extensions-puppeteer-devtools-agents?hl=en",
+   "image": "https://developer.chrome.com/static/blog/debug-extensions-puppeteer-devtools-agents/images/thumbnail.png",
+   "title": "Debug Chrome extensions end to end with Puppeteer and Chrome DevTools for agents",
+   "summary_en": "Use the latest Puppeteer and Chrome DevTools for agents capabilities to trigger extension actions and debug Chrome extensions end to end.",
+   "title_mn": "Chrome өргөтгөлийн toolbar товчлуурын дарălтыг Puppeteer-ээр жинхэнэ хэрэглэгчийн адилаар дуурайлгах боломж гарлаа",
+   "summary_mn": "Chrome DevTools for agents болон Puppeteer одоо өргөтгөлийн toolbar дээрх товчлуурыг хэрэглэгч дарсан мэт дуурайж чадна. Ингэснээр popup болон activeTab-д тулгуурласан туршилтууд бодит байдлыг илүү сайн тусгана.",
+   "body_mn": "Chrome DevTools for agents (CD4A) одоо Chrome өргөтгөлийн toolbar товчлуурыг хэрэглэгч дарсан шиг автоматаар ажиллуулах боломжтой боллоо. Өмнө нь автомат туршилтууд popup-ийн HTML файлыг шинэ таб дээр нээдэг эсвэл chrome.action.openPopup() дуудаж байсан ч хоёр арга нь хэрэглэгчийн дарлагыг бодитоор дуурайдаггүй байв.\n\nЭнэ зөрүү чухал. Хэрэглэгч товчлуур дарахгүй бол Chrome activeTab зөвшөөрөл олгодоггүй, мөн page.goto() дуудсан үед chrome.tabs.query({active: true, currentWindow: true}) нь хэрэглэгчийн хуудасны оронд popup.html-ийг буцаадаг. Тиймээс тест амжилттай болсон ч өргөтгөл хэрэглэгчдэд ажиллахгүй байж болно.\n\nЭнэ асуудлыг шийдэхийн тулд CDP-ийн туршилтын Extensions domain-д хоёр команд нэмсэн. Агент install_extension, trigger_extension_action, reload_extension зэрэг хэрэгслээр өргөтгөлөө суулгаж, туршиж, засах боломжтой. Жишээ болгон CI-ийн build үр дүнг харуулдаг Deploy Status өргөтгөлийг авсан бөгөөд popup нь жагсаалтыг харуулахгүй байсан асуудлыг агент сүлжээний хүсэлт болон консолоос олж засч чадсан.\n\nХэрэгтэй шаардлага: Chrome 149 эсвэл түүнээс дээш, Puppeteer 26.0.0 эсвэл түүнээс дээш хувилбар.",
+   "published": "2026-12-15T08:00:00Z",
+   "added": "2026-12-17T17:01:09Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "edde3aae747c9537",
+   "subtopic": "css-web",
+   "source": "Chrome for Developers",
+   "source_label": "Chrome for Developers",
+   "url": "https://developer.chrome.com/blog/new-in-webgpu-157-160?hl=en",
+   "image": "https://developer.chrome.com/static/blog/new-in-webgpu-157-160/image/new-in-webgpu-157-160.png",
+   "title": "What's new in WebGPU (Chrome 157-160)",
+   "summary_en": "64-bit atomic min and max, unsafe features in chrome://gpu, force WebGPU adapter flag, WebGPU opt-out for Android WebView apps, and more.",
+   "title_mn": "Chrome 157-160: WebGPU-д 64-bit atomic min/max, adapter UUID болон stable API шинэчлэлтүүд",
+   "summary_mn": "Chrome 157-160 хувилбаруудад WebGPU-д atomic<vec2u> дээр 64-bit atomicStoreMin/Max хийх боломж нэмэгдлээ. Мөн Dawn-ийн stable API, Vulkan UUID, Android WebView-ийн WebGPU унтраах сонголт орсон.",
+   "body_mn": "WebGPU-ийн шинэ atomic-vec2u-min-max feature нь WGSL дээр 64-bit unsigned integer-ийн atomic minimum болон maximum үйлдэл хийх боломж олгоно. WGSL нь 64-bit integer-ийг шууд дэмждэггүй ч энэ feature-ээр software rasterization-ийн visibility buffer зэрэг алгоритмыг хэрэгжүүлэх боломжтой. Зарим төхөөрөмж 64-bit atomic-ийг бүгдийг нь дэмждэггүй тул зөвхөн min болон max-ийг багтаасан.\n\nWGSL shader-т enable atomic_vec2u_min_max; заавал бичиж, atomicStoreMin() болон atomicStoreMax() функцийг ашиглана. Component 0 нь доод 32 бит, component 1 нь дээд 32 бит байна.\n\nБусад шинэчлэлүүд: chrome://flags дээрх \"Use WebGPU adapter\" тугаар WebGPU-г OpenGL ES backend дээр ажиллуулж, compatibility горимыг туршиж болно. Android WebView-д setWebGraphicsEnabled() шинэ WebSettings арга орсон бөгөөд WebGL-ийг хамт унтраана. Dawn нь stable API-гаа dawn_version.json файлаар тэмдэглэж, allow_experimental_apis тогтмол хувьсагч нэмсэн. Vulkan дээр adapter-ийн device болон driver UUID-г авах боломжтой боллоо.",
+   "published": "2026-12-15T08:00:00Z",
+   "added": "2026-12-17T17:01:09Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "acc5d5a1c8244778",
+   "subtopic": "css-web",
+   "source": "Chrome for Developers",
+   "source_label": "Chrome for Developers",
+   "url": "https://developer.chrome.com/blog/cws-updates-dec-2026?hl=en",
+   "image": "https://developer.chrome.com/static/blog/cws-updates-dec-2026/image/thumbnail.png",
+   "title": "Chrome Web Store updates: API v2 expansion, dark mode, Editors' choice, and more",
+   "summary_en": "Explore the latest Chrome Web Store updates, including API v2 expansion, Editors' choice, dark mode, privacy changes, and expanded country support.",
+   "title_mn": "Chrome Web Store: API v1-ийг хаах хугацаа, API v2-ийн өргөтгөл, Editors' choice шинэ тэмдэг",
+   "summary_mn": "Chrome Web Store хөгжүүлэгчдэд API v2-ийн шинэ боломжуудыг нэмж, API v1-ийг шатлан хаах хуваарийг зарлалаа. Мөн 139 улс орон нэмэгдэж, Developer Dashboard дээр dark mode гарлаа.",
+   "body_mn": "Chrome Web Store нь хөгжүүлэгчдэд илүү программчилсан хяналт өгөхөөр API v2-ийн шинэ боломжуудыг нэвтрүүлсэн. Мөн legacy API v1-ийг шатлан хаах хугацааны хуваарийг зарлаж, бүх хөгжүүлэгчдийг migration guide-ээр v2 руу шилжихийг уриалж байна.\n\nМэдээллийн нууцлалын хэсэгт Data collection талбарууд болон Privacy Policy URL заавал болно. Шинэчлэлт гарснаас хойш дөрвөн долоо хоногийн шилжилтийн хугацаа өгөгдөх бөгөөд дараа нь эдгээр шаардлага бүх шинэ шинэчлэлтэд хамаарна. Буруу мэдээлэл оруулах нь бодлогын зөрчил бөгөөд хатуу арга хэмжээ авагдаж болно.\n\nFeatured тэмдгийг орлох Editors' choice тэмдэг нэвтэрсэн. Өмнөх шиг өөрөө нэр дэвшүүлэх боломжгүй бөгөөд баг хянаж шинэчилнэ. Хөгжүүлэгчийн бүртгэл 139 нэмэлт улс, нутагт нээгдсэнээр нийт 208 улс, нутаг хүрчээ. Developer Dashboard дээр dark mode нэмэгдсэн нь өдөр тутмын ажлыг хялбарлана.",
+   "published": "2026-12-16T08:00:00Z",
+   "added": "2026-12-17T17:01:09Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
  }
 ]

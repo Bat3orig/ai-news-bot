@@ -1,0 +1,17 @@
+{
+ "id": "d44ac97a868c63db",
+ "subtopic": "css-web",
+ "source": "Chrome for Developers",
+ "source_label": "Chrome for Developers",
+ "url": "https://developer.chrome.com/blog/debug-extensions-puppeteer-devtools-agents?hl=en",
+ "image": "https://developer.chrome.com/static/blog/debug-extensions-puppeteer-devtools-agents/images/thumbnail.png",
+ "title": "Debug Chrome extensions end to end with Puppeteer and Chrome DevTools for agents",
+ "summary_en": "Use the latest Puppeteer and Chrome DevTools for agents capabilities to trigger extension actions and debug Chrome extensions end to end.",
+ "title_mn": "Chrome өргөтгөлийн toolbar товчлуурын дарălтыг Puppeteer-ээр жинхэнэ хэрэглэгчийн адилаар дуурайлгах боломж гарлаа",
+ "summary_mn": "Chrome DevTools for agents болон Puppeteer одоо өргөтгөлийн toolbar дээрх товчлуурыг хэрэглэгч дарсан мэт дуурайж чадна. Ингэснээр popup болон activeTab-д тулгуурласан туршилтууд бодит байдлыг илүү сайн тусгана.",
+ "body_mn": "Chrome DevTools for agents (CD4A) одоо Chrome өргөтгөлийн toolbar товчлуурыг хэрэглэгч дарсан шиг автоматаар ажиллуулах боломжтой боллоо. Өмнө нь автомат туршилтууд popup-ийн HTML файлыг шинэ таб дээр нээдэг эсвэл chrome.action.openPopup() дуудаж байсан ч хоёр арга нь хэрэглэгчийн дарлагыг бодитоор дуурайдаггүй байв.\n\nЭнэ зөрүү чухал. Хэрэглэгч товчлуур дарахгүй бол Chrome activeTab зөвшөөрөл олгодоггүй, мөн page.goto() дуудсан үед chrome.tabs.query({active: true, currentWindow: true}) нь хэрэглэгчийн хуудасны оронд popup.html-ийг буцаадаг. Тиймээс тест амжилттай болсон ч өргөтгөл хэрэглэгчдэд ажиллахгүй байж болно.\n\nЭнэ асуудлыг шийдэхийн тулд CDP-ийн туршилтын Extensions domain-д хоёр команд нэмсэн. Агент install_extension, trigger_extension_action, reload_extension зэрэг хэрэгслээр өргөтгөлөө суулгаж, туршиж, засах боломжтой. Жишээ болгон CI-ийн build үр дүнг харуулдаг Deploy Status өргөтгөлийг авсан бөгөөд popup нь жагсаалтыг харуулахгүй байсан асуудлыг агент сүлжээний хүсэлт болон консолоос олж засч чадсан.\n\nХэрэгтэй шаардлага: Chrome 149 эсвэл түүнээс дээш, Puppeteer 26.0.0 эсвэл түүнээс дээш хувилбар.",
+ "published": "2026-12-15T08:00:00Z",
+ "added": "2026-12-17T17:01:09Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}
