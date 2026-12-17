@@ -2,206 +2,6 @@
  {
   "kind": "article",
   "article": {
-   "id": "07b6419c5b6db1f5",
-   "subtopic": "gemini",
-   "source": "Google Developers Blog",
-   "source_label": "Google Developers Blog",
-   "url": "https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/",
-   "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/adk-java-2-0-social-share.2e16d0ba.fill-1200x600.png",
-   "title": "Announcing ADK for Java 2.0: Graph-Based Workflows for Production JVM Agents",
-   "summary_en": "Agent Development Kit (ADK) for Java 2.0 brings graph-based workflow orchestration to Java with a fluent builder DSL, strongly typed function and tool nodes, ClassifierNode routing, declarative retries, and human-in-the-loop pause and resume. Alongside workflow graphs, the release builds on recent enterprise additions including Spring AI and Spring Boot integration that works both ways (use Spring AI models and tools inside ADK agents, and run ADK agents inside Spring Boot apps), Gemini context caching, MCP and A2A enhancements, and Dev UI workflow graph visualization.",
-   "title_mn": "Google ADK for Java 2.0 гарлаа: Граф суурьтай ажлын урсгал, агент хөгжүүлэлт",
-   "summary_mn": "Google Agent Development Kit (ADK) for Java 2.0 хувилбарыг танилцууллаа. Энэ нь Java 17+ хөгжүүлэгчдэд графт суурилсан найдвартай урсгал, ClassifierNode, parallel fan-out болон Spring AI дэмжлэг санал болгож байна.",
-   "body_mn": "Google-ийн баг Kotlin хувилбарын дараагаар Agent Development Kit (ADK) for Java 2.0 хувилбарыг албан ёсоор цацлаа. Анхны хувилбарт MCP хэрэгслүүд болон multi-agent системийг дэмжиж байсан бол шинэ хувилбараар график бүтцэд суурилсан урсгалуудыг нэвтрүүлж, LLM агентууд болон бизнесийн логикийг бүрэн хянах боломжийг бүрдүүлжээ.\n\nJava 2.0 хувилбар нь ClassifierNode, JoinNode болон зэрэгцээ ажиллах фасетуудыг санал болгож байна. Жишээлбэл, ирсэн хүсэлтийг текстийн шинжилгээгээр бус бүтэцлэгдсэн дүрэм, магадлалын босгоор ангилж, шаардлагатай дэд агент эсвэл функц рүү дамжуулах боломжтой болсон.\n\nМөн SINGLE_TURN төлөвтэй дэд агентуудыг нэвтрүүлснээр эцэг агент дэд агентаа төрөлжсөн хэрэгсэл (typed tool) болгон дуудах боломж нээгдлээ. Шинэ хувилбар нь Spring Boot болон Spring AI экосистемтэй бүрэн нийцтэй ажиллахаар зохион байгуулагджээ.",
-   "published": "2026-12-16T17:30:53Z",
-   "added": "2026-12-16T17:30:53Z",
-   "ai": "gemini:gemini-3.8-flash",
-   "score": 5
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "446681ef8c5efe44",
-   "subtopic": "vercel-cloud",
-   "source": "Vercel",
-   "source_label": "Vercel",
-   "url": "https://vercel.com/changelog/harnessagent-v2-durable-execution",
-   "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/1WupPNYDKA8bso5mSpK7WD/49bb1518ace3c5f13de162c7655977a5/harness-agent-v2-og.png",
-   "title": "HarnessAgent v2 adds durable execution",
-   "summary_en": "The AI SDK’s HarnessAgent v2 is now available, with native support for durable execution. With a durable backend, runs can recover from crashes and transient errors, and sessions can continue across processes. v2 includes adapters for Claude Code, Codex, fx, OpenCode, and Pi, plus a new AI SDK harness built on a configurable ToolLoopAgent . To enable durability, give the agent a stable id and pass a durable World to the world constructor option. Without world , runs remain non-durable. HarnessAgent v2 uses the lightweight World specification, not the full Workflow SDK. Available…",
-   "title_mn": "Vercel AI SDK-ийн HarnessAgent v2 найдвартай гүйцэтгэлийн дэмжлэгтэй гарлаа",
-   "summary_mn": "Vercel-ийн HarnessAgent v2 хувилбар гарч, тасралтгүй найдвартай ажиллагаа (durable execution), сесс сэргээх боломж болон Claude Code, Codex зэрэг шинэ адапторуудыг нэмлээ.",
-   "body_mn": "Vercel AI SDK-ийн HarnessAgent v2 албан ёсоор гарлаа. Шинэ хувилбарын гол давуу тал нь 'durable execution' буюу системийн алдаа, тасалдлын үед агентын гүйцэтгэлийг алдалгүйгээр процессоос хамааралгүйгээр үргэлжлүүлэх чадвар юм.\n\nЭнэ хувилбарт Claude Code, Codex, fx, OpenCode болон Pi зэрэг агентын орчны адапторууд шинээр багтсан бөгөөд ToolLoopAgent дээр суурилсан шинэ harness загварыг ашиглах боломжтой. Мөн олон процессийн хооронд сессийг удирдах, ажиллаж буй агентыг түр зогсоох эсвэл даалгавар нэмэх уян хатан командууд нэмэгджээ.\n\nАюулгүй байдлын үүднээс хэрэгсэл дуудах зөвшөөрлийн бодлого (builtinToolApprovalPolicy), ажлын орчны баталгаажуулалт болон хөтөч дотор шууд ажиллах дэмжлэг зэргийг багтаасан байна. v1-ээс v2 руу шилжихдээ багцын тохиргоонуудыг шинэчлэх шаардлагатай.",
-   "published": "2026-12-16T07:00:00Z",
-   "added": "2026-12-16T17:30:53Z",
-   "ai": "gemini:gemini-3.8-flash",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "7cbc89274a5de7f8",
-   "subtopic": "anthropic",
-   "source": "Anthropic (Google News)",
-   "source_label": "R&D World",
-   "url": "https://www.rdworldonline.com/anthropic-arm-model-hardware-standard-ai-agents/",
-   "image": "https://www.rdworldonline.com/wp-content/uploads/2026/12/03_leica_claude_tracking_ui_07m28s.png",
-   "title": "Anthropic names Arm a leading co-developer of its Model Hardware Standard for AI agents",
-   "summary_en": "Arm is helping take Anthropic's Model Hardware Standard from single devices to networked fleets and low-power chips, widening what AI agents can operate.",
-   "title_mn": "Anthropic болон Arm тоног төхөөрөмж удирдах Model Hardware Standard дээр хамтарна",
-   "summary_mn": "Anthropic компани хиймэл оюун ухааны агентуудад төхөөрөмж удирдах боломж олгодог Model Hardware Standard стандартыг сүлжээний болон бага чадалтай Arm чипүүдэд зориулан хөгжүүлж байна.",
-   "body_mn": "Anthropic компани хиймэл оюун ухааны агентуудад физик болон лабораторийн тоног төхөөрөмжийг аюулгүй удирдах боломж олгодог Model Hardware Standard (MHS) стандартын хамтран хөгжүүлэгчээр Arm компанийг зарлалаа. Энэхүү стандарт нь олон үйлдвэрлэгчийн тоног төхөөрөмж, роботыг нэгдсэн интерфейсээр холбох зорилготой юм.\n\nArm-тай хамтарснаар уг стандартыг дан ганц нэг төхөөрөмж гэлтгүй томоохон сүлжээний төхөөрөмжүүдэд ашиглах, мөн санах ой болон цахилгаан бага зарцуулдаг жижиг чипүүд дээр (жишээлбэл температур мэдрэгч) шууд ажиллуулах боломжтой болжээ.\n\nОдоогоор туршилтын түвшинд байгаа ч уг стандартыг Infineon, NXP Semiconductors, AWS зэрэг салбарын томоохон байгууллагууд дэмжиж байна. Anthropic болон Arm уг стандартыг цаашид нээлттэй эх (open-source) болгон нийт хөгжүүлэгч, үйлдвэрлэгчдэд хүргэхээр төлөвлөж байна.",
-   "published": "2026-12-16T16:11:00Z",
-   "added": "2026-12-16T17:30:53Z",
-   "ai": "gemini:gemini-3.8-flash",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "bc49ea63ef2e6feb",
-   "subtopic": "ai-devtools",
-   "source": "GitHub Changelog",
-   "source_label": "GitHub Changelog",
-   "url": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
-   "image": "https://blog.github.com/changelog-social/new-releases.jpg",
-   "title": "MCP Apps in the GitHub Copilot app",
-   "summary_en": "You can now use interactive Model Context Protocol (MCP) Apps in the GitHub Copilot app in public preview.",
-   "title_mn": "GitHub Copilot апп интерактив MCP Apps дэмждэг боллоо",
-   "summary_mn": "GitHub Copilot-д Model Context Protocol (MCP) дээр суурилсан интерактив аппликейшнуудыг ашиглах боломжийг public preview хэлбэрээр танилцууллаа.",
-   "body_mn": "GitHub Copilot аппликейшнд Model Context Protocol (MCP) Apps-ийг интерактив хэлбэрээр ажиллуулах public preview горим нэмэгдлээ. Энэхүү шинэчлэл нь MCP серверээс буцаасан хариуг зөвхөн текстээр бус график, диаграмм, маягт хэлбэрээр харуулах боломжийг олгож байна.\n\nХөгжүүлэгчид уг интерактив харагдацыг чат дотроо шууд ашиглах эсвэл хажуугийн самбарт (side panel) нээж, харилцан яриагаа үргэлжлүүлэнгээ зэрэгцүүлэн харах боломжтой. Жишээлбэл, Datadog MCP холбож хоцролтын график шалгах, эсвэл Excalidraw MCP холбож архитектурын диаграммыг чатаас гаралгүй засах боломжтой болсон.\n\nЭнэ функцийг ашиглахын тулд интерактив апп харуулах боломжтой MCP серверийг Copilot-той холбоход л хангалттай бөгөөд энгийн MCP хэрэгслүүд өмнөх хэвээрээ ажиллана.",
-   "published": "2026-12-16T16:50:08Z",
-   "added": "2026-12-16T17:30:53Z",
-   "ai": "gemini:gemini-3.8-flash",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "1c467e8a0fba398e",
-   "subtopic": "anthropic",
-   "source": "Anthropic (Google News)",
-   "source_label": "9to5Mac",
-   "url": "https://9to5mac.com/2026/12/16/sign-in-with-claude-apps-websites-plugins/",
-   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/sign-in-with-claude-plugins.png?resize=1200,628",
-   "title": "Sign in with Claude launches in beta for 22 plugins",
-   "summary_en": "Sign in with Claude works with 22 plugins, including WordPress.com. Developers can also add the login option to apps and websites.",
-   "title_mn": "Anthropic 'Sign in with Claude' нэвтрэх системийг танилцууллаа",
-   "summary_mn": "Anthropic гаднын залгаасууд болон аппликейшнуудад Claude хаягаар нэвтрэх 'Sign in with Claude' функцийг бета хувилбараар гаргалаа. 22 томоохон үйлчилгээ дэмжиж байна.",
-   "body_mn": "Anthropic компани хэрэглэгчдэд Claude хаягаараа дамжуулан гуравдагч талын апп, платформ болон залгаасуудад (plugins) шууд нэвтрэх боломжийг олгосон 'Sign in with Claude' шийдлээ танилцууллаа.\n\nЭхний ээлжинд тус боломжийг Airtable, WordPress.com, Wix, Zapier зэрэг нийт 22 томоохон залгаас дэмжиж эхэлсэн бөгөөд цаашид HubSpot, Plaud нэмэгдэхээр төлөвлөгджээ. Энэ нь Claude чат дотроосоо өөр платформтой холбогдох үед тухай бүр шинэ хаяг үүсгэх төвөгтэй үйлдлийг хөнгөвчилж байна.\n\nТүүнчлэн хөгжүүлэгчид уг нэвтрэх системийг өөрсдийн бие даасан вэб сайт болон аппликейшнууддаа нэвтрүүлэх боломжтой болсон бөгөөд одоогоор Free, Pro, Team зэрэг бүх төрлийн хэрэглэгчдэд бета хувилбараар нээлттэй байна.",
-   "published": "2026-12-16T16:59:00Z",
-   "added": "2026-12-16T17:30:53Z",
-   "ai": "gemini:gemini-3.8-flash",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "34c249545b18382e",
-   "subtopic": "ai-devtools",
-   "source": "GitHub Blog",
-   "source_label": "GitHub Blog",
-   "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
-   "image": "https://blog.github.com/media/blog/how-to-use-evals-to-make-github-copilot-more-effective/header.png",
-   "title": "How to use evals to make GitHub Copilot more effective",
-   "summary_en": "This step-by-step guide will help you make and improve the skills you use every day.",
-   "title_mn": "GitHub Copilot Evals ашиглан AI чадвараа сайжруулах нь",
-   "summary_mn": "GitHub Copilot-ын тусламжтайгаар өдөр тутмын давтагддаг ажлуудыг гүйцэтгэх чадвараа eval буюу үнэлгээний аргаар шалгаж, сайжруулах алхамчилсан заавар гарлаа. Хөгжүүлэгчид өөрсдийн ажлын даалгаврыг үнэлгээнд хувиргаж, янз бүрийн загваруудын гүйцэтгэлийг харьцуулах боломжтой болжээ.",
-   "body_mn": "Хөгжүүлэгчид өдөр тутмын давтагддаг ажлуудаа GitHub Copilot-оор хийлгэх үед тухайн үр дүн яг хүссэн хэлбэрээр гарч байгаа эсэхийг шалгах шаардлага гардаг. GitHub Copilot Evals нь энэхүү шалгалтыг автоматжуулж, үр дүнг хүлээгдэж буй утгатай харьцуулах боломжийг олгож байна. Энэхүү заавраар хөгжүүлэгчид өөрийн хийдэг ажлаа сонгож, тодорхой шалгуур үзүүлэлтүүдийг үүсгэн, Copilot Evals Canvas ашиглан шалгах боломжтой юм.\n\nШинэ функцийн тусламжтайгаар хуучин сессүүдээс даалгавар хайх эсвэл тусгай SKILL.md файл үүсгэн тест бичих боломжтой. Энэ нь Copilot-ын гүйцэтгэлийг бодит жишээн дээр суурилан сайжруулах, ямар загвар тухайн ажилд илүү тохирохыг олж мэдэхэд хөгжүүлэгчдэд маш хэрэгтэй хэрэгсэл болж байна.",
-   "published": "2026-12-16T17:31:44Z",
-   "added": "2026-12-16T18:00:54Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "1161cd67cb4f9074",
-   "subtopic": "ai-devtools",
-   "source": "anthropics/claude-code",
-   "source_label": "anthropics/claude-code",
-   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
-   "image": "https://opengraph.githubassets.com/aa81799c54a57e31be911eb951663baffa12e0ae8b5d98df03d9faa3ca0d1b93/anthropics/claude-code/releases/tag/v2.1.349",
-   "title": "claude-code v2.1.349",
-   "summary_en": "What's changed Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp , and share feedback at https://github.com/anthropics/claude-code/issues Added Claude Platform, a built-in plugin that searches the Claude API docs as you build, on Pro, Max and Ultra in interactive terminal sessions; turn it off in /plugin Added a sign-in prompt when an MCP server or a claude.ai connector asks for authentication during a tool call Added CLAUDE_CODE_WEB_SEARCH_MODEL to choose the model that runs web searches and summarizes the results Fixed…",
-   "title_mn": "claude-code v2.1.349: MCP эвент захиалга болон баримт бичгийн плагин нэмэгдэв",
-   "summary_mn": "Claude Code хэрэгслийн 2.1.349 хувилбарт MCP серверүүдээс эвент хүлээн авах бета боломж болон Claude API баримт бичгийг шууд хайх плагин нэмэгдлээ. Мөн өмнөх хувилбаруудад гарсан хэд хэдэн регресс алдааг засварласан байна.",
-   "body_mn": "Anthropic компани Claude Code хөгжүүлэгчийн хэрэгслийн v2.1.349 хувилбарыг гаргалаа. Энэхүү хувилбараар Pro, Max, Ultra багцын хэрэглэгчдэд Model Context Protocol (MCP) серверүүдээс ирэх эвентүүдийг захиалан хүлээн авах туршилтын бета боломжийг нээж өгсөн байна. Мөн терминал дээр ажиллах зуураа Claude API-ийн баримт бичгээс шууд хайлт хийх Claude Platform нэртэй шинэ суурь плагин нэмэгджээ.\n\nТүүнчлэн MCP сервер эсвэл claude.ai connector нь tool call дуудах үед хэрэглэгчийн нэвтрэлт шаардвал шууд консол дээр нэвтрэх цонх гаргадаг болсон байна. Веб хайлт хийх болон хайлтын үр дүнг нэгтгэн боловсруулах загварыг хөгжүүлэгч өөрөө сонгох боломжтой CLAUDE_CODE_WEB_SEARCH_MODEL орчны хувьсагчийг нэмжээ.\n\nШинэ хувилбарт өмнөх v2.1.347 болон v2.1.348 дээр гарсан хэд хэдэн ноцтой регрессийг зассан байна. Тухайлбал, 10,000-аас дээш тэмдэгттэй Bash командууд heredoc текстээсээ болж блоклогддог байсан алдаа, Amazon Bedrock болон Google Cloud Agent Platform дээр Sonnet хориглогдсон үед хүсэлт унадаг асуудлыг бүрэн шийдвэрлэжээ. Үүнээс гадна сэндбокс горим дахь $PWD замын алдаа болон тасарсан сессийг үргэлжлүүлэх үед команд дахин ажиллах магадлалыг залруулсан байна.",
-   "published": "2026-12-16T18:15:07Z",
-   "added": "2026-12-16T18:30:59Z",
-   "ai": "gemini:gemini-3.8-flash",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "0cd7d15303d7328a",
-   "subtopic": "anthropic",
-   "source": "Anthropic (Google News)",
-   "source_label": "The Next Web",
-   "url": "https://thenextweb.com/news/anthropic-sign-in-with-claude-beta-plugins-apps",
-   "image": "https://media.thenextweb.com/2026/11/claude-website-thinking-partner-screen.jpg",
-   "title": "Anthropic launches Sign in with Claude, but it won’t share your plan",
-   "summary_en": "Anthropic’s Sign in with Claude beta lets people sign up for plugins like Airtable and Zapier with their Claude account. It covers login only, not usage.",
-   "title_mn": "Anthropic компанииас Sign in with Claude нэвтрэх боломжийг зарлалаа",
-   "summary_mn": "Anthropic компани хэрэглэгчдэд гадны залгаас болон веб аппуудад Claude дансаараа нэвтрэх боломжийг олгох Sign in with Claude функцийг бета хэлбэрээр гаргалаа. Хөгжүүлэгчид өөрсдийн апп болон веб сайтад энэхүү нэвтрэх сонголтыг Claude Console ашиглан нэмэх боломжтой.",
-   "body_mn": "Anthropic компани хэрэглэгчид болон хөгжүүлэгчдэд зориулсан шинэ боломж болох Sign in with Claude функцийг бета хувилбараар албан ёсоор танилцууллаа. Энэхүү функцийг ашигласнаар хэрэглэгчид Airtable, Zapier, Vercel, Supabase зэрэг дэмжигдсэн залгаасууд болон веб аппуудад тусдаа бүртгэл үүсгэлгүйгээр өөрийн Claude дансаар нэвтрэх боломжтой болж байна.\n\nХөгжүүлэгчид өөрсдийн бүтээж буй апп эсвэл сайтын нэвтрэх хэсэгт Claude ашиглан нэвтрэх сонголтыг суулгах боломжтой бөгөөд үүнийг Claude Console дээр апп үүсгэх замаар тохируулах юм. Одоогоор энэхүү бета хувилбар нь Free, Pro, Max, Ultra болон Team багц хэрэглэгчдэд нээлттэй байгаа ажээ.\n\nЭнэхүү шинэчлэлт нь хэрэглэгчдийн залгаас ашиглах үеийн саад тотгорыг багасгах бөгөөд хөгжүүлэгчдэд бүтээгдэхүүн рүүгээ хандах урсгалыг сайжруулахад чухал ач холбогдолтой юм. Гэхдээ OpenAI-ийн Sign in with ChatGPT үйлчилгээнээс ялгаатай нь энэхүү нэвтрэх хэрэгсэл нь зөвхөн эрх үүсгэхэд зориулагдсан бөгөөд хэрэглэгчийн багц болон кредитийг гуравдагч талын апптай хуваалцахгүй.",
-   "published": "2026-12-16T18:00:59Z",
-   "added": "2026-12-16T19:00:58Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "827dfc998e7566ae",
-   "subtopic": "ai-devtools",
-   "source": "Hacker News",
-   "source_label": "Hacker News",
-   "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
-   "image": "https://www.requesty.ai/opengraph-image.png",
-   "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
-   "summary_en": "Article URL: https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark Comments URL: https://news.ycombinator.com/item?id=50922254 Points: 119 # Comments: 40",
-   "title_mn": "DeepSeek V4.1 Flash 1214 кодын бенчмарк дээр Claude Sonnet 5.5-тай адил дөрөвдүгээр байрт орлоо",
-   "summary_mn": "Requesty Coding Benchmark дээр DeepSeek V4.1 Flash 1214 129 даалгавраас 113-ыг шийдэж 87.6%-ийн үр дүнтэй болсон байна. Нэг шийдэгдсэн даалгаврын өртөг ойролцоогоор 0.13 доллар бөгөөд энэ нь дээрээс орших загваруудаас хэдэн дахин хямд юм.",
-   "body_mn": "Requesty Coding Benchmark дээр DeepSeek V4.1 Flash 1214 129 даалгавраас 113-ыг шийдэж, 87.6%-ийн үр дүнтэй болсон байна. Энэ нь 36 загварын жагсаалтад Claude Sonnet 5.5 болон GPT-6 Astra-тай адил дөрөвдүгээр байр юм. Бүх ажиллуулалтын нийт зардал 14.86 доллар байсан бол нэг шийдэгдсэн даалгаврын өртөг ойролцоогоор 0.13 доллар.\n\nБенчмарк нь Requesty-ийн Go backend-ийн жинхэнэ өөрчлөлтүүд дээр суурилсан бөгөөд загвар нь хүлээн авдаггүй нуугдмал тестүүдээр шалгагдана. Даалгаврууд хүндрэлээр нь ангилагдсан ба бүх загвар ижил agent harness, ижил хэрэгслээр ажиллажээ.\n\nӨмнөх хувилбар 1017-тай харьцуулахад 1214 илүү олон даалгаврыг шийдэж, ялангуяа хүнд, олон файлын өөрчлөлтүүд дээр сайжирсан байна. Мөн шийдэлд хүрэхэд цөөн эргэлт шаарддаг бөгөөд гаралтын хурд секундэд медиан 261 токен байжээ. Харин 1017-д энэ нь 162 байсан.\n\nХөгжүүлэгчдэд энэ нь ач холбогдолтой, учир нь агентын кодын даалгавруудыг хямд өртгөөр ажиллуулах боломж нэмэгдэж байна. Гэхдээ энэ бол нэг бенчмаркийн үр дүн тул өөрийн ажлын ачаалалд тохируулан туршиж үзэх нь зүйтэй.",
-   "published": "2026-12-16T16:53:55Z",
-   "added": "2026-12-16T19:30:57Z",
-   "ai": "claude:claude-haiku-5-5",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "c706dfed28deda2d",
-   "subtopic": "vercel-cloud",
-   "source": "Vercel",
-   "source_label": "Vercel",
-   "url": "https://vercel.com/blog/making-the-web-agent-native-with-webmcp",
-   "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/5QOAF4KJGgLaZj2SgP5f47/2f84f6db897c4db9aa7b1c3b66870f36/image.png",
-   "title": "Making the web agent-native with WebMCP",
-   "summary_en": "WebMCP is a proposed browser API that lets a web page expose its features as tools that AI agents can call directly. Each tool has a name, a natural-language description, and an optional JSON Schema for its inputs and outputs, so an agent calls search , contact_support , or add_to_cart instead of guessing which button to click. As of December 2026, WebMCP is experimental and available through origin trials in Chrome and Edge. What is WebMCP? WebMCP tools run in the active tab's JavaScript runtime, using the visitor's existing session and app state without handing that data to the agent…",
-   "title_mn": "WebMCP: Вэб хуудсыг AI агентуудад зориулсан хэрэгсэл болгох шинэ стандарт",
-   "summary_mn": "Вэб хуудасны үйлдлүүдийг хиймэл оюуны агентуудад шууд дуудах боломж олгодог WebMCP туршилтын API танилцуулагдлаа. Chrome болон Edge хөтөч дээр origin trial байдлаар туршиж эхэлсэн байна.",
-   "body_mn": "WebMCP нь вэб хуудас өөрийн функцуудээ хиймэл оюуны агентуудад зориулсан бүтэцлэгдсэн хэрэгсэл (tools) болгон бүртгүүлэх шинэ хөтчийн API санал юм. Агентууд дэлгэцийн аль нэг товчлуур дээр дарахыг таахын оронд хайлт хийх, сагсанд нэмэх зэрэг үйлдлүүдийг шууд JavaScript түвшинд функц хэлбэрээр дуудаж ажиллуулна.\n\nЭнэхүү стандарт нь тухайн нээлттэй хуудасны JavaScript орчинд, хэрэглэгчийн идэвхтэй сэшн болон күүки дотор шууд ажилладгаараа давуу талтай. Google болон Microsoft-ын инженерүүдийн W3C Web Machine Learning ажлын хэсэгт санал болгосон энэхүү шийдэл нь одоогоор Chrome болон Edge дээр туршилтын origin trial горимоор гарчээ.\n\nShopify-ын хийсэн тестээр WebMCP ашиглахад агентын гүйцэтгэх хугацаа 27.4 секундээс 10.3 секунд болж буурч, зардал 58 хувиар хэмнэгдсэн байна. Уламжлалт DOM унших, дэлгэцийн зураг шинжлэх арга барилыг бодвол дизайнерууд UI өөрчилсөн ч агентын ажиллагаа эвдрэхгүй тогтвортой байх боломж бүрдэж байна.",
-   "published": "2026-12-15T13:00:00Z",
-   "added": "2026-12-16T20:00:56Z",
-   "ai": "gemini:gemini-3.8-flash",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
    "id": "f2fa605e58ec3ccf",
    "subtopic": "gemini",
    "source": "Google DeepMind",
@@ -377,6 +177,46 @@
    "added": "2026-12-17T00:01:07Z",
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "32376f983eb9989b",
+   "subtopic": "anthropic",
+   "source": "Hacker News",
+   "source_label": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50927814",
+   "image": "",
+   "title": "I don't want your goddamn Claude output",
+   "summary_en": "Jesus H Christ the number of people bombarding me with walls of text generated by their Claude is burying me alive. No, the fact that you were able to string together a sentence or two and send it as a prompt does not make you an expert or useful at anything. I don’t want to see your fucking Claude output like you’re some two year-old proudly pointing to your poo poo in the toilet. “Does this make sense?” Fuck off. If you don’t understand what Claude wrote you shouldn’t even be part of the conversation. “Is there anything here we should act on?” Oh you want me to verify your multiple pages…",
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-16T23:28:40Z",
+   "added": "2026-12-17T01:01:04Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "279286ca2a6532da",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZDVPRF9tVkFNMXBoSWluazJEZ1g1V1lTWXR6UEhDY0FaUU9XcFdqd0I1dWxrM3htanBWYks1SlRfNkxsU2RZcGsxbllRT3NFU1otZVNXUGN0a042OUpsOXVZWnhTNFY2VHNEdVBjYXlNR0swbnNsbzdDbTVOVDVDUC0tZC1ZamdKbGJaSmJ6T0xKQXZBc3BrQmFCa1NZcjlodW44?oc=5",
+   "image": "",
+   "title": "Anthropic Faces Backlash as Claude Users Report Sudden Bans: What’s Going On?",
+   "summary_en": "",
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-16T23:48:35Z",
+   "added": "2026-12-17T01:01:04Z",
+   "ai": "",
+   "score": null
   }
  }
 ]
