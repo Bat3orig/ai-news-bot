@@ -1,0 +1,17 @@
+{
+ "id": "1bf31a400008c4c0",
+ "subtopic": "ai-devtools",
+ "source": "GitHub Changelog",
+ "source_label": "GitHub Changelog",
+ "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/",
+ "image": "https://blog.github.com/changelog-social/improvements.jpg",
+ "title": "List GitHub Code Quality findings with the GitHub MCP server",
+ "summary_en": "The GitHub MCP server now includes a list_code_quality_findings tool, so your AI agents can find and triage GitHub Code Quality findings in a repository without you looking up finding numbers first.",
+ "title_mn": "GitHub MCP серверт кодын чанарын асуудлыг жагсаах хэрэгсэл нэмэгдлээ",
+ "summary_mn": "GitHub MCP серверт list_code_quality_findings хэрэгсэл нэмэгдсэнээр AI агентууд кодын чанарын алдааг шууд илрүүлж засах боломжтой боллоо. Үүнийг GitHub Team болон Enterprise Cloud хэрэглэгчид ашиглана.",
+ "body_mn": "GitHub албан ёсны MCP (Model Context Protocol) сервертээ list_code_quality_findings хэмээх шинэ хэрэгслийг нэмснээ зарлалаа. Үүний тусламжтайгаар AI кодинг агентууд репозитор дахь кодын чанарын зөрчил, алдаануудыг дугаараар нь хайх шаардлагагүйгээр шууд шалгаж, засах боломж бүрдэж байна.\n\nХөгжүүлэгчид өөрсдийн AI агентаас нээлттэй кодын чанарын асуудлуудыг нэг дор лавлах, эсвэл хамгийн сүүлийн үеийн алдааг засахыг энгийн ярианы хэлээр шууд даалгах боломжтой. Энэ нь кодын ревью болон статик анализын үр дүнг агенттай автоматаар холбоход ихээхэн дөхөм болгоно.\n\nУг хэрэгслийг идэвхжүүлэхийн тулд GitHub MCP серверийн тохиргоондоо code_quality хэрэгслийн багцыг асаах шаардлагатай. Энэхүү боломж нь GitHub Team болон GitHub Enterprise Cloud хэрэглэгчдэд нээлттэй бөгөөд GitHub Enterprise Server дээр одоогоор дэмжигдэхгүй байна.",
+ "published": "2026-12-17T21:38:38Z",
+ "added": "2026-12-17T22:00:56Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

@@ -438,5 +438,45 @@
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "e15730c4febc8c68",
+   "subtopic": "design-systems",
+   "source": "Figma Blog",
+   "source_label": "Figma Blog",
+   "url": "https://www.figma.com/blog/how-we-built-a-data-ecosystem-for-ai-agents/",
+   "image": "https://cdn.sanity.io/images/599r6htc/regionalized/1b25f8a78689911e6e83babb92fe5d00076a4460-3264x1836.jpg?w=1200&q=70&fit=max&auto=format",
+   "title": "How we built a data ecosystem for AI agents",
+   "summary_en": "Here’s how we surround our agents with context and skills for data science, making them more useful and trustworthy for our team.",
+   "title_mn": "Figma AI агентуудад зориулсан контекст болон ур чадварын Data OS системийг танилцууллаа",
+   "summary_mn": "Figma өөрсдийн дата багт зориулан бизнесийн контекст, туршлага болон ур чадварыг хуваалцдаг Data OS системийг бүтээжээ. Git санд суурилсан уг бүтэц нь AI агентуудад зөв контекст өгч алдаагүй ажиллахад тусалдаг.",
+   "body_mn": "Figma-ийн инженерийн баг дата шинжилгээний бүх шатандаа AI ашиглах явцад контекст дутагдсанаас үүдэж загварууд буруу дүгнэлт хийх нийтлэг асуудалтай тулгарчээ. Бизнесийн нарийн дүрэм, метрикийн тооцоолол, цагийн бүсийн ялгаа зэрэг мэдээлэлгүйгээр хиймэл оюун ухаан таамаглаж хариулдаг нь үр дүнд сөргөөр нөлөөлдөг байв.\n\nҮүнийг шийдэхийн тулд тэд Data OS хэмээх AI агентуудад зориулсан контекст болон ур чадвар удирдах системийг хөгжүүлсэн байна. Data OS нь Git репозитор хэлбэрээр бүтэцлэгдсэн бөгөөд хувийн, багийн болон байгууллагын түвшний лавлахуудад хуваагддаг. Агентууд agents.md файлын зааврын дагуу эхлээд хувийн, дараа нь багийн болон нийт байгууллагын сангаас холбогдох контекстийг шалгаж ажилладаг байна.\n\nДата аналистууд шинэ заавар, дүрэм эсвэл ур чадварыг агентад цээжлүүлэн өөрийн бүх хөгжүүлэлтийн орчинд ашиглах боломжтой. Мөн хувийн контекстийг нийт багт түгээхийн өмнө AI агент автоматаар шалгаж, багийн гишүүн баталгаажуулснаар өгөгдлийн чанарыг өндөр түвшинд хадгалдаг ажээ.",
+   "published": "2026-12-17T21:13:00Z",
+   "added": "2026-12-17T22:00:56Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "1bf31a400008c4c0",
+   "subtopic": "ai-devtools",
+   "source": "GitHub Changelog",
+   "source_label": "GitHub Changelog",
+   "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/",
+   "image": "https://blog.github.com/changelog-social/improvements.jpg",
+   "title": "List GitHub Code Quality findings with the GitHub MCP server",
+   "summary_en": "The GitHub MCP server now includes a list_code_quality_findings tool, so your AI agents can find and triage GitHub Code Quality findings in a repository without you looking up finding numbers first.",
+   "title_mn": "GitHub MCP серверт кодын чанарын асуудлыг жагсаах хэрэгсэл нэмэгдлээ",
+   "summary_mn": "GitHub MCP серверт list_code_quality_findings хэрэгсэл нэмэгдсэнээр AI агентууд кодын чанарын алдааг шууд илрүүлж засах боломжтой боллоо. Үүнийг GitHub Team болон Enterprise Cloud хэрэглэгчид ашиглана.",
+   "body_mn": "GitHub албан ёсны MCP (Model Context Protocol) сервертээ list_code_quality_findings хэмээх шинэ хэрэгслийг нэмснээ зарлалаа. Үүний тусламжтайгаар AI кодинг агентууд репозитор дахь кодын чанарын зөрчил, алдаануудыг дугаараар нь хайх шаардлагагүйгээр шууд шалгаж, засах боломж бүрдэж байна.\n\nХөгжүүлэгчид өөрсдийн AI агентаас нээлттэй кодын чанарын асуудлуудыг нэг дор лавлах, эсвэл хамгийн сүүлийн үеийн алдааг засахыг энгийн ярианы хэлээр шууд даалгах боломжтой. Энэ нь кодын ревью болон статик анализын үр дүнг агенттай автоматаар холбоход ихээхэн дөхөм болгоно.\n\nУг хэрэгслийг идэвхжүүлэхийн тулд GitHub MCP серверийн тохиргоондоо code_quality хэрэгслийн багцыг асаах шаардлагатай. Энэхүү боломж нь GitHub Team болон GitHub Enterprise Cloud хэрэглэгчдэд нээлттэй бөгөөд GitHub Enterprise Server дээр одоогоор дэмжигдэхгүй байна.",
+   "published": "2026-12-17T21:38:38Z",
+   "added": "2026-12-17T22:00:56Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 4
+  }
  }
 ]
