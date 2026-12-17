@@ -178,5 +178,25 @@
    "ai": "claude:claude-haiku-5-5",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "c55ac896ce09b958",
+   "subtopic": "gemini",
+   "source": "Google AI Blog",
+   "source_label": "Google AI Blog",
+   "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__EmbeddingGemma-Biome.width-1300.png",
+   "title": "Introducing EmbeddingGemma for Biomedicine",
+   "summary_en": "EmbeddingGemma for Biomedicine",
+   "title_mn": "Google EmbeddingGemma for Biomedicine нээлттэй эмбеддинг загварыг танилцууллаа",
+   "summary_mn": "Google DeepMind эрүүл мэндийн AI хөгжүүлэгчдэд зориулсан нээлттэй, жингийн хувьд хөнгөн EmbeddingGemma for Biomedicine загварыг гаргалаа. Загвар эмнэлгийн зураг, клиникийн текст болон single-cell өгөгдлийг нэг embedding орон зайд оруулдаг. Өгөгдлөө дотооддоо хадгалан хайлт, RAG хийх боломжтой.",
+   "body_mn": "Google EmbeddingGemma for Biomedicine нь эрүүл мэндийн AI хөгжүүлэгчид болон судлаачдад зориулсан нээлттэй, олон модальт embedding загвар юм. Энэ загвар эмнэлгийн зураг, клиникийн текст болон single-cell генийн илэрхийллийн өгөгдлийг нэг хамтын embedding орон зайд оруулдаг. Ингэснээр хайлт, ангилал, кластер хийх болон agentic хэрэглээг нууцлалтай, локал орчинд хийх боломжтой.\n\nЗагварыг Gemma 4 архитектур дээр суурилсан бөгөөд локал компьютер, эмнэлгийн сервер эсвэл офлайн орчинд ажиллуулж болно. MedGemma 2-тэй хамт ашиглахад on-premises RAG болон agentic RAG урсгалыг бүрдүүлж, хариултыг эх баримттай холбож чадна. Өвчтөний мэдээлэл байгууллагын хязгаараас гарахгүй.\n\nGoogle-ийн мэдээлснээр загвар радиологи, дерматологи, офтальмологи, гистопатологи, клиникийн тэмдэглэл, транскриптомикс зэрэг 33 үндсэн benchmark-ийн 32-д дээд үзүүлэлт үзүүлжээ. Matryoshka Representation Learning ашиглан embedding-ийг 768-аас 512 эсвэл 256 хэмжээс болгон таслах боломжтой бөгөөд вектор индексийн хадгалалтыг 3 дахин хүртэл багасгаж чадна. Энэ нь эрүүл мэндийн өгөгдөл дээр суурилсан апп хөгжүүлэгчдэд шууд хэрэгтэй шинэчлэл юм.\n\nДэлгэрэнгүй үнэлгээ болон аргачлалыг загварын model card дээрээс харж болно.",
+   "published": "2026-12-16T17:00:00Z",
+   "added": "2026-12-17T17:30:49Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 5
+  }
  }
 ]
