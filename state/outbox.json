@@ -478,5 +478,25 @@
    "ai": "gemini:gemini-3.8-flash",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "40de347a1f183841",
+   "subtopic": "vercel-cloud",
+   "source": "Vercel",
+   "source_label": "Vercel",
+   "url": "https://vercel.com/changelog/workflow-sdk-now-supports-unlimited-events-per-run",
+   "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/B33GlmdFLNKVHXFQ6aDXC/db4c950b123d9b82977dfe32a0439c87/workflow-sdk-unlimited-events-og-fixed.png",
+   "title": "Workflow SDK now supports unlimited events per run",
+   "summary_en": "Workflow SDK runs can now opt into the QuickJS runtime , which snapshots and restores run state instead of replaying the full event log. With snapshotting enabled, resumes stay fast as the log grows, and the default 25,000-event limit on Vercel no longer applies. This fits runs that accumulate events without a natural end, like agents and chat sessions that process one message at a time, or workflows that poll in a loop. Why durable execution engines cap event logs Durable execution engines have long limited how much history a single run can accumulate. On the default node:vm runtime, each…",
+   "title_mn": "Vercel Workflow SDK нь ажиллах хугацааны хязгааргүй үйл явдлыг дэмждэг боллоо",
+   "summary_mn": "Vercel Workflow SDK нь QuickJS рунтаймыг сонгох боломжтой болж, бүрэн түүхийг дахин тоглуулахын оронд төлөвийг хадгалж үлддэг боллоо.",
+   "body_mn": "Vercel платформын Workflow SDK нь QuickJS рунтаймыг сонгох боломжтой болсноо зарлалаа. Ингэснээр агентууд болон чат сессүүд шинээр хүсэлт боловсруулах явцдаа хуучин үйл явдлын түүхийг дахин тоглуулах шаардлагагүйгээр төлөвийг snapshot хийж хадгалах боломжтой болж байна.\n\nЭнэхүү шинэчлэлтийн ачаар Vercel дээрх 25,000 үйл явдлын үндсэн хязгаарлалт цуцлагдаж байгаа бөгөөд урт хугацаанд ажилладаг агент болон давталттай workflow-уудын гүйцэтгэл мэдэгдэхүйц сайжирна. Шинэ боломжийг ашиглахын тулд Workflow SDK 5.2.3 эсвэл түүнээс дээш хувилбар руу шинэчлэх шаардлагатай.\n\nХөгжүүлэгчид QuickJS рунтаймыг орчны хувьсагчаар дамжуулан эсвэл start() функц дотор тодорхой зааж өгөх боломжтой. Энэ нь олон үйл явдал хуримтлуулдаг нарийн төвөгтэй систем болон AI агентуудыг Vercel дээр хөгжүүлэхэд илүү уян хатан нөхцөлийг бүрдүүлж өгч байна.",
+   "published": "2026-12-17T20:12:00Z",
+   "added": "2026-12-17T22:31:13Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
  }
 ]
