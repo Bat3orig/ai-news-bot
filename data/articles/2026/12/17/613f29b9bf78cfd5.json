@@ -1,0 +1,17 @@
+{
+ "id": "613f29b9bf78cfd5",
+ "subtopic": "nextjs",
+ "source": "Next.js Blog",
+ "source_label": "Next.js Blog",
+ "url": "https://nextjs.org/blog/deprecating-webpack-support-as-nextjs-moves-to-turbopack",
+ "image": "https://h8dxkfmaphn8o0p3.public.blob.vercel-storage.com/static/blog/deprecating-webpack-support-as-nextjs-moves-to-turbopack/twitter-card.png",
+ "title": "Deprecating webpack support as Next.js moves to Turbopack",
+ "summary_en": "Next.js 17 will remove webpack support in early 2027, making Turbopack the sole bundler in Next.js. Next.js 16 LTS is extended through late 2028.",
+ "title_mn": "Next.js 17 нь webpack-ийг дэмжихгүй болж, Turbopack нь цорын ганц bundler болно",
+ "summary_mn": "Next.js 17 2027 оны эхээр Turbopack-ийг цорын ганц bundler болгож, webpack дэмжлэгээ хасна. Next.js 16 LTS-ийн дэмжлэгийг Next.js 17 гарснаас хойш дор хаяж 18 сар, 2028 оны сүүл хүртэл сунгана.",
+ "body_mn": "Next.js-ийн баг webpack-ийн дэмжлэгийг хасаж, Turbopack-д бүрэн шилжихээ зарлалаа. Next.js 17 2027 оны эхээр гарч, Turbopack нь Next.js-ийн цорын ганц bundler болно. Ингэснээр багууд төлөвлөгөө гаргах боломжтой болно гэж тэд тайлбарлав.\n\nСүүлийн сарын өгөгдлөөр Next.js 16 дээр production build-ийн 90.4%, development session-ийн 91.0% нь Turbopack дээр ажилласан байна. Ижил CPU тоотой машин дээрх харьцуулалтад Turbopack median next build хугацааг 4 цөмтэй машин дээр 70%, 30 цөмтэй машин дээр дээд тал нь 85%-иар багасгажээ. Мөн Next.js 16 хугацаанд next dev-ийн disk cache, Fast Refresh, санах ойн автомат цэвэрлэлт зэрэг хөгжүүлэгчийн өдөр тутмын ажлыг сайжруулсан.\n\nХөгжүүлэгчдэд энэ нь webpack-тэй тохиргоотой төслүүдээ шалгаж, Turbopack руу шилжих migration гарын авлагыг ашиглах цаг болсныг харуулж байна. Turbopack дээр шинэ боломжууд, тухайлбал \"use cache: remote\", experimental Go дэмжлэг болон Rust React Compiler бүгд суурилдаг тул шилжих нь ирээдүйн функцүүдэд бэлтгэх алхам юм. Next.js 16 LTS-ийн засвар, аюулгүй байдлын шинэчлэл 2028 оны сүүл хүртэл үргэлжилнэ.\n\nТөслөө bundle analyzer (next build --analyze) ашиглан шалгаж, custom webpack plugin эсвэл loader ашиглаж байгаа эсэхээ эхлээд тодорхойлоорой.",
+ "published": "2026-12-16T18:00:00Z",
+ "added": "2026-12-17T10:30:52Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 5
+}

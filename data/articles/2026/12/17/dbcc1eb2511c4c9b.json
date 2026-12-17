@@ -1,0 +1,17 @@
+{
+ "id": "dbcc1eb2511c4c9b",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/aws-amplify/",
+ "image": "https://images.flaviocopes.com/aws-amplify/og.jpg?v=9c0bfd54",
+ "title": "AWS Amplify tutorial: deploy Next.js, then add Postgres and auth",
+ "summary_en": "Deploy a Next.js app on AWS Amplify with its $0 Basic plan, managed Postgres 17, Better Auth, preview database branches, and instant rollbacks.",
+ "title_mn": "AWS Amplify-ийн шинэ хувилбараар Next.js апп дээр Postgres болон нэвтрэлт нэмэх заавар",
+ "summary_mn": "AWS Amplify-ийн шинэ хувилбар Next.js, managed PostgreSQL 17, Better Auth болон AI кодлох агентуудын тохиргоог нэг amplify.jsonc файлд нэгтгэдэг. Заавар нь ShipStatus аппыг эхлээд frontend-оор гаргаад, дараа нь өгөгдлийн сан болон нэвтрэлтийг нэмэх алхмуудыг харуулна.",
+ "body_mn": "Энэ заавар нь Next.js болон shadcn/ui дээр бичсэн ShipStatus аппыг AWS Amplify-д эхлээд зөвхөн frontend-ээр байршуулж, дараа нь managed PostgreSQL 17 болон Better Auth-ийг нэмэх алхмуудыг харуулна. Шинэ Amplify нь 18 фреймворкийг дэмжиж, бүх тохиргоог нэг amplify.jsonc файлд хадгална. Мөн Docker дээр офлайнаар ажиллах локал орчин, Git branch бүрт тусдаа Postgres branch үүсгэх боломжтой.\n\nЗаавар дотор хөгжүүлэгч өөрөө локал орчинд бүх stack-ийг туршиж, aws login-оор AWS skills болон MCP тохируулж, кодлох агентуудад зориулсан тохиргоог хийх жишээтэй. Мөн GitHub pull request нээж, preview URL болон тусдаа өгөгдлийн сангаа туршиж, production дээр instant rollback хийгээд өгөгдлийн санд юу болдгийг харуулна. Локал CLI-аас production өгөгдлийн санд нууц үгээ хадгалалгүйгээр холбогдох арга ч байна.\n\nАнхааруулга: AWS Amplify энэ сайтыг ивээн тэтгэдэг бөгөөд заавар нь ивээн тэтгэлгийн хүрээнд бичигдсэн гэдгийг зохиогч мэдэгдсэн. Үнийн хувьд Basic төлөвлөгөө нь үнэгүй бөгөөд хязгаараас хэтрэхэд төлбөр авахаас илүү resource-ийг түр зогсоодог. Туршиж үзэхийн өмнө албан ёсны үнийн мэдээллийг шалгаарай.",
+ "published": "2026-12-17T10:00:00Z",
+ "added": "2026-12-17T10:30:52Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}
