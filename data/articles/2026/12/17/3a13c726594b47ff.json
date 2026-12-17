@@ -1,0 +1,17 @@
+{
+ "id": "3a13c726594b47ff",
+ "subtopic": "gemini",
+ "source": "Google Developers Blog",
+ "source_label": "Google Developers Blog",
+ "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+ "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Desktop_blog_banner_updated.2e16d0ba.fill-1200x600.jpg",
+ "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+ "summary_en": "LiteRT is expanding Gemma 4 acceleration on desktop across three vendor-native backends: NVIDIA TensorRT RTX, Apple Core AI, and OpenVINO™. Desktop-grade models are now available on Hugging Face and runnable with the Google AI Edge stack. Read on for hardware benchmarks and demos in the Antigravity SDK, Foresight, and Eloquent.",
+ "title_mn": "LiteRT шинэ аксеelerator ашиглан desktop дээр Gemma 4 загварыг илүү хурдан ажиллуулна",
+ "summary_mn": "Google AI Edge баг LiteRT runtime-д NVIDIA TensorRT RTX болон NPU backend-үүдийг нэмж, Gemma 4 загварын desktop ажиллагааг 1.6 дахин хурдасгалаа. Энэ нь офлайн горимд үүлэн тооцооллын зардалгүйгээр хувийн код болон мэдээллийг төхөөрөмж дээрээ найдвартай хадгалах боломжийг олгоно.",
+ "body_mn": "Google компани өөрийн LiteRT төхөөрөмж дээрх дүгнэлт гаргах runtime-даа шинэ GPU болон NPU backend-үүдийг нэмж, desktop төхөөрөмж дээр Gemma 4 загварыг ажиллуулах хурдыг 1.6 дахин нэмэгдүүлснээ зарлалаа. Windows болон Linux үйлдлийн систем дэх NVIDIA RTX GPU-д зориулсан TensorRT RTX backend нь урт контексттэй ажиллах явцыг эрс сайжруулж байна.\n\nЭнэхүү шинэчлэлтийн үр дүнд хөгжүүлэгчид интернетийн холболт шаардлагагүйгээр офлайн горимд coding loop ажиллуулах, үүлэн үйлчилгээний нэгж хугацааны төлбөрийг бууруулах боломжтой болж байна. Тухайлбал, NVIDIA GeForce RTX 5080 карт дээр 64к контекст бүхий промтыг туршихад өмнөх llama.cpp шийдэлтэй харьцуулахад prefill хугацаа 40%-иар багасч, decode хурд 48%-иар өсжээ.\n\nМөн уг backend нь 16GB VRAM санах ойтой карт дээр 256к хүртэлх контекстийг дэмждэг байна. Туслах эксперт жингүүдийг CUDA host-mapped санах ойд байрлуулснаар санах ойн ашиглалтыг оновчтой болгодог. Хөгжүүлэгчид Antigravity SDK болон Hugging Face дээрх бэлэн загваруудыг ашиглан энэхүү шинэ боломжийг өөрийн Windows болон Linux аппликейшнд шууд нэгтгэх боломжтой юм.",
+ "published": "2026-12-17T18:30:53Z",
+ "added": "2026-12-17T18:30:53Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}

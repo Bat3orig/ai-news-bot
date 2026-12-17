@@ -1,0 +1,17 @@
+{
+ "id": "87a34437a73db3ec",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/audited-zdr-is-now-live-on-ai-gateway",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/dwGyMBXVodK7c8bEkCTKq/6c4e6821487d9cb22264d22e91448cee/slack-imgs.jpg",
+ "title": "Audited ZDR is now live on AI Gateway",
+ "summary_en": "Audited ZDR is now live on AI Gateway . This new tier adds the option to route and fail over requests only to providers with published, independent zero data retention (ZDR) audits. Enable Audited ZDR for your team in AI Gateway Settings under Restrictions with two modes: Standard: Includes independently audited providers, plus select cloud providers and frontier model developers with ZDR offerings. Strict: Limits routing and failover to providers with a published independent audit. Independent security firms test providers’ zero data retention claims against their code, infrastructure, and…",
+ "title_mn": "Vercel AI Gateway дээр ZDR шаардлага хангасан шинэ түвшин нээгдлээ",
+ "summary_mn": "Vercel AI Gateway нь өгөгдөл хадгалдаггүй (Zero Data Retention) бие даасан аудитаар баталгаажсан үйлчилгээ үзүүлэгч рүү хүсэлтийг чиглүүлэх Audited ZDR шинэ түвшнийг нээлээ. Энэхүү сонголт нь Standard болон Strict гэсэн хоёр горимоор хөгжүүлэгчдэд өгөгдлийн аюулгүй байдлыг хангах боломжийг олгоно.",
+ "body_mn": "Vercel компани AI Gateway платфорстоо Audited ZDR (Zero Data Retention) шинэ түвшнийг нэмснээ зарлалаа. Энэхүү шинэ функц нь хөгжүүлэгчдэд хүсэлт болон failover үйлдлийг зөвхөн бие даасан аудитаар баталгаажсан, хэрэглэгчийн мэдээллийг удаан хугацаанд хадгалдаггүй үйлчилгээ үзүүлэгч рүү чиглүүлэх боломжийг олгож байна.\n\nШинэ түвшин нь Standard болон Strict гэсэн хоёр горимтойгоор ажиллах ба бие даасан аудит хийдэг компаниуд код, дэд бүтэц болон амьд траффик дээр шалгалт хийж гүйцэтгэдэг. Аудитын тайлангууд нь хэрэглэгчийн мэдээллийг удаан хугацааны санах ойд бичихгүй байх, дэд бүтцийн түвшинд ZDR шаардлагыг хангах, сурталчилгаа болон сургалтад ашиглахгүй байх зэрэг үндсэн шалгууруудыг хангасан эсэхийг шалгадаг.\n\nОдоогоор Baseten болон Modal компаниуд уг аудитыг амжилттай давсан анхны үйлчилгээ үзүүлэгчид болжээ. Хөгжүүлэгчид AI Gateway-ийн тохиргоо хэсгээс уг функцийг идэвхжүүлж, өөрсдийн аппликейшны аюулгүй байдлын шаардлагад нийцүүлэн ашиглах боломжтой юм.",
+ "published": "2026-12-17T17:00:00Z",
+ "added": "2026-12-17T18:30:53Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

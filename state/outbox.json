@@ -238,5 +238,85 @@
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "3a13c726594b47ff",
+   "subtopic": "gemini",
+   "source": "Google Developers Blog",
+   "source_label": "Google Developers Blog",
+   "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+   "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Desktop_blog_banner_updated.2e16d0ba.fill-1200x600.jpg",
+   "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+   "summary_en": "LiteRT is expanding Gemma 4 acceleration on desktop across three vendor-native backends: NVIDIA TensorRT RTX, Apple Core AI, and OpenVINO™. Desktop-grade models are now available on Hugging Face and runnable with the Google AI Edge stack. Read on for hardware benchmarks and demos in the Antigravity SDK, Foresight, and Eloquent.",
+   "title_mn": "LiteRT шинэ аксеelerator ашиглан desktop дээр Gemma 4 загварыг илүү хурдан ажиллуулна",
+   "summary_mn": "Google AI Edge баг LiteRT runtime-д NVIDIA TensorRT RTX болон NPU backend-үүдийг нэмж, Gemma 4 загварын desktop ажиллагааг 1.6 дахин хурдасгалаа. Энэ нь офлайн горимд үүлэн тооцооллын зардалгүйгээр хувийн код болон мэдээллийг төхөөрөмж дээрээ найдвартай хадгалах боломжийг олгоно.",
+   "body_mn": "Google компани өөрийн LiteRT төхөөрөмж дээрх дүгнэлт гаргах runtime-даа шинэ GPU болон NPU backend-үүдийг нэмж, desktop төхөөрөмж дээр Gemma 4 загварыг ажиллуулах хурдыг 1.6 дахин нэмэгдүүлснээ зарлалаа. Windows болон Linux үйлдлийн систем дэх NVIDIA RTX GPU-д зориулсан TensorRT RTX backend нь урт контексттэй ажиллах явцыг эрс сайжруулж байна.\n\nЭнэхүү шинэчлэлтийн үр дүнд хөгжүүлэгчид интернетийн холболт шаардлагагүйгээр офлайн горимд coding loop ажиллуулах, үүлэн үйлчилгээний нэгж хугацааны төлбөрийг бууруулах боломжтой болж байна. Тухайлбал, NVIDIA GeForce RTX 5080 карт дээр 64к контекст бүхий промтыг туршихад өмнөх llama.cpp шийдэлтэй харьцуулахад prefill хугацаа 40%-иар багасч, decode хурд 48%-иар өсжээ.\n\nМөн уг backend нь 16GB VRAM санах ойтой карт дээр 256к хүртэлх контекстийг дэмждэг байна. Туслах эксперт жингүүдийг CUDA host-mapped санах ойд байрлуулснаар санах ойн ашиглалтыг оновчтой болгодог. Хөгжүүлэгчид Antigravity SDK болон Hugging Face дээрх бэлэн загваруудыг ашиглан энэхүү шинэ боломжийг өөрийн Windows болон Linux аппликейшнд шууд нэгтгэх боломжтой юм.",
+   "published": "2026-12-17T18:30:53Z",
+   "added": "2026-12-17T18:30:53Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 5
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "8fae72fc3b92fd3f",
+   "subtopic": "gemini",
+   "source": "Hacker News",
+   "source_label": "Hacker News",
+   "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+   "image": "https://canarics.com/og-preview.jpg",
+   "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+   "summary_en": "Article URL: https://canarics.com/blog/google-suspended-our-gcp-project Comments URL: https://news.ycombinator.com/item?id=50938539 Points: 152 # Comments: 74",
+   "title_mn": "Google Gemini үйлчилгээний нөхцөл зөрчсөн гэх үндэслэлээр GCP төслийг түдгэлзүүлжээ",
+   "summary_mn": "Нэгэн жижиг баг Google Cloud Platform (GCP) дээрх Gemini платформыг ашигласан байдлаас шалтгаалан үйлчилгээний нөхцөл зөрчсөн хэмээн үзэж, бүтэн төслөө гэнэт түдгэлзүүлсэн тухай мэдээллээ. Тэд үүлэн дэд бүтцийнхээ саатлыг Azure болон контейнер ашиглан хэдхэн цагийн дотор хэрхэн сэргээсэн туршлагаа хуваалцжээ.",
+   "body_mn": "Рига хотод байрла жижиг баг гаржийн хаалга автоматаар онгойлгох дуу хоолойн агентуудын системийг хөгжүүлж байсан бөгөөд Даваа гарагийн шөнө Google Cloud Platform (GCP) төсөл нь гэнэт түдгэлзсэн мэдэгдэл хүлээн авчээ. Google уг төслийг Gemini платформын ашиглалтын нөхцөл буюу AI/ML үйлчилгээний ашиглалтын хязгаарлалтыг зөрчсөн гэж сэдэглэсэн байна.\n\nҮүний улмаас Cloud Run, Firestore, Firebase Auth зэрэг бүх API ажиллахаа больж, үйл ажиллагаа нь зогссон байна. Хөгжүүлэгчид үйлчилгээг яаралтай сэргээхийн тулд Azure рүү backend контейнерээ шилжүүлж, Firestore emulator-ийг контейнерт ажиллуулах замаар түр зуурын шийдэл гаргажээ. AI туслахынхаа хуучин сессийн логноос өгөгдлийн скриптүүдийг сэргээж, хэдхэн цагийн дотор үндсэн үйл ажиллагаагаа хэвийн болгож чадсан байна.\n\nЭнэхүү тохиолдол нь хөгжүүлэгчдэд үүлэн үйлчилгээний саатлын үед авчрах эрсдэл, өгөгдөл болон секрет түлхүүрүүдийг нэг газарт төвлөрүүлэхийн сул талыг тод харуулсан сургамжтай кейс болжээ. Google-ээс албан ёсны шалтгааныг тодруулах хүсэлт гаргаад байна.",
+   "published": "2026-12-17T16:45:43Z",
+   "added": "2026-12-17T18:30:53Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "87a34437a73db3ec",
+   "subtopic": "vercel-cloud",
+   "source": "Vercel",
+   "source_label": "Vercel",
+   "url": "https://vercel.com/changelog/audited-zdr-is-now-live-on-ai-gateway",
+   "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/dwGyMBXVodK7c8bEkCTKq/6c4e6821487d9cb22264d22e91448cee/slack-imgs.jpg",
+   "title": "Audited ZDR is now live on AI Gateway",
+   "summary_en": "Audited ZDR is now live on AI Gateway . This new tier adds the option to route and fail over requests only to providers with published, independent zero data retention (ZDR) audits. Enable Audited ZDR for your team in AI Gateway Settings under Restrictions with two modes: Standard: Includes independently audited providers, plus select cloud providers and frontier model developers with ZDR offerings. Strict: Limits routing and failover to providers with a published independent audit. Independent security firms test providers’ zero data retention claims against their code, infrastructure, and…",
+   "title_mn": "Vercel AI Gateway дээр ZDR шаардлага хангасан шинэ түвшин нээгдлээ",
+   "summary_mn": "Vercel AI Gateway нь өгөгдөл хадгалдаггүй (Zero Data Retention) бие даасан аудитаар баталгаажсан үйлчилгээ үзүүлэгч рүү хүсэлтийг чиглүүлэх Audited ZDR шинэ түвшнийг нээлээ. Энэхүү сонголт нь Standard болон Strict гэсэн хоёр горимоор хөгжүүлэгчдэд өгөгдлийн аюулгүй байдлыг хангах боломжийг олгоно.",
+   "body_mn": "Vercel компани AI Gateway платфорстоо Audited ZDR (Zero Data Retention) шинэ түвшнийг нэмснээ зарлалаа. Энэхүү шинэ функц нь хөгжүүлэгчдэд хүсэлт болон failover үйлдлийг зөвхөн бие даасан аудитаар баталгаажсан, хэрэглэгчийн мэдээллийг удаан хугацаанд хадгалдаггүй үйлчилгээ үзүүлэгч рүү чиглүүлэх боломжийг олгож байна.\n\nШинэ түвшин нь Standard болон Strict гэсэн хоёр горимтойгоор ажиллах ба бие даасан аудит хийдэг компаниуд код, дэд бүтэц болон амьд траффик дээр шалгалт хийж гүйцэтгэдэг. Аудитын тайлангууд нь хэрэглэгчийн мэдээллийг удаан хугацааны санах ойд бичихгүй байх, дэд бүтцийн түвшинд ZDR шаардлагыг хангах, сурталчилгаа болон сургалтад ашиглахгүй байх зэрэг үндсэн шалгууруудыг хангасан эсэхийг шалгадаг.\n\nОдоогоор Baseten болон Modal компаниуд уг аудитыг амжилттай давсан анхны үйлчилгээ үзүүлэгчид болжээ. Хөгжүүлэгчид AI Gateway-ийн тохиргоо хэсгээс уг функцийг идэвхжүүлж, өөрсдийн аппликейшны аюулгүй байдлын шаардлагад нийцүүлэн ашиглах боломжтой юм.",
+   "published": "2026-12-17T17:00:00Z",
+   "added": "2026-12-17T18:30:53Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "a2e71d6c2830aca5",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/claude-quick-write-beta.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+   "title": "You can use Claude to dictate text in other apps and websites now",
+   "summary_en": "Have Claude do the typing for you.",
+   "title_mn": "Anthropic компани Claude desktop апп-д дуeлиар бичих Quick Write функц нэмлээ",
+   "summary_mn": "Claude desktop апп-д дуу хоолойгоор дурын апп болон вэб хуудсанд текст бичих Quick Write болон шууд орчуулга хийх шинэ боломж нэмэгдлээ.",
+   "body_mn": "Anthropic компани Claude desktop апп-даа Windows, Mac, Linux үйлдлийн системүүдэд ажилладаг Quick Write нэртэй шинэ бета функцийг нэвтрүүлжээ. Энэхүү хэрэгсэл нь хэрэглэгчдэд тусгай товчлуур даран ярих замаар и-мэйл бичих эсвэл бусад апп дотор шууд текст оруулах боломжийг олгодог бөгөөд нууц үгийн талбар болон терминалаас бусад бараг бүх программ дээр ажилладаг байна.\n\nМөн хэрэглэгчид дуу хоолойгоор Claude-д даалгавар өгч, ажил үргэлжлэн хийгдэж байх явцад яриагаа үргэлжлүүлэн удирдах боломжтой болжээ. iOS болон Android үйлдлийн систем дэх Claude апп-д Live Translate функц нэмэгдэж, дуу хоолойны горим 50 хэл, диктант бичих боломж 60 хэл дээр тус тус өргөжсөн байна.\n\nНууцлалын хувьд Anthropic ямар нэгэн аудио бичлэг хадгалахгүй бөгөөд хэрэглэгчийн яриаг загвар сургахад ашиглахгүй гэдгээ мэдэгджээ. Энэхүү шинэчлэлт нь хөгжүүлэгчид болон энгийн хэрэглэгчдэд ажлаа хурдасгах, дуу хоолойгоор код болон текст бичих ажлыг илүү хялбар болгож байна.",
+   "published": "2026-12-17T18:12:25Z",
+   "added": "2026-12-17T18:30:53Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
  }
 ]
