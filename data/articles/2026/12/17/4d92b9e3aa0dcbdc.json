@@ -1,0 +1,17 @@
+{
+ "id": "4d92b9e3aa0dcbdc",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/logits-top-p-seeds-logprobs/",
+ "image": "https://images.flaviocopes.com/logits-top-p-seeds-logprobs/og.jpg?v=44fd435d",
+ "title": "Logits, top-p, seeds, and logprobs explained",
+ "summary_en": "A plain-English guide to how an LLM picks each next word: raw scores (logits), top-k, top-p, min-p, reading logprobs for confidence, and what seed really does.",
+ "title_mn": "LLM параметрийн тайлбар: Logits, top-p, seed болон logprobs-ийг хэрхэн тохируулах вэ",
+ "summary_mn": "Хөгжүүлэгчид ихэвчлэн temperature тохиргоог л ашигладаг бол logits, top_p, top_k болон seed зэрэг параметрүүд моделийн үр дүнд хэрхэн нөлөөлдгийг тайлбарлажээ. Эдгээр шүүлтүүр нь санамсаргүй үг гарахаас сэргийлдэг.",
+ "body_mn": "Хэлний загварын API ашиглах үед ихэнх хөгжүүлэгчид зөвхөн temperature тохируулаад орхидог. Гэвч logits, top_p, top_k, logprobs болон seed зэрэг параметрүүд нь үгийн сонголтод хэрхэн нөлөөлдгийг ойлгох нь гаралтын чанарыг нарийн удирдахад чухал ач холбогдолтой юм.\n\nМодель нь текстийг шууд бүтнээр нь үүсгэдэггүй, харин үгсийн сангаасаа нэг токеноор нь сонгодог. Эхлээд токен бүрд тодорхой оноо (logits) өгч, дараа нь softmax функцээр хувьд шилжүүлдэг бөгөөд top_k эсвэл top_p шүүлтүүрүүд нь сүүл хэсгийн магадлал багатай, тааруу үгсийг таслан хаяж зөв сонголт хийхэд тусалдаг.\n\nЖишээлбэл, тодорхой өгүүлбэрийн хувьд эхний 2 үг магадлалын 99.4 хувийг эзэлж байхад top_k-ийг хатуу 5-аар заавал магадлал маш бага үгсийг сонгох эрсдэл үүсдэг. Иймээс код болон бүтээлч ажилд эдгээр тохиргоог ухаалгаар тохируулах нь vibe coding болон AI агент бүтээх явцад чухал нөлөөтэй.",
+ "published": "2026-12-17T08:00:00Z",
+ "added": "2026-12-17T08:30:54Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

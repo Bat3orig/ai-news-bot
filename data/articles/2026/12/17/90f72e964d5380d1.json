@@ -1,0 +1,17 @@
+{
+ "id": "90f72e964d5380d1",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/macbook-lid-closed/",
+ "image": "https://images.flaviocopes.com/macbook-lid-closed/og.jpg?v=923b2e48",
+ "title": "How to keep a MacBook awake on battery with the lid closed",
+ "summary_en": "Keep an AI coding agent, a test suite or a video export running when you close your MacBook. Here's what happens when you leave Wi-Fi and when you need an HDMI dummy plug.",
+ "title_mn": "Дэлгэцийг нь хаасан ч MacBook дээр AI кодчиллын агентыг хэрхэн үргэлжлүүлэн ажиллуулах вэ",
+ "summary_mn": "MacBook-ийн тагийг хаасан үед ч AI кодчиллын агент ба тестүүдийг тасралтгүй ажиллуулах Amphetamine аппликейшны тохиргоо, практик зөвлөмжүүд гарлаа. Батарейн цэнэг болон сүлжээний холболтыг хэрхэн удирдахыг дэлгэрүүлжээ.",
+ "body_mn": "Кофе шопод эсвэл аялж явахдаа MacBook дээрээ AI агент ажиллуулан код бичүүлж, тест хийлгэх үед тагийг нь хаагаад авч явах шаардлага байнга тулгардаг. Хэрэв агент таны төхөөрөмж дээр локал байдлаар ажиллаж байгаа бол Amphetamine үнэгүй апп ашиглан батарейгаар ажиллах үед ч төхөөрөмжийг унтуулахгүй байлгаж болно.\n\nҮүний тулд Amphetamine-ийн Session Defaults цэсээс Allow system sleep when display is closed сонголтыг идэвхгүй болгох шаардлагатай. Түүнчлэн батарейн цэнэг 20%-иас доош орвол сессийг автоматаар зогсоох нөхцөлийг тохируулах нь эрсдэлээс сэргийлнэ. Цүнхэнд хийх тохиолдолд халалт үүсэх тул сессийг түр зогсоох нь зүйтэй.\n\nХэрэв агент алсын сервер дээр биш харин локал орчинд ажиллаж байвал Wi-Fi тасрах эсвэл шилжих үед үүлэн загвартай холбогдох API хүсэлтүүд гацах эрсдэлтэйг анхаарах хэрэгтэй. Мөн локал сүлжээгээр дамжуулан Remote Login (SSH) болон Screen Sharing тохируулснаар өөр компьютероос агентын ажлыг хянах боломжтой.",
+ "published": "2026-12-17T08:00:00Z",
+ "added": "2026-12-17T08:30:54Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}
