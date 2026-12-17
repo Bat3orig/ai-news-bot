@@ -58,5 +58,25 @@
    "ai": "claude:claude-haiku-5-5",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "6cb802da001fcb95",
+   "subtopic": "electron",
+   "source": "Hacker News",
+   "source_label": "Hacker News",
+   "url": "https://opencode.ai/changelog/v2.6.0",
+   "image": "https://opencode.ai/og/changelog-release-f93d336273.png",
+   "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+   "summary_en": "Article URL: https://opencode.ai/changelog/v2.6.0 Comments URL: https://news.ycombinator.com/item?id=50936753 Points: 103 # Comments: 64",
+   "title_mn": "OpenCode Electron-оос татгалзаж, Rust дээр суурилсан төрөлх апп боллоо",
+   "summary_mn": "OpenCode Desktop нь Electron болон SolidJS-ээс салж, Rust болон Rune руу шилжсэнээр 100 дахин хурдан болж, санах ойн хэрэглээгээ эрс багасгажээ.",
+   "body_mn": "OpenCode баг Electron болон Chromium технологиос татгалзаж, Rust болон Rune дээр суурилсан шинэ хувилбараа танилцууллаа. Шинэ апп нь Windows Task Manager дээр ердөө 40 MB CPU/RAM ашиглаж, суулгагчийн хэмжээг 40 хүртэл хувиар бууруулсан байна. Мөн Chromium байхгүй болсноор хэрэглэгчдэд илүү хурдан бөгөөд шингэн хөдөлгөөнтэй туршлагыг өгч байна.\n\nШинэчлэлтээр хөгжүүлэгчид ямар ч компиляцигүй энгийн JavaScript (.js) плагин бичих боломжтой болсон бөгөөд автоматжуулалтын дэвшилтэт ажлын талбар, сесс хуваалцах боломжууд нэмэгджээ. Түүнчлэн урт сессүүдийг автоматаар компакт хэлбэрт оруулах, субагентуудын хамаарлыг сайжруулах зэрэг олон шинэ боломжууд багтсан нь AI хөгжүүлэлтийн багаж хэрэгслийн хувьд томоохон дэвшил болж байна.",
+   "published": "2026-12-17T15:01:06Z",
+   "added": "2026-12-17T15:56:02Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 5
+  }
  }
 ]
