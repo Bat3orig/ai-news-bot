@@ -1,0 +1,17 @@
+{
+ "id": "8010c518efe37630",
+ "subtopic": "anthropic",
+ "source": "Anthropic (Google News)",
+ "source_label": "Geeky Gadgets",
+ "url": "https://www.geeky-gadgets.com/claude-code-outdated-prompt-rules/",
+ "image": "https://www.geeky-gadgets.com/wp-content/uploads/2026/12/claude-code-outdated-rules.jpg",
+ "title": "Anthropic Developer Explains How to Clean Up Claude Code Prompt Files",
+ "summary_en": "Remove outdated CLAUDE.md rules to improve Anthropic Claude performance. Better Stack found that forcing Opus 5 to double-check work duplicates effort.",
+ "title_mn": "Claude Code-ийн CLAUDE.md заавруудыг хэрхэн цэвэрлэх вэ",
+ "summary_mn": "Anthropic-ийн хөгжүүлэгчийн блогт дурдсанаар хуучирсан заавар Claude Code-ийн ажлыг удаашруулж, зардлыг нэмдэг. Тестүүдэд тодорхой заавар цэвэрлэсний дараа ticket бүрийн зардал 23%-иар буурсан гэж мэдээлсэн. Заавар засварлах талаар үзэх хэрэгтэй.",
+ "body_mn": "Claude Code нь Anthropic-ийн AI кодын туслах бөгөөд төслийн CLAUDE.md файлд ажлын заавар бичдэг. Хуучин загварын сул талыг нөхөх зорилгоор нэмсэн дүрмүүд загвар шинэчлэгдсэний дараа ч үлддэг. Мөн нийтийн skill-үүдийг хуулаад шинэчлэхгүй, хуучныг нь устгахгүй байхад дүрмүүд цуглардаг.\n\nAnthropic \"Unhobbling agent harnesses\" нийтлэлдээ зарим хуучин дүрэм одоо Claude Code-ийг ажлаа дуусгахад бага магадлалтай, илүү зардалтай болгож байгааг дурджээ. Тестүүдэд зардал ticket бүрт 23%-иар буурсан гэж тайлагнасан ч энэ тоо хуурамч алдаа суулгасан тестийн нөхцөлд хийгдсэн тул таны төсөлд ижил үр дүн гарна гэсэн баталгаа биш.\n\nЖишээлбэл, Opus 5-аас эхлэн Claude ажлаа өөрөө шалгадаг тул \"дахин шалга\" гэсэн дүрэм шаардлагагүй давтан ажил үүсгэж болно. Харин туйлын ажил дуусахыг шалгах тодорхой тест команд илүү найдвартай. Sub-agent-ийг заавал ашиглуулах дүрэм ажлыг хуулбарлаж, Anthropic-ийн туршилтад зардал 55% нэмэгдсэн байна.\n\nХөгжүүлэгчид заавраа дахин хянаж, загвар солих бүрт шаардлагагүй дүрмүүдийг устгах нь зүйтэй. Заавар хэт урт бол загвар илүү зардалтай ажиллах эрсдэлтэй.\n",
+ "published": "2026-12-16T13:19:53Z",
+ "added": "2026-12-17T02:56:36Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}

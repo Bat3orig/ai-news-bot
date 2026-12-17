@@ -1,0 +1,17 @@
+{
+ "id": "98413675c0f1ab1b",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/cinetic",
+ "image": "https://opengraph.githubassets.com/1/leonxlnx/cinetic",
+ "title": "A motion design skill for coding agents that hands you the source code",
+ "summary_en": "You've probably seen what happens when you ask an AI coding agent to produce a video: you get something that looks right in the preview and then turns out to be a black box, an export you can't touch, a timeline locked behind a tool you don't own. Cinetic v3 takes a different approach. It's a motion... GitHub Repository: https://github.com/leonxlnx/cinetic",
+ "title_mn": "Cinetic v3: кодын агентад зориулсан motion design skill",
+ "summary_mn": "Cinetic v3 бол кодын агентад суулгах motion design skill бөгөөд видеог зөвхөн гаралт биш, эх кодтой нь хамт гаргадаг. Codex CLI болон Claude Code-д plugin-оор суулгана.",
+ "body_mn": "Cinetic v3 нь coding agent-д суулгах motion design skill юм. Агентад товч бриф өгөхөд скрипт бичих, зураг хөдөлгөх, хөгжимд тохируулах, экспортыг шалгах ажлыг хийдэг. Гаралт нь зөвхөн видео биш, мөн тэр видеог үүсгэсэн эх код юм.\n\nЖишээ нь ink = \"Cobalt\" гэдгийг \"Coral\" болгож өөрчлөөд нэг фрэйм рендерлэж өнгөө шалгах боломжтой. Төслийн skills/cinetic-studio хавтас болон plugin хэлбэрээр Codex CLI, Claude Code-д суулгана.\n\nДотоод хэрэгслүүд Python 3.10+, FFmpeg (libx264, ffprobe) болон зарим Python сангуудыг шаарддаг. Эх код github.com/ дээр байрлах төслийн хуудсанд байна.\n\nЭнэ нь хөгжүүлэгчид сонирхолтой боловч гол зорилго нь видео үйлдвэрлэл тул оноо дунд байна.\n",
+ "published": "2026-12-17T01:51:37Z",
+ "added": "2026-12-17T02:56:36Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 3
+}

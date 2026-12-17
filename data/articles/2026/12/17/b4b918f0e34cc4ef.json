@@ -1,0 +1,17 @@
+{
+ "id": "b4b918f0e34cc4ef",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/autocua",
+ "image": "https://opengraph.githubassets.com/1/computeruseagent/autocua",
+ "title": "Computer-use agents that run on their own screen, not yours",
+ "summary_en": "You've probably seen the demos: an AI agent clicking around a desktop, opening apps, typing into fields—and taking your mouse hostage the entire time. It's impressive until you realize you can't use your own machine while it works. AutoCua takes a different approach: the agent gets a screen of its o... GitHub Repository: https://github.com/computeruseagent/autocua",
+ "title_mn": "AutoCua: өөрийн дэлгэц дээр ажилладаг компьютер ашиглах агент",
+ "summary_mn": "AutoCua бол агент өөрийн тусдаа дэлгэц дээр ажилладаг, хэрэглэгчийн хулгана, дэлгэц чөлөөтэй үлддэг Python багц юм. Chrome, iOS, Android дэмжинэ. Linux дээр дэлгэц хараахан бэлэн биш.",
+ "body_mn": "AutoCua нь компьютер ашиглах агентуудыг ажиллуулах Python багц юм. pip install AutoCua гэж суулгана. Windows болон macOS (beta) дээр агент тусдаа Agent дэлгэцтэй бөгөөд хэрэглэгчийн хулгана, гар, дэлгэц чөлөөтэй үлдэнэ.\n\nМөн өөрийн Chrome-оор ажилладаг AI Browser, Chrome, Firefox, Edge зэрэг хөтчүүдийн browser skill, терминал дээр coding agent ажиллуулах coder функцтэй. Mobile дээр iOS Simulator, iPhone/iPad (macOS), Android эмулятор болон төхөөрөмж дэмжинэ.\n\nХүн гараар хийх алхам, жишээ нь нэвтрэлт эсвэл код, дээр агент чатаар асуудаг. README-д WebVoyager 99.84%, Online-Mind2Web 98.7% үр дүн дурдсан боловч өөрсдийн мэдээлсэн тоо тул бие даан шалгах хэрэгтэй.\n\nЭх код github.com/computeruseagent/autocua дээр байна. Linux дээрх Agent дэлгэц удахгүй гэж тэмдэглэсэн байна.\n",
+ "published": "2026-12-17T01:52:33Z",
+ "added": "2026-12-17T02:56:36Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 3
+}

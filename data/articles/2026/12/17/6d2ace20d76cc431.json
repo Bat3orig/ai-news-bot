@@ -1,0 +1,17 @@
+{
+ "id": "6d2ace20d76cc431",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/deskdive",
+ "image": "https://opengraph.githubassets.com/1/lymvista/deskdive",
+ "title": "A 16 MB Rust desktop agent that lets any model click your screen",
+ "summary_en": "You've probably seen the demos where an AI model drives a browser, clicks through a UI, and fills out a form for you. The catch is usually that it runs inside an Electron shell, ships a Chromium binary, or locks you into one vendor's model. DeskDive is a native Rust desktop agent that takes a differ... GitHub Repository: https://github.com/lymvista/deskdive",
+ "title_mn": "DeskDive: AI загваруудад дэлгэц дээр дарж ажиллах боломж олгогч Rust desktop agent",
+ "summary_mn": "DeskDive нь 16 MB хэмжээтэй, Electron болон Chromium шаардахгүйгээр Rust хэл дээр бичигдсэн хурдан бөгөөд model-agnostic desktop автоматжуулалтын agent юм.",
+ "body_mn": "AI загварууд хөтөч дээр дарж, форм бөглөх демонуудыг бид олон харсан ч ихэнх нь Electron shell эсвэл Chromium шаарддаг. DeskDive нь энэ байдлыг өөрчилж, Linux, macOS, Windows дээр ажилладаг 16.3 MB жинтэй цэвэр Rust хоёртын файлыг санал болгож байна.\n\nЭнэхүү agent нь дэлгэц авах, хулганы дардас, гарны удирдлага зэрэг локал үйлдлийг өөрөө хийж, харин ухаалаг дүгнэлт гаргах хэсгийг DeepSeek, Gemini, Ollama эсвэл дурын OpenAI API-д шилжүүлдэг. Мөн MCP stdio серверээр дамжин Claude Code, Codex, Cursor зэрэг код бичих agent-уудтай шууд холбогдож ажиллах чадвартай.\n\nГүйцэтгэлийн хувьд 1080p дэлгэцийн зураг авалт 6 мс-ээс бага хугацаа шаарддаг нь уг хэрэгслийн хурдыг илтгэнэ. Хэрэглэгч хүссэн үедээ хулгана, гар утсаараа хөдөлгөөнийг зогсоох аюулгүй байдлын хамгаалалттай.",
+ "published": "2026-12-17T01:55:08Z",
+ "added": "2026-12-17T02:56:36Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

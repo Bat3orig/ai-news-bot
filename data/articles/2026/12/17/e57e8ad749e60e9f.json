@@ -1,0 +1,17 @@
+{
+ "id": "e57e8ad749e60e9f",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/kiln",
+ "image": "https://opengraph.githubassets.com/1/kiln-ai/kiln",
+ "title": "An AI workbench where PMs and QA can rate outputs without writing code",
+ "summary_en": "Here's a familiar friction point: your team wants to improve an AI feature, but the people who actually know what \"good\" looks like — the PMs, the domain experts, the QA folks — can't contribute because every evaluation tool assumes you're comfortable writing Python. So the engineers guess at qualit... GitHub Repository: https://github.com/kiln-ai/kiln",
+ "title_mn": "Kiln: PM болон QA ажилтнууд код бичихгүйгээр AI үр дүнг үнэлэх ажлын орчин",
+ "summary_mn": "Kiln нь инженер бус хүмүүст код бичилгүйгээр AI-ийн үр дүнг үнэлэх, prompt болон RAG сайжруулах боломж олгодог шинэ desktop апп болон Python сан юм. Энэ нь орон нутагт ажиллаж, Ollama болон Git-тэй бүрэн хослодог.",
+ "body_mn": "Багууд AI боломжуудаа сайжруулахыг хүсдэг ч бүтээгдэхүүн болон QA талынхан Python мэдэхгүйн улмаас үнэлгээ хийхэд хүндрэлтэй байдаг. Kiln нь энэ асуудлыг шийдэхээр гарч ирсэн бөгөөд PM болон домайн мэргэжилтнүүдэд код бичихгүйгээр AI үр дүнг үнэлж, өгөгдөл нэмэх боломжийг олгодог үнэгүй desktop апп болон MIT лицензтэй Python сан юм.\n\nЭнэхүү төсөл нь evals, prompt оновчлол, RAG, fine-tuning, synthetic data болон agent-уудыг нэг дор төвлөрүүлдэг. Mac, Windows, Linux үйлдлийн системүүдэд нэг товшилтоор суух ба Ollama-г ашиглан бүрэн офлайн горимд ажиллах боломжтой. Eval Builder ашиглан шүүгч болон synthetic eval dataset-ийг автоматаар үүсгэж, өөрийн хүссэн тохиргоонд 10 минутын дотор оруулах боломжтой.\n\nKiln нь Git-тэй автоматаар синк хийгддэг тул багийн гишүүд хувилбарын хяналтыг төвөггүй ашиглана. Мөн MCP (Model Context Protocol) дэмждэг тул Claude Code, Codex зэрэг agent-уудаас шууд дуудаж ашиглах боломжтой. PyPI дээр kiln-ai нэрээр байрлаж байна.",
+ "published": "2026-12-17T01:53:30Z",
+ "added": "2026-12-17T02:56:36Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

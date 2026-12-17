@@ -1,0 +1,17 @@
+{
+ "id": "4d575d3bbc79bdcd",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/magpie",
+ "image": "https://opengraph.githubassets.com/1/yetone/magpie",
+ "title": "One local gateway so every agent can use every plan",
+ "summary_en": "You're paying for a Claude Max plan, a ChatGPT Pro subscription, and maybe a GLM coding plan on the side. The problem is each of those lives in its own walled garden — your Claude subscription only works inside Claude Code, your ChatGPT plan only works in Codex, and there's no clean way to mix them.... GitHub Repository: https://github.com/yetone/magpie",
+ "title_mn": "magpie: бүх агентууд бүх төлөвлөгөөгөө нэг локал gateway-ээр ашиглах",
+ "summary_mn": "magpie бол Claude, ChatGPT, Copilot, Gemini болон API key-тэй кодын төлөвлөгөөг нэг локал gateway-д нэгтгэдэг нээлттэй эх апп юм. Төлөвлөгөө дуусвал дараагийнх руу автоматаар шилжинэ.",
+ "body_mn": "magpie нь кодын агент болон модель провайдеруудын хооронд ажилладаг локал gateway юм. Хэрэглэгч Claude Max, ChatGPT Pro зэрэг төлөвлөгөөгөө нэг газарт нэмээд, агент бүрийн тохиргоог нэг дороос удирдана. Жишээлбэл Claude Code-г Kimi дээр, Codex-ийг DeepSeek дээр ажиллуулах боломжтой.\n\nDashboard дээр consumer төлөвлөгөө, GLM, Kimi Code зэрэг key-тэй төлөвлөгөө, pay-as-you-go API key, локал моделийг нэмнэ. Нэг төлөвлөгөө дууссан үед дараагийнх нь автоматаар авна гэж README-д дурджээ.\n\nmacOS, Windows, Linux, Docker, Termux дээр ажиллана. MIT лицензтэй. Суулгах эхлэл нь татаж авах хуудаснаас эсвэл сүүлийн release-ээс. Эх код github.com/yetone/magpie дээр байна.\n\nОлон агент ашигладаг хөгжүүлэгчдэд тохиргоог нэгтгэх сонирхолтой хэрэгсэл юм.\n",
+ "published": "2026-12-17T01:52:01Z",
+ "added": "2026-12-17T02:56:36Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}

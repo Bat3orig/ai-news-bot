@@ -1,0 +1,17 @@
+{
+ "id": "9f68a6519dd89cfb",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/gptme",
+ "image": "https://opengraph.githubassets.com/1/gptme/gptme",
+ "title": "A terminal-based AI agent that works anywhere a terminal runs",
+ "summary_en": "You've probably got an AI coding assistant open in one window and a shell open in another, and the two don't really talk to each other. Or worse, the agent only works on your laptop and can't follow you into an SSH session, a tmux pane, or a CI pipeline. gptme is a personal AI agent that runs anywhe... GitHub Repository: https://github.com/gptme/gptme",
+ "title_mn": "gptme: Терминал дээр ажилладаг хувийн AI agent хэрэгсэл",
+ "summary_mn": "gptme нь ямар ч терминал орчинд (SSH, tmux, CI/CD) ажиллах боломжтой, провайдер сонгох эрх чөлөөтэй Python хэл дээр бичигдсэн команд мөрийн AI agent юм.",
+ "body_mn": "Та нэг цонхонд AI туслах, нөгөө цонхонд shell нээж ажилладаг бол gptme үүнийг нэгтгэж өгдөг. Энэ нь зөөврийн компьютер, headless сервер, SSH сесс эсвэл CI шугам хоолой гээд терминал ажилладаг ямар ч газарт ажиллах зориулалттай команд мөрийн AI agent юм.\n\nЭнэхүү хэрэгсэл нь Anthropic, OpenAI, Google, DeepSeek, OpenRouter эсвэл Ollama гэх мэт локал серверүүдийг дэмждэг бөгөөд shell, Python, web, vision зэрэг хэрэгслүүдийг өөртөө агуулдаг. Мөн MCP болон ACP интеграциудтай тул agent экосистемд бүрэн нийцдэг.\n\nPyPI дээрээс суулгах боломжтой бөгөөд автоном ажиллах горим, аюулгүй байдлын хязгаарлалтуудыг хамтад нь шийдэж өгсөн нь хөгжүүлэгчдэд өөрийн терминал орчноос гаралгүйгээр олон төрлийн даалгавар гүйцэтгэх боломжийг олгоно.",
+ "published": "2026-12-17T01:54:44Z",
+ "added": "2026-12-17T02:56:36Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

@@ -1,0 +1,17 @@
+{
+ "id": "21d43fb9a3502f23",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/aisuite",
+ "image": "https://opengraph.githubassets.com/1/andrewyng/aisuite",
+ "title": "One chat API across LLM providers, plus an agents layer",
+ "summary_en": "You've probably got provider SDKs scattered across your codebase by now — one for OpenAI, another for Anthropic, a third for whatever you tried last month. Every time you swap models, you're rewriting request shapes and unwrapping slightly different response objects. `aisuite` is a lightweight Pytho... GitHub Repository: https://github.com/andrewyng/aisuite",
+ "title_mn": "aisuite: LLM провайдеруудад нэг chat API ба agent давхарга",
+ "summary_mn": "aisuite бол OpenAI хэлбэрийн нэг интерфэйсээр OpenAI, Anthropic, Google болон бусад провайдеруудыг холбох Python сан юм. Дээр нь tool, MCP дэмжсэн agents давхарга байна.",
+ "body_mn": "aisuite нь өөр өөр LLM провайдеруудын SDK-гүйгээр нэг стандарт Chat Completions API өгдөг Python сан юм. Загварын нэр нь <provider>:<model-name> хэлбэртэй тул провайдер солихдоо нэг мөрийг өөрчлөхөд л хангалттай. OpenAI, Anthropic, Google, Mistral, Ollama, OpenRouter зэрэг олон провайдерыг дэмжинэ.\n\nДээд давхаргад Agents API, toolkit болон MCP сервер холбох боломж байна. Python функцийг tool болгож өгөх, олон удаагийн loop ажиллуулах, tool policy-оор хязгаарлах боломжтой.\n\nSuulgалт pip install aisuite гэж хийгдэнэ. Provider-ийн SDK-г хэрэгтэй үед нэмэлтээр суулгана. Эх код болон дэлгэрэнгүйг github.com/andrewyng/aisuite-д харж болно.\n\nМодел харьцуулах, fallback логик бичих хэрэгтэй хөгжүүлэгчдэд энэ сан практик ач холбогдолтой.\n",
+ "published": "2026-12-17T01:51:11Z",
+ "added": "2026-12-17T02:56:36Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}

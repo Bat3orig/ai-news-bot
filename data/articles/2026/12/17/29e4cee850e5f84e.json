@@ -1,0 +1,17 @@
+{
+ "id": "29e4cee850e5f84e",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/dagger",
+ "image": "https://opengraph.githubassets.com/1/dagger/dagger",
+ "title": "Software delivery automation that runs the same on your laptop and CI",
+ "summary_en": "You've written a deployment script that works perfectly on your machine, then watched it fail in CI for reasons that have nothing to do with your code. Different shell, different tool versions, different paths. Dagger is an attempt to fix that by making software delivery automation programmable, loc... GitHub Repository: https://github.com/dagger/dagger",
+ "title_mn": "Dagger: локал болон CI дээр адилхан ажилладаг delivery автоматжуулалт",
+ "summary_mn": "Dagger бол software delivery-г код болгон бичдэг, локал болон CI дээр яг адилхан ажилладаг нээлттэй эх платформ юм. Go, Python, TypeScript зэрэг олон хэлний SDK-тай. Container runtime л шаардана.",
+ "body_mn": "Dagger нь код, тест, deploy-г автоматжуулах платформ бөгөөд локал компьютер, CI сервер эсвэл үүлэн дээр ижил байдлаар ажилладаг. Гол хэрэгцээ нь \"миний компьютер дээр ажиллаж байсан\" асуудлыг арилгах явдал юм. Ганцхан шаардлага нь Docker зэрэг container runtime.\n\nДоор нь typed system API байрлах бөгөөд container, файлын систем, нууц утга, git repository-г удирддаг. Go, Python, TypeScript, PHP, Java, .NET, Elixir, Rust-ийн SDK-г API схемээс автоматаар үүсгэдэг. Мөн интерактив REPL болон дахин ашиглах модулиуд байна.\n\nӨөрчлөлт бүр content-addressed кэшээр дахин ажиллана, локал болон CI-ийн кэш хамтран ашиглагдана. Объект төрлүүдийг хэлний хооронд serialization-гүйгээр дамжуулах боломжтой. Мөн OpenTelemetry span-ийг автоматаар гаргадаг.\n\nYAML болон shell script-ээс залхсан багуудад энэ нь сонирхолтой сонголт юм. Суулгалт macOS дээр нэг командаар хийгдэнэ. Эх код github.com/dagger/dagger дээр байна.\n",
+ "published": "2026-12-17T01:50:04Z",
+ "added": "2026-12-17T02:56:36Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}
