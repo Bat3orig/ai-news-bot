@@ -1,0 +1,17 @@
+{
+ "id": "ec9606ac04414c01",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/vercel-sandbox-adds-managed-github-access-in-public-beta",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/3bcTR4Q6Nlhs8De9C7JFuJ/6d1e942cffa1586c909c16b09c47628d/sandbox_managed_github_access_og.png",
+ "title": "Vercel Sandbox adds managed GitHub access in public beta",
+ "summary_en": "Vercel Sandbox now supports managed GitHub access in public beta. Start a sandbox with a private repository already cloned, then let agents push branches and open pull requests without supplying a GitHub token or building your own GitHub App. Use it to build coding agents, automate repository maintenance, or run software factories, with GitHub access scoped to each sandbox. Connect your GitHub account to Vercel and make sure the Vercel GitHub App has access to the repository. Then, from a local checkout, run the following with the Vercel Sandbox CLI : The CLI detects and clones the repo…",
+ "title_mn": "Vercel Sandbox удирдах боломжтой GitHub хандалтыг дэмжиж эхэллээ",
+ "summary_mn": "Vercel Sandbox нь хөгжүүлэгчдэд GitHub токен ашиглалгүйгээр агент ажиллуулах, салбар үүсгэх, pull request нээх боломжийг олгох шинэ функцийг нийтийн туршилтаар гаргалаа.",
+ "body_mn": "Vercel Sandbox платфорстоо удирдах боломжтой GitHub хандалтыг нэмж, нийтийн туршилтад (public beta) орууллаа. Энэхүү шинэ боломжийн тусламжтайгаар хувийн репозиторийг sandbox дотор шууд хуулбарлаж, кодын агент болон программ хангамжийн автоматжуулалтыг хялбархан гүйцэтгэх боломжтой болж байна.\n\nХөгжүүлэгчид sandbox дотор GitHub токен байрлуулах шаардлагагүй бөгөөд аюулгүй байдлыг хангах үүднээс гарах урсгалын галт хана (egress firewall) зөвшөөрөгдсөн хүсэлтийг баталгаажуулдаг. Багийн эзэд төслийн түвшинд аль репозитори болон үйлдэлд хандахыг хязгаарлах боломжтой юм.\n\nCLI болон SDK-уудаар дамжуулан холболт хийх үед репозиторийг автоматаар татаж, салбар үүсгэх, pull request нээх эрхийг олгодог. Энэ нь кодын агент хөгжүүлж буй багуудад репозиторийн засвар үйлчилгээ болон автомат ажлуудыг явуулахад илүү хялбар шийдэл болж өгч байна.",
+ "published": "2026-12-16T07:00:00Z",
+ "added": "2026-12-17T00:01:07Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
