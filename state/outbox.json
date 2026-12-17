@@ -198,5 +198,45 @@
    "ai": "claude:claude-haiku-5-5",
    "score": 5
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "a6d28482508bc5fe",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "Crypto Briefing",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1CdnRsVEJiS1JQYmV5cnd4WEx3bEl2TmV6VUlldlJ2OTV2MW9scUpHallfMUNXV2N2ME1FajZ5MkllaGkwSHowYU5ucmlYaDBWOUdtdUdqRmtPWXdXRDY5Vkl2OVl0eXJTQlJYU3dMR1dsWkdiWFczR1RETS0ydw?oc=5",
+   "image": "",
+   "title": "Anthropic launches Claude Conjectures, an open catalog of AI-generated scientific ideas",
+   "summary_en": "",
+   "title_mn": "Anthropic шинжлэх ухааны санааны Claude Conjectures каталогийг нээжээ",
+   "summary_mn": "Anthropic компани хиймэл оюунаар үүсгэгдсэн шинжлэх ухааны шинэ санаануудын нээлттэй каталог болох Claude Conjectures-ийг албан ёсоор эхлүүллээ.",
+   "body_mn": "Anthropic компани хиймэл оюуны тусламжтайгаар шинжлэх ухааны шинэ санаа, таамаглалуудыг цуглуулж бүтээсэн Claude Conjectures нэртэй нээлттэй каталогио танилцууллаа. Энэхүү платформ нь судлаачдад биологи болон бусад шинжлэх ухааны салбарт хиймэл оюуны дэвшүүлсэн шинэлэг санаануудыг судлах, туршиж үзэх боломжийг олгох зорилготой юм.\n\nХөгжүүлэгч болон судлаачдын хувьд энэ нь хиймэл оюуныг зөвхөн код бичих эсвэл текст боловсруулахаас гадна шинжлэх ухааны суурь судалгааг хурдасгахад хэрхэн ашиглаж болохыг харуулсан чухал алхам болж байна.",
+   "published": "2026-12-17T17:21:36Z",
+   "added": "2026-12-17T18:01:01Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "f8cc91a6207ada03",
+   "subtopic": "ai-devtools",
+   "source": "GitHub Changelog",
+   "source_label": "GitHub Changelog",
+   "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
+   "image": "https://blog.github.com/media/changelog/sync-your-copilot-customizations-to-the-cloud-with-dotfiles/header.jpg",
+   "title": "Customize GitHub Copilot in the cloud with dotfiles",
+   "summary_en": "You can now bring your personal skills, custom agents, and custom instructions into Copilot in the cloud by pushing them to your dotfiles repository. Your customizations follow you across cloud sessi…",
+   "title_mn": "GitHub Copilot-ын үүлэн орчинд dotfiles ашиглан тохиргоо хийх боломжтой боллоо",
+   "summary_mn": "Хөгжүүлэгчид өөрсдийн хувийн skills, custom agents болон тохиргоогоо dotfiles сангаараа дамжуулан GitHub Copilot үүлэн сессүүдэд ашиглах боломжтой боллоо.",
+   "body_mn": "GitHub Copilot үүлэн орчинд хувийн тохиргоогоо ашиглах шинэ боломжийг нэмлээ. Ингэснээр хөгжүүлэгчид өөрсдийн skills, custom agents болон заавруудыг dotfiles репозиторий руу түлхэснээр github.com болон GitHub Mobile дээрх үүлэн сессүүд рүүгээ автоматаар авч явах боломжтой болж байна.\n\nӨмнө нь ~/.copilot сан дотор хадгалагдсан тохиргоонууд зөвхөн дотоод орчинд ажилладаг байсан бол энэхүү шинэчлэлтийн ачаар төслүүд болон төхөөрөмжүүдийн хооронд тохиргоогоо нэгдмэл байдлаар удирдах боломж бүрдэж байна. Энэ нь Enterprise болон үүлэн орчинд Copilot ашигладаг хөгжүүлэгчдийн бүтээмжийг эрс дээшлүүлнэ.",
+   "published": "2026-12-17T17:45:23Z",
+   "added": "2026-12-17T18:01:01Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
  }
 ]
