@@ -38,5 +38,25 @@
    "ai": "claude:claude-haiku-5-5",
    "score": 5
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "a016c7a650c2bfa5",
+   "subtopic": "xai",
+   "source": "xAI (Google News)",
+   "source_label": "Tesla North",
+   "url": "https://teslanorth.com/2026/12/17/grok-build-windows-cloud-agents-beta/",
+   "image": "https://cdn.teslanorth.com/wp-content/uploads/2026/12/grok-build-official-launch-1200x675.jpg",
+   "title": "Grok Build Windows Cloud Agents: What’s New",
+   "summary_en": "Grok Build’s Windows cloud agents are in beta for paid plans. Developers can build and test Windows desktop apps without a separate Windows PC.",
+   "title_mn": "Grok Build cloud agent-үүд одоо Windows дээр ажиллах боломжтой боллоо",
+   "summary_mn": "Grok Build-ийн cloud coding agent-үүд 12 дугаар сарын 16-наас эхлэн Windows дээр beta хэлбэрээр ажиллах боломжтой боллоо. Төлбөртэй төлөвлөгөөтэй хэрэглэгчид Windows програмыг cloud дээр build хийж, тест ажиллуулах боломжтой.",
+   "body_mn": "Grok Build-ийн cloud coding agent-үүд одоо Windows дээр ажиллах боломжтой болсон. Энэ функц beta хэлбэрээр 12 дугаар сарын 16-нд эхэлсэн бөгөөд төлбөртэй Grok Build төлөвлөгөөтэй хэрэглэгчдэд нээлттэй байна. Өмнө нь cloud agent-үүд зөвхөн Linux дээр ажилладаг байсан.\n\nWindows agent бүр тусдаа виртуал машин дээр ажиллаж, апп-ийг компайлдах, тест ажиллуулах, интерфейсийн зан төлөвийг шалгах боломжтой. Энэ нь зөвхөн Windows-д зориулсан хэрэгсэл эсвэл Linux дээр бүрэн тестлэх боломжгүй хуучин .NET Framework төслүүдтэй ажилладаг багуудад ач холбогдолтой.\n\nШинэчлэлд багийн админууд cloud agent-үүдийг хэн удирдах, тохиргоог хянах эрхийг илүү сайн хянах боломж нэмэгдсэн. Мөн нэвтрэх мэдээллийг agent ажилладаг машинаас гадуур байлгаж, зөвшөөрөгдсөн хүсэлтүүд үргэлжлүүлэн явах боломжтой болжээ. Орчны дахин бүтээлт өмнөх амжилттай хувилбараас үргэлжлэх боломжтой.\n\nGrok Bot-ийн чат-аас апп үүсгэх хэрэгсэлтэй энэ функц салангид юм. macOS дээрх cloud машинуудыг нэмэх талаар Grok мэдэгдсэн ч хугацааг зарлаагүй байна.",
+   "published": "2026-12-17T14:56:39Z",
+   "added": "2026-12-17T15:01:11Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
  }
 ]
