@@ -1,0 +1,17 @@
+{
+ "id": "6bffce092a8e3535",
+ "subtopic": "ai-devtools",
+ "source": "anthropics/claude-code",
+ "source_label": "anthropics/claude-code",
+ "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+ "image": "https://opengraph.githubassets.com/bb4f62d2c1de8c89fad461385fad4c6a034c1d8de13b000a83c2a75e9d819c5c/anthropics/claude-code/releases/tag/v2.1.352",
+ "title": "claude-code v2.1.352",
+ "summary_en": "What's changed Added /code-review --stack to review a branch and those it is stacked on in one run, with findings grouped by branch. With --comment , each finding goes to its own branch's pull request Added support in settings files for deny and ask rules on one parameter of an MCP tool, such as mcp__github__create_pull_request(repo:acme*) Added pluginRedirects managed setting: organizations can move users from a plugin to a vetted copy in a marketplace they manage, keeping its enabled state and non-secret options Added tabs to /diff for your session's repositories, such as one added with…",
+ "title_mn": "claude-code v2.1.352: Олон branch-ийг зэрэг хянах ба MCP хамгаалалтын дүрэм",
+ "summary_mn": "claude-code CLI-д стекийн олон branch-ийг нэг дор хянах /code-review --stack, MCP хэрэгслийн параметрт зөвшөөрөл тохируулах боломж болон олон алдааны засвар орлоо.",
+ "body_mn": "Anthropic-ийн хөгжүүлэгчийн CLI хэрэгсэл claude-code v2.1.352 гарлаа. Шинэ хувилбарт нэг дор салаалсан олон branch-ийг хянаж, үр дүнг branch тус бүрээр нь тусдаа PR дээр коммент болгон оруулах боломжтой /code-review --stack комманд нэмэгдсэн байна.\n\nМөн аюулгүй байдлын хүрээнд MCP хэрэгслүүдийн тодорхой параметр дээр deny/ask дүрмүүдийг тохируулах дэмжлэг орсон бөгөөд Rust төслүүд дээр /claude-api дуудахад cURL-ийн оронд албан ёсны Anthropic SDK for Rust-ийг ашигладаг болжээ. Түүнчлэн /diff коммандад олон репозиторын таб нэмэгдэж, macOS-д сэндбокс коммандуудыг тодорхой localhost портуудад хандахыг зөвшөөрөх тохиргоо орсон байна.\n\nСүүлийн үеийн хувилбаруудад гарсан регресс алдаануудыг зассан ба git хавтасны зөвшөөрөл байнга асуудаг, Bash орчинд 'builtin: not found' гэх алдаа заадаг, мөн workflow агент хязгаартаа хүрээд сэргэх үед ажлаа эхнээс нь давтан эхлүүлдэг асуудлуудыг шийджээ.",
+ "published": "2026-12-17T18:35:15Z",
+ "added": "2026-12-17T19:01:00Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

@@ -318,5 +318,65 @@
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "aadaa6d421b92acf",
+   "subtopic": "node",
+   "source": "Node.js Blog",
+   "source_label": "Node.js Blog",
+   "url": "https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability",
+   "image": "https://nodejs.org/en/next-data/og/vulnerability/Node.js%20%E2%80%94%20Node.js%2026.15.1%20fixes%20a%20critical%20vulnerability%20in%20JSON.parse",
+   "title": "Node.js 26.15.1 fixes a critical vulnerability in JSON.parse",
+   "summary_en": "Node.js® is a free, open-source, cross-platform JavaScript runtime environment that lets developers create servers, web apps, command line tools and scripts.",
+   "title_mn": "Node.js 26.15.1 хувилбарт JSON.parse-ийн ноцтой эмзэг байдлыг засав",
+   "summary_mn": "Node.js 26 салбарт алсаас код ажиллуулах эрсдэлтэй V8-ийн санах ойн эмзэг байдлыг зассан Node.js 26.15.1 хувилбар гарлаа. Node.js 24 болон 22 салбарууд өртөөгүй тул зөвхөн 26-г ашиглаж буй системүүдийг нэн даруй шинэчлэхийг зөвлөж байна.",
+   "body_mn": "Node.js төслийн баг 26.x хувилбаруудыг бүхэлд нь хамарсан JSON.parse() функц дэх санах ой эвдэх (memory corruption) ноцтой цоорхойг зассан Node.js 26.15.1 хувилбарыг яаралтай гаргалаа. Уг алдаа нь угсарсан V8 14.6 хөдөлгүүртэй холбоотой бөгөөд V8 багийн хийсэн засварыг Node.js 26-д зөөж оруулжээ.\n\nУг эмзэг байдлын улмаас баталгаажуулалт хийгээгүй алсын халдагч Node.js 26 серверийн процессыг унагах төдийгүй сервер дээр дурын код дуудан ажиллуулах боломжтой юм. Хэт гүн үүрлэсэн, алдаатай бүтээгдсэн JSON баримтыг задлах үед V8 төлөвөө алдаж санах ойг гэмтээдэг тул try/catch ашиглах эсвэл фрэймворкийн body parser ашигласан ч хамгаалж чадахгүй.\n\nХуучин V8 ашигладаг Node.js 22 болон Node.js 24 салбарууд уг асуудалд өртөөгүй тул ямар нэг үйлдэл хийх шаардлагагүй. Харин Node.js 26 ашиглаж буй хөгжүүлэгчид болон DevOps инженерүүд серверийн орчноо нэн даруй 26.15.1 буюу түүнээс дээш хувилбар руу шинэчлэх шаардлагатайг анхааруулж байна.",
+   "published": "2026-12-17T00:00:00Z",
+   "added": "2026-12-17T19:01:00Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 5
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "453dc9c541c879fe",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "Crypto Briefing",
+   "url": "https://cryptobriefing.com/arena-tool-use-index-claude-models/",
+   "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/17132810/library-arena-s-expanded-tool-use-index-ranks-anthropic-s-claude.jpg",
+   "title": "Arena’s expanded Tool Use Index ranks Anthropic’s Claude models highest",
+   "summary_en": "Arena's revamped Tool Use Index adds six signals and ranks Anthropic's Claude models highest, with results varying by model and effort level.",
+   "title_mn": "Arena-ийн шинэ Tool Use Index-ийг Claude загварууд тэргүүлэв",
+   "summary_mn": "LMSYS Arena агент ашиглалтын үнэлгээний Tool Use индексийг 6 салангид хэмжүүр болгон өөрчилсөн бөгөөд Claude Fable 5.2 нийт дүнгээр тэргүүлжээ. Гэхдээ файлын менежмент, веб хайлт зэрэг ангилалд GPT илүүрхсэн байна.",
+   "body_mn": "Arena платформ AI агентуудын хэрэгсэл дуудах чадварыг хэмждэг Tool Use Index-ээ шинэчилж, хуучин Bash Reliability хэмжүүрийг файл удирдах, ажиллуулах, тест хийх, процесс удирдах, вебээс хайх, унших үр ашиг гэсэн 6 чиглэлээр задаллаа. Энэхүү үнэлгээ нь бодит сая сая агент сесс дээр тулгуурлан хийгджээ.\n\nШинэчлэгдсэн жагсаалтыг Claude Fable 5.2 (Max) 1,284 оноогоор тэргүүлсэн бол түүний дараа GPT-6.1 Terra (Medium) 1,222 оноогоор орсон байна. Чиглэл бүрээр харвал Claude код бүтээх, тестлэх, ажиллуулах тал дээр тэргүүлсэн бол GPT моделиуд файлын менежмент, веб хайлт болон процессийн удирдлагад өндөр оноо авчээ.\n\nСудалгааны бас нэгэн чухал дүгнэлт нь effort буюу тооцооллын хүчийг нэмэхэд Claude-ийн зарим хувилбарын чадвар өссөн бол зарим GPT загварын гүйцэтгэл эсрэгээрээ буурсан байна. Иймд хөгжүүлэгчид агентын систем хөгжүүлэхдээ зөвхөн ерөнхий жагсаалтыг харах бус, хийх ажил болон өртөгтөө тохируулан тохиргоогоо туршиж сонгохыг зөвлөж байна.",
+   "published": "2026-12-17T18:28:18Z",
+   "added": "2026-12-17T19:01:00Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "6bffce092a8e3535",
+   "subtopic": "ai-devtools",
+   "source": "anthropics/claude-code",
+   "source_label": "anthropics/claude-code",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+   "image": "https://opengraph.githubassets.com/bb4f62d2c1de8c89fad461385fad4c6a034c1d8de13b000a83c2a75e9d819c5c/anthropics/claude-code/releases/tag/v2.1.352",
+   "title": "claude-code v2.1.352",
+   "summary_en": "What's changed Added /code-review --stack to review a branch and those it is stacked on in one run, with findings grouped by branch. With --comment , each finding goes to its own branch's pull request Added support in settings files for deny and ask rules on one parameter of an MCP tool, such as mcp__github__create_pull_request(repo:acme*) Added pluginRedirects managed setting: organizations can move users from a plugin to a vetted copy in a marketplace they manage, keeping its enabled state and non-secret options Added tabs to /diff for your session's repositories, such as one added with…",
+   "title_mn": "claude-code v2.1.352: Олон branch-ийг зэрэг хянах ба MCP хамгаалалтын дүрэм",
+   "summary_mn": "claude-code CLI-д стекийн олон branch-ийг нэг дор хянах /code-review --stack, MCP хэрэгслийн параметрт зөвшөөрөл тохируулах боломж болон олон алдааны засвар орлоо.",
+   "body_mn": "Anthropic-ийн хөгжүүлэгчийн CLI хэрэгсэл claude-code v2.1.352 гарлаа. Шинэ хувилбарт нэг дор салаалсан олон branch-ийг хянаж, үр дүнг branch тус бүрээр нь тусдаа PR дээр коммент болгон оруулах боломжтой /code-review --stack комманд нэмэгдсэн байна.\n\nМөн аюулгүй байдлын хүрээнд MCP хэрэгслүүдийн тодорхой параметр дээр deny/ask дүрмүүдийг тохируулах дэмжлэг орсон бөгөөд Rust төслүүд дээр /claude-api дуудахад cURL-ийн оронд албан ёсны Anthropic SDK for Rust-ийг ашигладаг болжээ. Түүнчлэн /diff коммандад олон репозиторын таб нэмэгдэж, macOS-д сэндбокс коммандуудыг тодорхой localhost портуудад хандахыг зөвшөөрөх тохиргоо орсон байна.\n\nСүүлийн үеийн хувилбаруудад гарсан регресс алдаануудыг зассан ба git хавтасны зөвшөөрөл байнга асуудаг, Bash орчинд 'builtin: not found' гэх алдаа заадаг, мөн workflow агент хязгаартаа хүрээд сэргэх үед ажлаа эхнээс нь давтан эхлүүлдэг асуудлуудыг шийджээ.",
+   "published": "2026-12-17T18:35:15Z",
+   "added": "2026-12-17T19:01:00Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 4
+  }
  }
 ]

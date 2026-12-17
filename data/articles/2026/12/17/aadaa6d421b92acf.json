@@ -1,0 +1,17 @@
+{
+ "id": "aadaa6d421b92acf",
+ "subtopic": "node",
+ "source": "Node.js Blog",
+ "source_label": "Node.js Blog",
+ "url": "https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability",
+ "image": "https://nodejs.org/en/next-data/og/vulnerability/Node.js%20%E2%80%94%20Node.js%2026.15.1%20fixes%20a%20critical%20vulnerability%20in%20JSON.parse",
+ "title": "Node.js 26.15.1 fixes a critical vulnerability in JSON.parse",
+ "summary_en": "Node.js® is a free, open-source, cross-platform JavaScript runtime environment that lets developers create servers, web apps, command line tools and scripts.",
+ "title_mn": "Node.js 26.15.1 хувилбарт JSON.parse-ийн ноцтой эмзэг байдлыг засав",
+ "summary_mn": "Node.js 26 салбарт алсаас код ажиллуулах эрсдэлтэй V8-ийн санах ойн эмзэг байдлыг зассан Node.js 26.15.1 хувилбар гарлаа. Node.js 24 болон 22 салбарууд өртөөгүй тул зөвхөн 26-г ашиглаж буй системүүдийг нэн даруй шинэчлэхийг зөвлөж байна.",
+ "body_mn": "Node.js төслийн баг 26.x хувилбаруудыг бүхэлд нь хамарсан JSON.parse() функц дэх санах ой эвдэх (memory corruption) ноцтой цоорхойг зассан Node.js 26.15.1 хувилбарыг яаралтай гаргалаа. Уг алдаа нь угсарсан V8 14.6 хөдөлгүүртэй холбоотой бөгөөд V8 багийн хийсэн засварыг Node.js 26-д зөөж оруулжээ.\n\nУг эмзэг байдлын улмаас баталгаажуулалт хийгээгүй алсын халдагч Node.js 26 серверийн процессыг унагах төдийгүй сервер дээр дурын код дуудан ажиллуулах боломжтой юм. Хэт гүн үүрлэсэн, алдаатай бүтээгдсэн JSON баримтыг задлах үед V8 төлөвөө алдаж санах ойг гэмтээдэг тул try/catch ашиглах эсвэл фрэймворкийн body parser ашигласан ч хамгаалж чадахгүй.\n\nХуучин V8 ашигладаг Node.js 22 болон Node.js 24 салбарууд уг асуудалд өртөөгүй тул ямар нэг үйлдэл хийх шаардлагагүй. Харин Node.js 26 ашиглаж буй хөгжүүлэгчид болон DevOps инженерүүд серверийн орчноо нэн даруй 26.15.1 буюу түүнээс дээш хувилбар руу шинэчлэх шаардлагатайг анхааруулж байна.",
+ "published": "2026-12-17T00:00:00Z",
+ "added": "2026-12-17T19:01:00Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 5
+}
