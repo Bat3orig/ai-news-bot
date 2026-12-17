@@ -78,5 +78,45 @@
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 5
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "887cb5480b049d79",
+   "subtopic": "gemini",
+   "source": "Google Developers Blog",
+   "source_label": "Google Developers Blog",
+   "url": "https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/",
+   "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/meta-social-1200x630.2e16d0ba.fill-1200x600.png",
+   "title": "Beyond the chat window: Calling Gemini Enterprise agents with A2A",
+   "summary_en": "Learn how to invoke custom ADK, A2A, Dialogflow, and Workflow Builder chat agents registered in Gemini Enterprise from external apps, custom portals, and multi-agent orchestrators without standing up a standalone A2A server. This guide covers the managed A2A 0.3.0 (HTTP+JSON) proxy architecture, when to pick A2A versus streamAssist, least-privilege IAM, and runnable curl, Python, and ADK code.",
+   "title_mn": "Gemini Enterprise агентуудыг A2A протоколоор дуудах аргачлал",
+   "summary_mn": "Gemini Enterprise дээр бүртгэсэн захиалгат ADK болон Dialogflow агентуудыг A2A (Agent2Agent) протоколоор шууд гадаад аппликейшнээс дуудах боломжтой боллоо. Энэ нь чат цонхноос гадуур B2B процесс, автоматжуулалтыг удирдахад тусална.",
+   "body_mn": "Google Developers блогт Gemini Enterprise дээр бүтээсэн Agent Development Kit (ADK) агентуудыг гадаад системүүдээс Agent2Agent (A2A) протоколоор хэрхэн дуудах зааврыг танилцууллаа. Өмнө нь багууд API-аар дамжуулан агент дуудахын тулд тусдаа хуулбар серверийг байршуулах эсвэл Gemini Enterprise-ийн эрх, хяналтын тохиргоог алгасах асуудалтай тулгардаг байсан юм.\n\nGemini Enterprise нь тусдаа A2A сервер ажиллуулах шаардлагагүйгээр A2A v0.3.0 протоколыг дэмждэг бэлэн проксиг автоматаар үүсгэдэг. Энэхүү прокси нь discoveryengine.googleapis.com хаяг дээр байрлах бөгөөд одоогийн v1 streamAssist API-аас ялгаатай нь headless буюу хэрэглэгчийн оролцоогүй автомат системүүдээс баталгаажуулалт нэхэлгүй шууд ажилладгаараа давуу талтай.\n\nТүүнчлэн enterprise түвшний IAM болон агент хуваалцах эрхийн тохиргоонууд шууд хэрэгжиж, зөвшөөрөлгүй хандалтад HTTP 403 алдаа буцаана. Хөгжүүлэгчид өөрсдийн ADK, A2A болон Dialogflow агентуудаа curl, Python эсвэл ADK кодоор /v1/message:send болон message:stream цэгүүд рүү хандан машин уншигдахуйц JSON форматаар үр дүнгээ шууд авах боломжтой болсон байна.",
+   "published": "2026-12-17T16:30:58Z",
+   "added": "2026-12-17T16:30:58Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "58f4c9262f5a57fa",
+   "subtopic": "vibe-coding",
+   "source": "Flavio Copes",
+   "source_label": "Flavio Copes",
+   "url": "https://flaviocopes.com/software-factory-trap/",
+   "image": "https://images.flaviocopes.com/software-factory-trap/og.jpg?v=9b1591b7",
+   "title": "Building a software factory is a great way to procrastinate",
+   "summary_en": "I built my own software factory. Here's the part of it I'd suggest you copy if you're starting a project this weekend.",
+   "title_mn": "Код бичих агентдаа урьдчилж төвөгтэй workflow бэлдэхээс зайлсхийх зөвлөгөө",
+   "summary_mn": "AI код бичих агентуудад зориулж хэт нүсэр workflow, тушаал урьдчилан бэлдэх нь бодит бүтээгдэхүүн хөгжүүлэлтийг хойшлуулдаг. Үүний оронд юу хийхгүйгээ тодорхойлж, нэг тайлбараа 2-3 удаа давтсан үедээ л дүрэм болгох хэрэгтэй.",
+   "body_mn": "AI код бичих агентуудад (Cursor, Claude Code гэх мэт) зориулж урьдчилан нарийн дүрэм, checklist, автомат workflow угсрах нь жинхэнэ бүтээгдэхүүнээ хөгжүүлэх ажлыг хойшлуулах шалтаг болдог талаар Flavio Copes зөвлөжээ. Бусад хөгжүүлэгчдийн бэлэн нарийн тохиргоог хуулж ашиглах нь таны төсөлд хэрэггүй шаардлагагүй хязгаарлалтуудыг үүсгэж, энгийн засвар хийх үед ч саад болж хувирдаг байна.\n\nУншигчдад өгөх гол зөвлөгөө бол төслийг эхлүүлэхдээ юун түрүүнд энгийн текст файлд тухайн хувилбарт юуг хийхгүй байх жагсаалтыг тодорхой бичиж үлдээх явдал юм. Эхний хувилбарын үндсэн бүтэц, хамрах хүрээг тодорхойлсны дараа шууд бүтээгдэхүүнээ хийж эхлэх нь хамгийн зөв тактик юм.\n\nМөн агентад зориулсан дахин ашиглагдах ур чадвар (skills), тусгай тушаалуудыг урьдчилан төлөвлөх хэрэггүй. Харин ажиллах явцдаа агентад нэг тайлбарыг 2-3 дахь удаагаа давтан бичиж эхлэх үед л тэдгээр асуудлыг дүрэм эсвэл тушаал болгон тэмдэглэх нь бодит хэрэгцээнд нийцсэн авсаархан тохиргоотой үлдэх хамгийн үр дүнтэй арга гэдгийг онцолжээ.",
+   "published": "2026-12-17T16:00:00Z",
+   "added": "2026-12-17T16:30:58Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 4
+  }
  }
 ]
