@@ -1,0 +1,17 @@
+{
+ "id": "cbe47365d84e5072",
+ "subtopic": "gemini",
+ "source": "Google Developers Blog",
+ "source_label": "Google Developers Blog",
+ "url": "https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps/",
+ "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Transition_to_LiteRT.2e16d0ba.fill-1200x600.png",
+ "title": "Upgrading from TensorFlow Lite to LiteRT for faster, smaller, more capable apps",
+ "summary_en": "Learn how upgrading from TensorFlow Lite to LiteRT unlocks faster GPU inference via ML Drift, dedicated NPU acceleration, and seamless cross-platform deployment for mobile and edge devices. This migration guide covers keeping your existing Interpreter code while adopting modern APIs like CompiledModel and LiteRT-LM for high-performance generative AI models. Explore sample implementations and Android Studio tooling to streamline your app's performance today.",
+ "title_mn": "TensorFlow Lite-аас LiteRT рүү шилжсэнээр аппликейшн хурдан, жижиг, илүү чадварлаг болно",
+ "summary_mn": "Google TensorFlow Lite-ийг LiteRT болгон шинэчлэх гарын авлагыг нийтлэв. Шилжих нь ихэнх .tflite загваруудад өөрчлөлтгүй ажиллах бөгөөд GPU болон NPU хурдатгал, CompiledModel API-д нэвтрэх боломжийг олгоно.",
+ "body_mn": "Google TensorFlow Lite-ийг 2024 онд LiteRT болгон өөрчилсөн бөгөөд энэ шинэчлэл нь хөгжүүлэгчдэд on-device ML-ийг илүү хурдан ажиллуулах боломж олгоно. LiteRT нь GPU болон тусгай neural processing unit (NPU) дээрх хурдатгалд нэвтрэх, PyTorch загваруудыг болон LLM-ийг төхөөрөмж дээр ажиллуулах орчин бүрдүүлдэг.\n\nМэдээж ихэнх .tflite загварууд ямар ч өөрчлөлтгүйгээр ажиллана. GPU болон NPU хурдатгал хэрэгтэй үед Android Studio-ийн LiteRT agent skill код шилжүүлэхэд тусална. Шинэ CompiledModel API-г ашиглах нь гол алхам юм. LiteRT нь үндсэн шинэ функц болон гүйцэтгэлийн сайжруулалтыг хүлээн авах бол LiteRT-LM нь генератив AI-д зориулагдсан.\n\nХөгжүүлэгчид суулгалт шаардлагагүйгээр браузер дээр LiteRT-ийг туршиж үзэх боломжтой. Жишээ нь SAM 2.1-ээр объект сегментчилэх, MoGe-2-оор зургийг 3D point cloud болгох, камерын шууд дамжуулалтаас объект илрүүлэх зэрэг орно. LLM-ийн жишээг LiteRT-LM samples-ээс, Flutter-ийн хувьд Flutter demo app-аас эхлэх боломжтой.\n\nЭнэ нь мобайл болон on-device апп хөгжүүлэгчдэд шилжих хэрэгцээ, хурд, хэмжээний ашиг гэсэн гурван зүйлийг нэгтгэж байгаа тул практик ач холбогдолтой юм. Дэлгэрэнгүй алхмуудыг гарын авлагаас үзнэ үү.",
+ "published": "2026-12-18T18:01:02Z",
+ "added": "2026-12-18T18:01:02Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}

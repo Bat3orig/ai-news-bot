@@ -238,5 +238,45 @@
    "ai": "gemini:gemini-3.8-flash",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "cbe47365d84e5072",
+   "subtopic": "gemini",
+   "source": "Google Developers Blog",
+   "source_label": "Google Developers Blog",
+   "url": "https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps/",
+   "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Transition_to_LiteRT.2e16d0ba.fill-1200x600.png",
+   "title": "Upgrading from TensorFlow Lite to LiteRT for faster, smaller, more capable apps",
+   "summary_en": "Learn how upgrading from TensorFlow Lite to LiteRT unlocks faster GPU inference via ML Drift, dedicated NPU acceleration, and seamless cross-platform deployment for mobile and edge devices. This migration guide covers keeping your existing Interpreter code while adopting modern APIs like CompiledModel and LiteRT-LM for high-performance generative AI models. Explore sample implementations and Android Studio tooling to streamline your app's performance today.",
+   "title_mn": "TensorFlow Lite-аас LiteRT рүү шилжсэнээр аппликейшн хурдан, жижиг, илүү чадварлаг болно",
+   "summary_mn": "Google TensorFlow Lite-ийг LiteRT болгон шинэчлэх гарын авлагыг нийтлэв. Шилжих нь ихэнх .tflite загваруудад өөрчлөлтгүй ажиллах бөгөөд GPU болон NPU хурдатгал, CompiledModel API-д нэвтрэх боломжийг олгоно.",
+   "body_mn": "Google TensorFlow Lite-ийг 2024 онд LiteRT болгон өөрчилсөн бөгөөд энэ шинэчлэл нь хөгжүүлэгчдэд on-device ML-ийг илүү хурдан ажиллуулах боломж олгоно. LiteRT нь GPU болон тусгай neural processing unit (NPU) дээрх хурдатгалд нэвтрэх, PyTorch загваруудыг болон LLM-ийг төхөөрөмж дээр ажиллуулах орчин бүрдүүлдэг.\n\nМэдээж ихэнх .tflite загварууд ямар ч өөрчлөлтгүйгээр ажиллана. GPU болон NPU хурдатгал хэрэгтэй үед Android Studio-ийн LiteRT agent skill код шилжүүлэхэд тусална. Шинэ CompiledModel API-г ашиглах нь гол алхам юм. LiteRT нь үндсэн шинэ функц болон гүйцэтгэлийн сайжруулалтыг хүлээн авах бол LiteRT-LM нь генератив AI-д зориулагдсан.\n\nХөгжүүлэгчид суулгалт шаардлагагүйгээр браузер дээр LiteRT-ийг туршиж үзэх боломжтой. Жишээ нь SAM 2.1-ээр объект сегментчилэх, MoGe-2-оор зургийг 3D point cloud болгох, камерын шууд дамжуулалтаас объект илрүүлэх зэрэг орно. LLM-ийн жишээг LiteRT-LM samples-ээс, Flutter-ийн хувьд Flutter demo app-аас эхлэх боломжтой.\n\nЭнэ нь мобайл болон on-device апп хөгжүүлэгчдэд шилжих хэрэгцээ, хурд, хэмжээний ашиг гэсэн гурван зүйлийг нэгтгэж байгаа тул практик ач холбогдолтой юм. Дэлгэрэнгүй алхмуудыг гарын авлагаас үзнэ үү.",
+   "published": "2026-12-18T18:01:02Z",
+   "added": "2026-12-18T18:01:02Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "00bddb727815700c",
+   "subtopic": "vibe-coding",
+   "source": "Flavio Copes",
+   "source_label": "Flavio Copes",
+   "url": "https://flaviocopes.com/gemini-helium/",
+   "image": "https://images.flaviocopes.com/gemini-helium/og.jpg?v=8bafb0f7",
+   "title": "Where Gemini Helium fits in Google's model lineup",
+   "summary_en": "I compared Gemini Helium, Hydrogen and Neon on the same coding, writing, video and audio tests. Here's when I'd pick Helium and when I'd change its settings.",
+   "title_mn": "Gemini Helium кодлолд аль загвар тохиромжтой вэ: Hydrogen, Neon-той харьцуулалт",
+   "summary_mn": "Flavio Copes Gemini Helium, Hydrogen, Neon загваруудыг ижил ажлаар туршиж харьцуулжээ. Helium нь өртөг бага боловч зарим тестэд гаралтын token-ыг бүрэн дуусгаж, хариулт өгөөгүй нь анхаарал татсан.",
+   "body_mn": "Flavio Copes Gemini API-д Helium, Gemini 4 Hydrogen, Gemini 4 Neon гурван загварыг ижил ажлаар туршсан. Стандарт үнээр Helium нь Neon-ийн уг ажлын тооцоогоор ойролцоогоор хагас өртөгтэй байсан. Харин Helium нь Hydrogen-оос 29%-иар илүү гаралтын token ашигласан бөгөөд нэг тестэд бүх гаралтын хэмжээг дуусгаж хариулт өгөөгүй байна.\n\nТуршилтанд 2026 оны 12-р сарын 18-нд Google API-гаар default thinking level-тэй ажиллуулсан. Neon нэг тагийг илүү зөв таньсан боловч 200 хариултаас 13 нь ашиглах боломжгүй байсан бол Helium-д 8 байв. Гурав бүгд 27 нийтлэлийн асуултад зөв хариулж, нэг хариуны дотор ажиллагаатай тооцоологч бүтээсэн байна. Гэхдээ энэ үр дүнг бүтэн кодын төсөлд шууд хэрэглэхэд болгоомжтой хандах хэрэгтэй гэж зохиогч онцолжээ.\n\nХөгжүүлэгчдэд практик зөвлөгөө: Хэрэв та асуудлаа сайн мэдэж, үр дүнг хурдан шалгаж чадвал Helium хурдан, хямд сонголт болно. Харин шалтгааныг нь ойлгох, өөрчлөлт нь бусад хэсэгт юу эвдэхийг тооцох шаардлагатай бол Neon илүү найдвартай байж магадгүй. Хэрэв токен хязгаарыг сайн тохируулаагүй бол ийм алдаа гарч болохыг санаарай.",
+   "published": "2026-12-18T17:00:00Z",
+   "added": "2026-12-18T18:01:02Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
  }
 ]
