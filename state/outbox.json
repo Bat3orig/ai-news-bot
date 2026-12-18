@@ -78,5 +78,25 @@
    "ai": "claude:claude-haiku-5-5",
    "score": 3
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "7169c7b338bb4e32",
+   "subtopic": "packages",
+   "source": "React Status",
+   "source_label": "React Status",
+   "url": "https://react.statuscode.com/issues/502",
+   "image": "https://res.cloudinary.com/cpress/image/upload/w_1280,e_sharpen:60,q_auto/v1797589838/q948ttxycxarnqpkurnr.jpg",
+   "title": "The most popular React links of 2026",
+   "summary_en": "#​502 — December 18, 2026 Read on the Web React Status This is the final issue of the year before our holiday season break. We have a few quick news items, but will then look back at the most popular links of the year. Not every reader reads every issue, so there are sure to be a few things you missed that are worth catching up on! First, some noteworthy updates: ⚠️ If you're running Node 26, update to Node.js 26.15.1 . There's a critical JSON.parse memory corruption bug that has DoS and remote code execution potential. Node 24 and 22 aren't affected. Next.js has a (scheduled) security…",
+   "title_mn": "React Status 2026 оны сүүлийн дугаар: Node.js 26.15.1 шинэчлэл, Next.js webpack-ийг орхиж байна",
+   "summary_mn": "React Status жилийн сүүлийн дугаартаа Node.js 26.15.1-д JSON.parse-ийн ноцтой алдааг засах шинэчлэл, Next.js 16.5.2 болон 15.5.31 аюулгүй байдлын шинэчлэл, мөн Next.js 17-д webpack-ийг бүрмөсөн хасах төлөвлөгөөг онцолжээ. Жилийн хамгийн их уншсан React сангууд, гарын авлагуудыг бас багцлав.",
+   "body_mn": "React Status жилийн сүүлийн дугаараа гаргаж, амралтын өмнөх богино мэдээнүүдээ нэгтгэжээ. Хамгийн чухал мэдээ нь Node 26 ашиглаж буй хүмүүст Node.js 26.15.1 руу шинэчлэх шаардлагатай гэсэн анхааруулга юм. Энэ хувилбарт JSON.parse-ийн санах ойн эвдрэлтэй холбоотой ноцтой алдаа байгаа бөгөөд DoS болон зайн кодын гүйцэтгэлийн эрсдэлтэй гэж тэмдэглэжээ. Node 24 болон 22-т нөлөөлөхгүй.\n\nNext.js-ийн хувьд 16.5.2 эсвэл 15.5.31 хувилбар руу шинэчлэх аюулгүй байдлын товлосон шинэчлэл гарсан. Мөн Next.js webpack дэмжлэгээ хаяж, Next.js 17-д зөвхөн Turbopack үлдэхээр төлөвлөж байна. Next.js 16-д 2028 оны сүүлээр хүртэл засвар гарах тул шилжихэд хугацаа байна. React багийн туршилт болох createStore API-ийн тухай мэдээ ч багтжээ.\n\nЖилийн хамгийн их уншсан контентоос Vercel багийн React Best Practices дүрмийн багц, useEffectEvent-ийн тухай нийтлэл, React Libraries 2026 жагсаалт, TanStack Start 1.0 хувилбар болон Inngest-ийн Next.js-ээс TanStack Start руу шилжсэн туршлага зэрэг сонгодог материалууд онцлогдов. Мөн React Compiler-ийн рендер хийх дэлгэрэнгүй танилцуулга байна.\n\nЭнэ дугаар нь тогтвортой ажиллах хэрэгслүүдийг хянах, шинэчлэлтийн цагийг төлөвлөхэд хэрэгтэй. Ялангуяа Node 26 болон Next.js-ийн аюулгүй байдлын засварыг хойшлуулахгүй байх нь зүйтэй.",
+   "published": "2026-12-18T00:00:00Z",
+   "added": "2026-12-18T16:01:05Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
  }
 ]
