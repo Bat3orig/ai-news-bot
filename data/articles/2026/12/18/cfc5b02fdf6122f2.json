@@ -1,0 +1,17 @@
+{
+ "id": "cfc5b02fdf6122f2",
+ "subtopic": "ai-devtools",
+ "source": "anthropics/claude-code",
+ "source_label": "anthropics/claude-code",
+ "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+ "image": "https://opengraph.githubassets.com/be0943120d040a6f67a93f20037b11cd9d7625794742ce59ecec873d10ca10fe/anthropics/claude-code/releases/tag/v2.1.353",
+ "title": "claude-code v2.1.353",
+ "summary_en": "What's changed Skills from MCP servers are now generally available Added earlier_results to claude -p --output-format json : the answers of earlier turns, when background work starts another turn Added ctrl+x d to deny a blocked site or command and go on to the next prompt Added image thumbnails to the fullscreen transcript in Ghostty and kitty, except on third-party providers; click to enlarge, or set CLAUDE_CODE_IMAGE_THUMBNAILS=0 to turn them off Added tooltips that show a link's address on hover in fullscreen, except on third-party providers Added a hand pointer over buttons and links in…",
+ "title_mn": "Claude Code v2.1.353 шичлэл гарлаа",
+ "summary_mn": "Claude Code v2.1.353 хувилбар нь MCP серверийн skill-үүдийг нээж, JSON гаралт болон терминал дахь зураг харуулах сайжруулалтыг авчирлаа.",
+ "body_mn": "Claude Code хэрэгслийн шинэ v2.1.353 хувилбар албан ёсоор гарч, хөгжүүлэгчдэд зориулсан олон шинэ боломж, алдаа засалтуудыг танилцууллаа. Гол өөрчлөлтүүдийн нэг нь MCP серверүүдээс skill ашиглах боломж нийтэд нээгдсэн явдал бөгөөд JSON гаралтад өмнөх алхмуудын хариуг нэмжээ.\n\nМөн Ghostty болон kitty терминалуудад бүтэн дэлгэцийн горимд зурган өнгөц зураг харуулах, линк дээр хулгана аваачихад хаяг гарч ирэх зэрэг UI сайжруулалтууд орсон байна. Үүнээс гадна Claude Opus 4.1 загварын тэтгэвэрт гарах хугацааны сануулгыг нэмжээ.\n\nХөгжүүлэгчдийн хувьд sandbox болон олон төрлийн алдаа засалтууд хийгдсэн нь ажлын явцыг илүү тогтвортой болгож байна. Тухайлбал, хавтасны нэр солигдоход дэд агент хоосон хавтсанд эхэлдэг байсан болон файлын буруу сэргээлттэй холбоотой алдаануудыг засжээ.",
+ "published": "2026-12-18T20:34:55Z",
+ "added": "2026-12-18T20:40:45Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}
