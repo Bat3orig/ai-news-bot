@@ -1,0 +1,17 @@
+{
+ "id": "80ebf419b468732b",
+ "subtopic": "ai-devtools",
+ "source": "openai/openai-python",
+ "source_label": "openai/openai-python",
+ "url": "https://github.com/openai/openai-python/releases/tag/v3.73.0",
+ "image": "https://opengraph.githubassets.com/5f53f066251f4d63851ee7fdbc75985c00968d8ac91b284cd013292c7c5acc99/openai/openai-python/releases/tag/v3.73.0",
+ "title": "openai-python v3.73.0",
+ "summary_en": "3.73.0 (2026-12-18) Features api: support audio in Responses tool results ( #4461 ) ( 563d025 ) Bug Fixes check that an upload can be replayed before retrying a 401 ( #4441 ) ( cd844ea ) close paused async stream readers before returning ( #4439 ) ( b5636ce ) examples: defer Flex retries when a server delay overflows ( #4448 ) ( ca08785 ) examples: flag malformed image URLs and point to the schema root ( #4452 ) ( 8ddbe48 ) examples: let another key use spare tokens in the embedding queue ( #4456 ) ( 502e553 ) examples: report when a stateless follow-up loses reasoning ( #4450 ) ( 1dbb356 )…",
+ "title_mn": "openai-python v3.73.0 шинэчлэлт гарлаа",
+ "summary_mn": "Python хөгжүүлэгчдэд зориулсан openai-python номын сангийн v3.73.0 хувилбар гарч, Responses хэрэгслийн үр дүнд аудио дэмжих зэрэг шинэ боломжууд нэмэгдлээ.",
+ "body_mn": "openai-python номын сангийн v3.73.0 хувилбар албан ёсоор цацагдлаа. Энэхүү шинэчлэлтээр Responses хэрэгслийн үр дүнд аудио өгөгдлийг дэмжих боломжтой болсон нь хөгжүүлэгчдэд дуу хоолойтой холбоотой функцуудыг хялбархан хэрэгжүүлэх боломжийг олгож байна.\n\nМөн алдаа засах болон хөгжүүлэлтийн сайжруулалтууд хийгджээ. Тухайлбал, дахин оролдохын өмнө upload хийх явцыг шалгах, асинхрон stream уншигчдыг зөв хаах, Flex дахин оролдох логикийг сайжруулсан байна. Баримт бичгийн хэсэгт офлайн top_p анхааруулга болон бусад туслах жишээнүүдийг шинэчилжээ.",
+ "published": "2026-12-18T03:37:56Z",
+ "added": "2026-12-18T04:01:01Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
