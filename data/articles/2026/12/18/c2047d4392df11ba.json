@@ -1,0 +1,17 @@
+{
+ "id": "c2047d4392df11ba",
+ "subtopic": "gemini",
+ "source": "Google Developers Blog",
+ "source_label": "Google Developers Blog",
+ "url": "https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/",
+ "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/00_banner_project_chrysalis_part2.2e16d0ba.fill-1200x600.png",
+ "title": "Self evolving AI in practice: Six emerging enterprise patterns",
+ "summary_en": "This post examines recursive self-improving AI (RSI) architectural patterns across six enterprise domains, including agent harness evolution, system optimization, cybersecurity defenses, and content workflows. It details closed-loop evaluation architectures, safety gates, and engineering trade-offs for deploying governed, self-evolving agents on the Gemini Agent Platform. Developers learn how to build bounded feedback loops that continuously optimize runtime prompts, code, and control logic without risking production stability.",
+ "title_mn": "Gemini: Байгууллагын системүүдэд өөрөө сайжрах хиймэл оюун ашиглах загварууд",
+ "summary_mn": "Google Project Chrysalis төслийн хүрээнд Gemini Agent Platform дээр өөрөө сайжрах (RSI) систем хөгжүүлэх практик загваруудыг танилцууллаа. Энэ бүтэц нь бодит ажиллаж буй агентыг хаалттай шалгууртай офлайн циклтэй холбон аюулгүй шинэчилдэг.",
+ "body_mn": "Google Developers блогоос рекурсив өөрөө сайжрах хиймэл оюуныг (recursive self-improving AI буюу RSI) байгууллагын түвшний системүүдэд нэвтрүүлэх инженерийн загваруудыг тайлбарласан нийтлэл гаргалаа. Үүнд бодит орчинд даалгавар гүйцэтгэх агент ба түүнийг байнга сайжруулах хаалттай шалгууртай офлайн хяналтын циклийг тусгаарлах зарчмыг санал болгосон байна.\n\nСуурь загварын жинг өөрчлөхгүйгээр агентын ажиллах хүрээ, ур чадвар (skills), ой санамж болон хамгаалалтын дүрэм зэргийг үйл ажиллагааны лог дээр үндэслэн автоматаар туршиж, зөвхөн баталгаажсан сайжруулалтуудыг бодит орчин руу нэвтрүүлдэг аж. Энэхүү зарчмыг спортын 3D бөмбөг хянах бодит хугацааны систем болон олон дамжлагат ачаа тээврийн багтаамж төлөвлөлт зэрэг нарийн төвөгтэй салбаруудад амжилттай туршжээ.\n\nУламжлалт дүрэм болон стандарт solver-ууд гацаж алдаа гаргадаг тохиолдолд уг загвар нь тооцооллын хурд болон үр дүнг хэд дахин өсгөсөн байна. Байгууллагууд аюулгүй байдлын шалгалт, firewall дүрэм, болон систем админы нарийн ажлуудыг хүний оролцоо багатайгаар байнга хувьсан сайжрах түвшинд хүргэх боломжтой болж байна.",
+ "published": "2026-12-18T14:01:10Z",
+ "added": "2026-12-18T14:01:10Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

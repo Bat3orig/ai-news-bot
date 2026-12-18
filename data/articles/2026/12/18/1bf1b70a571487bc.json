@@ -1,0 +1,17 @@
+{
+ "id": "1bf1b70a571487bc",
+ "subtopic": "ai-devtools",
+ "source": "GitHub Changelog",
+ "source_label": "GitHub Changelog",
+ "url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/",
+ "image": "https://blog.github.com/media/changelog/ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/header.png",
+ "title": "AI Scan adds alerts for weak and classical cryptography",
+ "summary_en": "You can now use AI Scan for repositories in GitHub code scanning to spot weak cryptography and prepare for a move to post-quantum cryptography (PQC).",
+ "title_mn": "GitHub AI Scan нь сул криптограф болон квантын дараах бэлтгэлд сэрэмжлүүлэг нэмл",
+ "summary_mn": "GitHub-ийн AI Scan нь код дахь сул криптографыг илрүүлж, квантын дараах криптограф руу шилжихэд туслах публик превью функц нэмлээ.",
+ "body_mn": "GitHub код скан хийх үйл явцдаа AI Scan хэрэгсэлд сул болон классик криптографыг илрүүлж анхааруул өгөх боломжийг нэмлээ. Энэ нь хөгжүүлэгчдэд квантын дараах криптограф руу шилжихэд бэлтгэхэд туслах зорилготой юм.\n\nШинэ сэрэмжлүүлгүүд нь код болон тохиргоон дахь холбогдох хэсэг рүү зааж, яагаад тухайн алгоритмыг сэрэмжлүүлэг болгосныг тайлбарлан, ямар өөрчлөлт хийх шаардлагатайг зөвлөдөг. Эдгээр илрүүлэлтүүд нь GitHub.com дээр публик превью хэлбэрээр гарсан ба AI Scan ашигладаг репозиторуудад автоматаар идэвхжсэн байна.\n\nЭнэхүү боломж нь GitHub Enterprise Server дээр ажиллахгүй бөгөөд ашиглахын тулд Code Security AI кредит болон GitHub Actions хугацаа зарцуулагдана. Хөгжүүлэгчид кодын аюулгүй байдлыг сайжруулах, криптографыг шинэчлэх ажлыг үүн дээр үндэслэн төлөвлөх боломжтой болж байна.",
+ "published": "2026-12-18T13:37:18Z",
+ "added": "2026-12-18T14:01:10Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

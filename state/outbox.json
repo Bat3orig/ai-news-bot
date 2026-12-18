@@ -1,1 +1,62 @@
-[]
+[
+ {
+  "kind": "article",
+  "article": {
+   "id": "c2047d4392df11ba",
+   "subtopic": "gemini",
+   "source": "Google Developers Blog",
+   "source_label": "Google Developers Blog",
+   "url": "https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/",
+   "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/00_banner_project_chrysalis_part2.2e16d0ba.fill-1200x600.png",
+   "title": "Self evolving AI in practice: Six emerging enterprise patterns",
+   "summary_en": "This post examines recursive self-improving AI (RSI) architectural patterns across six enterprise domains, including agent harness evolution, system optimization, cybersecurity defenses, and content workflows. It details closed-loop evaluation architectures, safety gates, and engineering trade-offs for deploying governed, self-evolving agents on the Gemini Agent Platform. Developers learn how to build bounded feedback loops that continuously optimize runtime prompts, code, and control logic without risking production stability.",
+   "title_mn": "Gemini: Байгууллагын системүүдэд өөрөө сайжрах хиймэл оюун ашиглах загварууд",
+   "summary_mn": "Google Project Chrysalis төслийн хүрээнд Gemini Agent Platform дээр өөрөө сайжрах (RSI) систем хөгжүүлэх практик загваруудыг танилцууллаа. Энэ бүтэц нь бодит ажиллаж буй агентыг хаалттай шалгууртай офлайн циклтэй холбон аюулгүй шинэчилдэг.",
+   "body_mn": "Google Developers блогоос рекурсив өөрөө сайжрах хиймэл оюуныг (recursive self-improving AI буюу RSI) байгууллагын түвшний системүүдэд нэвтрүүлэх инженерийн загваруудыг тайлбарласан нийтлэл гаргалаа. Үүнд бодит орчинд даалгавар гүйцэтгэх агент ба түүнийг байнга сайжруулах хаалттай шалгууртай офлайн хяналтын циклийг тусгаарлах зарчмыг санал болгосон байна.\n\nСуурь загварын жинг өөрчлөхгүйгээр агентын ажиллах хүрээ, ур чадвар (skills), ой санамж болон хамгаалалтын дүрэм зэргийг үйл ажиллагааны лог дээр үндэслэн автоматаар туршиж, зөвхөн баталгаажсан сайжруулалтуудыг бодит орчин руу нэвтрүүлдэг аж. Энэхүү зарчмыг спортын 3D бөмбөг хянах бодит хугацааны систем болон олон дамжлагат ачаа тээврийн багтаамж төлөвлөлт зэрэг нарийн төвөгтэй салбаруудад амжилттай туршжээ.\n\nУламжлалт дүрэм болон стандарт solver-ууд гацаж алдаа гаргадаг тохиолдолд уг загвар нь тооцооллын хурд болон үр дүнг хэд дахин өсгөсөн байна. Байгууллагууд аюулгүй байдлын шалгалт, firewall дүрэм, болон систем админы нарийн ажлуудыг хүний оролцоо багатайгаар байнга хувьсан сайжрах түвшинд хүргэх боломжтой болж байна.",
+   "published": "2026-12-18T14:01:10Z",
+   "added": "2026-12-18T14:01:10Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "72be13365bf738a6",
+   "subtopic": "ai-devtools",
+   "source": "GitHub Changelog",
+   "source_label": "GitHub Changelog",
+   "url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/",
+   "image": "https://blog.github.com/media/changelog/standalone-policy-for-copilot-in-github-mobile-ga/header.jpg",
+   "title": "Separate policy for Copilot in GitHub Mobile",
+   "summary_en": "You can now control whether your teams can use GitHub Copilot in GitHub Mobile from an enterprise setting. The policy is generally available.",
+   "title_mn": "GitHub Copilot: Мобайл аппын хандалтыг тусад нь тохируулах боломжтой боллоо",
+   "summary_mn": "GitHub Enterprise админууд Copilot-ийн хандалтыг GitHub Mobile апп дээр тусад нь хааж, харин вэб хувилбар дээр хэвийн үлдээх шинэ тохиргоо нэвтрүүллээ.",
+   "body_mn": "GitHub байгууллагын админуудад зориулан GitHub Mobile дээрх Copilot-ийн хандалтыг тусад нь удирдах боломж олгодог шинэ тохиргоог албан ёсоор (GA) гаргалаа. Урьд нь үүлэн орчны Copilot-ийн тохиргоо вэб болон гар утасны аппыг нэг бодлогоор зохицуулдаг байсан юм.\n\nШинэчлэлтийн хүрээнд мобайл тохиргоо нь үндсэн бодлогын доод хэсэгт бие даасан дэд дүрэм болон орж ирж байна. Ингэснээр админууд GitHub.com дээр Copilot-ийг нээлттэй үлдээж, харин компанийн код гар утасны төхөөрөмжөөс уншигдахаас сэргийлж GitHub Mobile дээр шууд хаах боломжтой боллоо.\n\nЭнэхүү боломж нь Copilot Business болон Copilot Enterprise төлөвлөгөө ашигладаг байгууллагуудад хамаарах бөгөөд компанийн аюулгүй байдал, өгөгдлийн хамгаалалтын дүрэм журмыг илүү уян хатан хэрэгжүүлэхэд туслах юм.",
+   "published": "2026-12-18T13:32:36Z",
+   "added": "2026-12-18T14:01:10Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "1bf1b70a571487bc",
+   "subtopic": "ai-devtools",
+   "source": "GitHub Changelog",
+   "source_label": "GitHub Changelog",
+   "url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/",
+   "image": "https://blog.github.com/media/changelog/ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/header.png",
+   "title": "AI Scan adds alerts for weak and classical cryptography",
+   "summary_en": "You can now use AI Scan for repositories in GitHub code scanning to spot weak cryptography and prepare for a move to post-quantum cryptography (PQC).",
+   "title_mn": "GitHub AI Scan нь сул криптограф болон квантын дараах бэлтгэлд сэрэмжлүүлэг нэмл",
+   "summary_mn": "GitHub-ийн AI Scan нь код дахь сул криптографыг илрүүлж, квантын дараах криптограф руу шилжихэд туслах публик превью функц нэмлээ.",
+   "body_mn": "GitHub код скан хийх үйл явцдаа AI Scan хэрэгсэлд сул болон классик криптографыг илрүүлж анхааруул өгөх боломжийг нэмлээ. Энэ нь хөгжүүлэгчдэд квантын дараах криптограф руу шилжихэд бэлтгэхэд туслах зорилготой юм.\n\nШинэ сэрэмжлүүлгүүд нь код болон тохиргоон дахь холбогдох хэсэг рүү зааж, яагаад тухайн алгоритмыг сэрэмжлүүлэг болгосныг тайлбарлан, ямар өөрчлөлт хийх шаардлагатайг зөвлөдөг. Эдгээр илрүүлэлтүүд нь GitHub.com дээр публик превью хэлбэрээр гарсан ба AI Scan ашигладаг репозиторуудад автоматаар идэвхжсэн байна.\n\nЭнэхүү боломж нь GitHub Enterprise Server дээр ажиллахгүй бөгөөд ашиглахын тулд Code Security AI кредит болон GitHub Actions хугацаа зарцуулагдана. Хөгжүүлэгчид кодын аюулгүй байдлыг сайжруулах, криптографыг шинэчлэх ажлыг үүн дээр үндэслэн төлөвлөх боломжтой болж байна.",
+   "published": "2026-12-18T13:37:18Z",
+   "added": "2026-12-18T14:01:10Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ }
+]
