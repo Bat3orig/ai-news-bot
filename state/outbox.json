@@ -478,5 +478,25 @@
    "ai": "gemini:gemini-3.8-flash",
    "score": 3
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "92c7ceb6e642c784",
+   "subtopic": "vercel-cloud",
+   "source": "Vercel",
+   "source_label": "Vercel",
+   "url": "https://vercel.com/changelog/vercel-cron-jobs-will-migrate-to-schedules",
+   "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/ca552d821787932899583403/4e6b364bc231f0c77f4e23e75e0b3736/vercel-cron-jobs-will-migrate-to-schedules-og.png",
+   "title": "Vercel Cron Jobs will migrate to Schedules",
+   "summary_en": "Vercel Cron Jobs are becoming Schedules . With Schedules, you can set a timezone for each job and test changes in Preview or a custom environment before deploying to production. Each job has its own run history in the dashboard, and you can pause it or run it on demand without redeploying. You can also create Schedules dynamically via SDK, CLI, or API. Getting started Existing jobs will migrate automatically after June 30, 2027, once Schedules is generally available. Scheduled runs will continue uninterrupted, with no action required from you. You can continue defining jobs with the crons…",
+   "title_mn": "Vercel Cron Jobs үйлчилгээг Schedules болгон шинэчилнэ",
+   "summary_mn": "Vercel платформ Cron Jobs-ыг Schedules системээр сольж байгаа бөгөөд цагийн бүс сонгох, Preview орчинд тест хийх, SDK болон API-аар динамикаар үүсгэх боломж олгож байна.",
+   "body_mn": "Vercel платформ одоогийн Cron Jobs функцээ Schedules болгон өргөтгөж байгааг зарлалаа. Шинэ систем нь хөгжүүлэгчдэд тогтмол ажиллах даалгавар бүрд цагийн бүс (timezone) заах, production-д байршуулахаас өмнө Preview эсвэл тусгай орчинд тест хийх боломжийг олгож байна. Мөн удирдлагын хяналтын самбараас тухайн даалгаврын түүхийг харах, дахин байршуулалт хийлгүйгээр түр зогсоох эсвэл хүссэн үедээ гараар ажиллуулах боломжтой болжээ.\n\nSchedules-ийг зөвхөн тохиргооны файлаар хязгаарлахгүйгээр SDK, CLI болон API ашиглан динамикаар үүсгэж удирдах боломжтой. Үүнээс гадна шинэ Schedules нь өгөгдмөл байдлаар POST хүсэлт илгээдэг болсон тул өмнөх GET route handler-уудаа ашиглахын тулд vercel.json дотор requestMethod-ийг тохируулах шаардлагатай.\n\nОдоо ашиглагдаж буй Cron Jobs-ууд 2027 оны 6-р сарын 30-наас хойш автоматаар шилжих бөгөөд одоогийн тохиргоонууд ямар нэг тасалдалгүй хэвийн ажиллах юм. Хэрэглэгчид хүсвэл public beta хувилбарт нэгдэж vercel.json файл дахь тохиргоогоо schedules руу эртнээс шилжүүлэн турших боломжтой.",
+   "published": "2026-12-17T21:50:00Z",
+   "added": "2026-12-18T22:31:00Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 4
+  }
  }
 ]
