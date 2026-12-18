@@ -278,5 +278,45 @@
    "ai": "claude:claude-haiku-5-5",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "398ce5a274aa1864",
+   "subtopic": "gemini",
+   "source": "Google Developers Blog",
+   "source_label": "Google Developers Blog",
+   "url": "https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/",
+   "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/RL_Fine_tuning_header.2e16d0ba.fill-1200x600.png",
+   "title": "Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs",
+   "summary_en": "This post details how Google used end-to-end reinforcement learning (RL) with Group Relative Policy Optimization (GRPO) to fine-tune Gemma 4 31B for BigQuery Conversational Analytics. Using Google Tunix on Cloud TPU v6e (Trillium), the team achieved a 44.4% reduction in mean thinking tokens and a 26.4% drop in multi-turn latency while improving overall execution accuracy. Developers can leverage this reusable architecture blueprint and reward design strategy to optimize their own multi-turn tool-using agents.",
+   "title_mn": "Gemma 4 загварыг BigQuery-ийн харилцан яриа шинжилгээнд RL-ээр сайжруулж, хариултын хурдыг нэмэгдүүлжээ",
+   "summary_mn": "Google BigQuery Conversational Analytics-ийн агентад зориулж Gemma 4 31B загварыг Tunix болон Cloud TPU v6e дээр RL-ээр тохируулжээ. Тохируулсан загвар нь хариултын хурд болон зардлыг бууруулж, нарийвчлалаа хадгалсан гэж мэдээлжээ. Нээлттэй proxy ажлын жишээ ч хамт гарсан.",
+   "body_mn": "BigQuery-ийн Conversational Analytics нь байгалийн хэлээр асуусан асуултыг SQL болон шинжилгээ болгон хөрвүүлдэг олон удаагийн агентын цикл ашигладаг. Гэвч reasoning загварууд tool дуудалт бүрийн өмнө олон thinking token үүсгэдэг тул хариулт удаашралж, зардал нэмэгддэг.\n\nЭнэхүү судалгаанд BigQuery болон Tunix-ийн баг end-to-end reinforcement learning ашиглан text-to-SQL ажлын reasoning-ийн үр ашгийг сайжруулжээ. Ингэхдээ google/gemma-4-31B-it загварыг Google Tunix дээр, Cloud TPU v6e (Trillium) ашиглан тохируулсан нээлттэй proxy ажлыг хуваалцсан байна.\n\nReward-ийн загвар нь гол асуудал байжээ. Энгийн \"зөв эсэх минус урт\" хэлбэрийн reward нь загварыг нарийвчлалаас хэт богино хариулт руу түлхдэг байсан. Тиймээс хоёр pool-тай Group Relative Policy Optimization (GRPO) reward ашигласан.\n\nTunix нь rollout worker, trainer, CPU orchestrator гэсэн гурван GKE JobSets-ээр ажилладаг. Trainer зөвхөн LoRA adapter-ийг шинэчилдэг тул KL reference загварын хуулбар HBM-д хадгалах шаардлагагүй. Тестийн үр дүнд тохируулсан загвар нь үндсэн Gemma 4 31B-тэй харьцуулахад илүү үр ашигтай байсан гэжээ.\n\nГоо: Хөгжүүлэгчид өөрсдийн tool ашигладаг агентад энэ аргыг хэрэглэх боломжтой.",
+   "published": "2026-12-18T18:31:23Z",
+   "added": "2026-12-18T18:31:23Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "28206cb3372f2dcb",
+   "subtopic": "vibe-coding",
+   "source": "Flavio Copes",
+   "source_label": "Flavio Copes",
+   "url": "https://flaviocopes.com/ai-model-cheat-sheet/",
+   "image": "https://images.flaviocopes.com/ai-model-cheat-sheet/og.jpg?v=957c70a0",
+   "title": "How I remember what each AI model is for",
+   "summary_en": "An illustrated cheat sheet for the 11 GPT, Claude and Gemini models, with a little quiz to help you remember which is which.",
+   "title_mn": "AI загваруудыг ялгах хялбар арга: Helium, Neon, Carbon-ийг ажлаар нь санах нь",
+   "summary_mn": "Flavio Copes OpenAI, Anthropic болон Google-ийн гол загваруудыг нэрээр нь биш, ажлаар нь санах практик аргыг санал болгожээ. Жишээ нь Luna эсвэл Haiku-г ангилалд, Opus-ийг том ажилд ашиглахыг зөвлөжээ.",
+   "body_mn": "Gemini Helium гарсаны дараа хэрэглэгчид энэ загвар Neon-ийн дээд эсвэл доод талд байрлах уу гэж асуух болсон. Flavio Copes энэ асуултад шууд хариулахаас илүүтэйгээр загваруудыг ажлын төрлөөр нь санах аргыг тайлбарлажээ.\n\nЖишээ нь ангилал хийх ажилд Luna эсвэл Haiku-г 20 жишээн дээр туршиж, дараа нь ижил промптыг олон удаа ажиллуулж болно. Screenshot-оос CSS бичүүлэх ажилд Terra, хайлтын функц бүтээхэд Sol, Sonnet эсвэл Neon-ийг санал болгожээ.\n\nХарин олон файлаар дамжсан алдааг олох, тест бичих зэрэг илүү төвөгтэй ажилд Opus эсвэл Carbon, GPT талд Sol-оос Astra рүү шилжихийг зөвлөжээ. Энэ арга нь загварын нэрийг багцлахаас илүү хэрэгцээнд тохирсон сонголт хийхэд тусалдаг.\n\nAPI ID болон үнийн мэдээллийг зохиолч өөр нийтлэлдээ тусад нь хөтөлсөн байна.",
+   "published": "2026-12-18T18:00:00Z",
+   "added": "2026-12-18T18:31:23Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
  }
 ]
