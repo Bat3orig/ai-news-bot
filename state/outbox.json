@@ -378,5 +378,45 @@
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 5
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "88f5bfc0a828ea1a",
+   "subtopic": "openai",
+   "source": "OpenAI News",
+   "source_label": "OpenAI News",
+   "url": "https://openai.com/index/human-oversight-of-ai-research",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&h=900&fit=fill",
+   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "summary_en": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+   "title_mn": "OpenAI: Судалгааны агентуудын шийдвэрийг судлаачид бүрэн хянаж чадахгүй байна",
+   "summary_mn": "OpenAI судалгааны ажилд AI агент ашиглах үйл явц дахь хүний хяналтын талаарх тайлангаа нийтэллээ. 4-өөс 11-р сарын хооронд Codex-ийн гаргасан судалгааны шийдвэр 16 дахин өссөн ч судлаачид тэдгээр шийдвэрийн дөнгөж 51 хувийг л зөв тааж чаджээ.",
+   "body_mn": "OpenAI байгууллага дотоод судалгаа, хөгжүүлэлтийн явцад ажиллаж буй AI агентуудад хүний тавих хяналтын түвшнийг судалсан шинэ тайлангаа танилцууллаа. Тус компани дотооддоо ашигладаг 150,000 контекст цонхонд шинжилгээ хийхэд 4-р сараас 11-р сарын хооронд Codex агентын гаргасан судалгааны дизайны шийдвэрүүд 16 дахин өссөн бөгөөд нийт ярианы 20 хувьд нь агентын бие даасан шийдвэр тусгагдсан байна.\n\nСудалгааны явцад судлаачдаас саяхан ажилласан Codex сесс дээр агент ямар шийдвэр гаргасныг сонгох асуулга авахад хамгийн чухал гэж үнэлсэн шийдвэрүүдийн ердөө 51 хувийг л зөв тодорхойлж чаджээ. Санамсаргүй сонголтын суурь магадлал 33 хувь байсныг тооцвол судлаачид агентуудынхаа цаана хийгдсэн нарийн тохиргоо, шийдвэрүүдийг бүрэн ухамсарлаж амжихгүй байгааг энэ үр дүн харуулав.\n\nАгентууд зөвхөн код бичих төдийгүй туршилтын гиперпараметр тохируулах, алдагдлын функцийг өөрчлөх, цаашлаад судалгааны ерөнхий асуултыг шийдэх туршилтын загварыг сонгох зэрэг 5 түвшний шийдвэр гаргаж байна. OpenAI-ийн үзэж буйгаар хиймэл оюуны загварууд улам бие даасан болохын хэрээр хүний хяналт болон ойлголтыг алдагдуулахгүй байх хэрэгслүүд зайлшгүй шаардлагатай болж байна.",
+   "published": "2026-12-18T11:30:00Z",
+   "added": "2026-12-18T20:31:09Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "e64d1b0486da251c",
+   "subtopic": "xai",
+   "source": "xAI (Google News)",
+   "source_label": "Tesla North",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JeWZVaUxXT2FGSGRtT3NYZmJUMVZuV0U2LXdzMDlzcGkzZXpZVC1xZVVaMHhZWFE1QkZPSDlDei1temw0b3pDUFRhYkJKR3FTcm55aGUtdXJna282SDZRcE9na3dyeWRiaFZUYmxqTkRLa2VocUxNcGxrUDNib1E?oc=5",
+   "image": "",
+   "title": "Grok Build Gets Cloud Macs to Build and Test iPhone Apps",
+   "summary_en": "",
+   "title_mn": "Grok Build дээр iPhone апп хөгжүүлж тестлэх cloud Mac серверүүд нэмэгдлээ",
+   "summary_mn": "xAI-ийн Grok Build платформын код бичих агентууд cloud Mac орчинд iPhone аппликейшн бүтээж, турших боломжтой болсон тухай Tesla North мэдээлэв.",
+   "body_mn": "xAI байгууллага өөрийн Grok Build платформдоо үүлэн орчны Mac (Cloud Macs) дэд бүтцийг нэвтрүүлсэн тухай Tesla North мэдээллээ.\n\nЭнэхүү шинэчлэлтийн үр дүнд код бичих зориулалттай Grok Build агентууд шууд cloud Mac орчинд холбогдон iOS болон iPhone-д зориулсан аппликейшнуудыг бичих, угсрах (build хийх), болон турших бүрэн боломжтой болж байна.",
+   "published": "2026-12-18T20:25:33Z",
+   "added": "2026-12-18T20:31:09Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 4
+  }
  }
 ]
