@@ -338,5 +338,45 @@
    "ai": "gemini:gemini-3.8-flash",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "40274c2af050aaf6",
+   "subtopic": "xai",
+   "source": "xAI (Google News)",
+   "source_label": "NextBigFuture.com",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQalN6QmhQSEFyQWplbEY0WS1kd1BxTXFlOFFTSEdTZGVkRG1PcVdyR2oxU3VlYUE1T2F3dXF1T3hxR1NHdE10eE5YSGFzdEZrdEdpaDdoejB4Vm5GSkFDOWdJYmkzVWpxS3M1VzJtMVpDYzA4YVdscjhjSmhvYUlybU5taTBSV1UzZHRUYlZtVlN0aXJqVldVLU1nb0JkejZqc1U1LWJzSnZac243WjlGWkZJbEZrR2dZSW51VUVTNA?oc=5",
+   "image": "",
+   "title": "Next Week SpaceX Grok 4.8 and Early January Grok 4.9 and Grok 5 in Late January",
+   "summary_en": "",
+   "title_mn": "SpaceX компани Grok 4.8 болон Grok 5 загваруудын хуваарийг зарлав",
+   "summary_mn": "Grok 4.8 хувилбар ирэх долоо хоногт гарах ба Grok 4.9 болон Grok 5 загварууд 1 дүгээр сард багтан худалдаанд гарна.",
+   "body_mn": "SpaceX компани хиймэл оюун ухааны загваруудынхаа шинэчилсэн хуваарийг албан ёсоор танилцууллаа. Ирэх долоо хоногт Grok 4.8 хувилбар хэрэглэгчдийн гарт очих бол 1 дүгээр сарын эхээр Grok 4.9 хувилбар гарах ажээ.\n\nҮүний дараа буюу 1 дүгээр сарын сүүлээр хүлээгдэж буй Grok 5 загварыг гаргахаар төлөвлөж байна. Энэхүү хурдацтай шинэчлэл нь xAI болон SpaceX компаниудын хиймэл оюун ухааны чадавхыг улам сайжруулах зорилготой юм.",
+   "published": "2026-12-18T03:53:21Z",
+   "added": "2026-12-18T19:30:51Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 5
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "97b2d4b858f48072",
+   "subtopic": "ai-devtools",
+   "source": "GitHub Changelog",
+   "source_label": "GitHub Changelog",
+   "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
+   "image": "https://blog.github.com/media/changelog/gemini-helium-in-github-copilot/social.png",
+   "title": "Gemini Helium in GitHub Copilot",
+   "summary_en": "Google's Gemini Helium is now generally available in GitHub Copilot. Its intended use includes agentic coding, working through a task using a sequence of tool calls. Try it for tool-assisted, multist…",
+   "title_mn": "Google Gemini Helium загвар GitHub Copilot дээр ашиглах боломжтой боллоо",
+   "summary_mn": "Google-ийн Gemini Helium загвар одоо GitHub Copilot-д албан ёсоор нээлттэй боллоо. Хөгжүүлэгчид VS Code, CLI болон Copilot апп дотроос олон алхамт агент хөгжүүлэлтэд ашиглах боломжтой.",
+   "body_mn": "Google компани болон GitHub хамтран Gemini Helium загварыг GitHub Copilot платформд нэвтрүүлжээ. Энэхүү загвар нь олон алхамт хэрэгслүүдийг дуудаж ажилладаг агент маягийн код бичих ажлуудад илүү тохиромжтой байхаар бүтээгдсэн байна.\n\nШинэ загвар нь Copilot Pro, Business болон Enterprise зэрэг багцуудад ашиглалт дээр суурилсан төлбөртэйгээр идэвхждэг. Хөгжүүлэгчид Visual Studio Code, CLI болон Copilot апп доторх загвар сонгогч хэсгээс Gemini Helium-ийг сонгон ашиглах боломжтой юм.\n\nАдминууд Copilot бодлогын тохиргоогоор дамжуулан уг загварт хандах эрхийг удирдах боломжтой бөгөөд шинэ загварууд үндсэн тохиргоогоор автоматаар идэвхжиж эхэлнэ. Энэ нь хөгжүүлэгчдэд хиймэл оюун ухааны тусламжтайгаар бүтээмжээ нэмэгдүүлэх өргөн боломжийг олгож байна.",
+   "published": "2026-12-18T18:58:43Z",
+   "added": "2026-12-18T19:30:51Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 5
+  }
  }
 ]
