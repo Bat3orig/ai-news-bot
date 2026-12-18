@@ -138,5 +138,45 @@
    "ai": "gemini:gemini-3.8-flash",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "b0a6136f371984b2",
+   "subtopic": "gemini",
+   "source": "Google Developers Blog",
+   "source_label": "Google Developers Blog",
+   "url": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/",
+   "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/banner_robotics_helium.2e16d0ba.fill-1200x600.png",
+   "title": "Go agentic across robotics domains with Gemini Helium and Google Antigravity",
+   "summary_en": "We expand Google Antigravity's robotics support across domains, from planning and control, simulation, hardware design and human-robot interaction to help developers build faster with Gemini Helium.",
+   "title_mn": "Google Gemini Helium загварыг танилцуулж, Antigravity роботикийн хэрэгслүүд шинэчлэгдлээ",
+   "summary_mn": "Google Gemini Helium загварыг танилцуулж, agentic кодлолт болон олон төрлийн мэдээллийг ойлгох чадварыг нь сайжруулжээ. Antigravity роботикийн suite-д шинэ plugin-ууд нэмэгдэж, MuJoCo Studio-г симуляцид ашиглах боломж гарлаа.",
+   "body_mn": "Google Gemini Helium загварыг танилцуулж, илүү хүчтэй agentic кодлолт болон олон төрлийн мэдээлэл боловсруулах чадвартай болгосон гэж мэдэгдлээ. Загвар робот хэрэглээний олон ажлын урсгалд Hydrogen-оос илүү нарийвчлалтай ажиллаж, хугацаа болон token хэрэглээг багасгасан байна.\n\nAntigravity роботикийн suite-д шинэ plugin-ууд нэмэгджээ. Robotics Planning & Control plugin нь интерактив манипуляцийн горимтой бөгөөд нэг туршилтын даалгаварт Helium болон шинэчилсэн skill-үүдийг ашигласнаар интерактив ажиллагаа 55% хурдан, нийт token 58% бага зарцуулагдсан гэжээ. ChArUco шалгалт камерын дахин проекцийн алдааг 51% хүртэл бууруулж, SysID нь held-out joint tracking алдааг 24% хүртэл бууруулсан гэж тайлагнасан.\n\nRobotics Simulation plugin нь MuJoCo Studio-г Antigravity дотор авчирч, тайлбар бичсэнээр симуляцийн орчин үүсгэж, даалгаврыг шалгах боломж олгоно. Robotics Hardware Design болон CAD plugin-ууд нь хэвлэхээс өмнө захын хэрэгсэл, бэхэлгээг симуляцид туршиж үзэх боломжийг олгоно.\n\nХөгжүүлэгчдийн хувьд энэ нь робот программ хангамжийг код болон симуляцид зэрэг шалгах боломжийг өгч байгаа юм. Гэвч жишиг туршилтын тоонууд нь компаниас мэдэгдсэн үр дүн тул бие даасан шалгалт хийж үзэх нь зүйтэй.",
+   "published": "2026-12-18T17:01:13Z",
+   "added": "2026-12-18T17:01:13Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 5
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "bf1173fe44160d6d",
+   "subtopic": "anthropic",
+   "source": "Hacker News",
+   "source_label": "Hacker News",
+   "url": "https://github.com/anthropics/rattle",
+   "image": "https://opengraph.githubassets.com/ce0e19b554e4e312a1edb15f4ab32702523569eb680adf22b970a00d6cec33ac/anthropics/rattle",
+   "title": "Anthropic's Rattle Language",
+   "summary_en": "Article URL: https://github.com/anthropics/rattle Comments URL: https://news.ycombinator.com/item?id=50953345 Points: 109 # Comments: 49",
+   "title_mn": "Anthropic Rattle хэлийг танилцуулав: формаль баталгаатай судалгааны программчлалын хэл",
+   "summary_mn": "Anthropic Rattle нэртэй Rust-д төстэй, dependently-typed судалгааны хэлийг нээлттэй репозиторид танилцуулжээ. Хэл нь requires болон ensures гэрээгээр зөв байдлыг баталгаажуулахад чиглэгдсэн боловч аюулгүй байдлын аудитад ороогүй.",
+   "body_mn": "Anthropic Rattle нэртэй туршилтын (research preview) программчлалын хэлийг танилцуулжээ. Rattle нь Rust-д төстэй, dependently-typed хэл бөгөөд өндөр гүйцэтгэлтэй, ерөнхий зориулалтын программыг хүчтэй зөв байдлын баталгаатай бичих зорилготой.\n\nФункцууд requires болон ensures гэрээгээр тодорхойлогдож, AnTT хэлээр илэрхийлэгдэнэ. Компилятор MIR-ээр дамжин x86 Linux гүйцэтгэх файл үүсгэдэг бөгөөд backend бүр семантикийг хадгалж байгаагаа баталгаажуулах ёстой. Гэвч гадаргуугийн хэлний семантик тодорхойгүй тул эх кодоос MIR руу хөрвүүлэх хэсгийг итгэмжилсэн гэж үзнэ.\n\nАнхааруулга: Rattle аюулгүй байдлын аудитад ороогүй тул үйлдвэрлэлд болон үл итгэх кодыг баталгаажуулахад ашиглахгүй. Репозиторийг хадгалахгүй, contribution хүлээж авахгүй гэж зарласан ч Apache License 2.0-оор нээлттэй байна.\n\nLLM-ээр бичигдсэн кодыг формаль баталгаажуулах сонирхолтой хөгжүүлэгчдэд судлах материал болно.",
+   "published": "2026-12-18T16:15:01Z",
+   "added": "2026-12-18T17:01:13Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 3
+  }
  }
 ]
