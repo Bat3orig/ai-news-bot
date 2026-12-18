@@ -1,0 +1,17 @@
+{
+ "id": "9b77a516c502ed63",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/ccswap/",
+ "image": "https://images.flaviocopes.com/ccswap/og.jpg?v=9b3ef8f5",
+ "title": "A deep dive into ccswap",
+ "summary_en": "How ccswap manages multiple Claude Code, Codex and Antigravity accounts: quota tracking, automatic switching, per-repo sessions, the extra-usage guard and the T3 Code hub.",
+ "title_mn": "ccswap: AI код бичих агентуудын олон бүртгэл, квотыг удирдах нээлттэй хэрэгсэл",
+ "summary_mn": "ccswap нь Claude Code, Codex CLI зэрэг агентуудын квотыг хянаж, 5 цагийн хязгаар дөхөхөд бүртгэл хооронд автоматаар шилжүүлдэг Python CLI хэрэгсэл юм. Үүнд macOS цэс, лимит хамгаалагч багтжээ.",
+ "body_mn": "Хөгжүүлэгчид Claude Code болон бусад AI кодчиллын агентуудыг өдөр тутам ашиглах үед 5 цагийн болон 7 хоногийн лимит дуусах асуудал байнга тулгардаг. Үүнийг шийдвэрлэх зорилгоор олон хаягийг нэг дороос удирдах боломжтой нээлттэй эх бүхий ccswap хэрэгсэл гарчээ. Энэхүү CLI нь Claude Code, Codex CLI, Google Antigravity болон OpenCode Ultra зэрэг агентуудын бүртгэлийг Keychain эсвэл дотоод санах ойд хадгалж, квотын төлөвийг терминал болон macOS цэсээр харуулдаг.\n\nХэрэгслийн хамгийн гол давуу тал нь ccswap auto коммандоор арын горимд квотыг хянаж, лимит 90 хувьдаа хүрэхэд дараагийн хаяг руу автоматаар шилждэгт оршино. Мөн тодорхой хавтас бүрд өөр өөр аккаунт оноох (ccswap map), тусдаа терминалд хүссэн хаягаараа ажиллуулах (ccswap run 2) боломжтой. Claude Code нь токен шинэчлэгдэхэд процесс дахин асаах шаардлагагүйгээр ажилладгаараа давуу талтай.\n\nҮүнээс гадна ccswap guard горим нь локал прокси байдлаар ажиллаж, төлөвлөгөөний квот дууссан даруйд хүсэлтийг зогсоон төлбөртэй илүү зардал гарахаас сэргийлдэг. Python 3.12+ дээр uv эсвэл pipx ашиглан хялбархан суулгаж, олон ажлын болон хувийн захиалгуудаа үр ашигтай удирдах боломжтой.",
+ "published": "2026-12-18T16:00:00Z",
+ "added": "2026-12-18T16:30:55Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

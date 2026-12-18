@@ -98,5 +98,45 @@
    "ai": "claude:claude-haiku-5-5",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "59a3bc9939b05d6b",
+   "subtopic": "openai",
+   "source": "OpenAI News",
+   "source_label": "OpenAI News",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
+   "title": "Introducing GPT-Live-1.2 with full-duplex video",
+   "summary_en": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+   "title_mn": "OpenAI шууд дуут болон видео дэмжлэгтэй GPT-Live-1.2 загварыг танилцууллаа",
+   "summary_mn": "OpenAI бодит цагт сонсох, ярих болон видео зэрэг боловсруулах full-duplex чадвартай GPT-Live-1.2 загварыг ChatGPT болон API-д гаргалаа. Уг загвар нь шинэ хоолойнууд болон сайжруулсан шалтгаан олох чадвартай болжээ.",
+   "body_mn": "OpenAI бодит цагт нэгэн зэрэг сонсох, ярих, видео харах чадвартай GPT-Live-1.2 шинэ дуут загвараа танилцууллаа. Энэхүү загвар нь ChatGPT Plus, Pro, Business, Enterprise хэрэглэгчдийн үндсэн дуут загвар болж байгаа бөгөөд гар утасны камер болон дэлгэц хуваалцах үед бодит цагийн зааварчилгаа, зөвлөгөө өгөх боломжтой.\n\nМөн үнэгүй болон Go багцын хэрэглэгчдэд зориулсан хөнгөн хувилбар болох GPT-Live-1.2 Quip загварыг гаргасан бөгөөд дуу чимээтэй орчинд яриаг ялгах, заавар дагах чадварыг сайжруулжээ. Шинээр англи, араб, хятад, испани, турк зэрэг 11 хэлний 41 ялгаатай хоолойн сонголт нэмэгдсэн байна.\n\nХөгжүүлэгчид GPT-Live-1.2 болон түүний full-duplex видео боловсруулах чадварыг OpenAI API-аар дамжуулан аппликейшндоо ашиглах боломжтой боллоо. API орчинд мөн 40 хүртэлх шинэ хоолойн сонголтыг дэмжиж байна.",
+   "published": "2026-12-18T08:00:00Z",
+   "added": "2026-12-18T16:30:55Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 5
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "9b77a516c502ed63",
+   "subtopic": "vibe-coding",
+   "source": "Flavio Copes",
+   "source_label": "Flavio Copes",
+   "url": "https://flaviocopes.com/ccswap/",
+   "image": "https://images.flaviocopes.com/ccswap/og.jpg?v=9b3ef8f5",
+   "title": "A deep dive into ccswap",
+   "summary_en": "How ccswap manages multiple Claude Code, Codex and Antigravity accounts: quota tracking, automatic switching, per-repo sessions, the extra-usage guard and the T3 Code hub.",
+   "title_mn": "ccswap: AI код бичих агентуудын олон бүртгэл, квотыг удирдах нээлттэй хэрэгсэл",
+   "summary_mn": "ccswap нь Claude Code, Codex CLI зэрэг агентуудын квотыг хянаж, 5 цагийн хязгаар дөхөхөд бүртгэл хооронд автоматаар шилжүүлдэг Python CLI хэрэгсэл юм. Үүнд macOS цэс, лимит хамгаалагч багтжээ.",
+   "body_mn": "Хөгжүүлэгчид Claude Code болон бусад AI кодчиллын агентуудыг өдөр тутам ашиглах үед 5 цагийн болон 7 хоногийн лимит дуусах асуудал байнга тулгардаг. Үүнийг шийдвэрлэх зорилгоор олон хаягийг нэг дороос удирдах боломжтой нээлттэй эх бүхий ccswap хэрэгсэл гарчээ. Энэхүү CLI нь Claude Code, Codex CLI, Google Antigravity болон OpenCode Ultra зэрэг агентуудын бүртгэлийг Keychain эсвэл дотоод санах ойд хадгалж, квотын төлөвийг терминал болон macOS цэсээр харуулдаг.\n\nХэрэгслийн хамгийн гол давуу тал нь ccswap auto коммандоор арын горимд квотыг хянаж, лимит 90 хувьдаа хүрэхэд дараагийн хаяг руу автоматаар шилждэгт оршино. Мөн тодорхой хавтас бүрд өөр өөр аккаунт оноох (ccswap map), тусдаа терминалд хүссэн хаягаараа ажиллуулах (ccswap run 2) боломжтой. Claude Code нь токен шинэчлэгдэхэд процесс дахин асаах шаардлагагүйгээр ажилладгаараа давуу талтай.\n\nҮүнээс гадна ccswap guard горим нь локал прокси байдлаар ажиллаж, төлөвлөгөөний квот дууссан даруйд хүсэлтийг зогсоон төлбөртэй илүү зардал гарахаас сэргийлдэг. Python 3.12+ дээр uv эсвэл pipx ашиглан хялбархан суулгаж, олон ажлын болон хувийн захиалгуудаа үр ашигтай удирдах боломжтой.",
+   "published": "2026-12-18T16:00:00Z",
+   "added": "2026-12-18T16:30:55Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 4
+  }
  }
 ]
