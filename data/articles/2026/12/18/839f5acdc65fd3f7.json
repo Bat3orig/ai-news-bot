@@ -1,0 +1,17 @@
+{
+ "id": "839f5acdc65fd3f7",
+ "subtopic": "gh-python",
+ "source": "GitHub Trending Python",
+ "source_label": "GitHub Trending Python",
+ "url": "https://github.com/Wan-Video/Wan2.1",
+ "image": "https://opengraph.githubassets.com/2a74284269a1204853ec50a7f869306024b1b9e4b1c8874ccd3774e752d19510/Wan-Video/Wan2.1",
+ "title": "Wan-Video/Wan2.1",
+ "summary_en": "Wan: Open and Advanced Large-Scale Video Generative Models https://wan.video Wan2.1 💜 Wan ｜ 🖥️ GitHub | 🤗 Hugging Face | 🤖 ModelScope | 📑 Technical Report | 📑 Blog | 💬 WeChat Group | 📖 Discord Wan: Open and Advanced Large-Scale Video Generative Models In this repository, we present Wan2.1 , a comprehensive and open suite of video foundation models that pushes the boundaries of video generation. Wan2.1 offers these key features: 👍 SOTA Performance : Wan2.1 consistently outperforms existing open-source models and state-of-the-art commercial solutions across multiple benchmarks. 👍 Supports…",
+ "title_mn": "Wan-Video/Wan2.1: Өргөн хүрээний нээлттэй видео үүсгэх загварууд",
+ "summary_mn": "Text-to-Video болон Image-to-Video үйлдэл хийх чадвартай, өндөр гүйцэтгэлтэй Wan2.1 нээлттэй эх сурвалжтай видео үүсгэх суурь загваруудын сан.",
+ "body_mn": "Wan-Video/Wan2.1 нь видео үүсгэх технологийн хил хязгаарыг тэлэх зорилготой цогц бөгөөд нээлттэй эх сурвалжтай видео сангийн загваруудыг багтаасан репозитор юм. Уг төсөл нь Text-to-Video болон Image-to-Video төрлийн олон төрлийн загвар, тогхилгоог санал болгодог.\n\nЭнэхүү хэрэгсэл нь 1.3B болон 14B хэмжээтэй загваруудыг дэмждэг бөгөөд 480P болон 720P нягтралтай видео гаргах боломжтой. Санах ойн (OOM) асуудлаас урьдчилан сэргийлэх зорилгоор --offload_model True болон --t5_cpu зэрэг тохиргоогоор дамжуулан GPU санах ойн хэрэглээг багасгах боломжийг хөгжүүлэгчдэд олгодог.\n\nМөн олон GPU ашиглан хурдасгах FSDP болон xDiT USP аргуудыг дэмждэг тул өндөр хүчин чадалтай тооцоолол хийхэд нэн тохиромжтой. Diffusers болон бусад алдартай сангуудтай хялбархан нэгтгэн ашиглах боломжтой бөгөөд AI видео бүтээгчдэд өргөн боломжийг олгодог.",
+ "published": "2026-12-18T07:01:00Z",
+ "added": "2026-12-18T07:01:00Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
