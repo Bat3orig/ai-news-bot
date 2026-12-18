@@ -1,0 +1,17 @@
+{
+ "id": "4a92001314900574",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/iphone-apps-tailscale/",
+ "image": "https://images.flaviocopes.com/iphone-apps-tailscale/og.jpg?v=9083818a",
+ "title": "How to install your own iPhone apps over Tailscale",
+ "summary_en": "Build an iPhone app on your Mac, then install it from a private page in Safari, even on 5G. Includes the Python script that builds and serves the app.",
+ "title_mn": "Tailscale-ээр дамжуулан iPhone аппаа Mac-аас шууд суулгах арга",
+ "summary_mn": "Flavio Copes Mac дээр Xcode-оор бүтээсэн iPhone аппаа Tailscale болон өөрийн вэб хуудсаар дамжуулан утсандаа суулгах аргыг тайлбарлажээ. Аргад .ipa файл, манифест .plist, HTTPS холбоос шаардлагатай.",
+ "body_mn": "Flavio Copes iPhone аппаа Xcode-гүй, гадуур байхад ч шинэчлэх боломжтой болгох аргыг танилцуулжээ. Зохиолч өөрийн хувийн вэб сервер дээр .ipa файл болон манифест .plist файлыг байрлуулж, Safari-аас Install товч дарахад аппыг суулгах боломжтой болгожээ.\n\nАргын гол хэсэг нь гурван URL-ыг зөв тохируулах явдал юм. Манифест нь аппын нэр, bundle identifier, build дугаар, татах холбоосыг агуулдаг. Зохиолч Tailscale Serve ашиглан HTTPS-ийг 9443 портоор гаргаж, Python скриптээр холбоосуудыг үүсгэжээ. Энэ скриптийг стандарт сангаар бичсэн.\n\nАрга нь Apple Developer бүртгэл, Developer Mode идэвхтэй iPhone шаарддаг. Төхөөрөмжийн ID-г агуулсан embedded.mobileprovision файл хамгаалагдсан байх ёстой. Хэрэв хуудсыг бусдад нээлттэй орхивол тэдгээр ID-г уншиж болох тул хувийн байлгах хэрэгтэй гэж зөвлөжээ.",
+ "published": "2026-12-18T11:00:00Z",
+ "added": "2026-12-18T11:31:02Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 3
+}

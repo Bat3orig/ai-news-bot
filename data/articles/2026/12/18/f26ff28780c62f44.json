@@ -1,0 +1,17 @@
+{
+ "id": "f26ff28780c62f44",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/build-ai-eval-suite/",
+ "image": "https://images.flaviocopes.com/build-ai-eval-suite/og.jpg?v=c77bb3ec",
+ "title": "How to build an eval suite for your AI feature",
+ "summary_en": "Stop judging language models by feel: build a runnable Node.js eval harness with deterministic checks, compare two local models on real edge cases, and catch regressions before shipping.",
+ "title_mn": "AI функцэд зориулсан eval суурь суурилуулах: Node.js дээр жижиг туршилтын систем бичих нь",
+ "summary_mn": "Flavio Copes Node.js дээр Ollama-ийн gemma3:1b болон gemma3:4b загваруудыг туршдаг жижиг eval систем бичих аргыг үзүүлжээ. Тоон үр дүн дээр суурилсан туршилт нь загварын алдааг шууд илрүүлдэг.",
+ "body_mn": "Flavio Copes AI функцийг бодит аппликешнд нэвтрүүлэхэд чухал болох eval суурь тестийг бичих аргыг тайлбарлажээ. Зөвхөн хэдхэн prompt-оор туршихад загварын алдаа анзаарагдахгүй байдаг. Тиймээс 10-50 жинхэнэ тест кейс бүхий, temperature: 0 тохиргоотой скрипт хэрэгтэй гэж тэрээр үзэж байна.\n\nЗохиолч gemma3:1b болон gemma3:4b загваруудыг Ollama дээр ажиллуулж, тест хийсэн. Жижиг загвар JSON задлахад хоёр удаа алдсан, \"149\" гэсэн тэмдэгт мөрийг тоо гэж буцаасан байна. Мөн 4b загвар 3 * 19 + 12 тооцоололд 83 гэж хариулсан нь 69 байх ёстой байв.\n\nЭнэ нь зөвлөмжтэй холбоотой: нарийн тооцоог загварт бүү өгөөрэй. Харин загвараас { seats: 3, price: 19, fee: 12 } гэх мэт өгөгдлийг гаргуулж, нийлбэрийг JavaScript-ээр тооцоолох нь илүү найдвартай. Программистууд үүнийг өөрийн AI функцэд шууд хэрэглэж болно.",
+ "published": "2026-12-18T11:00:00Z",
+ "added": "2026-12-18T11:31:02Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}
