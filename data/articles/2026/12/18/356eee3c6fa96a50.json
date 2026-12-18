@@ -1,0 +1,17 @@
+{
+ "id": "356eee3c6fa96a50",
+ "subtopic": "ai-devtools",
+ "source": "openai/openai-python",
+ "source_label": "openai/openai-python",
+ "url": "https://github.com/openai/openai-python/releases/tag/v3.74.1",
+ "image": "https://opengraph.githubassets.com/b34b97b8c55c41410818815464a466c9d1d0e08e146496c5b8888d7de21eca9a/openai/openai-python/releases/tag/v3.74.1",
+ "title": "openai-python v3.74.1",
+ "summary_en": "3.74.1 (2026-12-18) Performance Improvements avoid copying growing text while draining Responses streams ( #4495 ) ( 0512170 ) avoid copying unused initial WebSocket metadata ( #4501 ) ( a142b53 ) avoid importing NumPy for the first embedding ( #4484 ) ( 6928eb8 ) consider the combined size of inline images ( #4498 ) ( 644a9c1 ) construct concrete response models directly ( #4499 ) ( 7c8ce01 ) defer loading aiohttp until client construction ( #4485 ) ( 0c8a01d ) defer schemas for untyped response fields ( #4475 ) ( cf1aa79 ) encode large inline media directly to bytes ( #4503 ) ( 367812b )…",
+ "title_mn": "openai-python v3.74.1 хувилбарт гүйцэтгэлийг эрс сайжрууллаа",
+ "summary_mn": "OpenAI Python сангаас стриминг санах ой чөлөөлөлт болон ачааллыг оновчилсон гүйцэтгэлийн шинэ шинэчлэлтийг гаргалаа.",
+ "body_mn": "OpenAI албан ёсны openai-python сангийнхаа v3.74.1 засварын хувилбарыг нийтэллээ. Энэ хувилбар нь үндсэндээ хүсэлт, хариултын боловсруулалт болон стриминг горимын ажиллагааг хурдасгахад чиглэсэн гүйцэтгэлийн олон сайжруулалтыг багтаасан байна.\n\nТухайлбал, Responses стрим унших явцад өсөн нэмэгдэж буй текстийг дахин хуулах үйлдлийг зогсоож, Chat Completion өгөгдлийг нэг гүйлтээр задлан боловсруулдаг (parse) болжээ. Мөн том хэмжээтэй JSON өгөгдлийг шууд bytes-ээс задлах, том медиа файлуудыг тусад нь кодлох, эхний embedding дуудалтад NumPy санг дуудахаас зайлсхийх зэрэг өөрчлөлтүүд орсон байна.\n\nТүүнчлэн aiohttp санг зөвхөн клиент үүсэх үед ачаалдаг болгосноор эхлэх хурд нэмэгдсэн бөгөөд ашиглагдаагүй үлдсэн синхрон стримүүд болон WebSocket-ийн хүсэлтүүдийн санах ойн менежментийг илүү найдвартай болгожээ.",
+ "published": "2026-12-18T21:48:54Z",
+ "added": "2026-12-18T22:01:02Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 3
+}
