@@ -2,206 +2,6 @@
  {
   "kind": "article",
   "article": {
-   "id": "c86f825211c669da",
-   "subtopic": "anthropic",
-   "source": "Anthropic (Google News)",
-   "source_label": "Dataconomy",
-   "url": "https://dataconomy.com/2026/12/17/anthropic-adds-beta-voice-conversations-to-claude-code/",
-   "image": "",
-   "title": "Anthropic Adds Beta Voice Conversations To Claude Code",
-   "summary_en": "",
-   "title_mn": "Claude Code-д дуугаар харилцах боломж бета хувилбараар нэмэгдлээ",
-   "summary_mn": "Anthropic Claude Code-д дуу хоолойгоор харилцах боломжийг бета хувилбараар нэвтрүүллээ. Эх мэдээ энэ функцийн дэлгэрэнгүй нөхцөл, хязгаарлалтын талаар хангалттай мэдээлэл өгөөгүй байна.",
-   "body_mn": "Anthropic өөрийн кодын агент Claude Code-д дуу хоолойн харилцан яриа хийх боломжийг бета хувилбараар нэмсэн гэж мэдэгдлээ. Энэ нь хөгжүүлэгчид бичих оронд дуугаар агенттай ярилцаж, кодын ажлуудыг удирдах боломжийг нээж болзошгүй юм.\n\nТаниулсан мэдээ зөвхөн гарчиг хэлбэрээр байгаа тул функцийн ажиллах арга, дэмжигдэх платформ, хэрэглэгчийн эрхийн төлөвлөгөө зэрэг чухал мэдээллийг баталгаажуулах боломжгүй байна. Бета хувилбар учраас оролт, хариултын чанар болон тогтвортой байдал хөгжих явцад өөрчлөгдөж болно.\n\nХөгжүүлэгчдэд энэ нь AI кодын агенттай ажиллах хэрэгслийн нэг шинэ хэлбэр юм. Хэрэв та Claude Code ашигладаг бол Anthropic-ийн расмी баримт бичиг болон шинэчлэлтийн тэмдэглэлийг дагаж, функц таны ажлын урсгалд тохирох эсэхийг туршиж үзэх нь зүйтэй.",
-   "published": "2026-12-17T13:45:18Z",
-   "added": "2026-12-17T14:30:54Z",
-   "ai": "claude:claude-haiku-5-5",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "3a456decabd17eba",
-   "subtopic": "anthropic",
-   "source": "Anthropic (Google News)",
-   "source_label": "Superpower Daily",
-   "url": "https://superpowerdaily.com/posts/anthropic-releases-an-official-rust-sdk-for-claude-in-public-beta",
-   "image": "https://superpowerdaily.com/api/story-images/2f18fc0a-60ca-47ed-adf7-5ec0bd5501fc",
-   "title": "Anthropic releases an official Rust SDK for Claude in public beta",
-   "summary_en": "The beta includes streaming, structured outputs and support for major cloud platforms. Anthropic warns that minor updates may break compatibility before version 1.0.",
-   "title_mn": "Anthropic Claude-ийн албан ёсны Rust SDK-г бета хувилбараар гаргалаа",
-   "summary_mn": "Anthropic Claude API-д зориулсан албан ёсны Rust SDK-г бета хувилбараар гаргалаа. Үүнд төрөлжсөн хүсэлт, хариулт, streaming, structured outputs зэрэг боломжууд багтсан бөгөөд crates.io-оос суулгаж болно.",
-   "body_mn": "Anthropic 2026 оны 12-р сарын 16-нд Claude API-д зориулсан албан ёсны Rust SDK-г бета хувилбараар нийтлэв. Rust хөгжүүлэгчид одоо компаниас гаргасан сан ашиглан Claude-тай холбогдох апп бичих боломжтой боллоо. Багцыг crates.io дээрээс \"cargo add anthropic\" командаар суулгана.\n\nSDK нь хүсэлт болон хариултын хоёр талыг төрөлжсөн интерфейсээр хангадаг. Мөн streaming буюу гаралтыг ирэх тусам хүлээн авах, structured outputs буюу хариултыг тодорхой бүтэцтэйгээр авах боломжийг дэмжсэн. Нэмэлтээр retry, pagination, OpenTelemetry tracing зэрэг хэрэгслүүд багтсан ч эдгээр нь API дуудлагыг удирдах, хянах зориулалттай бөгөөд Claude-ийн загварт шинэ чадвар нэмдэггүй.\n\nӨөр нэг чухал зүйл бол SDK нь Anthropic-ийн шууд API-гаас гадна Amazon Bedrock, Claude Platform on AWS, Microsoft Foundry болон Google Cloud дээрх Claude загваруудтай ажиллах боломжтой. Гэхдээ бета хувилбар учраас version 1.0 гарах хүртэл бага хувилбарууд ч кодын өөрчлөлт шаардаж болзошгүй гэдгийг Anthropic анхааруулжээ. Тиймээс үйлдвэрлэлд ашиглах төслүүд хөгжлийн явцыг анхааралтай дагах хэрэгтэй.",
-   "published": "2026-12-17T13:55:43Z",
-   "added": "2026-12-17T14:30:54Z",
-   "ai": "claude:claude-haiku-5-5",
-   "score": 5
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "a016c7a650c2bfa5",
-   "subtopic": "xai",
-   "source": "xAI (Google News)",
-   "source_label": "Tesla North",
-   "url": "https://teslanorth.com/2026/12/17/grok-build-windows-cloud-agents-beta/",
-   "image": "https://cdn.teslanorth.com/wp-content/uploads/2026/12/grok-build-official-launch-1200x675.jpg",
-   "title": "Grok Build Windows Cloud Agents: What’s New",
-   "summary_en": "Grok Build’s Windows cloud agents are in beta for paid plans. Developers can build and test Windows desktop apps without a separate Windows PC.",
-   "title_mn": "Grok Build cloud agent-үүд одоо Windows дээр ажиллах боломжтой боллоо",
-   "summary_mn": "Grok Build-ийн cloud coding agent-үүд 12 дугаар сарын 16-наас эхлэн Windows дээр beta хэлбэрээр ажиллах боломжтой боллоо. Төлбөртэй төлөвлөгөөтэй хэрэглэгчид Windows програмыг cloud дээр build хийж, тест ажиллуулах боломжтой.",
-   "body_mn": "Grok Build-ийн cloud coding agent-үүд одоо Windows дээр ажиллах боломжтой болсон. Энэ функц beta хэлбэрээр 12 дугаар сарын 16-нд эхэлсэн бөгөөд төлбөртэй Grok Build төлөвлөгөөтэй хэрэглэгчдэд нээлттэй байна. Өмнө нь cloud agent-үүд зөвхөн Linux дээр ажилладаг байсан.\n\nWindows agent бүр тусдаа виртуал машин дээр ажиллаж, апп-ийг компайлдах, тест ажиллуулах, интерфейсийн зан төлөвийг шалгах боломжтой. Энэ нь зөвхөн Windows-д зориулсан хэрэгсэл эсвэл Linux дээр бүрэн тестлэх боломжгүй хуучин .NET Framework төслүүдтэй ажилладаг багуудад ач холбогдолтой.\n\nШинэчлэлд багийн админууд cloud agent-үүдийг хэн удирдах, тохиргоог хянах эрхийг илүү сайн хянах боломж нэмэгдсэн. Мөн нэвтрэх мэдээллийг agent ажилладаг машинаас гадуур байлгаж, зөвшөөрөгдсөн хүсэлтүүд үргэлжлүүлэн явах боломжтой болжээ. Орчны дахин бүтээлт өмнөх амжилттай хувилбараас үргэлжлэх боломжтой.\n\nGrok Bot-ийн чат-аас апп үүсгэх хэрэгсэлтэй энэ функц салангид юм. macOS дээрх cloud машинуудыг нэмэх талаар Grok мэдэгдсэн ч хугацааг зарлаагүй байна.",
-   "published": "2026-12-17T14:56:39Z",
-   "added": "2026-12-17T15:01:11Z",
-   "ai": "claude:claude-haiku-5-5",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "6cb802da001fcb95",
-   "subtopic": "electron",
-   "source": "Hacker News",
-   "source_label": "Hacker News",
-   "url": "https://opencode.ai/changelog/v2.6.0",
-   "image": "https://opencode.ai/og/changelog-release-f93d336273.png",
-   "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
-   "summary_en": "Article URL: https://opencode.ai/changelog/v2.6.0 Comments URL: https://news.ycombinator.com/item?id=50936753 Points: 103 # Comments: 64",
-   "title_mn": "OpenCode Electron-оос татгалзаж, Rust дээр суурилсан төрөлх апп боллоо",
-   "summary_mn": "OpenCode Desktop нь Electron болон SolidJS-ээс салж, Rust болон Rune руу шилжсэнээр 100 дахин хурдан болж, санах ойн хэрэглээгээ эрс багасгажээ.",
-   "body_mn": "OpenCode баг Electron болон Chromium технологиос татгалзаж, Rust болон Rune дээр суурилсан шинэ хувилбараа танилцууллаа. Шинэ апп нь Windows Task Manager дээр ердөө 40 MB CPU/RAM ашиглаж, суулгагчийн хэмжээг 40 хүртэл хувиар бууруулсан байна. Мөн Chromium байхгүй болсноор хэрэглэгчдэд илүү хурдан бөгөөд шингэн хөдөлгөөнтэй туршлагыг өгч байна.\n\nШинэчлэлтээр хөгжүүлэгчид ямар ч компиляцигүй энгийн JavaScript (.js) плагин бичих боломжтой болсон бөгөөд автоматжуулалтын дэвшилтэт ажлын талбар, сесс хуваалцах боломжууд нэмэгджээ. Түүнчлэн урт сессүүдийг автоматаар компакт хэлбэрт оруулах, субагентуудын хамаарлыг сайжруулах зэрэг олон шинэ боломжууд багтсан нь AI хөгжүүлэлтийн багаж хэрэгслийн хувьд томоохон дэвшил болж байна.",
-   "published": "2026-12-17T15:01:06Z",
-   "added": "2026-12-17T15:56:02Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 5
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "887cb5480b049d79",
-   "subtopic": "gemini",
-   "source": "Google Developers Blog",
-   "source_label": "Google Developers Blog",
-   "url": "https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/",
-   "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/meta-social-1200x630.2e16d0ba.fill-1200x600.png",
-   "title": "Beyond the chat window: Calling Gemini Enterprise agents with A2A",
-   "summary_en": "Learn how to invoke custom ADK, A2A, Dialogflow, and Workflow Builder chat agents registered in Gemini Enterprise from external apps, custom portals, and multi-agent orchestrators without standing up a standalone A2A server. This guide covers the managed A2A 0.3.0 (HTTP+JSON) proxy architecture, when to pick A2A versus streamAssist, least-privilege IAM, and runnable curl, Python, and ADK code.",
-   "title_mn": "Gemini Enterprise агентуудыг A2A протоколоор дуудах аргачлал",
-   "summary_mn": "Gemini Enterprise дээр бүртгэсэн захиалгат ADK болон Dialogflow агентуудыг A2A (Agent2Agent) протоколоор шууд гадаад аппликейшнээс дуудах боломжтой боллоо. Энэ нь чат цонхноос гадуур B2B процесс, автоматжуулалтыг удирдахад тусална.",
-   "body_mn": "Google Developers блогт Gemini Enterprise дээр бүтээсэн Agent Development Kit (ADK) агентуудыг гадаад системүүдээс Agent2Agent (A2A) протоколоор хэрхэн дуудах зааврыг танилцууллаа. Өмнө нь багууд API-аар дамжуулан агент дуудахын тулд тусдаа хуулбар серверийг байршуулах эсвэл Gemini Enterprise-ийн эрх, хяналтын тохиргоог алгасах асуудалтай тулгардаг байсан юм.\n\nGemini Enterprise нь тусдаа A2A сервер ажиллуулах шаардлагагүйгээр A2A v0.3.0 протоколыг дэмждэг бэлэн проксиг автоматаар үүсгэдэг. Энэхүү прокси нь discoveryengine.googleapis.com хаяг дээр байрлах бөгөөд одоогийн v1 streamAssist API-аас ялгаатай нь headless буюу хэрэглэгчийн оролцоогүй автомат системүүдээс баталгаажуулалт нэхэлгүй шууд ажилладгаараа давуу талтай.\n\nТүүнчлэн enterprise түвшний IAM болон агент хуваалцах эрхийн тохиргоонууд шууд хэрэгжиж, зөвшөөрөлгүй хандалтад HTTP 403 алдаа буцаана. Хөгжүүлэгчид өөрсдийн ADK, A2A болон Dialogflow агентуудаа curl, Python эсвэл ADK кодоор /v1/message:send болон message:stream цэгүүд рүү хандан машин уншигдахуйц JSON форматаар үр дүнгээ шууд авах боломжтой болсон байна.",
-   "published": "2026-12-17T16:30:58Z",
-   "added": "2026-12-17T16:30:58Z",
-   "ai": "gemini:gemini-3.8-flash",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "58f4c9262f5a57fa",
-   "subtopic": "vibe-coding",
-   "source": "Flavio Copes",
-   "source_label": "Flavio Copes",
-   "url": "https://flaviocopes.com/software-factory-trap/",
-   "image": "https://images.flaviocopes.com/software-factory-trap/og.jpg?v=9b1591b7",
-   "title": "Building a software factory is a great way to procrastinate",
-   "summary_en": "I built my own software factory. Here's the part of it I'd suggest you copy if you're starting a project this weekend.",
-   "title_mn": "Код бичих агентдаа урьдчилж төвөгтэй workflow бэлдэхээс зайлсхийх зөвлөгөө",
-   "summary_mn": "AI код бичих агентуудад зориулж хэт нүсэр workflow, тушаал урьдчилан бэлдэх нь бодит бүтээгдэхүүн хөгжүүлэлтийг хойшлуулдаг. Үүний оронд юу хийхгүйгээ тодорхойлж, нэг тайлбараа 2-3 удаа давтсан үедээ л дүрэм болгох хэрэгтэй.",
-   "body_mn": "AI код бичих агентуудад (Cursor, Claude Code гэх мэт) зориулж урьдчилан нарийн дүрэм, checklist, автомат workflow угсрах нь жинхэнэ бүтээгдэхүүнээ хөгжүүлэх ажлыг хойшлуулах шалтаг болдог талаар Flavio Copes зөвлөжээ. Бусад хөгжүүлэгчдийн бэлэн нарийн тохиргоог хуулж ашиглах нь таны төсөлд хэрэггүй шаардлагагүй хязгаарлалтуудыг үүсгэж, энгийн засвар хийх үед ч саад болж хувирдаг байна.\n\nУншигчдад өгөх гол зөвлөгөө бол төслийг эхлүүлэхдээ юун түрүүнд энгийн текст файлд тухайн хувилбарт юуг хийхгүй байх жагсаалтыг тодорхой бичиж үлдээх явдал юм. Эхний хувилбарын үндсэн бүтэц, хамрах хүрээг тодорхойлсны дараа шууд бүтээгдэхүүнээ хийж эхлэх нь хамгийн зөв тактик юм.\n\nМөн агентад зориулсан дахин ашиглагдах ур чадвар (skills), тусгай тушаалуудыг урьдчилан төлөвлөх хэрэггүй. Харин ажиллах явцдаа агентад нэг тайлбарыг 2-3 дахь удаагаа давтан бичиж эхлэх үед л тэдгээр асуудлыг дүрэм эсвэл тушаал болгон тэмдэглэх нь бодит хэрэгцээнд нийцсэн авсаархан тохиргоотой үлдэх хамгийн үр дүнтэй арга гэдгийг онцолжээ.",
-   "published": "2026-12-17T16:00:00Z",
-   "added": "2026-12-17T16:30:58Z",
-   "ai": "gemini:gemini-3.8-flash",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "d44ac97a868c63db",
-   "subtopic": "css-web",
-   "source": "Chrome for Developers",
-   "source_label": "Chrome for Developers",
-   "url": "https://developer.chrome.com/blog/debug-extensions-puppeteer-devtools-agents?hl=en",
-   "image": "https://developer.chrome.com/static/blog/debug-extensions-puppeteer-devtools-agents/images/thumbnail.png",
-   "title": "Debug Chrome extensions end to end with Puppeteer and Chrome DevTools for agents",
-   "summary_en": "Use the latest Puppeteer and Chrome DevTools for agents capabilities to trigger extension actions and debug Chrome extensions end to end.",
-   "title_mn": "Chrome өргөтгөлийн toolbar товчлуурын дарălтыг Puppeteer-ээр жинхэнэ хэрэглэгчийн адилаар дуурайлгах боломж гарлаа",
-   "summary_mn": "Chrome DevTools for agents болон Puppeteer одоо өргөтгөлийн toolbar дээрх товчлуурыг хэрэглэгч дарсан мэт дуурайж чадна. Ингэснээр popup болон activeTab-д тулгуурласан туршилтууд бодит байдлыг илүү сайн тусгана.",
-   "body_mn": "Chrome DevTools for agents (CD4A) одоо Chrome өргөтгөлийн toolbar товчлуурыг хэрэглэгч дарсан шиг автоматаар ажиллуулах боломжтой боллоо. Өмнө нь автомат туршилтууд popup-ийн HTML файлыг шинэ таб дээр нээдэг эсвэл chrome.action.openPopup() дуудаж байсан ч хоёр арга нь хэрэглэгчийн дарлагыг бодитоор дуурайдаггүй байв.\n\nЭнэ зөрүү чухал. Хэрэглэгч товчлуур дарахгүй бол Chrome activeTab зөвшөөрөл олгодоггүй, мөн page.goto() дуудсан үед chrome.tabs.query({active: true, currentWindow: true}) нь хэрэглэгчийн хуудасны оронд popup.html-ийг буцаадаг. Тиймээс тест амжилттай болсон ч өргөтгөл хэрэглэгчдэд ажиллахгүй байж болно.\n\nЭнэ асуудлыг шийдэхийн тулд CDP-ийн туршилтын Extensions domain-д хоёр команд нэмсэн. Агент install_extension, trigger_extension_action, reload_extension зэрэг хэрэгслээр өргөтгөлөө суулгаж, туршиж, засах боломжтой. Жишээ болгон CI-ийн build үр дүнг харуулдаг Deploy Status өргөтгөлийг авсан бөгөөд popup нь жагсаалтыг харуулахгүй байсан асуудлыг агент сүлжээний хүсэлт болон консолоос олж засч чадсан.\n\nХэрэгтэй шаардлага: Chrome 149 эсвэл түүнээс дээш, Puppeteer 26.0.0 эсвэл түүнээс дээш хувилбар.",
-   "published": "2026-12-15T08:00:00Z",
-   "added": "2026-12-17T17:01:09Z",
-   "ai": "claude:claude-haiku-5-5",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "edde3aae747c9537",
-   "subtopic": "css-web",
-   "source": "Chrome for Developers",
-   "source_label": "Chrome for Developers",
-   "url": "https://developer.chrome.com/blog/new-in-webgpu-157-160?hl=en",
-   "image": "https://developer.chrome.com/static/blog/new-in-webgpu-157-160/image/new-in-webgpu-157-160.png",
-   "title": "What's new in WebGPU (Chrome 157-160)",
-   "summary_en": "64-bit atomic min and max, unsafe features in chrome://gpu, force WebGPU adapter flag, WebGPU opt-out for Android WebView apps, and more.",
-   "title_mn": "Chrome 157-160: WebGPU-д 64-bit atomic min/max, adapter UUID болон stable API шинэчлэлтүүд",
-   "summary_mn": "Chrome 157-160 хувилбаруудад WebGPU-д atomic<vec2u> дээр 64-bit atomicStoreMin/Max хийх боломж нэмэгдлээ. Мөн Dawn-ийн stable API, Vulkan UUID, Android WebView-ийн WebGPU унтраах сонголт орсон.",
-   "body_mn": "WebGPU-ийн шинэ atomic-vec2u-min-max feature нь WGSL дээр 64-bit unsigned integer-ийн atomic minimum болон maximum үйлдэл хийх боломж олгоно. WGSL нь 64-bit integer-ийг шууд дэмждэггүй ч энэ feature-ээр software rasterization-ийн visibility buffer зэрэг алгоритмыг хэрэгжүүлэх боломжтой. Зарим төхөөрөмж 64-bit atomic-ийг бүгдийг нь дэмждэггүй тул зөвхөн min болон max-ийг багтаасан.\n\nWGSL shader-т enable atomic_vec2u_min_max; заавал бичиж, atomicStoreMin() болон atomicStoreMax() функцийг ашиглана. Component 0 нь доод 32 бит, component 1 нь дээд 32 бит байна.\n\nБусад шинэчлэлүүд: chrome://flags дээрх \"Use WebGPU adapter\" тугаар WebGPU-г OpenGL ES backend дээр ажиллуулж, compatibility горимыг туршиж болно. Android WebView-д setWebGraphicsEnabled() шинэ WebSettings арга орсон бөгөөд WebGL-ийг хамт унтраана. Dawn нь stable API-гаа dawn_version.json файлаар тэмдэглэж, allow_experimental_apis тогтмол хувьсагч нэмсэн. Vulkan дээр adapter-ийн device болон driver UUID-г авах боломжтой боллоо.",
-   "published": "2026-12-15T08:00:00Z",
-   "added": "2026-12-17T17:01:09Z",
-   "ai": "claude:claude-haiku-5-5",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "acc5d5a1c8244778",
-   "subtopic": "css-web",
-   "source": "Chrome for Developers",
-   "source_label": "Chrome for Developers",
-   "url": "https://developer.chrome.com/blog/cws-updates-dec-2026?hl=en",
-   "image": "https://developer.chrome.com/static/blog/cws-updates-dec-2026/image/thumbnail.png",
-   "title": "Chrome Web Store updates: API v2 expansion, dark mode, Editors' choice, and more",
-   "summary_en": "Explore the latest Chrome Web Store updates, including API v2 expansion, Editors' choice, dark mode, privacy changes, and expanded country support.",
-   "title_mn": "Chrome Web Store: API v1-ийг хаах хугацаа, API v2-ийн өргөтгөл, Editors' choice шинэ тэмдэг",
-   "summary_mn": "Chrome Web Store хөгжүүлэгчдэд API v2-ийн шинэ боломжуудыг нэмж, API v1-ийг шатлан хаах хуваарийг зарлалаа. Мөн 139 улс орон нэмэгдэж, Developer Dashboard дээр dark mode гарлаа.",
-   "body_mn": "Chrome Web Store нь хөгжүүлэгчдэд илүү программчилсан хяналт өгөхөөр API v2-ийн шинэ боломжуудыг нэвтрүүлсэн. Мөн legacy API v1-ийг шатлан хаах хугацааны хуваарийг зарлаж, бүх хөгжүүлэгчдийг migration guide-ээр v2 руу шилжихийг уриалж байна.\n\nМэдээллийн нууцлалын хэсэгт Data collection талбарууд болон Privacy Policy URL заавал болно. Шинэчлэлт гарснаас хойш дөрвөн долоо хоногийн шилжилтийн хугацаа өгөгдөх бөгөөд дараа нь эдгээр шаардлага бүх шинэ шинэчлэлтэд хамаарна. Буруу мэдээлэл оруулах нь бодлогын зөрчил бөгөөд хатуу арга хэмжээ авагдаж болно.\n\nFeatured тэмдгийг орлох Editors' choice тэмдэг нэвтэрсэн. Өмнөх шиг өөрөө нэр дэвшүүлэх боломжгүй бөгөөд баг хянаж шинэчилнэ. Хөгжүүлэгчийн бүртгэл 139 нэмэлт улс, нутагт нээгдсэнээр нийт 208 улс, нутаг хүрчээ. Developer Dashboard дээр dark mode нэмэгдсэн нь өдөр тутмын ажлыг хялбарлана.",
-   "published": "2026-12-16T08:00:00Z",
-   "added": "2026-12-17T17:01:09Z",
-   "ai": "claude:claude-haiku-5-5",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "c55ac896ce09b958",
-   "subtopic": "gemini",
-   "source": "Google AI Blog",
-   "source_label": "Google AI Blog",
-   "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__EmbeddingGemma-Biome.width-1300.png",
-   "title": "Introducing EmbeddingGemma for Biomedicine",
-   "summary_en": "EmbeddingGemma for Biomedicine",
-   "title_mn": "Google EmbeddingGemma for Biomedicine нээлттэй эмбеддинг загварыг танилцууллаа",
-   "summary_mn": "Google DeepMind эрүүл мэндийн AI хөгжүүлэгчдэд зориулсан нээлттэй, жингийн хувьд хөнгөн EmbeddingGemma for Biomedicine загварыг гаргалаа. Загвар эмнэлгийн зураг, клиникийн текст болон single-cell өгөгдлийг нэг embedding орон зайд оруулдаг. Өгөгдлөө дотооддоо хадгалан хайлт, RAG хийх боломжтой.",
-   "body_mn": "Google EmbeddingGemma for Biomedicine нь эрүүл мэндийн AI хөгжүүлэгчид болон судлаачдад зориулсан нээлттэй, олон модальт embedding загвар юм. Энэ загвар эмнэлгийн зураг, клиникийн текст болон single-cell генийн илэрхийллийн өгөгдлийг нэг хамтын embedding орон зайд оруулдаг. Ингэснээр хайлт, ангилал, кластер хийх болон agentic хэрэглээг нууцлалтай, локал орчинд хийх боломжтой.\n\nЗагварыг Gemma 4 архитектур дээр суурилсан бөгөөд локал компьютер, эмнэлгийн сервер эсвэл офлайн орчинд ажиллуулж болно. MedGemma 2-тэй хамт ашиглахад on-premises RAG болон agentic RAG урсгалыг бүрдүүлж, хариултыг эх баримттай холбож чадна. Өвчтөний мэдээлэл байгууллагын хязгаараас гарахгүй.\n\nGoogle-ийн мэдээлснээр загвар радиологи, дерматологи, офтальмологи, гистопатологи, клиникийн тэмдэглэл, транскриптомикс зэрэг 33 үндсэн benchmark-ийн 32-д дээд үзүүлэлт үзүүлжээ. Matryoshka Representation Learning ашиглан embedding-ийг 768-аас 512 эсвэл 256 хэмжээс болгон таслах боломжтой бөгөөд вектор индексийн хадгалалтыг 3 дахин хүртэл багасгаж чадна. Энэ нь эрүүл мэндийн өгөгдөл дээр суурилсан апп хөгжүүлэгчдэд шууд хэрэгтэй шинэчлэл юм.\n\nДэлгэрэнгүй үнэлгээ болон аргачлалыг загварын model card дээрээс харж болно.",
-   "published": "2026-12-16T17:00:00Z",
-   "added": "2026-12-17T17:30:49Z",
-   "ai": "claude:claude-haiku-5-5",
-   "score": 5
-  }
- },
- {
-  "kind": "article",
-  "article": {
    "id": "a6d28482508bc5fe",
    "subtopic": "anthropic",
    "source": "Anthropic (Google News)",
@@ -495,6 +295,26 @@
    "body_mn": "Vercel платформын Workflow SDK нь QuickJS рунтаймыг сонгох боломжтой болсноо зарлалаа. Ингэснээр агентууд болон чат сессүүд шинээр хүсэлт боловсруулах явцдаа хуучин үйл явдлын түүхийг дахин тоглуулах шаардлагагүйгээр төлөвийг snapshot хийж хадгалах боломжтой болж байна.\n\nЭнэхүү шинэчлэлтийн ачаар Vercel дээрх 25,000 үйл явдлын үндсэн хязгаарлалт цуцлагдаж байгаа бөгөөд урт хугацаанд ажилладаг агент болон давталттай workflow-уудын гүйцэтгэл мэдэгдэхүйц сайжирна. Шинэ боломжийг ашиглахын тулд Workflow SDK 5.2.3 эсвэл түүнээс дээш хувилбар руу шинэчлэх шаардлагатай.\n\nХөгжүүлэгчид QuickJS рунтаймыг орчны хувьсагчаар дамжуулан эсвэл start() функц дотор тодорхой зааж өгөх боломжтой. Энэ нь олон үйл явдал хуримтлуулдаг нарийн төвөгтэй систем болон AI агентуудыг Vercel дээр хөгжүүлэхэд илүү уян хатан нөхцөлийг бүрдүүлж өгч байна.",
    "published": "2026-12-17T20:12:00Z",
    "added": "2026-12-17T22:31:13Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "9df1b80a461cb03f",
+   "subtopic": "ai-devtools",
+   "source": "GitHub Blog",
+   "source_label": "GitHub Blog",
+   "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+   "image": "https://blog.github.com/media/blog/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/header.png",
+   "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+   "summary_en": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable.",
+   "title_mn": "GitHub Copilot Fusion загвар сонголт болон шинэ боломжуудын талаар тайлбарлав",
+   "summary_mn": "GitHub Copilot Fusion нь даалгаврын төрөл, шаардлагад үндэслэн хамгийн оновчтой загварыг автоматаар сонгож ажилладаг. Энэхүү систем нь янз бүрийн түвшний хүчин чармайлт шаардсан ажлуудад олон төрлийн загваруудыг ухаалгаар чиглүүлдэг байна.",
+   "body_mn": "GitHub Copilot Day арга хэмжээний үеэр хөгжүүлэгчдийн хамгийн их сонирхсон асуултуудад хариулж, GitHub Copilot Fusion хэрхэн ажилладаг талаар дэлгэрэнгүй танилцууллаа. Энэхүү систем нь хүсэлт бүрийн онцлогт тохируулан код үүсгэх, алдаа засах, эсвэл учир шалтгааныг олох чадваруудыг харгалзан хамгийн үр дүнтэй загварыг бодит цаг хугацаанд сонгож чиглүүлдэг байна.\n\nCopilot Fusion нь хэрэглэгчийн багц болон байгууллагын бодлогод нийцсэн загваруудыг хооронд нь сольж ашигладаг бөгөөд нэмэлт хураамжгүйгээр стандарт үнээр ажилладаг юм. Мөн хөгжүүлэгчид хүсвэл тухайн даалгаварт зориулж өөрийн хүссэн загварыг гараар сонгох бүрэн боломжтой бөгөөд 2026 оны 12 дугаар сарын 31-нийг хүртэл Copilot Fusion ашиглалтад 30 хувийн хөнгөлөлт үзүүлж байна.\n\nҮүнээс гадна олон нийтийн урьдчилсан байдлаар MAI Code 1.1 Flash болон Ollama зэрэг үйлчилгээгээр дамжуулан локал загваруудыг туршиж үзэх боломжтой болсон. Мөн Pull Request-ийн нарийн төвөгтэй байдлыг автоматаар үнэлж шүүмж хийдэг Adaptive review effort функц албан ёсоор нээгдсэн бөгөөд хөгжүүлэгчдэд илүү ухаалаг, хүртээмжтэй туршлагыг бий болгож байна.",
+   "published": "2026-12-17T23:34:10Z",
+   "added": "2026-12-18T00:01:16Z",
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 4
   }
