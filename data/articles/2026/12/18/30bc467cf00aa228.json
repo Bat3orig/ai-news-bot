@@ -1,0 +1,17 @@
+{
+ "id": "30bc467cf00aa228",
+ "subtopic": "openai",
+ "source": "OpenAI News",
+ "source_label": "OpenAI News",
+ "url": "https://openai.com/index/faster-inference-with-etched",
+ "image": "https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&h=900&fit=fill",
+ "title": "From better models to faster inference with Etched",
+ "summary_en": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+ "title_mn": "OpenAI болон Etched шинэ техник хангамжид зориулж AI загвараар цөм хөгжүүлжээ",
+ "summary_mn": "OpenAI болон Etched компаниуд хамтран AI загварууд ямар ч сургалтын өгөгдөлгүйгээр шинэ техник хангамжийн архитектурыг ойлгож, ердөө 28 цагийн дотор өндөр гүйцэтгэлтэй цөм (kernel) бичиж оновчилж чаддагийг харууллаа.",
+ "body_mn": "OpenAI болон Etched компаниуд хамтран шинэ силикoн дээр цөм (kernel) хөгжүүлэх болон оновчлох үйл явцыг AI загварын тусламжтай хэрхэн эрс хурдасгаж болохыг туршиж амжилттай боллоо. Etched-ийн програмчлалын загвар болон архитектурын баримт бичгийг ашиглан OpenAI загварууд Kimi-K3 Gated MLA цөмийг зохиож, roofline чадварын 97% хүртэл ердөө 28 цагийн дотор оновчилж чаджээ.\n\nТуршилтаар OpenAI загварууд сургалтын өгөгдөлд нь огт байхгүй шинэ тооцооллын платформд дасан зохицож, урьдчилан боловсруулах (prefill) болон гаргах (decode) үе шатуудын гүйцэтгэлийг мэдэгдэхүйц сайжруулж чадсан байна. Тухайлбал, engineer-үүдийн хэдийн оновчилсон Kimi K3 2.8T загварын prefill дамжуулах чадварыг 14.2%-иар өсгөжээ.\n\nЭнэхүү ололт нь програм хангамжийн инженерүүдэд шинэ техник хангамж дээр ажиллах хугацааг саруудаас цаг, өдрүүд болгон эрс багасгах боломжийг олгож байна. AI загварууд хетероген тооцооллын платформ дээр бие даан оновчлол хийх чадвартай болж буй нь хөгжүүлэгчдийн хувьд томоохон дэвшил юм.",
+ "published": "2026-12-18T00:00:00Z",
+ "added": "2026-12-18T23:01:02Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
