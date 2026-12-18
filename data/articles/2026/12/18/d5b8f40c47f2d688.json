@@ -1,0 +1,17 @@
+{
+ "id": "d5b8f40c47f2d688",
+ "subtopic": "ai-devtools",
+ "source": "ollama/ollama",
+ "source_label": "ollama/ollama",
+ "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc1",
+ "image": "https://opengraph.githubassets.com/636405b68b44b7aae9ece5fb9341e4efc1b617bd39e96a9a62a2191695c7a493/ollama/ollama/releases/tag/v0.40.24-rc1",
+ "title": "ollama v0.40.24",
+ "summary_en": "MolmoWeb2 Ai2's molmoweb2 is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B sizes, that complete tasks on websites by reading screenshots. ollama pull molmoweb2:9b Note: MolmoWeb2 is a browser agent and runs through Ai2's Chrome extension. Setup steps are on the model page. What's Changed Clef 2 now runs on Windows and Linux by @dhiltgen in #20602 ollama launch pi now sets up Pi through the Ollama plugin by @hoyyeva in #19798 More reliable tool calling through the OpenAI-compatible API by @Sampsonyu in #20564 and @milennalim in #20587 Qwen…",
+ "title_mn": "Ollama v0.40.24 хувилбар гарч, MolmoWeb2 браузер агентуудыг дэмждэг боллоо",
+ "summary_mn": "Ollama v0.40.24 шинэ хувилбар гарч Ai2-ын MolmoWeb2 нээлттэй браузер агентуудыг локал орчинд ажиллуулах боломжтой боллоо. Мөн хэрэгсэл дуудах (tool calling) болон санах ойн хяналт сайжирсан байна.",
+ "body_mn": "Ollama төслийн шинэ v0.40.24 хувилбар гарлаа. Энэхүү шинэчлэлээр Ai2-ын бүтээсэн вэб хуудсууд дээр дэлгэцийн зураг уншин даалгавар биелүүлдэг MolmoWeb2 браузер агентуудын гэр бүлийг (2B, 4B, 9B, 27B хэмжээтэй) локал орчинд дэмждэг болсон байна. Хөгжүүлэгчид ollama pull molmoweb2:9b команд ашиглан татаж авах боломжтой.\n\nШинэ хувилбарт зөвхөн загвар нэмэгдээд зогсохгүй OpenAI-тай нийцтэй API-аар дамжуулан хэрэгсэл дуудах (tool calling) ажиллагаа илүү найдвартай болжээ. Тухайлбал, Qwen загварууд буруу бүтцтэй хэрэгсэл дуудсан үед алдаа буцаудаг байсныг зассан байна.\n\nҮүнээс гадна macOS үйлдлийн систем дээрх санах ойн хяналт сайжирч, Windows болон Linux орчинд Clef 2 ажилладаг болжээ. Apple Silicon чип дээр Qwen4 загварыг ачаалах үед гаргадаг байсан гажуудлыг зассан нь хөгжүүлэгчдэд илүү тогтвортой орчин бүрдүүлж байна.",
+ "published": "2026-12-18T01:20:09Z",
+ "added": "2026-12-18T01:30:53Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}
