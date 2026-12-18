@@ -178,5 +178,65 @@
    "ai": "claude:claude-haiku-5-5",
    "score": 3
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "88243b2551bd3a7b",
+   "subtopic": "openai",
+   "source": "OpenAI News",
+   "source_label": "OpenAI News",
+   "url": "https://openai.com/index/how-we-built-intelligent-ui",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/6bhvTXKW1JPm2mO2KzI88c/44a3409e56c69f6f31ed69781b376c3c/how-we-built-intelligent-ui-social.png?w=1600&h=900&fit=fill",
+   "title": "How we built Intelligent UI in ChatGPT",
+   "summary_en": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+   "title_mn": "OpenAI: ChatGPT-д зориулсан интерактив Intelligent UI архитектурын туршлага",
+   "summary_mn": "OpenAI нь ChatGPT-ийн зөвхөн текст, Markdown хэлбэрээр хариулдаг хязгаарлалтыг халж Intelligent UI архитектурыг хөгжүүлснээ танилцууллаа. Үүний тулд сервер талын компилятор, клиент runtime болон платформын үндсэн рендер системийг бий болгожээ.",
+   "body_mn": "OpenAI-ийн инженерийн баг ChatGPT-ийн хариултуудыг зөвхөн текстээр хязгаарлахгүйгээр шууд интерактив хэрэглэгчийн интерфэйс (UI) болгон харуулах Intelligent UI системийг бүтээсэн тухайгаа дэлгэрэнгүй нийтэллээ. Өмнө нь тус платформ хариултаа зөвхөн Markdown хэлбэрээр стриминг хийж харуулдаг байсан нь диаграмм зурах, интерактив тооцоолуур ажиллуулах зэрэг нарийн даалгавруудыг гүйцэтгэхэд учир дутагдалтай байсан юм.\n\nИнженерүүд анх хариултад шууд inline HTML оруулах туршилт хийсэн ч HTML нь хэт олон токен шаарддаг, үүсэх хурд удаан, гар утасны апп дээр WebView-д ажиллахад гүйцэтгэлийн саатал болон апп гацах асуудал үүсгэж байжээ. Эдгээр саад бэрхшээлийг шийдэхийн тулд багийнхан цоо шинэ илэрхийллийн форматыг бүтээж, түүнд тохирсон сервер талын компилятор, клиент runtime болон үндсэн платформд зориулсан рендерерүүдийг бүтээсэн байна.\n\nЭнэхүү өөрчлөлт нь ChatGPT анх гарснаас хойших хамгийн томоохон хариултын дэд бүтцийн шинэчлэлт болсон гэж хөгжүүлэгчид онцолж байна. Ингэснээр загвар нь хэрэглэгчийн асуултад тохирсон UI компонентуудыг маш хурдан бөгөөд токен бага зарцуулж бодит хугацаанд үүсгэн үзүүлэх боломжтой болжээ.",
+   "published": "2026-12-18T08:00:00Z",
+   "added": "2026-12-18T17:31:04Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "95d5924a6c2f10f2",
+   "subtopic": "gemini",
+   "source": "Hacker News",
+   "source_label": "Hacker News",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png",
+   "title": "Gemini Helium",
+   "summary_en": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ Comments URL: https://news.ycombinator.com/item?id=50953587 Points: 165 # Comments: 127",
+   "title_mn": "Google өндөр хурдтай, хямд өртөгтэй Gemini Helium загвараа танилцууллаа",
+   "summary_mn": "Google их хэмжээний ажлын урсгал болон кодчилолд зориулсан Gemini Helium шинэ загварыг танилцууллаа. 1 сая токен контексттэй уг загвар сая оролтод $1.50, сая гаралтад $7.50 үнэтэйгээр Gemini API болон AI Studio-д гарчээ.",
+   "body_mn": "Google DeepMind их хэмжээний автоматжуулалт, олон алхамт даалгавар болон код бичих ажилд тусгайлан зориулсан Gemini Helium шинэ загвараа зарлалаа. Энэхүү загвар нь бага хоцролт (low latency) болон бага зардлаар өндөр гүйцэтгэл үзүүлэх чадвартай бөгөөд олон агент бүхий зэрэгцээ ажиллах дэд бүтцүүдэд ашиглахад тохиромжтой.\n\nGemini Hydrogen загвартай харьцуулахад Helium нь өгөгдмөл сэтгэх горимдоо 40% бага гаралтын токен ашиглан ижил түвшний чанарыг үзүүлж байна. Мөн кодын туршилтуудад түргэн, оновчтой өөрчлөлт хийснээр хөгжүүлэгчдийн цуцалсан үйлдлийг 40 хувиар бууруулж, дундаж сэтгэх түвшинд зардлыг 20-30%-иар хэмнэсэн болохыг Google онцоллоо.\n\nGemini Helium нь сая оролтын токенд $1.50, сая гаралтын токенд $7.50 үнэтэй бөгөөд 1 сая токены контекст хэмжээг дэмжинэ. Уг загвар нь өнөөдрөөс эхлэн Gemini API, Google AI Studio, Google Antigravity болон хэрэглэгчийн Gemini аппликейшнд бүрэн нэвтэрч эхэлсэн байна.",
+   "published": "2026-12-18T16:33:12Z",
+   "added": "2026-12-18T17:31:04Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 5
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "49328d6245d77d84",
+   "subtopic": "ai-devtools",
+   "source": "openai/openai-python",
+   "source_label": "openai/openai-python",
+   "url": "https://github.com/openai/openai-python/releases/tag/v3.74.0",
+   "image": "https://opengraph.githubassets.com/467572c43f96f0ea0fa62ca35a803301a8c9f30e22f6f644500e7eb51a72f99f/openai/openai-python/releases/tag/v3.74.0",
+   "title": "openai-python v3.74.0",
+   "summary_en": "3.74.0 (2026-12-18) Features api: add Live speech eagerness, audio delegation and WebRTC video ( #4469 ) ( e5c61a9 ) api: support Responses tool updates and preserve replayed fields ( #4459 ) ( 1675455 ) examples: share embedding billing pauses across local workers ( #4467 ) ( a271f60 )",
+   "title_mn": "openai-python v3.74.0: Live speech болон WebRTC видео дэмжлэг нэмэгдлээ",
+   "summary_mn": "OpenAI Python SDK-ийн 3.74.0 хувилбарт Live горимын аудио шилжүүлэг, WebRTC видео болон Responses хэрэгслийн талбаруудыг шинэчлэх өөрчлөлтүүд орлоо.",
+   "body_mn": "OpenAI-аас албан ёсны openai-python сангийн v3.74.0 хувилбарыг гаргалаа. Энэхүү хувилбарт саяхан зарлагдсан бодит хугацааны шинэ боломжууд болон видео дамжуулалттай холбоотой API сайжруулалтууд багтжээ.\n\nШинэ хувилбарт Live speech горимын идэвхтэй байдлын тохиргоо (eagerness), аудио шилжүүлэг (audio delegation) болон WebRTC протоколоор видео дамжуулах API дэмжлэгийг нэмсэн байна. Мөн Responses хэрэгслийн шинэчлэлтүүдийг дэмжих, replayed талбаруудыг хадгалах боломж оржээ.\n\nҮүнээс гадна local worker-уудын хооронд embedding billing түр зогсолтыг хуваалцах жишээ кодуудыг сайжруулсан тул OpenAI-ийн мультимодал болон real-time функцуудыг ашиглаж буй хөгжүүлэгчдэд энэхүү хувилбар руу шинэчлэхийг зөвлөж байна.",
+   "published": "2026-12-18T17:09:18Z",
+   "added": "2026-12-18T17:31:04Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 4
+  }
  }
 ]
