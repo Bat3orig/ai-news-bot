@@ -1,0 +1,17 @@
+{
+ "id": "6de28be43527e043",
+ "subtopic": "nestjs",
+ "source": "nestjs/nest",
+ "source_label": "nestjs/nest",
+ "url": "https://github.com/nestjs/nest/releases/tag/v12.7.3",
+ "image": "https://opengraph.githubassets.com/daf16844ea2b0a5b2fda1f8f6fe5d883e4811379dd7d0d49601d797218dc0f16/nestjs/nest/releases/tag/v12.7.3",
+ "title": "nest v12.7.3",
+ "summary_en": "v12.7.3 (2026-12-18) Notable changes Regression fixes @nestjs/platform-fastify : a setHeaders callback of useStaticAssets() that returns the reply, such as (reply) => reply.header('Cache-Control', 'no-cache') , no longer ends the process on the first static file it serves. Since 12.7.1, the reply was taken for the promise of an async callback – #18957 gRPC: an interceptor's complete callback runs again for a unary call whose handler returns a value, a promise, or a stream that completes right after its value, so a metrics interceptor counts successful calls again. In 12.7.0 the call was…",
+ "title_mn": "NestJS 12.7.3 хувилбар гарч, Fastify болон gRPC-ийн алдаануудыг заслаа",
+ "summary_mn": "NestJS 12.7.3 хувилбараар Fastify адаптер дээрх статик файлын setHeaders болон gRPC стрим дуусах үеийн ноцтой регресс алдаануудыг засав. Мөн TestingModule дээр аппликэйшний төрлийг автоматаар таних боломж нэмэгджээ.",
+ "body_mn": "Node.js-ийн түгээмэл фрэймворк болох NestJS-ийн v12.7.3 засварын шинэчлэлт гарлаа. Энэхүү хувилбарт @nestjs/platform-fastify болон microservices модуль дахь өмнөх хувилбаруудад үүссэн хэд хэдэн чухал регресс алдааг засварласан байна.\n\nТухайлбал, Fastify дээр useStaticAssets()-ийн setHeaders функцээс reply буцаахад эхний файлыг дамжуулмагц процесс өөрөө зогсдог байсан алдааг арилгажээ. Мөн gRPC нэг удаагийн (unary) дуудлагын үед интерцепторын complete callback дуудагдахгүй байсны улмаас метрик тоолуур тасалдаж байсан регрессийг зассан байна. Үүнээс гадна global prefix-ээс хасагдсан үндсэн зам (/) дээр Fastify-ийн middleware зөв ажилладаг болжээ.\n\nШинэ боломжуудын хувьд, TestingModule-ийн createNestApplication() функц нь NestFactory.create() шиг FastifyAdapter ашигласан тохиолдолд буцах төрлийг автоматаар NestFastifyApplication гэж тодорхойлдог болсон байна. Fastify ашиглан микросервис хөгжүүлж буй хөгжүүлэгчид уг хувилбар руу шинэчлэхийг зөвлөж байна.",
+ "published": "2026-12-18T08:17:05Z",
+ "added": "2026-12-18T08:30:57Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}
