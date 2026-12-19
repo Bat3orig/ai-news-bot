@@ -1,0 +1,17 @@
+{
+ "id": "0a46b14c5f7aac17",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/muse-glimmer-1-5/",
+ "image": "https://images.flaviocopes.com/muse-glimmer-1-5/og.jpg?v=7e650321",
+ "title": "Meta released Muse Glimmer 1.5: what fits on your Mac and how to run it",
+ "summary_en": "Meta released Muse Glimmer 1.5 under Apache 2.0 with a 1M context window, video input, and muse-inference. Here is what fits on a Mac and how to connect a local coding agent.",
+ "title_mn": "Meta локал орчинд зориулсан Muse Glimmer 1.5 загварыг гаргалаа",
+ "summary_mn": "Meta Apache 2.0 лицензтэй 30B параметртэй Muse Glimmer 1.5 нээлттэй загвар болон muse-inference хэрэгслийг танилцууллаа. Apple Silicon болон Linux дээр OpenAI-тэй нийцтэй локал сервер үүсгэн ажиллах боломжтой.",
+ "body_mn": "Meta компани код бичих болон олон алхамт агентуудад зориулан оновчлуулсан 30 тэрбум параметртэй Muse Glimmer 1.5 нээлттэй загвараа Apache 2.0 лицензээр гаргалаа. Үүнтэй зэрэгцэн PyTorch болон ExecuTorch дээр суурилсан, загварыг локал орчинд хялбар ажиллуулах muse-inference хэрэгслийг нээлттэй болгосон байна.\n\nЭнэхүү шинэ загвар нь 1 сая токен хүртэлх контекстийг дэмждэг бөгөөд 52 давхаргын 39 нь гулсах цонхоор (sliding window) зөвхөн сүүлийн 2,048 токеныг хардаг тул санах ойн ачааллыг эрс багасгажээ. Мөн 4-bit KV cache-ийг дэмждэг тул урт контексттэй ажиллахад VRAM хэрэглээ мэдэгдэхүйц буурдаг. Apple Silicon дээр 32 GB ба түүнээс дээш багтаамжтай Mac компьютерүүдэд ажиллах бүрэн боломжтой.\n\nХөгжүүлэгчид uv хэрэгслээр дамжуулан muse-inference-ийг суулгаад, загвараа татан локал HTTP серверийг 8000 порт дээр ажиллуулах боломжтой. Сервер нь OpenAI-тэй нийцтэй API интерфэйстэй тул одоогийн Cursor, Copilot зэрэг агентууд болон өөрийн скриптүүдээс шууд хандан параллель tool calling болон янз бүрийн түвшний reasoning тохиргоог ашиглах боломжтой юм.",
+ "published": "2026-12-19T10:14:49Z",
+ "added": "2026-12-19T10:31:15Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 5
+}

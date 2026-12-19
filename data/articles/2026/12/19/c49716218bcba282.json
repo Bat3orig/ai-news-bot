@@ -1,0 +1,17 @@
+{
+ "id": "c49716218bcba282",
+ "subtopic": "anthropic",
+ "source": "Anthropic (Google News)",
+ "source_label": "Anthropic",
+ "url": "https://www.anthropic.com/research/progress-on-flashprove",
+ "image": "https://assets.claude.com/1d2f095815c4d25fa91047a862811bba97339ab6.jpg",
+ "title": "Progress on FlashProve: New features and improved efficiency",
+ "summary_en": "FlashProve is our open-source research prototype for proving that an AI provider's replies are consistent with the model it committed to. This release adds a faster prover, longer contexts, architecture hiding, and steps toward floating-point proofs.",
+ "title_mn": "Anthropic FlashProve судалгааны шинэчлэлээ танилцууллаа",
+ "summary_mn": "Anthropic AI загварын хариуг криптограф аргаар баталгаажуулах FlashProve нээлттэй төслийнхөө шинэ хувилбарыг гаргав. Шинэчлэл нь бодит орчинд ажиллах хурдыг нэмэгдүүлж, загварын бүтцийг нууцлах боломжтой болжээ.",
+ "body_mn": "Anthropic болон эрдэмтдийн баг FlashProve хэмээх нээлттэй эхийн криптограф баталгаажуулалтын системээ шинэчиллээ. Энэхүү систем нь хэрэглэгчийн хүлээн авсан хариу тухайн амласан загвараас гарсан эсэхийг жинхэнэ жингүүдийг нь (weights) задруулахгүйгээр commit-and-prove zkSNARK ашиглан нотлох боломжийг олгодог.\n\nШинэ хувилбарт тооцооллын үр ашгийг дээшлүүлж, загварын бүтцийг нууцлах (architecture hiding) боломж болон аюулгүй байдлын шалгууруудыг нэмсэн байна. FlashProve нь серверийн түвшинд prefill үе шатны тооцооллыг тусад нь баталгаажуулах recomputation сервер хэлбэрээр ажилладаг тул үндсэн инференсийн хурдад саад учруулахгүй байх давуу талтай.\n\nКриптограф бүтцийн хувьд зөвхөн BLAKE2b хэш функцэд тулгуурласан бөгөөд квантын дараах (post-quantum) үед аюулгүй байхаар загварчлагдсан байна. Хэдийгээр одоогоор бие даасан аюулгүй байдлын аудит хийгдээгүй судалгааны загвар хэвээр байгаа ч энэ нь төвлөрсөн бус болон аюулгүй AI үйлчилгээ хөгжүүлэгчдийн хувьд чухал алхам юм.",
+ "published": "2026-12-17T08:00:00Z",
+ "added": "2026-12-19T10:31:15Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}
