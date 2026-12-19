@@ -2,206 +2,6 @@
  {
   "kind": "article",
   "article": {
-   "id": "95d5924a6c2f10f2",
-   "subtopic": "gemini",
-   "source": "Hacker News",
-   "source_label": "Hacker News",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png",
-   "title": "Gemini Helium",
-   "summary_en": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ Comments URL: https://news.ycombinator.com/item?id=50953587 Points: 165 # Comments: 127",
-   "title_mn": "Google өндөр хурдтай, хямд өртөгтэй Gemini Helium загвараа танилцууллаа",
-   "summary_mn": "Google их хэмжээний ажлын урсгал болон кодчилолд зориулсан Gemini Helium шинэ загварыг танилцууллаа. 1 сая токен контексттэй уг загвар сая оролтод $1.50, сая гаралтад $7.50 үнэтэйгээр Gemini API болон AI Studio-д гарчээ.",
-   "body_mn": "Google DeepMind их хэмжээний автоматжуулалт, олон алхамт даалгавар болон код бичих ажилд тусгайлан зориулсан Gemini Helium шинэ загвараа зарлалаа. Энэхүү загвар нь бага хоцролт (low latency) болон бага зардлаар өндөр гүйцэтгэл үзүүлэх чадвартай бөгөөд олон агент бүхий зэрэгцээ ажиллах дэд бүтцүүдэд ашиглахад тохиромжтой.\n\nGemini Hydrogen загвартай харьцуулахад Helium нь өгөгдмөл сэтгэх горимдоо 40% бага гаралтын токен ашиглан ижил түвшний чанарыг үзүүлж байна. Мөн кодын туршилтуудад түргэн, оновчтой өөрчлөлт хийснээр хөгжүүлэгчдийн цуцалсан үйлдлийг 40 хувиар бууруулж, дундаж сэтгэх түвшинд зардлыг 20-30%-иар хэмнэсэн болохыг Google онцоллоо.\n\nGemini Helium нь сая оролтын токенд $1.50, сая гаралтын токенд $7.50 үнэтэй бөгөөд 1 сая токены контекст хэмжээг дэмжинэ. Уг загвар нь өнөөдрөөс эхлэн Gemini API, Google AI Studio, Google Antigravity болон хэрэглэгчийн Gemini аппликейшнд бүрэн нэвтэрч эхэлсэн байна.",
-   "published": "2026-12-18T16:33:12Z",
-   "added": "2026-12-18T17:31:04Z",
-   "ai": "gemini:gemini-3.8-flash",
-   "score": 5
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "49328d6245d77d84",
-   "subtopic": "ai-devtools",
-   "source": "openai/openai-python",
-   "source_label": "openai/openai-python",
-   "url": "https://github.com/openai/openai-python/releases/tag/v3.74.0",
-   "image": "https://opengraph.githubassets.com/467572c43f96f0ea0fa62ca35a803301a8c9f30e22f6f644500e7eb51a72f99f/openai/openai-python/releases/tag/v3.74.0",
-   "title": "openai-python v3.74.0",
-   "summary_en": "3.74.0 (2026-12-18) Features api: add Live speech eagerness, audio delegation and WebRTC video ( #4469 ) ( e5c61a9 ) api: support Responses tool updates and preserve replayed fields ( #4459 ) ( 1675455 ) examples: share embedding billing pauses across local workers ( #4467 ) ( a271f60 )",
-   "title_mn": "openai-python v3.74.0: Live speech болон WebRTC видео дэмжлэг нэмэгдлээ",
-   "summary_mn": "OpenAI Python SDK-ийн 3.74.0 хувилбарт Live горимын аудио шилжүүлэг, WebRTC видео болон Responses хэрэгслийн талбаруудыг шинэчлэх өөрчлөлтүүд орлоо.",
-   "body_mn": "OpenAI-аас албан ёсны openai-python сангийн v3.74.0 хувилбарыг гаргалаа. Энэхүү хувилбарт саяхан зарлагдсан бодит хугацааны шинэ боломжууд болон видео дамжуулалттай холбоотой API сайжруулалтууд багтжээ.\n\nШинэ хувилбарт Live speech горимын идэвхтэй байдлын тохиргоо (eagerness), аудио шилжүүлэг (audio delegation) болон WebRTC протоколоор видео дамжуулах API дэмжлэгийг нэмсэн байна. Мөн Responses хэрэгслийн шинэчлэлтүүдийг дэмжих, replayed талбаруудыг хадгалах боломж оржээ.\n\nҮүнээс гадна local worker-уудын хооронд embedding billing түр зогсолтыг хуваалцах жишээ кодуудыг сайжруулсан тул OpenAI-ийн мультимодал болон real-time функцуудыг ашиглаж буй хөгжүүлэгчдэд энэхүү хувилбар руу шинэчлэхийг зөвлөж байна.",
-   "published": "2026-12-18T17:09:18Z",
-   "added": "2026-12-18T17:31:04Z",
-   "ai": "gemini:gemini-3.8-flash",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "cbe47365d84e5072",
-   "subtopic": "gemini",
-   "source": "Google Developers Blog",
-   "source_label": "Google Developers Blog",
-   "url": "https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps/",
-   "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Transition_to_LiteRT.2e16d0ba.fill-1200x600.png",
-   "title": "Upgrading from TensorFlow Lite to LiteRT for faster, smaller, more capable apps",
-   "summary_en": "Learn how upgrading from TensorFlow Lite to LiteRT unlocks faster GPU inference via ML Drift, dedicated NPU acceleration, and seamless cross-platform deployment for mobile and edge devices. This migration guide covers keeping your existing Interpreter code while adopting modern APIs like CompiledModel and LiteRT-LM for high-performance generative AI models. Explore sample implementations and Android Studio tooling to streamline your app's performance today.",
-   "title_mn": "TensorFlow Lite-аас LiteRT рүү шилжсэнээр аппликейшн хурдан, жижиг, илүү чадварлаг болно",
-   "summary_mn": "Google TensorFlow Lite-ийг LiteRT болгон шинэчлэх гарын авлагыг нийтлэв. Шилжих нь ихэнх .tflite загваруудад өөрчлөлтгүй ажиллах бөгөөд GPU болон NPU хурдатгал, CompiledModel API-д нэвтрэх боломжийг олгоно.",
-   "body_mn": "Google TensorFlow Lite-ийг 2024 онд LiteRT болгон өөрчилсөн бөгөөд энэ шинэчлэл нь хөгжүүлэгчдэд on-device ML-ийг илүү хурдан ажиллуулах боломж олгоно. LiteRT нь GPU болон тусгай neural processing unit (NPU) дээрх хурдатгалд нэвтрэх, PyTorch загваруудыг болон LLM-ийг төхөөрөмж дээр ажиллуулах орчин бүрдүүлдэг.\n\nМэдээж ихэнх .tflite загварууд ямар ч өөрчлөлтгүйгээр ажиллана. GPU болон NPU хурдатгал хэрэгтэй үед Android Studio-ийн LiteRT agent skill код шилжүүлэхэд тусална. Шинэ CompiledModel API-г ашиглах нь гол алхам юм. LiteRT нь үндсэн шинэ функц болон гүйцэтгэлийн сайжруулалтыг хүлээн авах бол LiteRT-LM нь генератив AI-д зориулагдсан.\n\nХөгжүүлэгчид суулгалт шаардлагагүйгээр браузер дээр LiteRT-ийг туршиж үзэх боломжтой. Жишээ нь SAM 2.1-ээр объект сегментчилэх, MoGe-2-оор зургийг 3D point cloud болгох, камерын шууд дамжуулалтаас объект илрүүлэх зэрэг орно. LLM-ийн жишээг LiteRT-LM samples-ээс, Flutter-ийн хувьд Flutter demo app-аас эхлэх боломжтой.\n\nЭнэ нь мобайл болон on-device апп хөгжүүлэгчдэд шилжих хэрэгцээ, хурд, хэмжээний ашиг гэсэн гурван зүйлийг нэгтгэж байгаа тул практик ач холбогдолтой юм. Дэлгэрэнгүй алхмуудыг гарын авлагаас үзнэ үү.",
-   "published": "2026-12-18T18:01:02Z",
-   "added": "2026-12-18T18:01:02Z",
-   "ai": "claude:claude-haiku-5-5",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "00bddb727815700c",
-   "subtopic": "vibe-coding",
-   "source": "Flavio Copes",
-   "source_label": "Flavio Copes",
-   "url": "https://flaviocopes.com/gemini-helium/",
-   "image": "https://images.flaviocopes.com/gemini-helium/og.jpg?v=8bafb0f7",
-   "title": "Where Gemini Helium fits in Google's model lineup",
-   "summary_en": "I compared Gemini Helium, Hydrogen and Neon on the same coding, writing, video and audio tests. Here's when I'd pick Helium and when I'd change its settings.",
-   "title_mn": "Gemini Helium кодлолд аль загвар тохиромжтой вэ: Hydrogen, Neon-той харьцуулалт",
-   "summary_mn": "Flavio Copes Gemini Helium, Hydrogen, Neon загваруудыг ижил ажлаар туршиж харьцуулжээ. Helium нь өртөг бага боловч зарим тестэд гаралтын token-ыг бүрэн дуусгаж, хариулт өгөөгүй нь анхаарал татсан.",
-   "body_mn": "Flavio Copes Gemini API-д Helium, Gemini 4 Hydrogen, Gemini 4 Neon гурван загварыг ижил ажлаар туршсан. Стандарт үнээр Helium нь Neon-ийн уг ажлын тооцоогоор ойролцоогоор хагас өртөгтэй байсан. Харин Helium нь Hydrogen-оос 29%-иар илүү гаралтын token ашигласан бөгөөд нэг тестэд бүх гаралтын хэмжээг дуусгаж хариулт өгөөгүй байна.\n\nТуршилтанд 2026 оны 12-р сарын 18-нд Google API-гаар default thinking level-тэй ажиллуулсан. Neon нэг тагийг илүү зөв таньсан боловч 200 хариултаас 13 нь ашиглах боломжгүй байсан бол Helium-д 8 байв. Гурав бүгд 27 нийтлэлийн асуултад зөв хариулж, нэг хариуны дотор ажиллагаатай тооцоологч бүтээсэн байна. Гэхдээ энэ үр дүнг бүтэн кодын төсөлд шууд хэрэглэхэд болгоомжтой хандах хэрэгтэй гэж зохиогч онцолжээ.\n\nХөгжүүлэгчдэд практик зөвлөгөө: Хэрэв та асуудлаа сайн мэдэж, үр дүнг хурдан шалгаж чадвал Helium хурдан, хямд сонголт болно. Харин шалтгааныг нь ойлгох, өөрчлөлт нь бусад хэсэгт юу эвдэхийг тооцох шаардлагатай бол Neon илүү найдвартай байж магадгүй. Хэрэв токен хязгаарыг сайн тохируулаагүй бол ийм алдаа гарч болохыг санаарай.",
-   "published": "2026-12-18T17:00:00Z",
-   "added": "2026-12-18T18:01:02Z",
-   "ai": "claude:claude-haiku-5-5",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "398ce5a274aa1864",
-   "subtopic": "gemini",
-   "source": "Google Developers Blog",
-   "source_label": "Google Developers Blog",
-   "url": "https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/",
-   "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/RL_Fine_tuning_header.2e16d0ba.fill-1200x600.png",
-   "title": "Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs",
-   "summary_en": "This post details how Google used end-to-end reinforcement learning (RL) with Group Relative Policy Optimization (GRPO) to fine-tune Gemma 4 31B for BigQuery Conversational Analytics. Using Google Tunix on Cloud TPU v6e (Trillium), the team achieved a 44.4% reduction in mean thinking tokens and a 26.4% drop in multi-turn latency while improving overall execution accuracy. Developers can leverage this reusable architecture blueprint and reward design strategy to optimize their own multi-turn tool-using agents.",
-   "title_mn": "Gemma 4 загварыг BigQuery-ийн харилцан яриа шинжилгээнд RL-ээр сайжруулж, хариултын хурдыг нэмэгдүүлжээ",
-   "summary_mn": "Google BigQuery Conversational Analytics-ийн агентад зориулж Gemma 4 31B загварыг Tunix болон Cloud TPU v6e дээр RL-ээр тохируулжээ. Тохируулсан загвар нь хариултын хурд болон зардлыг бууруулж, нарийвчлалаа хадгалсан гэж мэдээлжээ. Нээлттэй proxy ажлын жишээ ч хамт гарсан.",
-   "body_mn": "BigQuery-ийн Conversational Analytics нь байгалийн хэлээр асуусан асуултыг SQL болон шинжилгээ болгон хөрвүүлдэг олон удаагийн агентын цикл ашигладаг. Гэвч reasoning загварууд tool дуудалт бүрийн өмнө олон thinking token үүсгэдэг тул хариулт удаашралж, зардал нэмэгддэг.\n\nЭнэхүү судалгаанд BigQuery болон Tunix-ийн баг end-to-end reinforcement learning ашиглан text-to-SQL ажлын reasoning-ийн үр ашгийг сайжруулжээ. Ингэхдээ google/gemma-4-31B-it загварыг Google Tunix дээр, Cloud TPU v6e (Trillium) ашиглан тохируулсан нээлттэй proxy ажлыг хуваалцсан байна.\n\nReward-ийн загвар нь гол асуудал байжээ. Энгийн \"зөв эсэх минус урт\" хэлбэрийн reward нь загварыг нарийвчлалаас хэт богино хариулт руу түлхдэг байсан. Тиймээс хоёр pool-тай Group Relative Policy Optimization (GRPO) reward ашигласан.\n\nTunix нь rollout worker, trainer, CPU orchestrator гэсэн гурван GKE JobSets-ээр ажилладаг. Trainer зөвхөн LoRA adapter-ийг шинэчилдэг тул KL reference загварын хуулбар HBM-д хадгалах шаардлагагүй. Тестийн үр дүнд тохируулсан загвар нь үндсэн Gemma 4 31B-тэй харьцуулахад илүү үр ашигтай байсан гэжээ.\n\nГоо: Хөгжүүлэгчид өөрсдийн tool ашигладаг агентад энэ аргыг хэрэглэх боломжтой.",
-   "published": "2026-12-18T18:31:23Z",
-   "added": "2026-12-18T18:31:23Z",
-   "ai": "claude:claude-haiku-5-5",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "28206cb3372f2dcb",
-   "subtopic": "vibe-coding",
-   "source": "Flavio Copes",
-   "source_label": "Flavio Copes",
-   "url": "https://flaviocopes.com/ai-model-cheat-sheet/",
-   "image": "https://images.flaviocopes.com/ai-model-cheat-sheet/og.jpg?v=957c70a0",
-   "title": "How I remember what each AI model is for",
-   "summary_en": "An illustrated cheat sheet for the 11 GPT, Claude and Gemini models, with a little quiz to help you remember which is which.",
-   "title_mn": "AI загваруудыг ялгах хялбар арга: Helium, Neon, Carbon-ийг ажлаар нь санах нь",
-   "summary_mn": "Flavio Copes OpenAI, Anthropic болон Google-ийн гол загваруудыг нэрээр нь биш, ажлаар нь санах практик аргыг санал болгожээ. Жишээ нь Luna эсвэл Haiku-г ангилалд, Opus-ийг том ажилд ашиглахыг зөвлөжээ.",
-   "body_mn": "Gemini Helium гарсаны дараа хэрэглэгчид энэ загвар Neon-ийн дээд эсвэл доод талд байрлах уу гэж асуух болсон. Flavio Copes энэ асуултад шууд хариулахаас илүүтэйгээр загваруудыг ажлын төрлөөр нь санах аргыг тайлбарлажээ.\n\nЖишээ нь ангилал хийх ажилд Luna эсвэл Haiku-г 20 жишээн дээр туршиж, дараа нь ижил промптыг олон удаа ажиллуулж болно. Screenshot-оос CSS бичүүлэх ажилд Terra, хайлтын функц бүтээхэд Sol, Sonnet эсвэл Neon-ийг санал болгожээ.\n\nХарин олон файлаар дамжсан алдааг олох, тест бичих зэрэг илүү төвөгтэй ажилд Opus эсвэл Carbon, GPT талд Sol-оос Astra рүү шилжихийг зөвлөжээ. Энэ арга нь загварын нэрийг багцлахаас илүү хэрэгцээнд тохирсон сонголт хийхэд тусалдаг.\n\nAPI ID болон үнийн мэдээллийг зохиолч өөр нийтлэлдээ тусад нь хөтөлсөн байна.",
-   "published": "2026-12-18T18:00:00Z",
-   "added": "2026-12-18T18:31:23Z",
-   "ai": "claude:claude-haiku-5-5",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "a2b38871dd84df44",
-   "subtopic": "anthropic",
-   "source": "Anthropic (Google News)",
-   "source_label": "Dataconomy",
-   "url": "https://dataconomy.com/2026/12/18/anthropic-opens-claude-zero-data-retention-to-customer/",
-   "image": "",
-   "title": "Anthropic Opens Claude Zero Data Retention To Customer-facing Apps",
-   "summary_en": "",
-   "title_mn": "Anthropic хэрэглэгчидтэй харилцах аппуудад Claude-ийн Zero Data Retention боломжийг нээв",
-   "summary_mn": "Anthropic компани хэрэглэгчидтэй шууд харилцдаг аппликейшнуудад зориулан Zero Data Retention горимыг нээж өглөө. Ингэснээр хөгжүүлэгчид болон байгууллагууд өгөгдөл хадгалагдахгүй байх баталгаатайгаар Claude загварыг ашиглах боломжтой болж байна.",
-   "body_mn": "Anthropic компани хэрэглэгчдэд зориулсан аппликейшн хөгжүүлэгчдэд Claude загварын Zero Data Retention (ZDR) функцийг ашиглах боломжийг нээлээ. Энэхүү горим нь хэрэглэгчийн илгээсэн хүсэлт болон хариултыг сервер дээр хадгалахгүй байх нөхцөлийг бүрдүүлдэг байна.\n\nӨгөгдлийн нууцлал өндөр шаарддаг банк санхүү, эрүүл мэнд болон харилцагчийн үйлчилгээний системүүдийг Claude дээр суурилуулан бүтээх үед ZDR бодлого чухал ач холбогдолтой юм. Хөгжүүлэгчид нууцлалын нарийн зохицуулалт бүхий бүтээгдэхүүндээ Claude-ийг илүү итгэлтэйгээр интеграци хийх боломж бүрдлээ.",
-   "published": "2026-12-18T09:43:51Z",
-   "added": "2026-12-18T19:01:02Z",
-   "ai": "gemini:gemini-3.8-flash",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "40274c2af050aaf6",
-   "subtopic": "xai",
-   "source": "xAI (Google News)",
-   "source_label": "NextBigFuture.com",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQalN6QmhQSEFyQWplbEY0WS1kd1BxTXFlOFFTSEdTZGVkRG1PcVdyR2oxU3VlYUE1T2F3dXF1T3hxR1NHdE10eE5YSGFzdEZrdEdpaDdoejB4Vm5GSkFDOWdJYmkzVWpxS3M1VzJtMVpDYzA4YVdscjhjSmhvYUlybU5taTBSV1UzZHRUYlZtVlN0aXJqVldVLU1nb0JkejZqc1U1LWJzSnZac243WjlGWkZJbEZrR2dZSW51VUVTNA?oc=5",
-   "image": "",
-   "title": "Next Week SpaceX Grok 4.8 and Early January Grok 4.9 and Grok 5 in Late January",
-   "summary_en": "",
-   "title_mn": "SpaceX компани Grok 4.8 болон Grok 5 загваруудын хуваарийг зарлав",
-   "summary_mn": "Grok 4.8 хувилбар ирэх долоо хоногт гарах ба Grok 4.9 болон Grok 5 загварууд 1 дүгээр сард багтан худалдаанд гарна.",
-   "body_mn": "SpaceX компани хиймэл оюун ухааны загваруудынхаа шинэчилсэн хуваарийг албан ёсоор танилцууллаа. Ирэх долоо хоногт Grok 4.8 хувилбар хэрэглэгчдийн гарт очих бол 1 дүгээр сарын эхээр Grok 4.9 хувилбар гарах ажээ.\n\nҮүний дараа буюу 1 дүгээр сарын сүүлээр хүлээгдэж буй Grok 5 загварыг гаргахаар төлөвлөж байна. Энэхүү хурдацтай шинэчлэл нь xAI болон SpaceX компаниудын хиймэл оюун ухааны чадавхыг улам сайжруулах зорилготой юм.",
-   "published": "2026-12-18T03:53:21Z",
-   "added": "2026-12-18T19:30:51Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 5
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "97b2d4b858f48072",
-   "subtopic": "ai-devtools",
-   "source": "GitHub Changelog",
-   "source_label": "GitHub Changelog",
-   "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
-   "image": "https://blog.github.com/media/changelog/gemini-helium-in-github-copilot/social.png",
-   "title": "Gemini Helium in GitHub Copilot",
-   "summary_en": "Google's Gemini Helium is now generally available in GitHub Copilot. Its intended use includes agentic coding, working through a task using a sequence of tool calls. Try it for tool-assisted, multist…",
-   "title_mn": "Google Gemini Helium загвар GitHub Copilot дээр ашиглах боломжтой боллоо",
-   "summary_mn": "Google-ийн Gemini Helium загвар одоо GitHub Copilot-д албан ёсоор нээлттэй боллоо. Хөгжүүлэгчид VS Code, CLI болон Copilot апп дотроос олон алхамт агент хөгжүүлэлтэд ашиглах боломжтой.",
-   "body_mn": "Google компани болон GitHub хамтран Gemini Helium загварыг GitHub Copilot платформд нэвтрүүлжээ. Энэхүү загвар нь олон алхамт хэрэгслүүдийг дуудаж ажилладаг агент маягийн код бичих ажлуудад илүү тохиромжтой байхаар бүтээгдсэн байна.\n\nШинэ загвар нь Copilot Pro, Business болон Enterprise зэрэг багцуудад ашиглалт дээр суурилсан төлбөртэйгээр идэвхждэг. Хөгжүүлэгчид Visual Studio Code, CLI болон Copilot апп доторх загвар сонгогч хэсгээс Gemini Helium-ийг сонгон ашиглах боломжтой юм.\n\nАдминууд Copilot бодлогын тохиргоогоор дамжуулан уг загварт хандах эрхийг удирдах боломжтой бөгөөд шинэ загварууд үндсэн тохиргоогоор автоматаар идэвхжиж эхэлнэ. Энэ нь хөгжүүлэгчдэд хиймэл оюун ухааны тусламжтайгаар бүтээмжээ нэмэгдүүлэх өргөн боломжийг олгож байна.",
-   "published": "2026-12-18T18:58:43Z",
-   "added": "2026-12-18T19:30:51Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 5
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "88f5bfc0a828ea1a",
-   "subtopic": "openai",
-   "source": "OpenAI News",
-   "source_label": "OpenAI News",
-   "url": "https://openai.com/index/human-oversight-of-ai-research",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&h=900&fit=fill",
-   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-   "summary_en": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-   "title_mn": "OpenAI: Судалгааны агентуудын шийдвэрийг судлаачид бүрэн хянаж чадахгүй байна",
-   "summary_mn": "OpenAI судалгааны ажилд AI агент ашиглах үйл явц дахь хүний хяналтын талаарх тайлангаа нийтэллээ. 4-өөс 11-р сарын хооронд Codex-ийн гаргасан судалгааны шийдвэр 16 дахин өссөн ч судлаачид тэдгээр шийдвэрийн дөнгөж 51 хувийг л зөв тааж чаджээ.",
-   "body_mn": "OpenAI байгууллага дотоод судалгаа, хөгжүүлэлтийн явцад ажиллаж буй AI агентуудад хүний тавих хяналтын түвшнийг судалсан шинэ тайлангаа танилцууллаа. Тус компани дотооддоо ашигладаг 150,000 контекст цонхонд шинжилгээ хийхэд 4-р сараас 11-р сарын хооронд Codex агентын гаргасан судалгааны дизайны шийдвэрүүд 16 дахин өссөн бөгөөд нийт ярианы 20 хувьд нь агентын бие даасан шийдвэр тусгагдсан байна.\n\nСудалгааны явцад судлаачдаас саяхан ажилласан Codex сесс дээр агент ямар шийдвэр гаргасныг сонгох асуулга авахад хамгийн чухал гэж үнэлсэн шийдвэрүүдийн ердөө 51 хувийг л зөв тодорхойлж чаджээ. Санамсаргүй сонголтын суурь магадлал 33 хувь байсныг тооцвол судлаачид агентуудынхаа цаана хийгдсэн нарийн тохиргоо, шийдвэрүүдийг бүрэн ухамсарлаж амжихгүй байгааг энэ үр дүн харуулав.\n\nАгентууд зөвхөн код бичих төдийгүй туршилтын гиперпараметр тохируулах, алдагдлын функцийг өөрчлөх, цаашлаад судалгааны ерөнхий асуултыг шийдэх туршилтын загварыг сонгох зэрэг 5 түвшний шийдвэр гаргаж байна. OpenAI-ийн үзэж буйгаар хиймэл оюуны загварууд улам бие даасан болохын хэрээр хүний хяналт болон ойлголтыг алдагдуулахгүй байх хэрэгслүүд зайлшгүй шаардлагатай болж байна.",
-   "published": "2026-12-18T11:30:00Z",
-   "added": "2026-12-18T20:31:09Z",
-   "ai": "gemini:gemini-3.8-flash",
-   "score": 3
-  }
- },
- {
-  "kind": "article",
-  "article": {
    "id": "e64d1b0486da251c",
    "subtopic": "xai",
    "source": "xAI (Google News)",
@@ -355,6 +155,26 @@
    "body_mn": "Код хөгжүүлэлт эрчимтэй хөгжихийн хэрээр уламжлалт код шалгах процесс ачааллаа дийлэхгүй байх асуудал байгууллагуудад тулгардаг. Qodo платформ нь энэхүү зайг нөхөж, хиймэл оюун ухаанд суурилсан код шалгах болон засаглалын үйлчилгээг үзүүлдэг билээ.\n\nQodo нь код хянах ажилдаа OpenAI-ийн GPT-5.6 болон GPT-6 загварын гэр бүлийг ашиглаж эхэлжээ. Шинэчилсэн туршилтаар GPT-5.6 нь өмнөх хувилбартай харьцуулахад нэг шүүмжид зарцуулах токенийг 50 хувиар багасгаж, 1.5 дахин хурдан ажиллаж байна. Мөн GPT-6 Sol болон GPT-6 Luna загварууд нь алдааг илрүүлэх өндөр нарийвчлал болон зардлын оновчлолыг хангаж байгаа ажээ.\n\nЭнэхүү шинэчлэлтийн үр дүнд хөгжүүлэгчид AI-аас ирсэн анхааруулга, алдааны олдвор дээр ажиллах хувь хэмжээг 20 хувиар өсгөсөн байна. Дэлхийн томоохон аж ахуйн нэгжүүд Qodo платформыг ашигласнаар жил бүр зуу зуун мянган цаг инженерүүдийн цагийг хэмнэж, бүтээгдэхүүний чанарыг сайжруулж байна.",
    "published": "2026-12-18T00:00:00Z",
    "added": "2026-12-19T00:01:07Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "6c45eab1567fa428",
+   "subtopic": "anthropic",
+   "source": "Hacker News",
+   "source_label": "Hacker News",
+   "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+   "image": "https://modulovalue.com/assets/posts/bugs-in-a-verified-parser/social_preview.png",
+   "title": "Three bugs in Anthropic's verified Rattle parser",
+   "summary_en": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 110 # Comments: 12",
+   "title_mn": "Anthropic-ийн шинэ Rattle хэлний албан ёсоор баталгаажсан парсераас гурван алдаа илрүүлжээ",
+   "summary_mn": "Anthropic-ийн бүтээсэн Rust төст Rattle хэлний парсераас судлаач гурван алдаа олжээ. Албан ёсоор баталгаажсан системд ч үзүүлэлтийн тодорхойлолт зохиогчийн санаснаас зөрөх боломжтойг энэ тохиолдол харуулж байна.",
+   "body_mn": "Хакер Ньюс дээр нийтлэгдсэн мэдээллээр, Anthropic компанийн саяхан судалгааны зорилгоор гаргасан Rust-тай төстэй Rattle хэлний парсераас гурван алдаа олджээ. Тус хэлний контракт болон баталгааг AnTT нотолгооны туслахтайгаар боловсруулсан бөгөөд парсер нь албан ёсоор баталгаажсан хэдий ч зарим файлуудыг үндэслэлгүйгээр буцааж байжээ.\n\nЭдгээр алдаануудад тэмдэгт болон тоон утгын өмнө бичигдсэн хинт буюу атрибутууд match үйлдлийг алдагдуулдаг, мөн spec нэртэй supertrait нь trait зарлахад саад болдог зэрэг асуудлууд багтаж байна. Парсерийн зөв байдлыг математик аргаар баталгаажуулсан ч уг тодорхойлолт нь зохиогчдынх нь жинхэнэ санаатай бүрэн нийцээгүй байж болно гэдгийг энэхүү явдал сануулж байна.\n\nПрограм хангамжийн хөгжүүлэгчид болон хэл зохиогчдын хувьд энэ нь формаль баталгаажуулалт болон грамматикийн тодорхойлолт ямар нарийн төвөгтэй байдгийг харуулсан сонирхолтой жишээ болж байна. Хэдийгээр код хэлбэр дээрээ баталгаатай байсан ч үр дүн нь хүлээлтээс өөр байж болох тул синтаксийн дизайн хийхэд онцгой анхаарах шаардлагатайг санууллаа.",
+   "published": "2026-12-18T23:17:24Z",
+   "added": "2026-12-19T00:30:55Z",
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 4
   }
