@@ -1,0 +1,17 @@
+{
+ "id": "92a2cc0f540005e7",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/mcp-transports/",
+ "image": "https://images.flaviocopes.com/mcp-transports/og.jpg?v=9bc23313",
+ "title": "MCP transports explained: stdio vs Streamable HTTP",
+ "summary_en": "A plain-English guide to how MCP servers talk to AI apps: JSON-RPC messages, local stdio pipes, Streamable HTTP, stateless serverless servers, and the security checks that matter.",
+ "title_mn": "MCP тээвэрлэлт: stdio ба Streamable HTTP ямар ялгаатай вэ?",
+ "summary_mn": "Model Context Protocol (MCP) холболтод ашиглагддаг stdio болон Streamable HTTP тээвэрлэлтийн аргуудын онцлог, тэдгээрийг хэрхэн зөв ашиглах талаар тайлбарлав.",
+ "body_mn": "Model Context Protocol (MCP) нь AI аппликейшн болон хөгжүүлэгчийн сервер хооронд JSON-RPC 2.0 форматаар мэдээлэл солилцдог. Энэхүү мэдээллийг ямар хоолойгоор дамжуулах буюу тээвэрлэх нь төслийн архитектурт чухал үүрэгтэй.\n\nStdio тээвэрлэлт нь Claude Code болон Codex зэрэг локал хэрэгслүүдэд үндсэн сонголт болдог бөгөөд нэмэлт порт, HTTPS шаардалгүйгээр хүүхэд процесс (child process) хэлбэрээр ажилладаг. Гэхдээ код дотор алдаа шалгах зорилгоор хэвлэсэн console.log() эсвэл print() командыг стандарт гаралт руу (stdout) явуулах нь холболтыг шууд таслах аюултай тул зөвхөн алдааны урсгал (stderr) руу илгээх шаардлагатай.\n\nСервер болон үүлэн орчинд ажиллах үед Streamable HTTP горим илүү тохиромжтой байдаг. Хөгжүүлэгчид MCP серверийнхээ цаад логикийг ойлгосноор гэнэтийн серверийн уналт болон холболтын алдаанаас урьдчилан сэргийлэх боломжтой.",
+ "published": "2026-12-19T08:00:00Z",
+ "added": "2026-12-19T08:30:56Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
