@@ -1,0 +1,17 @@
+{
+ "id": "775818c4fb062bcb",
+ "subtopic": "electron",
+ "source": "Hacker News",
+ "source_label": "Hacker News",
+ "url": "https://areweoverelectronyet.com/",
+ "image": "",
+ "title": "Are we over Electron yet?",
+ "summary_en": "Article URL: https://areweoverelectronyet.com/ Comments URL: https://news.ycombinator.com/item?id=50967898 Points: 105 # Comments: 67",
+ "title_mn": "Томоохон аппууд Electron-оос татгалзаж буй чиг хандлагын тойм",
+ "summary_mn": "Технологийн компаниуд санах ойн хэрэглээ болон хурдыг сайжруулахын тулд Electron-оос Rust, WebView2, React Native руу шилжиж байна. Гэсэн хэдий ч VS Code, Slack зэрэг олон гол апп Electron-ийг хэвээр ашиглаж байна.",
+ "body_mn": "Сүүлийн үед томоохон бүтээгдэхүүн хөгжүүлэгчид Electron фрэймворкоос татгалзах хандлага нэмэгдэж буйг технологийн салбарын жишээнүүд харуулж байна. Тухайлбал, Discord платформын хувьд Rust болон GPUI ашиглан Phoenix хувилбарыг бүтээж туршиж байгаа бол Microsoft Teams хувилбараа WebView2 руу, Xbox аппликейшнээ Rust болон React Native руу тус тус шилжүүлжээ. WhatsApp мөн Electron хувилбараа бүрэн уугуул (native) аппуудаар сольсон байна.\n\nГэсэн хэдий ч хөгжүүлэгчдийн дунд өргөн хэрэглэгддэг VS Code, Slack, Notion болон OpenAI Codex/ChatGPT зэрэг аппууд Electron фрэймворкийг үндсэн сууриа болгон ашигласан хэвээр байна. VS Code-ийн баг Rust болон WebGPU ашиглан зарим хэсгийг сайжруулж байгаа ч Electron-оос бүрэн татгалзахгүй гэдгээ мэдэгдсэн бол Notion апп дуу бичлэг зэрэг цөөн хэсэгтээ уугуул код шигтгэж, UI хэсгээ хуучнаар нь үлдээжээ.\n\nКомпаниуд хөгжүүлэлтийн хурд болон олон үйлдлийн систем дэмжих давуу талыг харгалзан Electron-ийг сонгосон хэвээр байгаа ч өндөр хурд шаарддаг системүүд аажмаар Tauri, WebView2 эсвэл бүрэн уугуул Rust шийдлүүдийг туршиж байна.",
+ "published": "2026-12-19T17:52:01Z",
+ "added": "2026-12-19T21:31:09Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 3
+}
