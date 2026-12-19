@@ -1,0 +1,17 @@
+{
+ "id": "c6c27d52716bd83a",
+ "subtopic": "ai-devtools",
+ "source": "ollama/ollama",
+ "source_label": "ollama/ollama",
+ "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25-rc0",
+ "image": "https://opengraph.githubassets.com/40c3b365ef5c656ad3621c71a75b9fbbf1b55d4537ba2c9bfe61814d5896fe81/ollama/ollama/releases/tag/v0.40.25-rc0",
+ "title": "ollama v0.40.25",
+ "summary_en": "What's Changed mlxrunner: draft the next block behind a lone verification by @jaingaurav in #20590 mlxrunner: add NemoChonk (Mistral 5) with quantized trunk import by @jaingaurav in #20649 cmd: skip opening a browser for signin on headless Linux by @BruceMacD in #20662 mlxrunner: tokenize message text that spells a control token as text by @jaingaurav in #20661 llama.cpp: version bump b13494 by @pdevine in #20676 Add muse-glimmer-1.5 by @pdevine in #20680 Full Changelog : v0.40.24...v0.40.25-rc0",
+ "title_mn": "Ollama v0.40.25 гарлаа: NemoChonk болон muse-glimmer-1.5 загваруудыг дэмжинэ",
+ "summary_mn": "Ollama v0.40.25 хувилбар гарч, NemoChonk (Mistral 5) болон muse-glimmer-1.5 загваруудын дэмжлэг, headless Linux-ийн сайжруулалт ба llama.cpp шинэчлэлтийг авчирлаа.",
+ "body_mn": "Локал орчинд LLM ажиллуулах нээлттэй хэрэгсэл болох Ollama-ийн v0.40.25 хувилбар хэрэглээнд гарлаа. Энэхүү хувилбараар хэд хэдэн шинэ загвар болон дотоод ажиллагааны сайжруулалтуудыг нэвтрүүлжээ.\n\nТухайлбал, mlxrunner дээр квантчилсан хэлбэрээр NemoChonk (Mistral 5) загварыг ачаалах боломж нэмэгдсэн бөгөөд muse-glimmer-1.5 загварын дэмжлэгийг суулгасан байна. Мөн llama.cpp сангийн хувилбарыг b13494 болгон ахиулжээ.\n\nТүүнчлэн headless буюу график интерфэйсгүй Linux серверийн орчинд нэвтрэх (signin) үед хөтөч автоматаар нээх оролдлогыг алгасах командын мөрийн сайжруулалт болон хяналтын токенуудыг зөв токенизаци хийх засварууд багтсан байна.",
+ "published": "2026-12-19T09:09:59Z",
+ "added": "2026-12-19T09:30:52Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 3
+}
