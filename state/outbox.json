@@ -58,5 +58,25 @@
    "ai": "gemini:gemini-3.8-flash",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "527113da848265bb",
+   "subtopic": "anthropic",
+   "source": "Hacker News",
+   "source_label": "Hacker News",
+   "url": "https://github.com/the-shop/mitnc",
+   "image": "https://opengraph.githubassets.com/3beb588455c717f068a085927fbb3602a8e63401e0d9f0a1a96a39ac732c3bb2/the-shop/mitnc",
+   "title": "Mitnc – MIT for everyone except Anthropic license",
+   "summary_en": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 192 # Comments: 48",
+   "title_mn": "Anthropic-ийг хассан шинэ MITNC нээлттэй эхийн лиценз гарлаа",
+   "summary_mn": "Хөгжүүлэгчид Anthropic-ийн AI судалгааны хязгаарлалтыг эсэргүүцэн, тус компаниас бусад бүх хүнд ашиглахыг зөвшөөрсөн MITNC-1.0 лицензийг танилцууллаа.",
+   "body_mn": "Нээлттэй эхийн нийгэмлэгт MITNC (MIT for everyone except Anthropic) нэртэй шинэ лицензийн төсөл гарч ирлээ. Уг лиценз нь MIT төрлийн бүх эрхийг бусдад олгох боловч Anthropic PBC компани, түүний салбарууд, хайлтын систем, сургалтын системүүдэд код болон өгөгдлийг ашиглахыг бүрэн хориглож байгаа юм.\n\nЭнэхүү санаачилга нь Anthropic компани өөрийн загваруудад LLM судалгаа хийхийг хориглож, олон нийтийн загваруудын хүчин чадлыг хязгаарласан боловч дотоод судалгааны загваруудаа хязгаарлалтгүй үлдээх шийдвэр гаргасантай холбоотой юм. Хөгжүүлэгчид өөрсдийн эх код, өгөгдөл, бенчмаркуудыг олон нийтэд хаалттай ажилладаг компанид өгөхөөс татгалзах зорилготой аж.\n\nЛицензийг LicenseRef-MITNC-1.0 гэсэн захиалгат SPDX танигчаар ашиглаж болох бөгөөд Европын Холбооны зохиогчийн эрхийн дагуу текст болон дата олборлолтыг (data mining) тус компанид хориглох нөхцөлийг суулгажээ.",
+   "published": "2026-12-19T16:14:51Z",
+   "added": "2026-12-19T17:00:58Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 3
+  }
  }
 ]
