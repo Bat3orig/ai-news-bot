@@ -1,0 +1,17 @@
+{
+ "id": "9fee04040cc27731",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/run-android-in-vercel-sandbox",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/62u31lqbEXfcWKqX6Q1Hjl/748cfcf7947ef1c476811a3c38280ee2/run-android-in-vercel-sandbox-og.png",
+ "title": "Run Android in Vercel Sandbox",
+ "summary_en": "You can now run Android 16 in Vercel Sandbox with a public image from Vercel Labs. Android runs natively on arm64 sandboxes in iad1 , so you don’t need an emulator. The image uses screen-relay to stream the phone’s screen to your browser, where you can control it with your mouse and keyboard. It also includes Android Debug Bridge ( adb ), so you or your agent can install apps, simulate taps and swipes, and take screenshots from the terminal. Each example runs android-up to boot Android and start screen-relay. When the phone is ready, the command prints a viewer link ( LIVE_URL ) that you can…",
+ "title_mn": "Vercel Sandbox дээр Android 16 ажиллуулах боломжтой боллоо",
+ "summary_mn": "Vercel Sandbox нь arm64 орчинд Android 16 үйлдлийн систем дэмжиж эхэлсэн байна. хөгжүүлэгчид терминал болон JavaScript SDK ашиглан Android утсыг удирдаж, апп суулгах боломжтой.",
+ "body_mn": "Vercel Labs-ийн олон нийтэд нээлттэй image ашиглан Vercel Sandbox дээр Android 16 үйлдлийн системийн орчинг ажиллуулах боломжтой боллоо. Энэхүү image нь arm64 sandbox дээр шууд ажилладаг тул ямар нэгэн нэмэлт эмулятор шаардлагагүй юм.\n\nДэлгэцийн дамжуулалт болон adb буюу Android Debug Bridge хэрэгслийг дэмждэг тул та эсвэл таны хиймэл оюун ухааны агент терминалаас шууд апп суулгах, дэлгэц дээр хүрэх болон swipe хийх үйлдлүүдийг хийх боломжтой. Хөгжүүлэгчид JavaScript SDK ашиглан sandbox дээр Android-г ачааллуулах боломжтой байна.\n\nSandbox орчныг дахин ачаалах эсвэл зогсоож асаахад таны апп болон файлууд төхөөрөмж дээр хадгалагдах бөгөөд цэвэр байдлаар эхлүүлэхийн тулд \"android-up --wait --reset\" командыг ашиглах хэрэгтэй. Энэ нь мобайл апп хөгжүүлэгчид болон тест хийхэд илүү хялбар орчныг бүрдүүлж байна.",
+ "published": "2026-12-18T00:00:00Z",
+ "added": "2026-12-19T04:01:02Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

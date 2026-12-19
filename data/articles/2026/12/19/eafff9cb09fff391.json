@@ -1,0 +1,17 @@
+{
+ "id": "eafff9cb09fff391",
+ "subtopic": "anthropic",
+ "source": "Anthropic (Google News)",
+ "source_label": "Interesting Engineering",
+ "url": "https://interestingengineering.com/ai-robotics/anthropic-claude-restricts-llm-research-capabilities",
+ "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/07/GettyImages-2271847875.jpg",
+ "title": "Anthropic limits Claude's LLM research capabilities over safety risks",
+ "summary_en": "Anthropic restricts Claude's LLM research capabilities to prevent models from accelerating the development of more powerful systems.",
+ "title_mn": "Anthropic компани Claude загваруудын урьдчилсан сургалтын судалгааны чадварыг хязгаарлана",
+ "summary_mn": "Anthropic нь илүү хүчирхэг хиймэл оюун ухаан хөгжүүлэх явцыг удаашруулах зорилгоор дараагийн Opus загвартаа LLM урьдчилсан сургалтын судалгаа хийхэд туслах боломжийг хаахаар болжээ.",
+ "body_mn": "Anthropic компани өөрийн Claude загваруудад шинэ хязгаарлалтуудыг нэвтрүүлж, илүү хүчирхэг хиймэл оюун ухааны системүүдийг хөгжүүлэх явцыг хурдасгахаас сэргийлэх арга хэмжээ авч эхэллээ. Тус компани дараагийн Opus загвараа LLM урьдчилсан сургалт (pretraining) судалгаанд туслах боломжгүй болгохоор хязгаарлаж байна.\n\nЭнэхүү хязгаарлалтад загварын архитектур, токенжуулагч (tokenizer), оновчлогч (optimizer) болон өргөжүүлэлттэй холбоотой судалгааны ажлууд багтаж байна. Гэсэн хэдий ч санхүүгийн урьдчилсан таамаглал, зөвлөмжийн систем, залилан мэхлэхээс урьдчилан сэргийлэх хэрэгслүүд дээр ажиллах код боловсруулах болон хөгжүүлэлтийн ажилд ямар нэгэн хязгаарлалт тавихгүй ажээ.\n\nAnthropic энэхүү шийдвэр нь аюулгүй байдлын эрсдэлээс үүдэлтэй гэдгийг онцолсон бөгөөд загварууд өөрсдөө илүү боловсронгуй алгоритм нээж, аюулгүй байдлын хяналтгүйгээр хүчирхэг системүүдийг бүтээх эрсдэлээс сэргийлэх зорилготой байна.",
+ "published": "2026-12-19T03:49:00Z",
+ "added": "2026-12-19T04:01:02Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
