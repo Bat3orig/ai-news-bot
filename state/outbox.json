@@ -2,206 +2,6 @@
  {
   "kind": "article",
   "article": {
-   "id": "c2047d4392df11ba",
-   "subtopic": "gemini",
-   "source": "Google Developers Blog",
-   "source_label": "Google Developers Blog",
-   "url": "https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/",
-   "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/00_banner_project_chrysalis_part2.2e16d0ba.fill-1200x600.png",
-   "title": "Self evolving AI in practice: Six emerging enterprise patterns",
-   "summary_en": "This post examines recursive self-improving AI (RSI) architectural patterns across six enterprise domains, including agent harness evolution, system optimization, cybersecurity defenses, and content workflows. It details closed-loop evaluation architectures, safety gates, and engineering trade-offs for deploying governed, self-evolving agents on the Gemini Agent Platform. Developers learn how to build bounded feedback loops that continuously optimize runtime prompts, code, and control logic without risking production stability.",
-   "title_mn": "Gemini: Байгууллагын системүүдэд өөрөө сайжрах хиймэл оюун ашиглах загварууд",
-   "summary_mn": "Google Project Chrysalis төслийн хүрээнд Gemini Agent Platform дээр өөрөө сайжрах (RSI) систем хөгжүүлэх практик загваруудыг танилцууллаа. Энэ бүтэц нь бодит ажиллаж буй агентыг хаалттай шалгууртай офлайн циклтэй холбон аюулгүй шинэчилдэг.",
-   "body_mn": "Google Developers блогоос рекурсив өөрөө сайжрах хиймэл оюуныг (recursive self-improving AI буюу RSI) байгууллагын түвшний системүүдэд нэвтрүүлэх инженерийн загваруудыг тайлбарласан нийтлэл гаргалаа. Үүнд бодит орчинд даалгавар гүйцэтгэх агент ба түүнийг байнга сайжруулах хаалттай шалгууртай офлайн хяналтын циклийг тусгаарлах зарчмыг санал болгосон байна.\n\nСуурь загварын жинг өөрчлөхгүйгээр агентын ажиллах хүрээ, ур чадвар (skills), ой санамж болон хамгаалалтын дүрэм зэргийг үйл ажиллагааны лог дээр үндэслэн автоматаар туршиж, зөвхөн баталгаажсан сайжруулалтуудыг бодит орчин руу нэвтрүүлдэг аж. Энэхүү зарчмыг спортын 3D бөмбөг хянах бодит хугацааны систем болон олон дамжлагат ачаа тээврийн багтаамж төлөвлөлт зэрэг нарийн төвөгтэй салбаруудад амжилттай туршжээ.\n\nУламжлалт дүрэм болон стандарт solver-ууд гацаж алдаа гаргадаг тохиолдолд уг загвар нь тооцооллын хурд болон үр дүнг хэд дахин өсгөсөн байна. Байгууллагууд аюулгүй байдлын шалгалт, firewall дүрэм, болон систем админы нарийн ажлуудыг хүний оролцоо багатайгаар байнга хувьсан сайжрах түвшинд хүргэх боломжтой болж байна.",
-   "published": "2026-12-18T14:01:10Z",
-   "added": "2026-12-18T14:01:10Z",
-   "ai": "gemini:gemini-3.8-flash",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "72be13365bf738a6",
-   "subtopic": "ai-devtools",
-   "source": "GitHub Changelog",
-   "source_label": "GitHub Changelog",
-   "url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/",
-   "image": "https://blog.github.com/media/changelog/standalone-policy-for-copilot-in-github-mobile-ga/header.jpg",
-   "title": "Separate policy for Copilot in GitHub Mobile",
-   "summary_en": "You can now control whether your teams can use GitHub Copilot in GitHub Mobile from an enterprise setting. The policy is generally available.",
-   "title_mn": "GitHub Copilot: Мобайл аппын хандалтыг тусад нь тохируулах боломжтой боллоо",
-   "summary_mn": "GitHub Enterprise админууд Copilot-ийн хандалтыг GitHub Mobile апп дээр тусад нь хааж, харин вэб хувилбар дээр хэвийн үлдээх шинэ тохиргоо нэвтрүүллээ.",
-   "body_mn": "GitHub байгууллагын админуудад зориулан GitHub Mobile дээрх Copilot-ийн хандалтыг тусад нь удирдах боломж олгодог шинэ тохиргоог албан ёсоор (GA) гаргалаа. Урьд нь үүлэн орчны Copilot-ийн тохиргоо вэб болон гар утасны аппыг нэг бодлогоор зохицуулдаг байсан юм.\n\nШинэчлэлтийн хүрээнд мобайл тохиргоо нь үндсэн бодлогын доод хэсэгт бие даасан дэд дүрэм болон орж ирж байна. Ингэснээр админууд GitHub.com дээр Copilot-ийг нээлттэй үлдээж, харин компанийн код гар утасны төхөөрөмжөөс уншигдахаас сэргийлж GitHub Mobile дээр шууд хаах боломжтой боллоо.\n\nЭнэхүү боломж нь Copilot Business болон Copilot Enterprise төлөвлөгөө ашигладаг байгууллагуудад хамаарах бөгөөд компанийн аюулгүй байдал, өгөгдлийн хамгаалалтын дүрэм журмыг илүү уян хатан хэрэгжүүлэхэд туслах юм.",
-   "published": "2026-12-18T13:32:36Z",
-   "added": "2026-12-18T14:01:10Z",
-   "ai": "gemini:gemini-3.8-flash",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "1bf1b70a571487bc",
-   "subtopic": "ai-devtools",
-   "source": "GitHub Changelog",
-   "source_label": "GitHub Changelog",
-   "url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/",
-   "image": "https://blog.github.com/media/changelog/ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/header.png",
-   "title": "AI Scan adds alerts for weak and classical cryptography",
-   "summary_en": "You can now use AI Scan for repositories in GitHub code scanning to spot weak cryptography and prepare for a move to post-quantum cryptography (PQC).",
-   "title_mn": "GitHub AI Scan нь сул криптограф болон квантын дараах бэлтгэлд сэрэмжлүүлэг нэмл",
-   "summary_mn": "GitHub-ийн AI Scan нь код дахь сул криптографыг илрүүлж, квантын дараах криптограф руу шилжихэд туслах публик превью функц нэмлээ.",
-   "body_mn": "GitHub код скан хийх үйл явцдаа AI Scan хэрэгсэлд сул болон классик криптографыг илрүүлж анхааруул өгөх боломжийг нэмлээ. Энэ нь хөгжүүлэгчдэд квантын дараах криптограф руу шилжихэд бэлтгэхэд туслах зорилготой юм.\n\nШинэ сэрэмжлүүлгүүд нь код болон тохиргоон дахь холбогдох хэсэг рүү зааж, яагаад тухайн алгоритмыг сэрэмжлүүлэг болгосныг тайлбарлан, ямар өөрчлөлт хийх шаардлагатайг зөвлөдөг. Эдгээр илрүүлэлтүүд нь GitHub.com дээр публик превью хэлбэрээр гарсан ба AI Scan ашигладаг репозиторуудад автоматаар идэвхжсэн байна.\n\nЭнэхүү боломж нь GitHub Enterprise Server дээр ажиллахгүй бөгөөд ашиглахын тулд Code Security AI кредит болон GitHub Actions хугацаа зарцуулагдана. Хөгжүүлэгчид кодын аюулгүй байдлыг сайжруулах, криптографыг шинэчлэх ажлыг үүн дээр үндэслэн төлөвлөх боломжтой болж байна.",
-   "published": "2026-12-18T13:37:18Z",
-   "added": "2026-12-18T14:01:10Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "c165471f29468a9b",
-   "subtopic": "vibe-coding",
-   "source": "Flavio Copes",
-   "source_label": "Flavio Copes",
-   "url": "https://flaviocopes.com/gemini-mac/",
-   "image": "https://images.flaviocopes.com/gemini-mac/og.jpg?v=2f63482f",
-   "title": "Gemini can now use your Mac for free",
-   "summary_en": "Gemini can fill out forms and work across Mac apps in the background. Here's where Computer Use is available and how to turn it on.",
-   "title_mn": "Gemini-ийн Computer Use Mac дээр үнэгүй боллоо: компьютерээ ард нь ажиллуулах боломж",
-   "summary_mn": "Google Gemini апп-ын Mac хувилбарт Computer Use функцийг үнэгүй болгож, фон горимд ажиллуулах боломжтой боллоо. Одоогоор зөвхөн АНУ, Энэтхэг, Япон, Солонгос дээр нээлттэй.",
-   "body_mn": "Google Gemini апп-ын Mac хувилбарт Computer Use функцийг үнэгүй болгосон. Хэрэглэгч Gemini-д зураг бүхий хавтас өгөөд борлуулах зарын мэдээллийг бөглүүлэх жишээ зөвлөгдөж байна. Gemini ажлаа фон горимд хийдэг нь онцлог гэж тэмдэглэсэн байна.\n\nОдоогоор дэмжлэг нь АНУ, Энэтхэг, Япон, Солонгос дээр байгаа бөгөөд англи хэлээр, 18-аас дээш насны, хувийн Google бүртгэлтэй хэрэглэгчдэд боломжтой. Идэвхжүүлэхийн тулд Gemini-д ⌘, дарж Computer use хэсгийг нээгээд Allow Gemini to work with your Mac сонголтыг асаана. macOS-д Accessibility болон Screen & System Audio Recording зөвшөөрөл олгох шаардлагатай.\n\nЭхний даалгавар өгөхөөс өмнө Blocked apps хэсэгт Gemini-д хүрч болохгүй аппуудаа нэмэх нь зөвлөгдөж байна. Энэ нь компьютерийн чухал өгөгдөлд санамсаргүй хүрэхээс сэргийлнэ.\n\nХөгжүүлэгчдэд энэ нь браузер болон дэлгэцийн агентуудыг хэрхэн бүтээдэгийг ойлгоход ашигтай. Гэхдээ энэ мэдээ нь харин хэрэглэгчийн апп-д зориулагдсан тул API-ийн хэрэглээнд шууд хамаарахгүй.",
-   "published": "2026-12-18T14:00:00Z",
-   "added": "2026-12-18T14:30:57Z",
-   "ai": "claude:claude-haiku-5-5",
-   "score": 3
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "7169c7b338bb4e32",
-   "subtopic": "packages",
-   "source": "React Status",
-   "source_label": "React Status",
-   "url": "https://react.statuscode.com/issues/502",
-   "image": "https://res.cloudinary.com/cpress/image/upload/w_1280,e_sharpen:60,q_auto/v1797589838/q948ttxycxarnqpkurnr.jpg",
-   "title": "The most popular React links of 2026",
-   "summary_en": "#​502 — December 18, 2026 Read on the Web React Status This is the final issue of the year before our holiday season break. We have a few quick news items, but will then look back at the most popular links of the year. Not every reader reads every issue, so there are sure to be a few things you missed that are worth catching up on! First, some noteworthy updates: ⚠️ If you're running Node 26, update to Node.js 26.15.1 . There's a critical JSON.parse memory corruption bug that has DoS and remote code execution potential. Node 24 and 22 aren't affected. Next.js has a (scheduled) security…",
-   "title_mn": "React Status 2026 оны сүүлийн дугаар: Node.js 26.15.1 шинэчлэл, Next.js webpack-ийг орхиж байна",
-   "summary_mn": "React Status жилийн сүүлийн дугаартаа Node.js 26.15.1-д JSON.parse-ийн ноцтой алдааг засах шинэчлэл, Next.js 16.5.2 болон 15.5.31 аюулгүй байдлын шинэчлэл, мөн Next.js 17-д webpack-ийг бүрмөсөн хасах төлөвлөгөөг онцолжээ. Жилийн хамгийн их уншсан React сангууд, гарын авлагуудыг бас багцлав.",
-   "body_mn": "React Status жилийн сүүлийн дугаараа гаргаж, амралтын өмнөх богино мэдээнүүдээ нэгтгэжээ. Хамгийн чухал мэдээ нь Node 26 ашиглаж буй хүмүүст Node.js 26.15.1 руу шинэчлэх шаардлагатай гэсэн анхааруулга юм. Энэ хувилбарт JSON.parse-ийн санах ойн эвдрэлтэй холбоотой ноцтой алдаа байгаа бөгөөд DoS болон зайн кодын гүйцэтгэлийн эрсдэлтэй гэж тэмдэглэжээ. Node 24 болон 22-т нөлөөлөхгүй.\n\nNext.js-ийн хувьд 16.5.2 эсвэл 15.5.31 хувилбар руу шинэчлэх аюулгүй байдлын товлосон шинэчлэл гарсан. Мөн Next.js webpack дэмжлэгээ хаяж, Next.js 17-д зөвхөн Turbopack үлдэхээр төлөвлөж байна. Next.js 16-д 2028 оны сүүлээр хүртэл засвар гарах тул шилжихэд хугацаа байна. React багийн туршилт болох createStore API-ийн тухай мэдээ ч багтжээ.\n\nЖилийн хамгийн их уншсан контентоос Vercel багийн React Best Practices дүрмийн багц, useEffectEvent-ийн тухай нийтлэл, React Libraries 2026 жагсаалт, TanStack Start 1.0 хувилбар болон Inngest-ийн Next.js-ээс TanStack Start руу шилжсэн туршлага зэрэг сонгодог материалууд онцлогдов. Мөн React Compiler-ийн рендер хийх дэлгэрэнгүй танилцуулга байна.\n\nЭнэ дугаар нь тогтвортой ажиллах хэрэгслүүдийг хянах, шинэчлэлтийн цагийг төлөвлөхэд хэрэгтэй. Ялангуяа Node 26 болон Next.js-ийн аюулгүй байдлын засварыг хойшлуулахгүй байх нь зүйтэй.",
-   "published": "2026-12-18T00:00:00Z",
-   "added": "2026-12-18T16:01:05Z",
-   "ai": "claude:claude-haiku-5-5",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "59a3bc9939b05d6b",
-   "subtopic": "openai",
-   "source": "OpenAI News",
-   "source_label": "OpenAI News",
-   "url": "https://openai.com/index/introducing-gpt-live-1-2",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
-   "title": "Introducing GPT-Live-1.2 with full-duplex video",
-   "summary_en": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-   "title_mn": "OpenAI шууд дуут болон видео дэмжлэгтэй GPT-Live-1.2 загварыг танилцууллаа",
-   "summary_mn": "OpenAI бодит цагт сонсох, ярих болон видео зэрэг боловсруулах full-duplex чадвартай GPT-Live-1.2 загварыг ChatGPT болон API-д гаргалаа. Уг загвар нь шинэ хоолойнууд болон сайжруулсан шалтгаан олох чадвартай болжээ.",
-   "body_mn": "OpenAI бодит цагт нэгэн зэрэг сонсох, ярих, видео харах чадвартай GPT-Live-1.2 шинэ дуут загвараа танилцууллаа. Энэхүү загвар нь ChatGPT Plus, Pro, Business, Enterprise хэрэглэгчдийн үндсэн дуут загвар болж байгаа бөгөөд гар утасны камер болон дэлгэц хуваалцах үед бодит цагийн зааварчилгаа, зөвлөгөө өгөх боломжтой.\n\nМөн үнэгүй болон Go багцын хэрэглэгчдэд зориулсан хөнгөн хувилбар болох GPT-Live-1.2 Quip загварыг гаргасан бөгөөд дуу чимээтэй орчинд яриаг ялгах, заавар дагах чадварыг сайжруулжээ. Шинээр англи, араб, хятад, испани, турк зэрэг 11 хэлний 41 ялгаатай хоолойн сонголт нэмэгдсэн байна.\n\nХөгжүүлэгчид GPT-Live-1.2 болон түүний full-duplex видео боловсруулах чадварыг OpenAI API-аар дамжуулан аппликейшндоо ашиглах боломжтой боллоо. API орчинд мөн 40 хүртэлх шинэ хоолойн сонголтыг дэмжиж байна.",
-   "published": "2026-12-18T08:00:00Z",
-   "added": "2026-12-18T16:30:55Z",
-   "ai": "gemini:gemini-3.8-flash",
-   "score": 5
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "9b77a516c502ed63",
-   "subtopic": "vibe-coding",
-   "source": "Flavio Copes",
-   "source_label": "Flavio Copes",
-   "url": "https://flaviocopes.com/ccswap/",
-   "image": "https://images.flaviocopes.com/ccswap/og.jpg?v=9b3ef8f5",
-   "title": "A deep dive into ccswap",
-   "summary_en": "How ccswap manages multiple Claude Code, Codex and Antigravity accounts: quota tracking, automatic switching, per-repo sessions, the extra-usage guard and the T3 Code hub.",
-   "title_mn": "ccswap: AI код бичих агентуудын олон бүртгэл, квотыг удирдах нээлттэй хэрэгсэл",
-   "summary_mn": "ccswap нь Claude Code, Codex CLI зэрэг агентуудын квотыг хянаж, 5 цагийн хязгаар дөхөхөд бүртгэл хооронд автоматаар шилжүүлдэг Python CLI хэрэгсэл юм. Үүнд macOS цэс, лимит хамгаалагч багтжээ.",
-   "body_mn": "Хөгжүүлэгчид Claude Code болон бусад AI кодчиллын агентуудыг өдөр тутам ашиглах үед 5 цагийн болон 7 хоногийн лимит дуусах асуудал байнга тулгардаг. Үүнийг шийдвэрлэх зорилгоор олон хаягийг нэг дороос удирдах боломжтой нээлттэй эх бүхий ccswap хэрэгсэл гарчээ. Энэхүү CLI нь Claude Code, Codex CLI, Google Antigravity болон OpenCode Ultra зэрэг агентуудын бүртгэлийг Keychain эсвэл дотоод санах ойд хадгалж, квотын төлөвийг терминал болон macOS цэсээр харуулдаг.\n\nХэрэгслийн хамгийн гол давуу тал нь ccswap auto коммандоор арын горимд квотыг хянаж, лимит 90 хувьдаа хүрэхэд дараагийн хаяг руу автоматаар шилждэгт оршино. Мөн тодорхой хавтас бүрд өөр өөр аккаунт оноох (ccswap map), тусдаа терминалд хүссэн хаягаараа ажиллуулах (ccswap run 2) боломжтой. Claude Code нь токен шинэчлэгдэхэд процесс дахин асаах шаардлагагүйгээр ажилладгаараа давуу талтай.\n\nҮүнээс гадна ccswap guard горим нь локал прокси байдлаар ажиллаж, төлөвлөгөөний квот дууссан даруйд хүсэлтийг зогсоон төлбөртэй илүү зардал гарахаас сэргийлдэг. Python 3.12+ дээр uv эсвэл pipx ашиглан хялбархан суулгаж, олон ажлын болон хувийн захиалгуудаа үр ашигтай удирдах боломжтой.",
-   "published": "2026-12-18T16:00:00Z",
-   "added": "2026-12-18T16:30:55Z",
-   "ai": "gemini:gemini-3.8-flash",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "b0a6136f371984b2",
-   "subtopic": "gemini",
-   "source": "Google Developers Blog",
-   "source_label": "Google Developers Blog",
-   "url": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/",
-   "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/banner_robotics_helium.2e16d0ba.fill-1200x600.png",
-   "title": "Go agentic across robotics domains with Gemini Helium and Google Antigravity",
-   "summary_en": "We expand Google Antigravity's robotics support across domains, from planning and control, simulation, hardware design and human-robot interaction to help developers build faster with Gemini Helium.",
-   "title_mn": "Google Gemini Helium загварыг танилцуулж, Antigravity роботикийн хэрэгслүүд шинэчлэгдлээ",
-   "summary_mn": "Google Gemini Helium загварыг танилцуулж, agentic кодлолт болон олон төрлийн мэдээллийг ойлгох чадварыг нь сайжруулжээ. Antigravity роботикийн suite-д шинэ plugin-ууд нэмэгдэж, MuJoCo Studio-г симуляцид ашиглах боломж гарлаа.",
-   "body_mn": "Google Gemini Helium загварыг танилцуулж, илүү хүчтэй agentic кодлолт болон олон төрлийн мэдээлэл боловсруулах чадвартай болгосон гэж мэдэгдлээ. Загвар робот хэрэглээний олон ажлын урсгалд Hydrogen-оос илүү нарийвчлалтай ажиллаж, хугацаа болон token хэрэглээг багасгасан байна.\n\nAntigravity роботикийн suite-д шинэ plugin-ууд нэмэгджээ. Robotics Planning & Control plugin нь интерактив манипуляцийн горимтой бөгөөд нэг туршилтын даалгаварт Helium болон шинэчилсэн skill-үүдийг ашигласнаар интерактив ажиллагаа 55% хурдан, нийт token 58% бага зарцуулагдсан гэжээ. ChArUco шалгалт камерын дахин проекцийн алдааг 51% хүртэл бууруулж, SysID нь held-out joint tracking алдааг 24% хүртэл бууруулсан гэж тайлагнасан.\n\nRobotics Simulation plugin нь MuJoCo Studio-г Antigravity дотор авчирч, тайлбар бичсэнээр симуляцийн орчин үүсгэж, даалгаврыг шалгах боломж олгоно. Robotics Hardware Design болон CAD plugin-ууд нь хэвлэхээс өмнө захын хэрэгсэл, бэхэлгээг симуляцид туршиж үзэх боломжийг олгоно.\n\nХөгжүүлэгчдийн хувьд энэ нь робот программ хангамжийг код болон симуляцид зэрэг шалгах боломжийг өгч байгаа юм. Гэвч жишиг туршилтын тоонууд нь компаниас мэдэгдсэн үр дүн тул бие даасан шалгалт хийж үзэх нь зүйтэй.",
-   "published": "2026-12-18T17:01:13Z",
-   "added": "2026-12-18T17:01:13Z",
-   "ai": "claude:claude-haiku-5-5",
-   "score": 5
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "bf1173fe44160d6d",
-   "subtopic": "anthropic",
-   "source": "Hacker News",
-   "source_label": "Hacker News",
-   "url": "https://github.com/anthropics/rattle",
-   "image": "https://opengraph.githubassets.com/ce0e19b554e4e312a1edb15f4ab32702523569eb680adf22b970a00d6cec33ac/anthropics/rattle",
-   "title": "Anthropic's Rattle Language",
-   "summary_en": "Article URL: https://github.com/anthropics/rattle Comments URL: https://news.ycombinator.com/item?id=50953345 Points: 109 # Comments: 49",
-   "title_mn": "Anthropic Rattle хэлийг танилцуулав: формаль баталгаатай судалгааны программчлалын хэл",
-   "summary_mn": "Anthropic Rattle нэртэй Rust-д төстэй, dependently-typed судалгааны хэлийг нээлттэй репозиторид танилцуулжээ. Хэл нь requires болон ensures гэрээгээр зөв байдлыг баталгаажуулахад чиглэгдсэн боловч аюулгүй байдлын аудитад ороогүй.",
-   "body_mn": "Anthropic Rattle нэртэй туршилтын (research preview) программчлалын хэлийг танилцуулжээ. Rattle нь Rust-д төстэй, dependently-typed хэл бөгөөд өндөр гүйцэтгэлтэй, ерөнхий зориулалтын программыг хүчтэй зөв байдлын баталгаатай бичих зорилготой.\n\nФункцууд requires болон ensures гэрээгээр тодорхойлогдож, AnTT хэлээр илэрхийлэгдэнэ. Компилятор MIR-ээр дамжин x86 Linux гүйцэтгэх файл үүсгэдэг бөгөөд backend бүр семантикийг хадгалж байгаагаа баталгаажуулах ёстой. Гэвч гадаргуугийн хэлний семантик тодорхойгүй тул эх кодоос MIR руу хөрвүүлэх хэсгийг итгэмжилсэн гэж үзнэ.\n\nАнхааруулга: Rattle аюулгүй байдлын аудитад ороогүй тул үйлдвэрлэлд болон үл итгэх кодыг баталгаажуулахад ашиглахгүй. Репозиторийг хадгалахгүй, contribution хүлээж авахгүй гэж зарласан ч Apache License 2.0-оор нээлттэй байна.\n\nLLM-ээр бичигдсэн кодыг формаль баталгаажуулах сонирхолтой хөгжүүлэгчдэд судлах материал болно.",
-   "published": "2026-12-18T16:15:01Z",
-   "added": "2026-12-18T17:01:13Z",
-   "ai": "claude:claude-haiku-5-5",
-   "score": 3
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "88243b2551bd3a7b",
-   "subtopic": "openai",
-   "source": "OpenAI News",
-   "source_label": "OpenAI News",
-   "url": "https://openai.com/index/how-we-built-intelligent-ui",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/6bhvTXKW1JPm2mO2KzI88c/44a3409e56c69f6f31ed69781b376c3c/how-we-built-intelligent-ui-social.png?w=1600&h=900&fit=fill",
-   "title": "How we built Intelligent UI in ChatGPT",
-   "summary_en": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-   "title_mn": "OpenAI: ChatGPT-д зориулсан интерактив Intelligent UI архитектурын туршлага",
-   "summary_mn": "OpenAI нь ChatGPT-ийн зөвхөн текст, Markdown хэлбэрээр хариулдаг хязгаарлалтыг халж Intelligent UI архитектурыг хөгжүүлснээ танилцууллаа. Үүний тулд сервер талын компилятор, клиент runtime болон платформын үндсэн рендер системийг бий болгожээ.",
-   "body_mn": "OpenAI-ийн инженерийн баг ChatGPT-ийн хариултуудыг зөвхөн текстээр хязгаарлахгүйгээр шууд интерактив хэрэглэгчийн интерфэйс (UI) болгон харуулах Intelligent UI системийг бүтээсэн тухайгаа дэлгэрэнгүй нийтэллээ. Өмнө нь тус платформ хариултаа зөвхөн Markdown хэлбэрээр стриминг хийж харуулдаг байсан нь диаграмм зурах, интерактив тооцоолуур ажиллуулах зэрэг нарийн даалгавруудыг гүйцэтгэхэд учир дутагдалтай байсан юм.\n\nИнженерүүд анх хариултад шууд inline HTML оруулах туршилт хийсэн ч HTML нь хэт олон токен шаарддаг, үүсэх хурд удаан, гар утасны апп дээр WebView-д ажиллахад гүйцэтгэлийн саатал болон апп гацах асуудал үүсгэж байжээ. Эдгээр саад бэрхшээлийг шийдэхийн тулд багийнхан цоо шинэ илэрхийллийн форматыг бүтээж, түүнд тохирсон сервер талын компилятор, клиент runtime болон үндсэн платформд зориулсан рендерерүүдийг бүтээсэн байна.\n\nЭнэхүү өөрчлөлт нь ChatGPT анх гарснаас хойших хамгийн томоохон хариултын дэд бүтцийн шинэчлэлт болсон гэж хөгжүүлэгчид онцолж байна. Ингэснээр загвар нь хэрэглэгчийн асуултад тохирсон UI компонентуудыг маш хурдан бөгөөд токен бага зарцуулж бодит хугацаанд үүсгэн үзүүлэх боломжтой болжээ.",
-   "published": "2026-12-18T08:00:00Z",
-   "added": "2026-12-18T17:31:04Z",
-   "ai": "gemini:gemini-3.8-flash",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
    "id": "95d5924a6c2f10f2",
    "subtopic": "gemini",
    "source": "Hacker News",
@@ -535,6 +335,26 @@
    "body_mn": "OpenAI компани шинээр гарч буй Etched чипний архитектурт зориулсан Kimi-K3 Gated MLA кернелийг өөрийн AI загваруудын тусламжтайгаар богино хугацаанд бичиж, оновчилсноо зарлалаа. Уг чипний архитектур нь загваруудын сургалтын өгөгдөлд байгаагүй бөгөөд зөвхөн баримт бичгийг ашиглан энэ амжилтад хүрсэн байна.\n\nЭнэхүү бага түвшний программ хангамж буюу кернел нь чип тодорхой тооцооллыг хэрхэн гүйцэтгэхийг заадаг. Туршилтын явцад AI загварууд зөв үр дүн өгөх тоон нарийвчлалтай кодыг бүтээж, түүнийгээ аппарат хангамжийн боломжит дээд хязгаэрийн 97 хувьд хүртэл хурдасгаж чаджээ.\n\nMoonshot AI компаниас гаргасан 2.8 триллион параметр бүхий Kimi-K3 загвар нь ийм төрлийн оновчлолыг маш ихээр шаарддаг. Шинэ чип үйлдвэрлэгчдийн хувьд программ хангамж хөгжүүлэх явц удааширдаг саад бэрхшээлийг уг технологи шийдвэрлэх боломжтойг энэхүү туршилт харуулж байна.\n\nХэдийгээр энэ нь ганцхан кернел болон архитектурын хүрээнд хийгдсэн амжилт боловч цаашид бусад чип болон үйл ажиллагаанд хэрхэн нөлөөлөх нь салбарын хөгжүүлэгчдийн анхаарлыг татаж байна.",
    "published": "2026-12-18T22:39:36Z",
    "added": "2026-12-18T23:31:09Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "cafa28babd98a68f",
+   "subtopic": "openai",
+   "source": "OpenAI News",
+   "source_label": "OpenAI News",
+   "url": "https://openai.com/business/customer-stories/qodo",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/2Hz4amuk028jg4cnFhNZuP/efe6eeeac598935cbcb1abbf765078bd/Qodo-Halftone-Social.png?w=1600&h=900&fit=fill",
+   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+   "summary_en": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+   "title_mn": "Qodo код шалгах хурдыг 1.5 дахин нэмэгдүүлж, токений зарцуулалтыг 50% бууруулжээ",
+   "summary_mn": "Qodo компани код шалгах процесстоо OpenAI-ийн GPT-5.6 болон GPT-6 загваруудыг ашигласнаар хурдыг нэмэгдүүлж, токений хэрэглээг тал хувиар бууруулжээ. Шинэ загварууд нь алдаа илрүүлэх нарийвчлалыг сайжруулж, инженерүүдийн цагийг ихээхэн хэмнэж байна.",
+   "body_mn": "Код хөгжүүлэлт эрчимтэй хөгжихийн хэрээр уламжлалт код шалгах процесс ачааллаа дийлэхгүй байх асуудал байгууллагуудад тулгардаг. Qodo платформ нь энэхүү зайг нөхөж, хиймэл оюун ухаанд суурилсан код шалгах болон засаглалын үйлчилгээг үзүүлдэг билээ.\n\nQodo нь код хянах ажилдаа OpenAI-ийн GPT-5.6 болон GPT-6 загварын гэр бүлийг ашиглаж эхэлжээ. Шинэчилсэн туршилтаар GPT-5.6 нь өмнөх хувилбартай харьцуулахад нэг шүүмжид зарцуулах токенийг 50 хувиар багасгаж, 1.5 дахин хурдан ажиллаж байна. Мөн GPT-6 Sol болон GPT-6 Luna загварууд нь алдааг илрүүлэх өндөр нарийвчлал болон зардлын оновчлолыг хангаж байгаа ажээ.\n\nЭнэхүү шинэчлэлтийн үр дүнд хөгжүүлэгчид AI-аас ирсэн анхааруулга, алдааны олдвор дээр ажиллах хувь хэмжээг 20 хувиар өсгөсөн байна. Дэлхийн томоохон аж ахуйн нэгжүүд Qodo платформыг ашигласнаар жил бүр зуу зуун мянган цаг инженерүүдийн цагийг хэмнэж, бүтээгдэхүүний чанарыг сайжруулж байна.",
+   "published": "2026-12-18T00:00:00Z",
+   "added": "2026-12-19T00:01:07Z",
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 4
   }
