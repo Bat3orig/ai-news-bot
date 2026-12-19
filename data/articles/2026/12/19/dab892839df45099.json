@@ -1,0 +1,17 @@
+{
+ "id": "dab892839df45099",
+ "subtopic": "gh-python",
+ "source": "GitHub Trending Python",
+ "source_label": "GitHub Trending Python",
+ "url": "https://github.com/BerriAI/litellm",
+ "image": "https://opengraph.githubassets.com/196e680d4012ef3684a94d5a17a254c6e50c825cc7d0e35e63914eea7a5229c6/BerriAI/litellm",
+ "title": "BerriAI/litellm",
+ "summary_en": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM] https://docs.litellm.ai/docs/ 🚅 LiteLLM LiteLLM AI Gateway Open Source AI Gateway for 100+ LLMs. Self-hosted. Enterprise-ready. Call any LLM in OpenAI format. LiteLLM Proxy Server (AI Gateway) | Hosted Proxy | Enterprise Tier | Website What is LiteLLM LiteLLM is an open source AI Gateway that gives you a single, unified interface to call 100+ LLM providers…",
+ "title_mn": "litellm: 100+ LLM-ийг OpenAI форматаар дуудах нээлттэй AI gateway",
+ "summary_mn": "LiteLLM нь OpenAI, Anthropic, Gemini, Bedrock, Azure зэрэг 100 гаруй LLM үйлчилгээг нэг нэгдсэн интерфэйсээр дуудах Python SDK болон proxy сервер юм. Өөрийн дэд бүтцэд суулгаж, виртуал түлхүүр, MCP болон A2A серверүүдийг удирдах боломжтой.",
+ "body_mn": "LiteLLM нь 100 гаруй LLM провайдерийг OpenAI форматаар дуудах боломж олгодог нээлттэй эхийн AI gateway юм. Хөгжүүлэгч үүнийг Python SDK-гаар шууд программдаа холбож эсвэл багт зориулсан төвлөрсөн proxy сервер болгон ажиллуулж болно. /chat/completions, /responses, /embeddings, /images, /audio, /batches, /rerank, /messages зэрэг endpoint-ууд дэмжигдэнэ.\n\nШинэ litellm-core багц нь SDK-гийн хамааралтай ижил API-тай боловч CLI, proxy, dashboard-гүй юм. Хоёр багцыг нэг орчинд хамт суулгахгүй байх ёстой. Энэ хувилбар нь Rust toolchain шаарддаг бөгөөд репозиторийн root дахь pyproject.toml-оос хувилбарыг авч wheel болон sdist үүсгэдэг. Мөн MCP сервер, A2A агентуудыг gateway-д бүртгэж, LITELLM_PROXY тохиргоогоор агентын бүх дуудлагыг нэг дор чиглүүлж болно.\n\nЭнэ нь олон провайдерын SDK, түлхүүр, алдааны төрлүүдийг нэг дор цэгцлэхийг хүсдэг багуудад тохиромжтой. Agent eval функц ч нэмэгдсэн тул загвар, харнессыг харьцуулах туршилт хийхэд ашиглаж болно.",
+ "published": "2026-12-19T06:30:56Z",
+ "added": "2026-12-19T06:30:56Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}

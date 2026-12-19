@@ -1,0 +1,17 @@
+{
+ "id": "0db5fdc0d09905b1",
+ "subtopic": "gh-python",
+ "source": "GitHub Trending Python",
+ "source_label": "GitHub Trending Python",
+ "url": "https://github.com/NVIDIA/physicsnemo",
+ "image": "https://opengraph.githubassets.com/b9c745b5797205efe048bd16a4fd16cbe71c65582f627f12d5c2888fc9376573/NVIDIA/physicsnemo",
+ "title": "NVIDIA/physicsnemo",
+ "summary_en": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models https://developer.nvidia.com/physicsnemo NVIDIA PhysicsNeMo Build, train, and scale physics AI models with PyTorch. Documentation · Examples · Models · Blog · Discussions · Contributing NVIDIA PhysicsNeMo is an open-source PyTorch framework for physics machine learning (physics ML), scientific machine learning (SciML), and AI for science and engineering. It provides reusable library components and end-to-end training recipes. pip install \"nvidia-physicsnemo[cu13]\"…",
+ "title_mn": "NVIDIA/physicsnemo: PyTorch дээр физикийн AI загвар сургах нээлттэй фреймворк",
+ "summary_mn": "NVIDIA PhysicsNeMo нь PyTorch дээр суурилсан физикийн машин сургалт, шинжлэх ухааны AI-д зориулсан нээлттэй фреймворк юм. Дахин ашиглагдах загварууд, сургалтын жор, CUDA 12 болон CUDA 13 дэмжлэгтэй. Инженер, судлаачдад зориулсан.",
+ "body_mn": "NVIDIA PhysicsNeMo нь физикийн машин сургалт (physics ML), шинжлэх ухаан, инженерийн AI-д зориулсан PyTorch фреймворк юм. Энэ нь дахин ашиглагдах сангийн бүрэлдэхүүн хэсэг болон төгсгөл хүртэлх сургалтын жороор хангана. Загварууд нь torch.nn.Module объект тул стандарт PyTorch ажлын урсгалд шууд тохирно.\n\nСуулгахдаа CUDA 13 суурилсан нь үндсэн сонголт бөгөөд CUDA 12.9 backend нь зөвхөн Linux дээр, PyTorch 2.13-тай ажиллана. Хэрэв RAPIDS багцуудыг хүсэхгүй бол PyPI-ийн стандарт PyTorch-ээр суулгах боломжтой. Нэмэлт функцууд бүгд хослуулж болно. Repository нь Codex, Claude Code зэрэг кодын агентад зориулсан хоёр skill-тэй.\n\nФреймворкийн experimental модулиуд API-гаа өөрчлөх эрхтэй гэж заасан тул production-д ашиглахдаа хувилбарын тэмдэглэлийг анхаарах хэрэгтэй. Датасет болон checkpoint-уудыг шаардлагатай үед автоматаар татдаг тул хадгалах орон зайг бодолцох нь чухал.",
+ "published": "2026-12-19T06:30:56Z",
+ "added": "2026-12-19T06:30:56Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}

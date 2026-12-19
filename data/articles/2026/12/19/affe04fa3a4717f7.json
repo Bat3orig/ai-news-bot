@@ -1,0 +1,17 @@
+{
+ "id": "affe04fa3a4717f7",
+ "subtopic": "gh-rust",
+ "source": "GitHub Trending Rust",
+ "source_label": "GitHub Trending Rust",
+ "url": "https://github.com/fastrepl/anarlog",
+ "image": "https://repository-images.githubusercontent.com/900550981/6c3e722b-017b-4b2c-8472-ab8bc632d9b2",
+ "title": "fastrepl/anarlog",
+ "summary_en": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola. https://anarlog.so anarlog The local-first, open-source AI notepad for meetings. Website • Download • Docs • EU & GDPR • Security • Discord • r/anarlog • @anarlogapp anarlog is an open-source alternative to Granola. It takes notes in your meetings without sending a bot to join the call: it listens to your device audio, can transcribe on your machine, and keeps your notes in a local SQLite database. On macOS 15 or later: brew install --cask anarlog Windows and…",
+ "title_mn": "anarlog: Хурлын тэмдэглэл авдаг, local-first нээлттэй AI notepad",
+ "summary_mn": "anarlog нь бот оруулахгүйгээр төхөөрөмжийн аудиог сонсож хурлын тэмдэглэл авдаг нээлттэй эхийн апп юм. Тэмдэглэл нь локал SQLite сан дээр хадгалагдана. 2.0 хувилбар нь Tauri-г GPUI дээр суурилсан Rust UI-аар сольсон.",
+ "body_mn": "anarlog нь Granola-д өрсөлдөгч нээлттэй эхийн AI тэмдэглэлийн апп юм. Хурлын дуудлагад бот оруулахгүйгээр төхөөрөмжийн аудиог сонсож, тэмдэглэлээ локал SQLite сан дээр хадгална. Транскрипц нь Apple Silicon, Windows, Linux дээр локал Whisper загвараар хийгдэх боломжтой бөгөөд Apple Silicon дээр live хэлбэрээр ажиллана.\n\nХувилбар 2.0-д Tauri болон системийн WebView-ийг орлуулж GPUI дээр суурилсан натив Rust UI нэвтрүүлсэн. Macos дээр 1.4.35-тай харьцуулахад хурд, санах ойн үзүүлэлт сайжирсан гэж зохиогчид дурджээ. Мөн anarlog CLI нь локал MCP сервер болж агентууд тэмдэглэлээ облачгүйгээр уншиж хайх боломжтой. Сервер порт нээдэггүй.\n\nХөгжүүлэгчдэд энэ нь Rust, GPUI, local-first архитектурын сонирхолтой жишээ юм. Суулгахдаа Node.js 22, pnpm, Rust toolchain шаардлагатай. Мөн GitHub Issues хаалттай тул алдаа мэдээлэхдээ Discord ашиглах ёстой.",
+ "published": "2026-12-19T06:30:56Z",
+ "added": "2026-12-19T06:30:56Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}

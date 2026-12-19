@@ -1,0 +1,17 @@
+{
+ "id": "dc65a67861befd41",
+ "subtopic": "gh-rust",
+ "source": "GitHub Trending Rust",
+ "source_label": "GitHub Trending Rust",
+ "url": "https://github.com/longbridge/nsh",
+ "image": "https://repository-images.githubusercontent.com/1419211419/26f4ca90-926b-46de-b898-7127696eb3fe",
+ "title": "longbridge/nsh",
+ "summary_en": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust. https://nsh.dev Native Shell (NSH) Build once, native everywhere. Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust. It unifies components, state, logic and API, with app-owned visual design and platform rendering: native views on iOS, Android, macOS, Windows and Linux, HTML on the web, GPUI in GPUI apps, character Cells in a terminal, with the platform's own text, input and interaction (a menu is a popup on the desktop and a sheet…",
+ "title_mn": "nsh: Rust болон TSX-ээр бичсэн, бүх платформд native UI хийдэг фреймворк",
+ "summary_mn": "longbridge/nsh нь iOS, Android, macOS, Windows, Linux болон веб дээр native UI гаргадаг Rust-д бичигдсэн фреймворк юм. Апп-ийг TSX эсвэл бүхэлд нь Rust-аар бичиж, нэг кодоор олон платформ дээр ажиллуулах боломжтой. Гол технологи нь Rust, TSX, GPUI болон платформын native backend-ууд юм.",
+ "body_mn": "longbridge/nsh нь Rust-аар бичигдсэн, нэг кодоор олон платформд native интерфейс гаргах зорилготой UI фреймворк юм. Тайлбарт дурдсанаар iOS, Android, macOS, Windows, Linux болон веб дээр ажиллана. Компонент, төлөв, логик болон API-г платформ хооронд хуваалцдаг боловч өнгө, фонт, зай, хэлбэр, хөдөлгөөнийг апп өөрөө удирдана.\n\nГол онцлог нь платформ бүрт өөрийн native backend ашиглах явдал юм. Жишээлбэл iOS дээр native view, Android дээр native view, desktop дээр AppKit, Win32, GTK 4, веб дээр HTML, терминалд character grid гэх мэт. Апп-ийг TSX-ээр бичээд шаардлагатай хэсгийг Rust crate (nshm) болгон холбож болно. Мөн бүх аппыг Rust-аар бичвэл JavaScript VM шаардахгүй гэж дурдсан байна. TSX-ийн төслийн загварт App.tsx, nsh.json, tsconfig.json орно.\n\nӨөр нэг онцлог бол ижил движкээр TSX модулиудыг ажиллах үед ачаалах боломж юм. Энэ нь плагин, нэмэлт функц, AI-ийн үүсгэсэн UI-д зориулагдсан бөгөөд гарын үсэгтэй багцаар хүргэж, тохируулсан sandbox дотор ажиллана.\n\nХөгжүүлэгчдэд зориулсан суулгах заавар, баримт бичиг nsh.dev хаягт байна. Nightly build-ийг эх кодоос суулгаж, nsh init командаар шинэ төсөл эхлүүлнэ. Төсөл нь Apache License 2.0-оор лицензлэгдсэн. Энэ нь Rust болон TSX-ээр cross-platform апп хөгжүүлэх сонирхолтой хүмүүст зориулагдсан төсөл юм.",
+ "published": "2026-12-19T06:30:56Z",
+ "added": "2026-12-19T06:30:56Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}
