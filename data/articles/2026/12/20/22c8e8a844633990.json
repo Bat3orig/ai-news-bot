@@ -1,0 +1,17 @@
+{
+ "id": "22c8e8a844633990",
+ "subtopic": "ai-devtools",
+ "source": "Hacker News",
+ "source_label": "Hacker News",
+ "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+ "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/cloud_databases_channel_hero_option1_2436x.max-2500x2500.png",
+ "title": "Google releases an open-source tool that reduces coding agent token usage",
+ "summary_en": "Article URL: https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner Comments URL: https://news.ycombinator.com/item?id=50967147 Points: 100 # Comments: 27",
+ "title_mn": "Google SpannerCG: AI кодинг агентуудын token хэрэглээг 50% бууруулах хэрэгсэл",
+ "summary_mn": "Google компани AI кодинг агентуудын token-ий зарцуулалтыг 50% хүртэл бууруулах зориулалттай Spanner code graph (SpannerCG) нээлттэй эх сурвалжтай хэрэгслийг танилцууллаа. Энэ нь төслийн код дээр суурилсан график индексжүүлэлт хийж, MCP (Model Context Protocol)-ээр дамжуулан үр дүнтэй ажилладаг байна.",
+ "body_mn": "Google компани том хэмжээний код суурьтай ажиллах үед AI кодинг агентуудын token зарцуулалтыг эрс бууруулах зорилготой Spanner code graph (SpannerCG) нээлттэй эх сурвалжтай хэрэгсэл болон MCP хэрэгслийг зарлалаа. AI агентууд кодыг олохын тулд олон удаа файлуудыг нэгждэг бөгөөд энэ нь token болон зардлыг хийсвэрээр өсгөдөг ажээ.\n\nSpannerCG нь таны кодыг Spanner дээр график хэлбэрээр индексжүүлж, агентуудад нарийн хайлт хийх, хамаарал болон үр нөлөөг тодорхойлох боломжийг олгодог. Энэ нь Claude Code, Google Antigravity, OpenAI Codex зэрэг хэрэгслүүдтэй Model Context Protocol (MCP)-аар дамжин шууд холбогдож ажилладаг байна.\n\nЭнэхүү хэрэгсэл нь олон эргэлттэй файлын хайлтыг багасгаснаар token зарцуулалтыг 50% хүртэл, хэрэгслийн дуудлагыг 65% хүртэл бууруулах чадвартай. Ингэснээр хөгжүүлэгчид token хязгаарлалтад орохгүйгээр илүү хурдан бөгөөд үр дүнтэй ажиллах боломж бүрдэж байна.",
+ "published": "2026-12-19T16:58:16Z",
+ "added": "2026-12-20T04:00:59Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}
