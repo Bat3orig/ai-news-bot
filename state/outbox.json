@@ -38,5 +38,45 @@
    "ai": "gemini:gemini-3.8-flash",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "0198a19935108115",
+   "subtopic": "vibe-coding",
+   "source": "Flavio Copes",
+   "source_label": "Flavio Copes",
+   "url": "https://flaviocopes.com/ai-reasoning-effort/",
+   "image": "https://images.flaviocopes.com/ai-reasoning-effort/og.jpg?v=8914b053",
+   "title": "How to choose reasoning effort in Codex, Claude Code and Gemini",
+   "summary_en": "I tested 6 GPT, Claude and Gemini models on the same coding task. See which bugs they fixed, how long they took and how to measure subscription usage.",
+   "title_mn": "Codex, Claude Code болон Gemini дээр хиймэл оюун ухааны эргэцүүлэлтийн түвшнийг хэрхэн сонгох вэ?",
+   "summary_mn": "AI код бичих хэрэгслүүдэд Medium болон High горимыг хэзээ ашиглах, тестэд үндэслэн алдааг хэрхэн үр дүнтэй засах талаар туршлага хуваалцлаа.",
+   "body_mn": "Хиймэл оюун ухаанаар код бичүүлэх явцад агентын эргэцүүлэлтийн түвшинг (reasoning effort) зөв сонгох нь үр дүнд шууд нөлөөлдөг. Энгийн алдаануудыг Medium түвшингээр шийдэж болох ч, огноо болон цагийн бүс гэх мэт төвөгтэй логик алдаа гарсан үед High эсвэл Extra High горим руу шилжих нь илүү үр дүнтэй байдаг.\n\nЖишээлбэл, блог хуваарьлагчийн кодыг засах тестэд Claude Sonnet 5.5 болон бусад модельудыг туршиж үзэхэд зарим моделиуд High горимд илүү нарийн алдааг олж засварласан байна. Хэрэв агент асуудлыг шийдэж чадахгүй байвал шууд хамгийн өндөр түвшин рүү үсрэхийн оронд алдааны лог эсвэл илүү тодорхой тест нэмж өгөх нь токеныг хэмнэхэд тусална.\n\nКод бичих явцад үүссэн нарийн төвөгтэй bug-уудыг илрүүлэхийн тулд агентад зорилтот функцийг өгч, High горимд ажиллуулах нь хамгийн тохиромжтой арга юм. Ингэснээр хөгжүүлэгчид цаг хугацаа болон тооцооллын нөөцөө оновчтой удирдах боломжтой болно.",
+   "published": "2026-12-20T16:00:00Z",
+   "added": "2026-12-20T16:30:52Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "9c417ce1515cdc7a",
+   "subtopic": "vibe-coding",
+   "source": "Flavio Copes",
+   "source_label": "Flavio Copes",
+   "url": "https://flaviocopes.com/speed-is-muscle-memory/",
+   "image": "https://images.flaviocopes.com/speed-is-muscle-memory/og.jpg?v=e7da4449",
+   "title": "Shipping fast is a muscle you forget how to use",
+   "summary_en": "Teams rarely slow down because they lost talent. They slow down because they fell out of the habit of shipping, and rebuilding speed takes deliberate practice rounds.",
+   "title_mn": "Хурдан хөгжүүлж, бүтээгдэхүүн гаргах дадлаа хэрхэн эргүүлэн олж авах вэ?",
+   "summary_mn": "Google-ийн DeepMind багийн туршлагаас үндэслэн төслөө байнга жижиг алхмаар гаргаж, хөгжүүлэлтийн хурдаа хэрхэн хадгалах тухай зөвлөгөө.",
+   "body_mn": "Хөгжүүлэлтийн явцад томоохон шинэчлэлт хийхээр хэт удаан хүлээх нь багийн хурд болон бүтээх чадварыг алдагдуулдаг. Google-ийн DeepMind баг Gemini 4 хувилбаруудыг ар араас нь маш богино хугацаанд гаргаж амжилтанд хүрсэн нь тогтмол жижиг релиз хийх дадал ямар чухал болохыг харуулсан юм.\n\nУдаан хугацаанд ямар нэгэн зүйл гаргалгүйгээр зөвхөн том хувилбар хүлээх нь бүтээгдэхүүнийг хэт төвөгтэй болгож, гаргах хугацааг хойшлуулдаг. Үүнээс зайлсхийхийн тулд энэ долоо хоногт багтаан ашиглалтад оруулах жижиг зүйл сонгож ажиллах нь чухал юм. Жижиг релизүүд нь туршилт хийх, тестлэх болон хөгжүүлэлтийн процессыг сайжруулахад тусална.\n\nХэрэв таны төсөл гацаанд орсон бол бүх зүйлийг нэг дор шинэчлэх оронд бага багаар тасралтгүй хөгжүүлж хэвшээрэй. Энэ нь хөгжүүлэлтийн дадал буюу булчингийн санах ойг сэргээж, илүү том төслүүдийг төвөггүй ард гаргах боломжийг олгоно.",
+   "published": "2026-12-20T16:00:00Z",
+   "added": "2026-12-20T16:30:52Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
  }
 ]

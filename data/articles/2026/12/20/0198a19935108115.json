@@ -1,0 +1,17 @@
+{
+ "id": "0198a19935108115",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/ai-reasoning-effort/",
+ "image": "https://images.flaviocopes.com/ai-reasoning-effort/og.jpg?v=8914b053",
+ "title": "How to choose reasoning effort in Codex, Claude Code and Gemini",
+ "summary_en": "I tested 6 GPT, Claude and Gemini models on the same coding task. See which bugs they fixed, how long they took and how to measure subscription usage.",
+ "title_mn": "Codex, Claude Code болон Gemini дээр хиймэл оюун ухааны эргэцүүлэлтийн түвшнийг хэрхэн сонгох вэ?",
+ "summary_mn": "AI код бичих хэрэгслүүдэд Medium болон High горимыг хэзээ ашиглах, тестэд үндэслэн алдааг хэрхэн үр дүнтэй засах талаар туршлага хуваалцлаа.",
+ "body_mn": "Хиймэл оюун ухаанаар код бичүүлэх явцад агентын эргэцүүлэлтийн түвшинг (reasoning effort) зөв сонгох нь үр дүнд шууд нөлөөлдөг. Энгийн алдаануудыг Medium түвшингээр шийдэж болох ч, огноо болон цагийн бүс гэх мэт төвөгтэй логик алдаа гарсан үед High эсвэл Extra High горим руу шилжих нь илүү үр дүнтэй байдаг.\n\nЖишээлбэл, блог хуваарьлагчийн кодыг засах тестэд Claude Sonnet 5.5 болон бусад модельудыг туршиж үзэхэд зарим моделиуд High горимд илүү нарийн алдааг олж засварласан байна. Хэрэв агент асуудлыг шийдэж чадахгүй байвал шууд хамгийн өндөр түвшин рүү үсрэхийн оронд алдааны лог эсвэл илүү тодорхой тест нэмж өгөх нь токеныг хэмнэхэд тусална.\n\nКод бичих явцад үүссэн нарийн төвөгтэй bug-уудыг илрүүлэхийн тулд агентад зорилтот функцийг өгч, High горимд ажиллуулах нь хамгийн тохиромжтой арга юм. Ингэснээр хөгжүүлэгчид цаг хугацаа болон тооцооллын нөөцөө оновчтой удирдах боломжтой болно.",
+ "published": "2026-12-20T16:00:00Z",
+ "added": "2026-12-20T16:30:52Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
