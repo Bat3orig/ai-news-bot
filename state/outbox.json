@@ -1,1 +1,22 @@
-[]
+[
+ {
+  "kind": "article",
+  "article": {
+   "id": "b94c9bea2247d167",
+   "subtopic": "anthropic",
+   "source": "Hacker News",
+   "source_label": "Hacker News",
+   "url": "https://github.com/LEXUGE/robotic",
+   "image": "https://opengraph.githubassets.com/35fec46a98bc085a93979e7cd4dfd112a4fefcaa0a92ec56fe16e55d996ba61d/LEXUGE/robotic",
+   "title": "Block Anthropic traffic from your websites",
+   "summary_en": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 130 # Comments: 49",
+   "title_mn": "Anthropic-ийн хандалтыг вэб сайтаасаа хаах хэрэгсэл гарлаа",
+   "summary_mn": "Anthropic компани олон нийтийн хиймэл оюун ухааны судалгааг хязгаарласан шийдвэр гаргасантай холбогдуулан тэдний траффикийг nftables болон Cloudflare ашиглан хаах нээлттэй эх сурвалжтай хэрэгсэл гарлаа.",
+   "body_mn": "Anthropic компани удахгүй гарах Opus загвараасаа эхлэн олон нийтийн хэрэглэгчдэд хиймэл оюун ухааны загварын сургалт болон судалгаа хийхийг хориглож, хязгаарлалт тогтоохоо мэдэгдсэн билээ. Үүнтэй холбогдуулан хөгжүүлэгчид өөрсдийн вэб сайт болон сервер дээрээ Anthropic-ийн мөлхөгч болон сүлжээний хаягуудыг хаах боломжтой шийдлийг GitHub дээр нийтэлжээ.\n\nЭнэхүү хэрэгсэл нь Linux серверийн nftables галт хана болон Cloudflare WAF үйлчилгээг ашиглан Anthropic-ийн мэдэгдэж буй ASNs болон IP хаягуудын жагсаалтыг автоматаар шүүж блок хийх боломжийг олгодог. Хөгжүүлэгчид өөрсдийн код, судалгаа, үр дүнг олон нийтийн судалгааг хязгаарлаж буй лабораторид үнэ төлбөргүй өгөх ёсгүй гэж үзэж байгаа ажээ.\n\nТөслийн баримт бичигт дурдсанаар уг тохиргоог серверийн галт хананд хэрхэн суулгах, Cloudflare дээр хэрхэн Custom Rule үүсгэх талаар дэлгэрэнгүй заасан байна. Мөн Python скрипт ашиглан хаягуудын жагсаалтыг шинэчилж байх боломжтой бөгөөд хөгжүүлэгчдэд буцааж устгах буюу rollback хийх зааварчилгааг мөн оруулжээ.",
+   "published": "2026-12-20T12:37:23Z",
+   "added": "2026-12-20T13:30:52Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 3
+  }
+ }
+]
