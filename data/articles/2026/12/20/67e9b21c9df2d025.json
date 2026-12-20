@@ -1,0 +1,17 @@
+{
+ "id": "67e9b21c9df2d025",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/semantic-rag-chunking/",
+ "image": "https://images.flaviocopes.com/semantic-rag-chunking/og.jpg?v=722b2e0a",
+ "title": "Semantic RAG chunking explained: testing 5 ways to split docs",
+ "summary_en": "A plain-English guide to splitting docs for RAG: fixed-size windows, Markdown headings, semantic splitting, parent-child chunks, and context headers tested on 30 real posts.",
+ "title_mn": "RAG системд баримтыг хуваах 5 аргын туршилт",
+ "summary_mn": "RAG системд техникийн баримт бичгийг хуваах аргуудыг туршихад бүтэц дээр суурилсан болон parent-child хандлага хамгийн өндөр үр дүнтэй болох нь тогтоогджээ. Хиймэл оюунаар хураангуй гарчиг үүсгэх нь үр дүнг бууруулсан байна.",
+ "body_mn": "RAG (Retrieval-Augmented Generation) архитектурт ижил вектор сан болон embedding модел ашигласан ч баримтыг хэрхэн хэсэгчлэн хувааснаас (chunking) хамаарч хайлтын чанар эрс өөрчлөгддөг. Хөгжүүлэгч Флавио Копес техникийн 30 нийтлэл дээр 5 төрлийн хуваах аргыг харьцуулан туршжээ.\n\nТуршилтаар баримтын Markdown бүтэц буюу гарчиг, дэд гарчиг, кодын блокуудыг хадгалан хуваах нь энгийн тогтмол тэмдэгтийн уртаар хуваахаас илүү найдвартай ажиллажээ. Харин embedding загвар ашиглан сэдэв өөрчлөгдөх цэгийг автоматаар хайх семантик хуваалт нь 4 дахин их хугацаа, 2 дахин олон токен зарцуулсан хэрнээ гарчгаар хуваасантай ижил түвшинд үр дүн үзүүлсэн байна.\n\nХамгийн өндөр үр дүнг parent-child буюу жижиг хэсгээр хайж, том хэсгийг загварт дамжуулах бүтэц үзүүлсэн бөгөөд бүх 25 асуултад эхний байрт оновчтой мэдээллийг олжээ. Иймд техникийн баримтад нарийн төвөгтэй семантик хуваалт гэхээсээ илүү файлын өөрийн бүтцийг ашиглах нь зардал болон чанарын хувьд хамгийн оновчтой гэж дүгнэсэн байна.",
+ "published": "2026-12-20T08:00:00Z",
+ "added": "2026-12-20T08:31:10Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

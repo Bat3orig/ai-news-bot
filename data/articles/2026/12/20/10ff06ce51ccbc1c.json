@@ -1,0 +1,17 @@
+{
+ "id": "10ff06ce51ccbc1c",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/mistral-5-flash-nano/",
+ "image": "https://images.flaviocopes.com/mistral-5-flash-nano/og.jpg?v=009503e9",
+ "title": "Mistral 5 Flash and Nano on real coding tasks",
+ "summary_en": "Mistral 5 Nano spent 32,767 of 32,768 output tokens thinking and returned a blank file. It passed every debugging test. Here are my coding results for Flash and Nano plus OpenRouter and OpenCode setup.",
+ "title_mn": "Mistral 5 Flash болон Nano загваруудыг кодын бодит даалгавар дээр туршжээ",
+ "summary_mn": "Mistral-ийн шинэ Flash болон Nano загваруудыг OpenCode орчинд туршихад хоёул туршилтын даалгавруудыг бүрэн давсан байна. Nano загвар хугацааны хувьд хурдан байсан ч харьцангуй олон токен ашиглажээ.",
+ "body_mn": "Mistral компани NVIDIA-тай хамтран бүтээсэн Mistral 5 Flash болон Mistral 5 Nano нээлттэй жинтэй загваруудаа танилцуулсны дараа бодит кодчиллын даалгаврууд дээр туршсан үр дүнг нийтэлжээ. Энэхүү хоёр загвар нь Mixture-of-Experts архитектуртай бөгөөд 1 сая хүртэлх токены контекст цонхыг дэмждэг байна.\n\nOpenCode хэрэгсэл дотор JavaScript болон Swift хэл дээрх алдаа засах даалгавруудыг өгөхөд Flash болон Nano загварууд нийт 20 гаруй нээлттэй болон далд тестийг бүгдийг нь амжилттай давжээ. Түүнчлэн кодын өөрчлөлтийг зөвхөн алдаатай файлууд дээр хийж, системийн хязгаарлалтыг зөрчихгүй байх тал дээр сайн ажилласан байна.\n\nХурдны хувьд Nano загвар нь Flash-аас бага хугацаанд ажлаа гүйцэтгэсэн хэдий ч нийт зарцуулсан токены хэмжээ нь Flash-аас 50-84 хувиар илүү байжээ. Харин OpenRouter-ээр дамжуулан UI код үүсгэх шууд дуудлага дээр Nano загвар бүх токены хязгаараа эргэцүүлэлд зарцуулж алдаа гаргасан зэрэг анхаарах зүйлс ажиглагдсан байна.",
+ "published": "2026-12-20T08:00:00Z",
+ "added": "2026-12-20T08:31:10Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}
