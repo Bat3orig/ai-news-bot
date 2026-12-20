@@ -1,0 +1,17 @@
+{
+ "id": "fa0d0f6fc3dc3bcf",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/headless-mac-mini/",
+ "image": "https://images.flaviocopes.com/headless-mac-mini/og.jpg?v=272a0cb4",
+ "title": "How to run a headless Mac mini with Screen Sharing, Tailscale and SSH",
+ "summary_en": "Control a Mac mini from your MacBook away from home, run commands over SSH, and find out when you need an HDMI dummy plug for a usable desktop.",
+ "title_mn": "Дэлгэцгүй Mac mini-г Tailscale, SSH болон Screen Sharing-ээр алсаас удирдах нь",
+ "summary_mn": "Монитор, гар залгаагүй headless Mac mini дээр код бичих болон agent ажиллуулахад Tailscale болон macOS Screen Sharing ашиглах практик заавар нийтлэгдлээ. High Performance горим нь дэлгэцийн нягтаршлыг динамикаар тохируулах боломж олгодог.",
+ "body_mn": "Код хөгжүүлэлт болон автомат агент ажиллуулах зорилгоор Mac mini-г мониторгүйгээр (headless) серверийн горимд ашиглахад алсын удирдлага хамгийн чухал байдаг. Зөвхөн терминалаар ажиллах үед SSH хангалттай ч, Xcode болон бусад график интерфэйстэй ажиллахад macOS-ийн суурь Screen Sharing болон Tailscale хамгийн үр дүнтэй шийдэл болно.\n\nТохиргоо хийхийн тулд эхлээд Mac mini дээрээ System Settings дотроос Screen Sharing болон Remote Login үйлчилгээг идэвхжүүлж, зөвхөн өөрийн хэрэглэгчийн эрхийг зөвшөөрнө. Мөн дэлгэц унтарсан үед системийг sleep горимд оруулахгүй байх тохиргоог асаах хэрэгтэй. Үүний дараа хоёр төхөөрөмж дээрээ Tailscale суулгаснаар гэрээс гадуур, хаанаас ч порт нээх (port forward) шаардлагагүйгээр аюулгүй холбогдож болно.\n\nMacBook дээрээс холбогдохдоо Screen Sharing апп дотор High Performance горим болон Virtual Display-ийг сонгосноор динамик нягтаршил дэмжигддэг. Энэ нь цонхны хэмжээг өөрчлөх үед Mac mini-ийн дэлгэцийн нягтаршлыг автоматаар тааруулж, жижиг дүрслэл шахагдах асуудлыг бүрэн шийддэг байна.",
+ "published": "2026-12-20T14:00:00Z",
+ "added": "2026-12-20T14:30:50Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}
