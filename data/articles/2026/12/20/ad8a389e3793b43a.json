@@ -1,0 +1,17 @@
+{
+ "id": "ad8a389e3793b43a",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/local-ai-bottlenecks-profiling/",
+ "image": "https://images.flaviocopes.com/local-ai-bottlenecks-profiling/og.jpg?v=ae5eb54c",
+ "title": "Finding bottlenecks in local AI inference: quantization, memory, and context length",
+ "summary_en": "Measure real local LLM bottlenecks on a Mac with Ollama: compare 4-bit, 8-bit, and 16-bit quantization, see why 8-bit can beat 4-bit, and profile how long prompts slow down generation.",
+ "title_mn": "Локал AI загварын хурдыг нэмэгдүүлэх нь: Quantization болон memory",
+ "summary_mn": "Node.js скрипт болон Ollama ашиглан локал AI загваруудын гүйцэтгэл, квантчлал (quantization) болон санах ойн хязгаарлалтыг профайлдаж үзжээ.",
+ "body_mn": "Орон нутгийн төхөөрөмж дээр локал загвар ажиллуулахад тооцоолол болон санах ойн зурвасын өргөн (memory bandwidth) чухал саад болдог. Туршилтаар Q4 (4-bit) болон Q8 (8-bit) квантчлалын ялгааг гаргаж үзэхэд зарим тохиолдолд бага хэмжээтэй Q4 загвар нь санах ойн өгөгдөл тайлахад илүү их хугацаа зарцуулдаг тул Q8 нь илүү хурдан ажиллаж болохыг харуулжээ. Хөгжүүлэгчид Ollama-ийн /api/generate хариу өгөгдөл дэх наносекундэд хэмжигдэх хугацааны талбаруудыг ашиглан өөрийн локал загварын гүйцэтгэлийг профайлдаж, хурдыг оновчлох боломжтой.",
+ "published": "2026-12-20T11:00:00Z",
+ "added": "2026-12-20T11:30:52Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
