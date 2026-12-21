@@ -1,0 +1,17 @@
+{
+ "id": "3ffdf5e28f699945",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/chat-sdk-opentelemetry",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/1XoXIZOIkKfQTZftMQnHoX/c726bcef0301fdee42a0a994ff5b06aa/chatsdk_opentelemetry.png",
+ "title": "Chat SDK now supports OpenTelemetry",
+ "summary_en": "Chat SDK now supports opt-in OpenTelemetry traces and metrics to help you investigate slow bot responses and failed handlers. Spans cover webhook handling, event processing, handlers, locks, deduplication, and outgoing posts. Metrics track message counts, handler timings and errors, lock contention, and queue depth independently of trace sampling. Enable telemetry Upgrade to chat@4.49.0 or later and install @opentelemetry/api . Add telemetry to your existing Chat configuration. This example uses Slack and Vercel Connect: Chat SDK uses your app’s registered OpenTelemetry providers. Your app…",
+ "title_mn": "Chat SDK OpenTelemetry-г дэмждэг боллоо",
+ "summary_mn": "Vercel-ийн Chat SDK хувилбар 4.49.0-ээс эхлэн OpenTelemetry ул мөр болон хэмжигдэхүүнүүдийг дэмждэг боллоо. Энэ нь хөгжүүлэгчдэд ботын удаан хариу үйлдэл болон алдааг шалгах боломж олгоно.",
+ "body_mn": "Chat SDK нь вебгүүк боловсруулах, үйл явдлын процесс, түгжээ болон бусад үйлдлүүдэд зориулсан opt-in OpenTelemetry ул мөр (traces) болон хэмжигдэхүүнүүдийг (metrics) нэвтрүүлж эхэллээ. Шинэ боломжийг ашиглахын тулд chat@4.49.0 эсвэл түүнээс дээш хувилбар руу шинэчилж, @opentelemetry/api суулгах шаардлагатай.\n\nЭнэхүү шинэчлэлт нь мессежийн тоо, зохицуулагчийн хугацаа, алдаа болон дарааллын гүнийг хянах боломжийг олгох ба ул мөр цуглуулахдаа аппликейшний бүртгэлтэй OpenTelemetry провайдеруудыг ашиглана. Vercel Observability ашиглан webhook маршрутынхаа tracing-ийг идэвхжүүлж project дээрээ trace болон span-уудыг шалгах боломжтой.\n\nХөгжүүлэгчид Vercel CLI ашиглан вебгүүкийн span-уудыг JSON Lines хэлбэрээр татаж авч скрипт болон агент хөгжүүлэлтдээ ашиглах боломжтой юм. Энэ нь сервер талын ботууд болон чат аппликейшнүүдийн гүйцэтгэлийг хянах, оношлоход чухал ач холбогдолтой шинэчлэлт болж байна.",
+ "published": "2026-12-21T00:00:00Z",
+ "added": "2026-12-21T23:30:52Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}
