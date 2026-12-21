@@ -1,0 +1,17 @@
+{
+ "id": "6001efae1bc65e48",
+ "subtopic": "ai-devtools",
+ "source": "anthropics/claude-code",
+ "source_label": "anthropics/claude-code",
+ "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+ "image": "https://opengraph.githubassets.com/3e912f568b265017679c533690e75d662f7cf6592be057e764b48e194780ea7c/anthropics/claude-code/releases/tag/v2.1.354",
+ "title": "claude-code v2.1.354",
+ "summary_en": "What's changed Added Claude Opus 5.6 ( claude-opus-5-6 ), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok Added Claude Sonnet 5.6 ( claude-sonnet-5-6 ), now the default Sonnet model on most plans and providers — 1M context, $2/$10 per Mtok Changed Opus 5.5 and Sonnet 5.5 picks saved to your account to move to 5.6 (on Enterprise, once an admin allows it); model IDs in settings stay. To go back, use /model claude-opus-5-5 Changed effort to start at medium on Opus 5.6 and Sonnet 5.6: a level or auto-compact window you saved for Opus 5.5 or Sonnet 5.5 doesn't…",
+ "title_mn": "claude-code v2.1.354 хувилбар гарч, Claude 5.6 загваруудыг нэмлээ",
+ "summary_mn": "Claude Code хэрэгслийн v2.1.354 шинэ хувилбар гарч, Claude Opus 5.6 болон Sonnet 5.6 загваруудыг үндсэн болголоо. Мөн файлуудыг шууд дамжуулах, esfuerzo тохируулах болон бусад хөгжүүлэгчийн боломжууд нэмэгджээ.",
+ "body_mn": "Claude Code хэрэгслийн шинэ v2.1.354 хувилбар албан ёсоор цацагдаж, хөгжүүлэгчдэд зориулсан олон шинэ боломжуудыг авчирлаа. Энэхүү хувилбараар Claude Opus 5.6 болон Claude Sonnet 5.6 загварууд нэмэгдэж, ихэнх төлөвлөгөө болон үйлчилгээ үзүүлэгчдэд үндсэн загвар болж байна.\n\nШинэ хувилбарт хөгжүүлэгчдийн ажлыг хөнгөвчлөх зорилгоор терминал, VS Code болон десктоп апп дотор орон нутгийн файлуудыг connector руу илгээх боломжтой болсон бөгөөд ~/.claude/projects дотор connector-downloads хавтас үүсч файлуудыг хадгалах боломжтой болжээ. Мөн effort буюу хичээллэх түвшнийг хурдан тохируулахын тулд Shift+Up/Down товчлуурын хослолыг дэмждэг болсон байна.\n\nEnterprise болон Team төлөвлөгөөний хувьд шинэ загварууд эхэндээ унтраалттай байх бөгөөд админ асаах шаардлагатай. Түүнчлэн файлын дамжуулалт болон бусад тохиргоонуудыг хөгжүүлэгчид өөрсдийн орчинд тохируулан удирдах боломжтой ажээ.",
+ "published": "2026-12-21T19:35:06Z",
+ "added": "2026-12-21T20:01:00Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}
