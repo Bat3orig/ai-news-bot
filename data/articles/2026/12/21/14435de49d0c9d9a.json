@@ -1,0 +1,17 @@
+{
+ "id": "14435de49d0c9d9a",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/antigravity-mobile/",
+ "image": "https://images.flaviocopes.com/antigravity-mobile/og.jpg?v=868981c9",
+ "title": "How to use Google Antigravity from your phone",
+ "summary_en": "How Google's native Antigravity Mobile app for Android, iOS, and iPadOS works: cloud Remote Agents vs controlling your Mac or agy CLI, setup, one practical example, and the current limits.",
+ "title_mn": "Google Antigravity Mobile: Код бичигч агентуудаа ухаалаг утаснаасаа удирдах гарын авлага",
+ "summary_mn": "Google Antigravity Mobile апп гарч, хөгжүүлэгчид агентуудын ажлыг гар утаснаасаа удирдах боломжтой болов. Үүгээр клоуд дахь сандбокс эсвэл өөрийн Mac төхөөрөмж дээр ажиллаж буй ажлыг хянаж, diff шалган батлах боломжтой.",
+ "body_mn": "Google компани Android болон iOS системд зориулсан Antigravity Mobile аппликейшнийг гаргаснаар vibe coding хийдэг хөгжүүлэгчид компьютрийнхаа ард суухгүйгээр кодын ажлаа бүрэн удирдах боломжтой боллоо. Апп нь энгийн чат хэлбэрээр бус, ажиллаж буй, зөвшөөрөл хүлээж буй агентуудын жагсаалт бүхий хяналтын самбар байдлаар ажилладаг.\n\nХөгжүүлэгчид даалгаврын төрлөөс хамааран хоёр горимыг сонгоно. Хэрэв ажил нь зөвхөн GitHub салбар дээр ажиллах боломжтой бол Cloud горимыг сонгож, Google-ийн клоуд орчинд агентаар өөрчлөлт хийлгэх боломжтой. Харин дотоод өгөгдлийн сан, бүртгэл эсвэл локал орчинд (жишээ нь, localhost:8765) ажиллаж байгаа тохиолдолд өөрийн Mac төхөөрөмжөө алсаас холбож, Git worktree ашиглан үндсэн кодоо хөндөхгүйгээр ажиллуулж болно.\n\nМөн тус апп нь агентын бичсэн кодыг мөр тус бүрээр нь өнгө ялган харьцуулж (diff) харах, өөрчлөлт хийх коммент үлдээх болон төхөөрөмжийнхөө дэлгэцийг шууд стримээр харж, гардан удирдах боломжийг олгодог. Гэхдээ гар утасны салангид preview нь WebSocket болон SSE дэмждэггүй тул hot-reload ашигладаг вэб төслүүдийг garage-аар дахин ачаалж шалгах шаардлагатайг анхаараарай.",
+ "published": "2026-12-21T20:35:00Z",
+ "added": "2026-12-21T21:01:03Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 5
+}
