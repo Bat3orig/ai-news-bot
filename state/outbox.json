@@ -18,5 +18,45 @@
    "ai": "claude:claude-haiku-5-5",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "7686e777aa8296aa",
+   "subtopic": "openai",
+   "source": "OpenAI News",
+   "source_label": "OpenAI News",
+   "url": "https://openai.com/index/next-generation-game-development",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/5gUYmbRL63L1rg0yTMaaS3/8e0c41df6661f49aa6bf3475dbbc2595/f39aa83f7f4f43e29e9637ef10bdc9fe.png?w=1600&h=900&fit=fill",
+   "title": "The next generation of game development",
+   "summary_en": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+   "title_mn": "OpenAI GPT-Ada загвараар 3D тоглоом болон кино ертөнцийг хоёр долоо хоногт бүтээжээ",
+   "summary_mn": "OpenAI нь Voyager хөтөлбөрөөр сонгогдсон компаниудад GPT-Ada загварыг урьдчилан нээж байгаагаа мэдэгдлээ. Загвар нь засварлах боломжтой 3D ертөнц, дүрийн хөдөлгөөн, гэрлийн удирдлагыг бүтээх чадвартай. Компани CRITTERZ киноноос сэдэвлэсэн тоглоом болон Unreal Engine дээрх туршилтын тоглоомыг хоёр долоо хоногт бүтээжээ.",
+   "body_mn": "OpenAI шинэ GPT-Ada загварыг ашиглан тоглоом болон анимейшн студийн ажлыг хурдасгах боломжийг харуулжээ. Загвар нь бодит видео болон дүрслэлийн материалаас дүрийн геометр, текстур, хөдөлгөөнийг ойлгож, 3D дүрийг автоматаар бүтээж чаддаг гэж компани мэдэгдсэн.\n\nCompany-ийн жишээнд Native Foreign болон Amersia студиудын CRITTERZ киноны арлыг Unreal Engine дээр сэргээн бүтээж, Skye нэртэй дүрийг кинонд харагдаагүй нөхцөлд хөдөлгөх боломжтойгоор хийжээ. Мөн OpenAI-ийн дотоод баг дор хаяж хэдэн арван прототип туршиж, олон зуун объектыг эвдэх боломжтой ертөнц бүтээжээ. Artist-ууд Codex ашиглан Character Studio хэмээх тусгай хэрэгсэл хийж, нүүр хувирлыг тусад нь удирдах боломжтой болгожээ.\n\nХөгжүүлэгчдэд энэ нь бүтээлч туршилтын хурдыг нэмэгдүүлэх боломж боловч GPT-Ada одоогоор зөвхөн сонгогдсон түншүүдэд нээлттэй. Нийтэд гарах хувилбар, үнэ, API-ийн талаар мэдээлэл байхгүй тул одоогоор шууд ашиглах боломж хязгаарлагдмал юм.",
+   "published": "2026-12-21T05:44:00Z",
+   "added": "2026-12-21T14:30:57Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "7f3fc4851aaf562e",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "WinBuzzer",
+   "url": "https://winbuzzer.com/2026/12/21/bun-1-5-adds-an-experimental-javascript-compiler-for-faster-startup-xcxwbn/",
+   "image": "https://winbuzzer.com/wp-content/uploads/2026/12/Bun-1.5-Claude-Code-Performance-Increase.webp",
+   "title": "Anthropic Owned Bun 1.5 Adds JavaScript Compiler, Boosting Claude Code Performance",
+   "summary_en": "Bun 1.5’s experimental compiler turns JavaScript and TypeScript into machine code before apps run, cutting startup time of Claude Code.",
+   "title_mn": "Bun 1.5 JavaScript-ийг машины код болгон урьдчилан хөрвүүлэх туршилтын компилятор нэмлээ",
+   "summary_mn": "Bun 1.5 нь JavaScript болон TypeScript кодыг ажиллахаас өмнө машины код болгон хөрвүүлэх туршилтын AOT компилятортой гарлаа. Bun-ийн туршилтаар Fastify серверийн эхлэх хугацаа 103 мс-ээс 22 мс болж буурчээ. Энэ нь CLI хэрэгсэл болон AI агентуудын давтан дуудалтад ач холбогдолтой.",
+   "body_mn": "Bun 1.5 нь туршилтын ahead-of-time (AOT) компилятортой анхны тогтвортой хувилбар болж гарсан. Шинэ bun compile командаар кодыг npm-ийн багцуудтай хамт машины командад хөрвүүлж, ажиллуулах үед JIT хөрвүүлэгч шаардлагагүй болдог.\n\nBun-ийн тестээр Fastify серверийн эхлэх хугацаа 103 миллисекундээс 22 миллисекунд болж буурсан байна. Prettier формат хийх ажлын CPU хугацаа JIT-ээр 434 миллисекунд, Node.js-ээр 359 миллисекунд байхад AOT-ээр 56 миллисекунд байв. Санах ойн хэрэглээ Fastify дээр 88 MiB-ээс 51 MiB болж буурчээ.\n\nГэхдээ урт хугацаанд ажилладаг серверт AOT хувилбар JIT-ээс бага хүсэлт боловсруулдаг. Bun-ийн хэмжилтээр Fastify дээр 20%, Express дээр 11% бага RPS гарсан. Тиймээс эхлэх хугацаа чухал CLI хэрэгсэл, serverless төрлийн ажлуудад илүү тохиромжтой.\n\nCiti-ийн инженер Albert Gao Hono аппликейшнээ туршихад AOT нь Bun-ийн bytecode кэшээс гурав дахин хурдан бэлэн болсон гэж мэдээлжээ. Энэ нь AI агент ижил хэрэгслийг олон удаа дуудах хэрэглээнд ашигтай байж болно.\n\nБун 1.5-ийн мэдээлэл нь гүйцэтгэлийн сайжруулалтыг хэмжих, build pipeline-аа шинэчлэхийг бодож буй хөгжүүлэгчдэд хэрэгтэй. Хэрэглэхээсээ өмнө туршилтын шинж чанартай болохыг анхаараарай.\n\nЭнэ мэдээ нь Anthropic-ийн Bun-тэй холбоотой мэдээллийн хүрээнд ч авч үзэх боломжтой.",
+   "published": "2026-12-21T14:23:41Z",
+   "added": "2026-12-21T14:30:57Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
  }
 ]
