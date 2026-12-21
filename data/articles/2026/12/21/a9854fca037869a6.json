@@ -1,0 +1,17 @@
+{
+ "id": "a9854fca037869a6",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/vercel-ci-tasks-can-now-access-aws-google-cloud-and-azure-with-oidc",
+ "image": "https://vercel.com/api/dynamic-og?title=Vercel%20CI%20tasks%20can%20now%20access%20AWS%2C%20Google%20Cloud%2C%20and%20Azure%20with%20OIDC&format=changelog",
+ "title": "Vercel CI tasks can now access AWS, Google Cloud, and Azure with OIDC",
+ "summary_en": "Vercel CI tasks can now access AWS, Google Cloud, and Azure with short-lived OIDC tokens, so you no longer have to store cloud access keys as CI secrets. Tag a task with ci:oidc:aws , ci:oidc:gcp , or ci:oidc:azure . Before the task runs, Vercel CI exchanges its token for that cloud and writes credentials where the cloud's SDKs and CLIs already look: an AWS profile, Google Application Default Credentials, or an Azure federated token file. Each token lasts one hour and identifies your team, repository, branch, and task, so your cloud's trust settings decide which runs get access. For other…",
+ "title_mn": "Vercel CI дээр AWS, Google Cloud, Azure руу OIDC токеноор хандах боломжтой боллоо",
+ "summary_mn": "Vercel CI даалгаварууд одоо AWS, Google Cloud болон Azure руу богино хугацааны OIDC токеноор хандах боломжтой болсноор нууц түлхүүр хадгалах шаардлагагүй боллоо.",
+ "body_mn": "Хөгжүүлэгчид одоо Vercel дээрх CI даалгаваруудад AWS, Google Cloud эсвэл Azure үйлчилгээ рүү хандахын тулд урт хугацааны хандалтын түлхүүрүүдийг CI нууц үг хэлбэрээр хадгалах шаардлагагүй боллоо. Тохирох шошгыг ашигласнаар Vercel CI нь тухайн үүлэн үйлчилгээний түлхүүрийг автоматаар сольж, SDK болон CLI-уудын ашигладаг стандарт байршилд байрлуулдаг.\n\nТокен бүр нэг цагийн хугацаатай бөгөөд таны баг, репозитор, салбар болон даалгаврыг тодорхойлж өгдөг тул үүлэн үйлчилгээнийхээ эрхийн тохиргоогоор дамжуулан хандалтыг удирдах боломжтой. Мөн HashiCorp Vault зэрэг OIDC дэмждэг бусад үйлчилгээнд VERCEL_OIDC_TOKEN-ийг ашиглаж болно.\n\nЭнэхүү шинэчлэлт нь үүлэн орчинд ажиллах аюулгүй байдлыг сайжруулж, тохиргоог хялбарчлах чухал алхам болж байна.",
+ "published": "2026-12-21T13:00:00Z",
+ "added": "2026-12-21T18:31:00Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

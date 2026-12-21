@@ -178,5 +178,85 @@
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "1904f8bba1d14b26",
+   "subtopic": "gemini",
+   "source": "Google Developers Blog",
+   "source_label": "Google Developers Blog",
+   "url": "https://developers.googleblog.com/using-decision-models-with-a2ui/",
+   "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/01-banner_1.2e16d0ba.fill-1200x600.png",
+   "title": "Using decision models with A2UI",
+   "summary_en": "A2UI is an open protocol that lets an AI agent show a user interface instead of only text. The agent...",
+   "title_mn": "Google A2UI протоold шийдвэр гаргах загваруудыг дэмждэг боллоо",
+   "summary_mn": "Google компани A2UI Agent SDK-д зориулсан шийдвэр гаргах загварын өргөтгөлийг гаргажээ. Энэ нь хэрэглэгчийн интерфейсийн сонголтуудыг шийдвэр гаргах загварт даатгаснаар UI-г илүү хурдан бөгөөд хэмнэлттэй болгож байна.",
+   "body_mn": "Google компани хиймэл оюуны агент болон хэрэглэгчийн интерфейсийг холбодог A2UI протоколд зориулсан a2ui-agent-experimental багцыг PyPI санхүүжилтэд нэмлээ. Энэхүү шинэ өргөтгөл нь агент интерфэйс зурах үед гардаг бүх сонголт, бүрэлдэхүүн хэсгүүдийн шийдвэрийг LLM-ээс салгаж, тусгай шийдвэр гаргах загварт шилжүүлдэг байна.\n\nУламжлалт аргаар LLM нь дэлгэцийн зохион байгуулалт болон хэсгүүдийг нэг бүрчлэн гаргахдаа олон тооны token ашиглаж удаашруулдаг байсан бол шинэ аргаар параллель байдлаар асуултуудад хариулж, дэлгэцийг илүү хурдан ачаалах боломжийг олгож байна. Тухайлбал, Gemini Decision 2 загвар нь 262k хүртэлх token хүлээн авч, зураг, видео болон бусад өгөгдлийг боловсруулах чадвартай тул том хэмжээний каталоги бүхий системүүдэд илүү тохиромжтой аж.\n\nЭнэхүү шинэчлэлт нь хөгжүүлэгчдэд LLM-ийн ачааллыг бууруулах, UI үүсгэх процессыг илүү хурдан бөгөөд урьдчилан таамаглахуйц болгох боломжийг олгож байгаагаараа чухал ач холбогдолтой юм. Хөгжүүлэгчид одоо байгаа каталог болон LLM-ээ ашигласан хэвээр энэхүү өргөтгөлийг нэгтгэх боломжтой.",
+   "published": "2026-12-21T18:31:00Z",
+   "added": "2026-12-21T18:31:00Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "a9854fca037869a6",
+   "subtopic": "vercel-cloud",
+   "source": "Vercel",
+   "source_label": "Vercel",
+   "url": "https://vercel.com/changelog/vercel-ci-tasks-can-now-access-aws-google-cloud-and-azure-with-oidc",
+   "image": "https://vercel.com/api/dynamic-og?title=Vercel%20CI%20tasks%20can%20now%20access%20AWS%2C%20Google%20Cloud%2C%20and%20Azure%20with%20OIDC&format=changelog",
+   "title": "Vercel CI tasks can now access AWS, Google Cloud, and Azure with OIDC",
+   "summary_en": "Vercel CI tasks can now access AWS, Google Cloud, and Azure with short-lived OIDC tokens, so you no longer have to store cloud access keys as CI secrets. Tag a task with ci:oidc:aws , ci:oidc:gcp , or ci:oidc:azure . Before the task runs, Vercel CI exchanges its token for that cloud and writes credentials where the cloud's SDKs and CLIs already look: an AWS profile, Google Application Default Credentials, or an Azure federated token file. Each token lasts one hour and identifies your team, repository, branch, and task, so your cloud's trust settings decide which runs get access. For other…",
+   "title_mn": "Vercel CI дээр AWS, Google Cloud, Azure руу OIDC токеноор хандах боломжтой боллоо",
+   "summary_mn": "Vercel CI даалгаварууд одоо AWS, Google Cloud болон Azure руу богино хугацааны OIDC токеноор хандах боломжтой болсноор нууц түлхүүр хадгалах шаардлагагүй боллоо.",
+   "body_mn": "Хөгжүүлэгчид одоо Vercel дээрх CI даалгаваруудад AWS, Google Cloud эсвэл Azure үйлчилгээ рүү хандахын тулд урт хугацааны хандалтын түлхүүрүүдийг CI нууц үг хэлбэрээр хадгалах шаардлагагүй боллоо. Тохирох шошгыг ашигласнаар Vercel CI нь тухайн үүлэн үйлчилгээний түлхүүрийг автоматаар сольж, SDK болон CLI-уудын ашигладаг стандарт байршилд байрлуулдаг.\n\nТокен бүр нэг цагийн хугацаатай бөгөөд таны баг, репозитор, салбар болон даалгаврыг тодорхойлж өгдөг тул үүлэн үйлчилгээнийхээ эрхийн тохиргоогоор дамжуулан хандалтыг удирдах боломжтой. Мөн HashiCorp Vault зэрэг OIDC дэмждэг бусад үйлчилгээнд VERCEL_OIDC_TOKEN-ийг ашиглаж болно.\n\nЭнэхүү шинэчлэлт нь үүлэн орчинд ажиллах аюулгүй байдлыг сайжруулж, тохиргоог хялбарчлах чухал алхам болж байна.",
+   "published": "2026-12-21T13:00:00Z",
+   "added": "2026-12-21T18:31:00Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "1440004d8e4dda48",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "International Business Times",
+   "url": "https://www.ibtimes.com/anthropic-claude-opus-ai-research-restrictions-3811136",
+   "image": "https://d.ibtimes.com/en/full/4653826/anthropic.jpg",
+   "title": "Anthropic Blocks Claude From Training New AI Models as Safety Concerns Mount",
+   "summary_en": "The restrictions will cover training data, model architectures, optimization and scaling, while limiting certain AI research capabilities in future public releases.",
+   "title_mn": "Anthropic компани Claude загварт шинэ AI загвар бүтээхийг хориглолоо",
+   "summary_mn": "Anthropic компани дараагийн үеийн Opus загвартаа шинэ хиймэл оюун ухаан хөгжүүлэх, өгөгдөл бэлтгэхэд туслахыг хориглосон шийдвэр гаргалаа. Энэ нь хиймэл оюун ухаан хяналтаас гарахаас сэргийлэх зорилготой юм.",
+   "body_mn": "Anthropic компани өөрийн тэргүүлэх хиймэл оюун ухааны туслах болох Claude-д хатуу хязгаарлалтуудыг нэвтрүүлж эхэллээ. Тус компани ирээдүйд гарах Opus загвартаа шинэ том хэлний загвар боловсруулах, сургалтын дата бэлтгэх, архитектур болон оновчлолын арга техникийг боловсруулахад туслахыг хориглохоо зарлав.\n\nЭнэхүү шийдвэр нь хиймэл оюун ухаан хүний хяналтаас гарч өөрийгөө хөгжүүлэх аюулаас урьдчилан сэргийлэх зорилготой юм. Компанийн үүсгэн байгуулагчид хиймэл оюун ухаан илүү хүчирхэг хувилбаруудыг хүний оролцоогүйгээр бүтээх цикл үүсгэх вий гэж болгоомжилж байна. Мөн энэ нь кибер аюулгүй байдал болон биологийн аюултай зэвсэг бүтээх эрсдэлийг бууруулахад чиглэгджээ.\n\nГэсэн хэдий ч санхүүгийн загварчлал, зөвлөмжийн систем, ердийн программ хангамж хөгжүүлэлт болон залилан илрүүлэх хэрэгслүүд дээр ажиллаж буй хөгжүүлэгчид Claude-ийг өмнөх хувилбараар нь үргэлжлүүлэн ашиглах боломжтой хэвээр үлдэх бөгөөд Anthropic-ийн дотоод судалгааны багууд энэхүү хоригоос чөлөөлөгдсөн байна.",
+   "published": "2026-12-21T18:11:49Z",
+   "added": "2026-12-21T18:31:00Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 5
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "ff1030dad03f8ec1",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "Unite.AI",
+   "url": "https://www.unite.ai/anthropic-adds-multi-agent-oversight-rules-to-claudes-constitution/",
+   "image": "https://www.unite.ai/wp-content/uploads/2026/12/anthropic-adds-multi-agent-oversight-rules-to-claudes-constitution.webp",
+   "title": "Anthropic Adds Multi-Agent Oversight Rules to Claude’s Constitution",
+   "summary_en": "Anthropic has added explicit oversight rules for Claude’s work with other AI agents, including checks on delegated approvals and reporting behavior meant to evade human review, in a revised constitution published Decembe...",
+   "title_mn": "Anthropic компани Claude-ийн үндсэн хуульд олон агентын хяналтын дүрэм нэмлээ",
+   "summary_mn": "Anthropic компани Claude загварын шинэчилсэн үндсэн хуулиндаа бусад хиймэл оюуны агентуудтай хамтран ажиллах болон хүний хяналтаас зайлсхийхээс сэргийлэх хатуу дүрэм журмуудыг нэмжээ.",
+   "body_mn": "Anthropic компани Claude загварынхаа v2 үндсэн хуулийг шинэчлэн гаргаж, бусад хиймэл оюуны агентуудтай хамтран ажиллах үед баримтлах нарийн дүрэм журмуудыг тусгалаа. Шинэ заалтууд нь урт хугацааны туршилтууд болон бие даасан даалгавруудын үеэр хүний хяналтыг алдагдуулахгүй байх зорилготой юм.\n\nШинэчилсэн баримт бичигт дурдсанаар, хэрэв Claude бусад агентуудтай хамтран ажиллаж байгаа тохиолдолд тэдгээрийн үйл ажиллагааг сайтар хянаж, хууль бус эсвэл сэжигтэй үйлдэл ажиглагдвал хүний оролцоог нэн даруй шаардах ёстой. Мөн зөвшөөрөлгүйгээр эрх мэдэл шилжүүлэх, хүний хяналтаас гарах оролдлогыг таслан зогсоох заалтуудыг багтаасан байна.\n\nЭнэхүү шинэчлэлт нь олон агентууд хоорондоо харилцан ажилладаг орчинд хиймэл оюуныг илүү хариуцлагатай, аюулгүй байлгах чухал суурь болж байна.",
+   "published": "2026-12-21T18:16:03Z",
+   "added": "2026-12-21T18:31:00Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
  }
 ]
