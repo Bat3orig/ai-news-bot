@@ -1,0 +1,17 @@
+{
+ "id": "2d56dfa0c99808e3",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/3fs",
+ "image": "https://opengraph.githubassets.com/1/deepseek-ai/3fs",
+ "title": "A distributed file system built for AI training and inference workloads",
+ "summary_en": "If you've ever tried to feed a distributed training job, you know the pain: your storage layer becomes the bottleneck, your dataloader spends more time shuffling than training, and you end up writing custom prefetching logic just to keep the GPUs busy. The Fire-Flyer File System (3FS) is a distribut... GitHub Repository: https://github.com/deepseek-ai/3fs",
+ "title_mn": "3FS: AI сургалт болон дүгнэлт хийх ажилд зориулсан тархсан файлын систем",
+ "summary_mn": "Орчин үеийн SSD болон RDMA сүлжээг ашиглан AI сургалтын ажлын ачааллыг даах, өндөр хурдтай дата дамжуулах боломжийг олгох тархсан файлын систем.",
+ "body_mn": "Fire-Flyer File System (3FS) нь хиймэл оюун ухааны загвар сургах (training) болон дүгнэлт гаргах (inference) ажлын ачааллыг даахад зориулагдсан өндөр хүчин чадалтай, тархсан файлын систем юм. Энэхүү систем нь олон мянган SSD диск болон зуу зуун сторэйж нодуудын сүлжээний зурвасын өргөнийг нэгтгэн, хэрэглээний програмуудад хурдан шуурхай үйлчлэх зорилготой бүтээгджээ.\n\nСистемийн архитектур нь CRAQ (Chain Replication with Apportioned Queries) протоколыг ашиглан программын кодыг төвөгтэй болгохгүйгээр өндөр түвшний тогтвортой байдлыг хангадаг. Мөн FUSE болон USRBIO (хэрэглэгчийн түвшний I/O интерфэйс) дэмждэг тул хөгжүүлэгчид шинэ сторэйж API сурах шаардлагагүйгээр өөрсдийн байгаа хэрэгслүүдийг шууд ашиглах боломжтой. Бодит кластер дээр хийсэн туршилтаар унших хурд дунджаар 0.96 TiB/s, оргил үедээ 4.67 TiB/s хүрсэн нь энэ системийн өндөр хүчин чадлыг илтгэнэ.\n\n3FS нь дата бэлтгэх, dataloader-уудын ажиллагааг хурдасгах, чекпоинт хийх болон KVCache хадгалахад маш тохиромжтой шийдэл юм. Ялангуяа том хэмжээний AI кластер ажиллуулж буй инженерүүдэд сторэйжийн гацааг арилгахад чухал үүрэг гүйцэтгэнэ.",
+ "published": "2026-12-21T01:52:23Z",
+ "added": "2026-12-21T03:01:01Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

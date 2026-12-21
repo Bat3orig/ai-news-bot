@@ -1,0 +1,17 @@
+{
+ "id": "b07ea05f814ae422",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/useagent",
+ "image": "https://opengraph.githubassets.com/1/useagenthq/useagent",
+ "title": "Give Claude Code, Codex, OpenCode and Pi a computer of their own",
+ "summary_en": "You've got Claude Code, Codex, or some other agent that's genuinely useful in your terminal — but the moment you want it to run something long, you're stuck babysitting a session on your laptop. What if the agent had its own computer instead? That's the pitch behind UseAgent, an open-source project ... GitHub Repository: https://github.com/useagenthq/useagent",
+ "title_mn": "UseAgent: AI агент бүрт тусдаа Linux компьютер олгох хэрэгсэл",
+ "summary_mn": "UseAgent нь Claude Code, Codex зэрэг агентуудад даалгавар гүйцэтгэх тусгаарлагдсан Linux орчин үүсгэж өгдөг open-source Devin алтернатив юм.",
+ "body_mn": "UseAgent нь хиймэл оюун ухааны агентуудыг локал систем дээрээ шууд ажиллуулах эрсдэлээс сэргийлж, даалгавар бүрд тусгаарлагдсан Linux компьютер гаргаж өгдөг. Хөгжүүлэгчид Claude Code, Codex, OpenCode болон Pi агентуудаа веб UI эсвэл Slack-ээр дамжуулан удирдах боломжтой.\n\nАгент бүр өөрийн гэсэн терминал, хөтөч болон repository-тэй байх ба хийж буй үйлдэл бүрээ шууд харуулах боломжтой. Энэ нь аюулгүй байдлыг хангахаас гадна агентын ажлыг хянахад илүү хялбар болгодог байна.\n\nТөсөл нь Docker Compose ашиглан сервер дээрээ өөрөө байршуулах (self-hosted) боломжийг олгодог тул эмзэг код болон credential-аа гадны сервер рүү явуулахгүйгээр ашиглах боломжтой.",
+ "published": "2026-12-21T01:54:03Z",
+ "added": "2026-12-21T03:01:01Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

@@ -1,0 +1,17 @@
+{
+ "id": "5ad394f83ccd8599",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/tern",
+ "image": "https://opengraph.githubassets.com/1/stencil-hq/tern",
+ "title": "Tern: a Rust terminal where panes survive closing the window",
+ "summary_en": "You know the feeling: you've got a dozen panes open, each one holding a shell in exactly the right directory with just the right scrollback, and then you close the window or reboot and it's all gone. Tern is a Rust-native terminal workspace that treats your panes as something worth keeping. It runs ... GitHub Repository: https://github.com/stencil-hq/tern",
+ "title_mn": "Tern: Цонх хаасан ч ажилладаг Rust терминал ажлын орчин",
+ "summary_mn": "Tern нь Electron-оос татгалзаж, Rust хэл дээр бичигдсэн бөгөөд цонх хаасан ч ажилласаар байдаг сесс демон бүхий терминал юм.",
+ "body_mn": "Tern бол Stencil-ийн үндсэн UI стек дээр суурилсан, GPU render болон текст боловсруулалтыг Rust хэл дээр өөр дээрээ хийдэг терминал юм. Гол онцлог нь сесс демон ашигладаг бөгөөд терминалын цонхыг хаасан ч pane-үүд хэвээр үлдэж, дахин нээхэд өмнөх байдалдаа орох боломжтой.\n\nУг терминал нь macOS, Linux, Windows болон гар утасны аппликейшнүүд хоорондоо нэг сессээр холбогдох боломжийг олгодог. QUIC протокол ашиглан сервер болон бусад төхөөрөмж рүү хялбар холбогдох боломжтой.\n\nElectron суурьтай терминалуудаас залхсан хөгжүүлэгчдэд зориулсан энэхүү хэрэгсэл нь хурд болон санах ойн хэрэглээгээрээ давуу талтай.",
+ "published": "2026-12-21T01:55:25Z",
+ "added": "2026-12-21T03:01:01Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

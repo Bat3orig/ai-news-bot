@@ -1,0 +1,17 @@
+{
+ "id": "5d849ea0e553b6fd",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/virtualbuddy",
+ "image": "https://opengraph.githubassets.com/1/insidegui/virtualbuddy",
+ "title": "Run macOS and Linux VMs on Apple silicon to test against betas",
+ "summary_en": "You've got a Mac with Apple silicon, and you want to know whether your app survives the next macOS release before your users find out the hard way. Installing a beta on your daily driver is a bad idea, and dual-booting is a hassle you don't need. VirtualBuddy is a free, open-source app that spins up... GitHub Repository: https://github.com/insidegui/virtualbuddy",
+ "title_mn": "VirtualBuddy: Apple silicon дээр macOS болон Linux виртуал машин ажиллуулах хэрэгсэл",
+ "summary_mn": "Apple silicon чиптэй Mac дээр macOS болон Linux виртуал машинуудыг хялбархан үүсгэж, шинэ хувилбаруудыг турших боломжийг олгох нээлттэй эх сурвалжтай апп.",
+ "body_mn": "VirtualBuddy нь Apple silicon (M цуврал) чиптэй Mac төхөөрөмжүүдэд зориулсан macOS болон Linux виртуал машинуудыг хялбархан ажиллуулах боломжийг олгодог нээлттэй эх сурвалжтай үнэгүй аппликейшн юм. Хст төхөөрөмж нь macOS 14 Sonoma буюу түүнээс дээш хувилзартай байх шаардлагатай бөгөөд зочин (guest) системээр macOS 12 Monterey болон түүнээс хойших хувилбарууд эсвэл Ubuntu, Debian, Fedora, Kali Linux зэрэг ARM64 Linux түгээлтүүдийг суулгах боломжтой.\n\nУг апп нь хөгжүүлэгчдэд зориулсан олон шинэ боломжуудыг агуулдаг бөгөөд Xcode-оос шууд виртуал машин дотор Mac апп турших, дебаг хийх боломжийг олгодог. Мөн vbctl команд мөрний хэрэгслийн тусламжтайгаар виртуал машиныг Terminal болон скриптүүдээс бүрэн удирдах боломжтой байдаг нь автоматжуулалтад маш тустай. Хавтас болон буфер (clipboard) хуваалцах, USB төхөөрөмж дамжуулах зэрэг функцүүд сайн хөгжүүлэгдсэн байна.\n\nЭнэхүү хэрэгсэл нь үндсэн системээ эрсдэлд оруулахгүйгээр macOS болон Linux-ийн шинэ бета хувилбарууд дээр аппаа турших шаардлагатай хөгжүүлэгчдэд зориулсан хамгийн тохиромжтой шийдлүүдийн нэг юм. Аппыг GitHub эсвэл Homebrew-ээр дамжуулан суулгах боломжтой.",
+ "published": "2026-12-21T01:52:41Z",
+ "added": "2026-12-21T03:01:01Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

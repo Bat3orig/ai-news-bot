@@ -1,0 +1,17 @@
+{
+ "id": "ec70e927e778c582",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/noca",
+ "image": "https://opengraph.githubassets.com/1/nvidia/noca",
+ "title": "run AI agents across multiple desktops from one terminal",
+ "summary_en": "If you've ever tried to evaluate a computer-use agent, you know the setup problem: you need an isolated machine for the agent to poke at, a way to swap models, and some record of what actually happened. Doing that once is annoying. Doing it across eight machines at once is a weekend you'll never get... GitHub Repository: https://github.com/nvidia/noca",
+ "title_mn": "NVIDIA NOCA: Олон десктоп дээр AI агент ажиллуулах туршилтын хэрэгсэл",
+ "summary_mn": "NVIDIA-аас гаргасан энэхүү хэрэгсэл нь компьютер ашиглах чадвартай AI агентуудыг тусгаарлагдсан виртуал машин болон саэндбокс орчинд параллель байдлаар удирдах боломжийг олгоно.",
+ "body_mn": "NVIDIA-аас гаргасан NOCA (NVIDIA-Labs Open Computer Agent) нь хиймэл оюун ухааны агентуудын компьютер ашиглах чадвар болон аюулгүй байдлыг судлагчдад зориулсан туршилтын хэрэгсэл юм. Энэхүү багаж нь агентад даалгавар өгөх, тусгаарлагдсан зорилтот машин дээр ажиллуулах, моделуудыг солих болон үйлдэл бүрийг хянах боломжийг олгодог.\n\nАрхитектурын хувьд уг хэрэгсэл нь Go хэлээр бичигдсэн виртуал машин удирдах CLI болон NVIDIA OpenShell саэндбокст ажилладаг Python агентаас бүрдэнэ. OpenShell нь файлын систем болон сүлжээний хандалтыг хатуу хянадаг бөгөөд агент болон зорилтот машиныг хооронд нь тусгаарласан байдаг. Хөгжүүлэгчид нэг терминалаас олон виртуал машин дээр агентуудыг зэрэгцүүлэн ажиллуулж туршилт хийх боломжтой.\n\nЭнэхүү төсөл нь AI агентуудын аюулгүй байдал, хэрэгслийн зөвшөөрөл болон итгэмжлэлийн тусгаарлалтыг судлахад чиглэгдсэн бөгөөд судлаачид болон инженерүүдэд өргөн боломжийг олгодог. Дэлгэрэнгүй мэдээлэл болон суулгах зааврыг GitHub repository болон холбогдох судалгааны материалуудаас үзэх боломжтой.",
+ "published": "2026-12-21T01:51:59Z",
+ "added": "2026-12-21T03:01:01Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
