@@ -1,1 +1,22 @@
-[]
+[
+ {
+  "kind": "article",
+  "article": {
+   "id": "10de99bbab1347b4",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "Quartz",
+   "url": "https://qz.com/anthropic-block-claude-ai-pretraining-research-122126",
+   "image": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/anthropic-claude-logo-121726-1200x630.jpg",
+   "title": "Anthropic will block Claude from helping researchers train new AI models",
+   "summary_en": "The restriction starts with the next Opus model and covers pretraining data, tokenizers, architectures and scaling",
+   "title_mn": "Anthropic дараагийн Opus загвараас Claude-ийг загвар сургалтын судалгаанд туслахыг хааж байна",
+   "summary_mn": "Anthropic дараагийн Opus загвараас эхлэн pretraining, tokenizer, архитектур болон scaling-ийн судалгаанд Claude туслахгүй болно. API хэрэглэгчид fallback сонголтыг идэвхжүүлж болно.",
+   "body_mn": "Anthropic дараагийн Opus загвараас эхлэн Claude нь pretraining судалгаа, тэр дундаа оптимайзер, scaling, tokenizer, загварын архитектур болон pretraining өгөгдлийн талаар туслахгүй болно гэдгээ зарлалаа. Компанийн co-founder Sam McCandlish блог бичлэгтээ энэ хязгаарлалт бүх хэрэглэгчид өгөгдмөл байдлаар хамаарна гэжээ.\n\nХэрэглэгч блок хийгдсэн тохиолдолд харагдах бөгөөд Anthropic-ийн аппуудад ажил өмнөх Claude хувилбар руу шилжинэ. API-д хандагч хэрэглэгчид fallback-ийг идэвхжүүлэх сонголттой. Компани LLM-ээс бусад ML ажил, мөн kernel болон ихэнх reinforcement learning ажил блоклогдохгүй гэж мэдэгдсэн.\n\nМөн компани pretraining-ийн дараагийн томоохон сургалтыг дор хаяж зургаан долоо хоногоор хойшлуулсан ба шинэ frontier загваруудыг судалгаанд ашиглахаас өмнө 14 хоногийн хугацаа барих туршилт хийж байна. McCandlish энэ арга хэмжээ олон хэрэглэгчдийг бухимдуулж байгааг хүлээн зөвшөөрсөн.\n\nХөгжүүлэгчдэд энэ нь API-ийн fallback тохиргоо болон судалгааны ажлын урсгалд шууд нөлөөлж болзошгүй тул Opus загвар гарах үед тохиргоогоо шалгах хэрэгтэй.",
+   "published": "2026-12-21T12:37:22Z",
+   "added": "2026-12-21T13:01:02Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
+ }
+]
