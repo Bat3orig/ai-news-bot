@@ -1,0 +1,17 @@
+{
+ "id": "06b6387dd3484f1c",
+ "subtopic": "gh-rust",
+ "source": "GitHub Trending Rust",
+ "source_label": "GitHub Trending Rust",
+ "url": "https://github.com/PrimeIntellect-ai/prime-agent",
+ "image": "https://opengraph.githubassets.com/80fbd51e72eb4464135b02e6ac28b703bdcc4f08c4f8d27fd94fd3bafb122dc2/PrimeIntellect-ai/prime-agent",
+ "title": "PrimeIntellect-ai/prime-agent",
+ "summary_en": "A self-improving RLM agent for coding workflows and long-running autonomous tasks. Prime Agent: A Self-Improving RLM Harness Documentation • Verifiers • PRIME-RL Prime Agent is an open-source coding and research agent for general and long-running work. It is designed around two core abstractions: The Recursive Language Model (RLM) treats context as variables ( prompt-as-a-variable ) and tools like recursive subagents as function calls ( programmatic tool /sub-agent calling ) inside a persistent REPL. The Continual Harness stores supplemental prompts, memories, skill descriptions, and…",
+ "title_mn": "prime-agent: long-running ажлын зорилготой нээлттэй кодын AI агент",
+ "summary_mn": "PrimeIntellect-ai/prime-agent нь урт хугацааны болон судалгааны ажилд зориулсан нээлттэй эхийн кодын болон судалгааны AI агент юм. Энэ нь хэрэглэгчийн чатын цонхноос хамаараагүй, тогтвортой харилцах орчин болон дахин ашиглах боломжтой ажиллагааны загвартай. MIT лицензтэй.",
+ "body_mn": "Prime Agent бол ерөнхий болон урт хугацааны ажилд зориулагдсан нээлттэй эхийн кодын болон судалгааны агент юм. Түүний гол санаа нь хоёр үндсэн хийсвэрлэлтэд суурилдаг бөгөөд тэдгээр нь чатын цонхноос хамаарахгүй, хадгалагдах ажлын контекст болон дахин ашиглах ажиллагааны загварыг хадгалах боломжийг олгодог.\n\nАгентыг нэг командын суулгагчаар суулгаж болно. Windows дээр суулгагч хамгийн сүүлийн тогтвортой Windows x64 хувилбарыг татаж, суулгахаасаа өмнө checksum-ыг шалгадаг. Агент нь тухайн директори дахь файлуудыг өөрчилж, командуудыг ажиллуулах боломжтой тул эхлээд цэвэр clone эсвэл шалгаж, буцааж сэргээх боломжтой checkpoint ашиглахыг зөвлөдөг. Анх ажиллуулахдаа /login командаар subscription эсвэл API key-ийн үйлчилгээ сонгоно.\n\nАгентын онцлог нь тогтвортой Python орчин болон харилцаа, ажлын төлөвийг хадгалах харьцангуй урт хугацааны ажилд зориулагдсан явдал юм. Судалгааны үнэлгээний ажилд онцгой чиглэсэн бөгөөд TUI болон автономоор ажиллах горимд ашиглагдана. Аюулгүй байдлын хувьд энэ нь sandbox биш тул үл итгэх код болон зааврыг гадны хязгаарлагдсан орчинд ажиллуулахыг анхааруулдаг.\n\nТөслийг ашиглах хүсэлтэй хөгжүүлэгчид GitHub Discussions-ээр асуулт, алдаа, санал гаргах боломжтой. Төсөл нь MIT лицензтэй нээлттэй эх юм.",
+ "published": "2026-12-21T07:01:12Z",
+ "added": "2026-12-21T07:01:12Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}

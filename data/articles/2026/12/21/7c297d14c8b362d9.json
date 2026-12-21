@@ -1,0 +1,17 @@
+{
+ "id": "7c297d14c8b362d9",
+ "subtopic": "gh-python",
+ "source": "GitHub Trending Python",
+ "source_label": "GitHub Trending Python",
+ "url": "https://github.com/kalil0321/reverse-api-engineer",
+ "image": "https://repository-images.githubusercontent.com/1121759870/52eb0174-31b0-4dd8-9ed2-bff1705fa959",
+ "title": "kalil0321/reverse-api-engineer",
+ "summary_en": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode. https://reverseapi.dev Reverse API Engineer Turn websites into APIs. Browse (or let an agent browse), and get a clean, typed client for the endpoints the site actually uses. Agent mode How it works You give it a website and a goal (\"fetch all Apple jobs\"). A browser visits the site, either driven by you or by an AI agent. Network traffic is captured to a HAR file. Your configured model reads the traffic and writes a working API client in Python, JavaScript, TypeScript, Go, Java, C#, PHP…",
+ "title_mn": "kalil0321/reverse-api-engineer: Вебсайтыг API болгон хувиргах хэрэгсэл",
+ "summary_mn": "Энэхүү хэрэгсэл нь вебсайтуудыг шинжилж, тухайн сайтын ашигладаг төгсгөлийн цэгүүдэд зориулсан төрөлжсөн (typed) API клиент үүсгэдэг. Claude Code, Codex, Cursor зэрэг агент хэрэгслүүдтэй хамтран ажилладаг.",
+ "body_mn": "Вебсайтуудаас мэдээлэл авахын тулд хөгжүүлэгчид DevTools нээж, cURL хуулж код бичдэг байсан үе ард хоцорчээ. Энэхүү хэрэгсэл нь веб хуудсыг автоматаар шинжилж, тухайн сайтын цаана ажиллаж буй API төгсгөлийн цэгүүдэд зориулсан цэвэр, төрөлжсөн клиент кодыг гаргаж өгдөг.\n\nAgent горим нь Playwright болон Chrome DevTools MCP серверүүдийг ашиглан ажилладаг бөгөөд ямар нэгэн нэмэлт Python пакет шаарддаггүй. Хөгжүүлэгчид Claude Code эсвэл Cursor дээр суулгаад шууд хүссэн вебсайтаа API клиент болгон хөрвүүлэх боломжтой.\n\nЭнэхүү хэрэгсэл нь веб дээрх өгөгдлийг автоматжуулах, тестлэх болон судалгаа хийх явцыг хэт хялбарчилж, цаг хэмнэх зорилготой юм.",
+ "published": "2026-12-21T07:01:12Z",
+ "added": "2026-12-21T07:01:12Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}

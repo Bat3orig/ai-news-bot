@@ -1,0 +1,17 @@
+{
+ "id": "2a7f0fddd2dac162",
+ "subtopic": "gh-rust",
+ "source": "GitHub Trending Rust",
+ "source_label": "GitHub Trending Rust",
+ "url": "https://github.com/1jehuang/jcode",
+ "image": "https://opengraph.githubassets.com/9da23ddb805e7e3f3b7ee0c202113294d9caf9f129f8b7b3cb0b21b9ce89243a/1jehuang/jcode",
+ "title": "1jehuang/jcode",
+ "summary_en": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows https://jcode.sh jcode High-performance coding agents. Run agents in parallel with one shared background process. jcode performance demonstration (1x speed) Installation # macOS & Linux curl -fsSL https://jcode.sh/install | bash Windows: Open PowerShell (not Git Bash) and run: irm https://jcode.sh/install.ps1 | iex jcode The installer picks x64 or ARM64 automatically. You can use your existing terminal. See Windows setup and troubleshooting if jcode is not found. Want to switch to prereleases…",
+ "title_mn": "1jehuang/jcode: Өндөр гүйцэтгэлтэй олон агентын код бичих хэрэгсэл",
+ "summary_mn": "Rust хэл дээр бичигдсэн өндөр гүйцэтгэлтэй код бичих агентын систем юм. Олон агентуудыг нэгдсэн суурь процесс ашиглан зэрэгцүүлэн ажиллуулж, өөр хоорондоо хамтран ажиллах боломжийг олгодог.",
+ "body_mn": "Энэхүү хэрэгсэл нь хөгжүүлэгчдэд нэг төсөл дотор олон агентыг зэрэгцүүлэн ажиллуулах боломжийг олгодог бөгөөд сервер тэдгээрийн хоорондын харилцааг автоматаар удирддаг. Жишээлбэл, агент А файлыг өөрчлөхөд агент Б-д мэдэгдэж, зөрчилдөөн үүсэхээс сэргийлэх боломжтой.\n\nClaude OAuth болон OpenAI Codex OAuth зэрэг олон төрлийн үйлчилгээг дэмждэг бөгөөд агентууд өөрсдийн код бичих орчноо өөрчилж, бинар файлаа шинэчлэн ажиллах өөрийгөө хөгжүүлэх чадвартай.\n\nRust хэл дээр оновчтой бичигдсэн тул санах ойн хэрэглээ маш бага бөгөөд олон агентын хамтын ажиллагаат хөгжүүлэлтийн урсгалд зориулагдсан болно.",
+ "published": "2026-12-21T07:01:12Z",
+ "added": "2026-12-21T07:01:12Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}
