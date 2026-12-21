@@ -1,0 +1,17 @@
+{
+ "id": "cb5d3471ecbefc80",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/small-diffs/",
+ "image": "https://images.flaviocopes.com/small-diffs/og.jpg?v=a80754df",
+ "title": "The problem with asking AI for the smallest possible change",
+ "summary_en": "I want to be able to review one decision at a time. Asking a coding agent to touch as few files as possible can make that harder.",
+ "title_mn": "AI-аас хамгийн бага өөрчлөлт хүсэх нь яагаад асуудал үүсгэдэг вэ",
+ "summary_mn": "Flavio Copes coding agent-аас хамгийн жижиг diff хүсэхийн оронд асуудлын үндэсийг засахыг зөвлөжээ. Жишээ нь зураг домэйн солих build script-ийн алдаа юм.",
+ "body_mn": "Flavio Copes өөрийн блогийн зургийн домэйныг солиход хэдэн файл өөрчлөгдөх ёстой вэ гэсэн асуулт тавьжээ. Markdown нийтлэлд /images/ замтай зургууд байдаг бөгөөд build script нь тэдгээрийг бүтэн URL болгон хөрвүүлдэг.\n\nНэг нийтлэлд буруу домэйн байхад agent нэг мөрийн засвар хийж болно. Гэвч энэ нь яагаад тэр нийтлэлд л URL хатуу бичигдсэн бэ гэдэг асуултыг үлдээдэг. Харин build script-ийг засаад тест нэмбэл яг юу эвдэрсэн нь тодорхой харагдана.\n\nЗохиогчийн санал бол agent-д \"хамгийн бага өөрчлөлт\" биш, \"энэ асуудлыг шийдээрэй, хэдэн файл ч байсан\" гэж даалгах явдал юм. Гэхдээ тусдаа цэвэрлэгээг холихгүй байхын тулд pull request-ээ жижиг байлгахыг хэвээр үлдээхийг зөвлөжээ. Энэ нь vibe coding хийгчдэд практик сургамж болно.",
+ "published": "2026-12-21T16:00:00Z",
+ "added": "2026-12-21T16:29:09Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}

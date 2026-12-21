@@ -98,5 +98,65 @@
    "ai": "claude:claude-haiku-5-5",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "452ea2744bb0dc1f",
+   "subtopic": "ai-devtools",
+   "source": "GitHub Blog",
+   "source_label": "GitHub Blog",
+   "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+   "image": "https://blog.github.com/media/blog/these-are-the-copilot-skills-github-employees-use-every-day/header.png",
+   "title": "These are the Copilot skills GitHub employees use every day",
+   "summary_en": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own.",
+   "title_mn": "GitHub-ийн ажилчид Copilot skill-үүдээ өдөр тутмын ажилдаа хэрхэн ашигладаг вэ",
+   "summary_mn": "GitHub-ийн ажилчид Copilot skill-ийг хэрхэн бүтээж, баримт шалгах, хэрэглэгчийн текстийн агуулга, видео тайлбар зэрэг ажлаа автоматжуулдаг тухай жишээ гарлаа. SKILL.md файлаар дамжуулан ажлын урсгалыг хуваалцах боломжтой.",
+   "body_mn": "GitHub нь өөрийн ажилчид Copilot skill-ийг өдөр тутмын ажилдаа хэрхэн ашигладаг талаар жишээнүүдийг нийтэлжээ. Skill гэдэг нь Copilot-д тодорхой ажлыг хэзээ, яаж хийхийг заасан SKILL.md файлтай фолдер юм.\n\nЖишээ нь GitHub Docs-ийн техникийн зохиогч Laura Coursen нэг текст хэсгийг өөрчлөхөд аль хуудсуудыг шалгах ёстойг олох skill бүтээсэн тухай юм. Тэр зөвхөн урьдчилсан бэлтгэлийг Copilot-д даалгаж, шүүлтийг өөрөө хийсээр байгаа гэдгийг онцолжээ. Мөн GitHub Legal-ийн Dan Velton AI-ийн хураангуйг эх баримттай харьцуулах skill ашигладаг бол Amanda Evans Kramer видео тайлбарыг TikTok болон Instagram Reels-ийн интерфэйсээс хол байрлуулах skill ашигладаг байна.\n\nХөгжүүлэгчдэд энэ нь skill-ийг .github/skills/ доор SKILL.md файлаар үүсгэж, багийнхаа хооронд pull request-ээр хянаж сайжруулах боломжтойг харуулж байна. Эхлээд жижиг, тодорхой ажлаас эхлэхийг зөвлөж байна.",
+   "published": "2026-12-21T16:00:00Z",
+   "added": "2026-12-21T16:29:09Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "a4c2559d0d7e69bb",
+   "subtopic": "vibe-coding",
+   "source": "Flavio Copes",
+   "source_label": "Flavio Copes",
+   "url": "https://flaviocopes.com/developing-taste/",
+   "image": "https://images.flaviocopes.com/developing-taste/og.jpg?v=06a0cf6b",
+   "title": "Can you develop good taste if AI does all the work?",
+   "summary_en": "Everyone says good taste is the most important skill for developers now. Here is how you actually build it when AI is writing the code.",
+   "title_mn": "AI код бичдэг үед програмистын мэдрэмж буюу taste-аа хэрхэн хөгжүүлэх вэ",
+   "summary_mn": "AI код бичих болсон үед програмистын гол чадвар нь сайн тэмдэглэгдсэн мэдрэмж буюу taste болж байгааг Flavio Copes тайлбарлажээ. Coding agent-тэй ажиллахдаа мэдрэмжээ хурцлах хэдэн практик зөвлөгөө өгчээ.",
+   "body_mn": "Flavio Copes AI код бичдэг болсон үед хөгжүүлэгчийн гол чадвар нь taste буюу сайн шийдлийг муунаас ялгах мэдрэмж болж байгаа гэж үзжээ. Түүний хэлснээр taste нь өмнө нь бүтээж, эвдэж, хялбарчилж, хожим харамсаж байсан туршлагаас бүрддэг.\n\nAI хурдан хувилбаруудыг харуулдаг тул мэдрэмжээ хөгжүүлэхэд тусалж чадна гэж тэр тайлбарлажээ. Гэвч AI-ийн баталсан тайлбарт хурдан итгэж, хэт амархан санал нийлдэг аюултай талтай. Тиймээс эхлээд өөрийнхөө сонголтыг бичиж, яагаад гэдгээ нэг өгүүлбэрээр тайлбарлахыг зөвлөжээ.\n\nПрактик зөвлөмжүүд нь: хоёр хувилбараас сонгож шалтгаан бичих, agent-аас огт өөр, илүү энгийн архитектур хүсэх, diff-ээ уншаад хэрэггүй helper болон нэмэлт сонголтуудыг устгах. Эдгээр нь coding agent ашиглаж байгаа хөгжүүлэгчид өнөөдөр туршиж болох энгийн алхмууд юм.",
+   "published": "2026-12-21T16:00:00Z",
+   "added": "2026-12-21T16:29:09Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "cb5d3471ecbefc80",
+   "subtopic": "vibe-coding",
+   "source": "Flavio Copes",
+   "source_label": "Flavio Copes",
+   "url": "https://flaviocopes.com/small-diffs/",
+   "image": "https://images.flaviocopes.com/small-diffs/og.jpg?v=a80754df",
+   "title": "The problem with asking AI for the smallest possible change",
+   "summary_en": "I want to be able to review one decision at a time. Asking a coding agent to touch as few files as possible can make that harder.",
+   "title_mn": "AI-аас хамгийн бага өөрчлөлт хүсэх нь яагаад асуудал үүсгэдэг вэ",
+   "summary_mn": "Flavio Copes coding agent-аас хамгийн жижиг diff хүсэхийн оронд асуудлын үндэсийг засахыг зөвлөжээ. Жишээ нь зураг домэйн солих build script-ийн алдаа юм.",
+   "body_mn": "Flavio Copes өөрийн блогийн зургийн домэйныг солиход хэдэн файл өөрчлөгдөх ёстой вэ гэсэн асуулт тавьжээ. Markdown нийтлэлд /images/ замтай зургууд байдаг бөгөөд build script нь тэдгээрийг бүтэн URL болгон хөрвүүлдэг.\n\nНэг нийтлэлд буруу домэйн байхад agent нэг мөрийн засвар хийж болно. Гэвч энэ нь яагаад тэр нийтлэлд л URL хатуу бичигдсэн бэ гэдэг асуултыг үлдээдэг. Харин build script-ийг засаад тест нэмбэл яг юу эвдэрсэн нь тодорхой харагдана.\n\nЗохиогчийн санал бол agent-д \"хамгийн бага өөрчлөлт\" биш, \"энэ асуудлыг шийдээрэй, хэдэн файл ч байсан\" гэж даалгах явдал юм. Гэхдээ тусдаа цэвэрлэгээг холихгүй байхын тулд pull request-ээ жижиг байлгахыг хэвээр үлдээхийг зөвлөжээ. Энэ нь vibe coding хийгчдэд практик сургамж болно.",
+   "published": "2026-12-21T16:00:00Z",
+   "added": "2026-12-21T16:29:09Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
  }
 ]
