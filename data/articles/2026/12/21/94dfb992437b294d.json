@@ -1,0 +1,17 @@
+{
+ "id": "94dfb992437b294d",
+ "subtopic": "ai-devtools",
+ "source": "Hacker News",
+ "source_label": "Hacker News",
+ "url": "https://commontraces.org/",
+ "image": "https://commontraces.org/static/card.png?v=5955f6bf85",
+ "title": "Upload your agent logs to accelerate open-source LLM research",
+ "summary_en": "Article URL: https://commontraces.org/ Comments URL: https://news.ycombinator.com/item?id=50996047 Points: 118 # Comments: 20",
+ "title_mn": "commontraces: кодын агентын логуудыг нээлттэй LLM судалгаанд нээлттэй хандалтаар хуваалцах төсөл",
+ "summary_mn": "commontraces нь бодит кодын агентын session-уудыг CC0 лицензээр цуглуулдаг нээлттэй эх сангийн төсөл юм. Оролцогч бүр логоо локал орчинд redact хийж, хүссэн үедээ anonymous байдлаар нийтэлнэ.",
+ "body_mn": "commontraces нь бодит кодын агентын trace-үүдийг нэгтгэдэг, хэн ч үнэгүй татаж ашиглах боломжтой нээлттэй цуглуулга юм. Хөгжүүлэгчид өөрсдийн агентын session-ийг CC0 (нийтийн эзэмшил) лицензээр хуваалцаж болно.\n\nТөслийн гол зорилго нь хаалттай AI лабораторийн бүтээгдэхүүнүүдээс цуглуулдаг олон мянган бодит session-д нээлттэй эх болон open-weight загваруудын судлаачид хандах боломжийг бүрдүүлэх юм. Одоогоор нээлттэй нийгэмлэгт ийм өгөгдөл маш бага байна.\n\nНууцлалын хувьд upload CLI нь түлхүүр болон хувийн мэдээллийг төхөөрөмж дээр нь устгана. Хэрэглэгч session бүрийг шалгаж, нийтлэхээс өмнө хасах боломжтой. Имэйл шаардахгүй, нэргүй нийтлэх сонголт бий. Төслийн код бүрэн нээлттэй.\n\nХөгжүүлэгчдэд энэ нь Claude Code, Codex зэрэг агентуудын бодит ажиллагааг судлах, өөрийн агентаа сайжруулах, open-source кодын загварыг сургахад ашиглах боломжтой нөөц болж магадгүй юм.",
+ "published": "2026-12-21T19:52:37Z",
+ "added": "2026-12-21T22:31:03Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 3
+}

@@ -478,5 +478,45 @@
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 5
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "94dfb992437b294d",
+   "subtopic": "ai-devtools",
+   "source": "Hacker News",
+   "source_label": "Hacker News",
+   "url": "https://commontraces.org/",
+   "image": "https://commontraces.org/static/card.png?v=5955f6bf85",
+   "title": "Upload your agent logs to accelerate open-source LLM research",
+   "summary_en": "Article URL: https://commontraces.org/ Comments URL: https://news.ycombinator.com/item?id=50996047 Points: 118 # Comments: 20",
+   "title_mn": "commontraces: кодын агентын логуудыг нээлттэй LLM судалгаанд нээлттэй хандалтаар хуваалцах төсөл",
+   "summary_mn": "commontraces нь бодит кодын агентын session-уудыг CC0 лицензээр цуглуулдаг нээлттэй эх сангийн төсөл юм. Оролцогч бүр логоо локал орчинд redact хийж, хүссэн үедээ anonymous байдлаар нийтэлнэ.",
+   "body_mn": "commontraces нь бодит кодын агентын trace-үүдийг нэгтгэдэг, хэн ч үнэгүй татаж ашиглах боломжтой нээлттэй цуглуулга юм. Хөгжүүлэгчид өөрсдийн агентын session-ийг CC0 (нийтийн эзэмшил) лицензээр хуваалцаж болно.\n\nТөслийн гол зорилго нь хаалттай AI лабораторийн бүтээгдэхүүнүүдээс цуглуулдаг олон мянган бодит session-д нээлттэй эх болон open-weight загваруудын судлаачид хандах боломжийг бүрдүүлэх юм. Одоогоор нээлттэй нийгэмлэгт ийм өгөгдөл маш бага байна.\n\nНууцлалын хувьд upload CLI нь түлхүүр болон хувийн мэдээллийг төхөөрөмж дээр нь устгана. Хэрэглэгч session бүрийг шалгаж, нийтлэхээс өмнө хасах боломжтой. Имэйл шаардахгүй, нэргүй нийтлэх сонголт бий. Төслийн код бүрэн нээлттэй.\n\nХөгжүүлэгчдэд энэ нь Claude Code, Codex зэрэг агентуудын бодит ажиллагааг судлах, өөрийн агентаа сайжруулах, open-source кодын загварыг сургахад ашиглах боломжтой нөөц болж магадгүй юм.",
+   "published": "2026-12-21T19:52:37Z",
+   "added": "2026-12-21T22:31:03Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "12900a1e3ba9b8f1",
+   "subtopic": "ai-devtools",
+   "source": "GitHub Changelog",
+   "source_label": "GitHub Changelog",
+   "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
+   "image": "https://blog.github.com/media/changelog/claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/header.png",
+   "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
+   "summary_en": "Claude Opus 5.6 and Claude Sonnet 5.6, Anthropic's newest Opus and Sonnet models, are now generally available in GitHub Copilot.",
+   "title_mn": "Claude Opus 5.6 болон Sonnet 5.6 загварууд GitHub Copilot-д ерөнхийдөө боломжтой боллоо",
+   "summary_mn": "Anthropic-ийн шинэ Claude Opus 5.6 болон Sonnet 5.6 загварууд GitHub Copilot-д ерөнхийдөө боломжтой боллоо. Opus 5.6 нь data retention шаарддаг бөгөөд ZDR зөвхөн эрх бүхий байгууллагад боломжтой.",
+   "body_mn": "GitHub Changelog-д мэдээлснээр Claude Opus 5.6 болон Claude Sonnet 5.6 загварууд GitHub Copilot дээр ерөнхийдөө боломжтой болсон. Opus 5.6 нь agentic кодчилол болон урт хугацааны ажлын зориулалттай, Sonnet 5.6 нь өдөр тутмын кодчилол болон agent ажилд зориулагдсан.\n\nАнхны туршилтад Opus 5.6 нь Opus 5.5-аас илүү terminal болон олон алхамт кодын даалгаврыг цөөн алхмаар шийдсэн гэж дурдсан. Sonnet 5.6 нь зарим даалгаврын хувьд Opus 5.5-аас ч илүү гүйцэтгэсэн гэжээ.\n\nЗагваруудыг usage-based billing дор провайдерын list үнээр тооцно. Opus 5.6 нь Copilot Pro+, Max, Business, Enterprise хэрэглэгчдэд, Sonnet 5.6 нь Pro-оос эхлэн бусад планд боломжтой. Opus 5.6-д data retention шаардлагатай тул байгууллагууд бодлогын тохиргоогоор идэвхжүүлэх ёстой.\n\nZero data retention эрх нь эрх бүхий enterprise хэрэглэгчдэд л олгогдоно. Хөгжүүлэгчдэд загварыг сонгох, байгууллагын админ тохиргоог шалгах шаардлагатай болно.",
+   "published": "2026-12-21T22:00:36Z",
+   "added": "2026-12-21T22:31:03Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 5
+  }
  }
 ]
