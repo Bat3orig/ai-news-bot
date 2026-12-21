@@ -1,0 +1,17 @@
+{
+ "id": "c84bb2bf62909325",
+ "subtopic": "anthropic",
+ "source": "Anthropic (Google News)",
+ "source_label": "Anthropic Alignment Blog",
+ "url": "https://alignment.anthropic.com/training/interventions/",
+ "image": "https://alignment.anthropic.com/training/interventions/card.png",
+ "title": "Anthropic’s alignment training interventions",
+ "summary_en": "We describe the main alignment interventions we use in Claude’s training. Together, these interventions improve many of the alignment properties we measure, though we expect our approach to continue to change as we learn more about how well our interventions work. Alongside this report, we’re publishing details on how we evaluate the effectiveness of these interventions.",
+ "title_mn": "Anthropic Claude-ийн alignment сургалтын гол арга хэрэгслүүдийг нээлттэй тайлбарлав",
+ "summary_mn": "Anthropic Claude загварын alignment сургалтын үндсэн гурван шатыг, түүний дотор pretraining шүүлт, SFT болон RL-ийг тайлбарлав. Тэд мөн үр дүнгээ хэмжих арга барилаа хамт нийтэлжээ.",
+ "body_mn": "Anthropic өөрсдийн Claude загварын alignment сургалтын одоогийн арга барилын товч тайлбарыг нийтэллээ. Сургалт нь гурван үндсэн шаттай: эхлээд их хэмжээний өгөгдөл дээр pretraining хийж, дараа нь Claude-ийн өмнөх загваруудын харилцан яриа болон зан төлөвийг тодорхойлох баримт бичгүүд дээр supervised fine-tuning (SFT) хийдэг. Эцэст нь олон төрлийн орчин дээр reinforcement learning (RL) явуулдаг.\n\nRL хоёр фазтай. Эхний фаз нь урт бөгөөд загварын чадварыг сайжруулахад чиглэдэг. Хоёр дахь фаз нь богино бөгөөд зан төлөв болон хэрэглэгчтэй харилцах арга барилд төвлөрдөг. Компани эдгээр арга хэмжээг бүх гурван шатанд хэрэглэдэг гэжээ.\n\nПретрэйн өгөгдлөөс буруу зан төлөвт хүргэж болох хэсгүүдийг шүүж авдаг. Гэвч тайланд дурдсанаар шүүлт нь асуудлыг бүрэн арилгадаггүй. Хөгжүүлэгчдэд энэ нь агентын хэрэгслийн дуудлагад аюулгүй байдлын асуудал гарч болзошгүйг сануулж байна.",
+ "published": "2026-12-21T17:57:35Z",
+ "added": "2026-12-21T21:30:56Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}
