@@ -1,0 +1,17 @@
+{
+ "id": "01faa4d798cbe1d0",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/botid-checks-now-include-reason-categories",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/182sXYlSRf0W8bXrvlKVSW/58e2600041c1717473979cebb0cd9f86/bot_id_checks_og.png",
+ "title": "BotID checks now include reason categories",
+ "summary_en": "Vercel BotID now returns reason categories to help you investigate suspected bot traffic and troubleshoot unexpected blocks. Categories include ChallengeFailed , AutomationDetected , and VerifiedBot . Reason categories are available on Priority projects . You can access reason categories in: SDK: Read classificationCategory from the checkBotId() response. Logs: Open a CDN request in Logs to see its BotID checks, results, and reason categories. Firewall dashboard: Expand a BotID result in Bot Management or Traffic to see its reason categories. Observability query builder: Group and filter…",
+ "title_mn": "Vercel BotID шалгалт шалтгааны ангиллуудтай боллоо",
+ "summary_mn": "Vercel BotID нь ботын урсгалыг шинжлэхэд туслах зорилгоор ChallengeFailed, AutomationDetected, VerifiedBot зэрэг шалтгааны ангиллуудыг буцаадаг боллоо.",
+ "body_mn": "Vercel platform нь BotID системдээ шинэчлэл хийж, сэжигтэй ботын урсгал болон хүсээгүй хаалтыг шалгахад туслах шалтгааны ангиллуудыг нэмжээ. Үүнд ChallengeFailed, AutomationDetected, VerifiedBot зэрэг категориуд багтаж байгаа бөгөөд Priority төслүүдэд ашиглах боломжтой байна.\n\nХөгжүүлэгчид checkBotId() хариунаас classificationCategory утгыг унших боломжтой ба botid@1.5.17 болон түүнээс дээш хувилбар руу шинэчлэх шаардлагатай. Мөн Logs, Firewall хяналтын самбар болон Observability ашиглан Эдгээр шалтгааны ангиллаар хүсэлтүүдийг шүүж, бүлэглэн харах боломжтой болсон юм.\n\nЭнэхүү шинэчлэлт нь аппликейшны аюулгүй байдлыг хангах, серверийн урсгалыг нарийвчлан хянах болон хүсэлт яагаад хаагдсаныг илүү хурдан олж тогтооход хөгжүүлэгчдэд чухал тус болно.",
+ "published": "2026-12-21T07:00:00Z",
+ "added": "2026-12-21T11:31:01Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

@@ -1,0 +1,17 @@
+{
+ "id": "78521a6f1d8e5d40",
+ "subtopic": "css-web",
+ "source": "Hacker News",
+ "source_label": "Hacker News",
+ "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+ "image": "",
+ "title": "Working on Servo and improving the web platform for everyone",
+ "summary_en": "Article URL: https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/ Comments URL: https://news.ycombinator.com/item?id=50988234 Points: 106 # Comments: 16",
+ "title_mn": "Servo болон HTML стандарт дахь focus() үйлдлийн оновчлол",
+ "summary_mn": "Servo төслийнхөн Speedometer бенчмаркийг сайжруулах явцдаа фокус алдсан элементийн асуудлыг илрүүлж, HTML стандартыг шинэчиллээ.",
+ "body_mn": "Igalia багийнхан Servo хөдөлгүүрийн гүйцэтгэлийг сайжруулах явцдаа focus() методын ажиллагааг судалж, HTML стандарт өөрөө өөрчлөлт оруулах чухал алхам хийжээ. TodoMVC-jQuery suite дээр хийсэн шинжилгээгээр фокус аль хэдийн авсан элемент дээр дахин focus() дуудахад Servo бүтэн layout хийж байсныг олж тогтоожээ.\n\nБусад хэвлэгч хөдөлгүүрүүд аль хэдийн ийм тохиолдолд нэмэлт ажил хийхгүйгээр алгасдаг байсан бөгөөд Servo стандартыг ягштал дагаж байснаас болж удааширч байв. Үүний үр дүнд тэд Servo кодыг засахаас гадна бусад хөдөлгүүрүүдийн бодит байдалд нийцүүлэн HTML стандартыг шинэчилж, WPT тестүүдийг нэмсэн байна.\n\nЭнэхүү өөрчлөлт нь Speedometer бенчмаркийн TodoMVC-jQuery хэсгийн хугацааг 54 хувиар бууруулж, нийт оноог 3.4 хувиар өсгөжээ. Энэ нь вэб платформ болон хөдөлгүүрүүдийн хоорондын уялдааг сайжруулахад чухал хувь нэмэр оруулж байна.",
+ "published": "2026-12-21T09:47:28Z",
+ "added": "2026-12-21T11:31:01Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
