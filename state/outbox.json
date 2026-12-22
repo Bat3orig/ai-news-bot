@@ -2,206 +2,6 @@
  {
   "kind": "article",
   "article": {
-   "id": "10de99bbab1347b4",
-   "subtopic": "anthropic",
-   "source": "Anthropic (Google News)",
-   "source_label": "Quartz",
-   "url": "https://qz.com/anthropic-block-claude-ai-pretraining-research-122126",
-   "image": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/anthropic-claude-logo-121726-1200x630.jpg",
-   "title": "Anthropic will block Claude from helping researchers train new AI models",
-   "summary_en": "The restriction starts with the next Opus model and covers pretraining data, tokenizers, architectures and scaling",
-   "title_mn": "Anthropic дараагийн Opus загвараас Claude-ийг загвар сургалтын судалгаанд туслахыг хааж байна",
-   "summary_mn": "Anthropic дараагийн Opus загвараас эхлэн pretraining, tokenizer, архитектур болон scaling-ийн судалгаанд Claude туслахгүй болно. API хэрэглэгчид fallback сонголтыг идэвхжүүлж болно.",
-   "body_mn": "Anthropic дараагийн Opus загвараас эхлэн Claude нь pretraining судалгаа, тэр дундаа оптимайзер, scaling, tokenizer, загварын архитектур болон pretraining өгөгдлийн талаар туслахгүй болно гэдгээ зарлалаа. Компанийн co-founder Sam McCandlish блог бичлэгтээ энэ хязгаарлалт бүх хэрэглэгчид өгөгдмөл байдлаар хамаарна гэжээ.\n\nХэрэглэгч блок хийгдсэн тохиолдолд харагдах бөгөөд Anthropic-ийн аппуудад ажил өмнөх Claude хувилбар руу шилжинэ. API-д хандагч хэрэглэгчид fallback-ийг идэвхжүүлэх сонголттой. Компани LLM-ээс бусад ML ажил, мөн kernel болон ихэнх reinforcement learning ажил блоклогдохгүй гэж мэдэгдсэн.\n\nМөн компани pretraining-ийн дараагийн томоохон сургалтыг дор хаяж зургаан долоо хоногоор хойшлуулсан ба шинэ frontier загваруудыг судалгаанд ашиглахаас өмнө 14 хоногийн хугацаа барих туршилт хийж байна. McCandlish энэ арга хэмжээ олон хэрэглэгчдийг бухимдуулж байгааг хүлээн зөвшөөрсөн.\n\nХөгжүүлэгчдэд энэ нь API-ийн fallback тохиргоо болон судалгааны ажлын урсгалд шууд нөлөөлж болзошгүй тул Opus загвар гарах үед тохиргоогоо шалгах хэрэгтэй.",
-   "published": "2026-12-21T12:37:22Z",
-   "added": "2026-12-21T13:01:02Z",
-   "ai": "claude:claude-haiku-5-5",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "7686e777aa8296aa",
-   "subtopic": "openai",
-   "source": "OpenAI News",
-   "source_label": "OpenAI News",
-   "url": "https://openai.com/index/next-generation-game-development",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/5gUYmbRL63L1rg0yTMaaS3/8e0c41df6661f49aa6bf3475dbbc2595/f39aa83f7f4f43e29e9637ef10bdc9fe.png?w=1600&h=900&fit=fill",
-   "title": "The next generation of game development",
-   "summary_en": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
-   "title_mn": "OpenAI GPT-Ada загвараар 3D тоглоом болон кино ертөнцийг хоёр долоо хоногт бүтээжээ",
-   "summary_mn": "OpenAI нь Voyager хөтөлбөрөөр сонгогдсон компаниудад GPT-Ada загварыг урьдчилан нээж байгаагаа мэдэгдлээ. Загвар нь засварлах боломжтой 3D ертөнц, дүрийн хөдөлгөөн, гэрлийн удирдлагыг бүтээх чадвартай. Компани CRITTERZ киноноос сэдэвлэсэн тоглоом болон Unreal Engine дээрх туршилтын тоглоомыг хоёр долоо хоногт бүтээжээ.",
-   "body_mn": "OpenAI шинэ GPT-Ada загварыг ашиглан тоглоом болон анимейшн студийн ажлыг хурдасгах боломжийг харуулжээ. Загвар нь бодит видео болон дүрслэлийн материалаас дүрийн геометр, текстур, хөдөлгөөнийг ойлгож, 3D дүрийг автоматаар бүтээж чаддаг гэж компани мэдэгдсэн.\n\nCompany-ийн жишээнд Native Foreign болон Amersia студиудын CRITTERZ киноны арлыг Unreal Engine дээр сэргээн бүтээж, Skye нэртэй дүрийг кинонд харагдаагүй нөхцөлд хөдөлгөх боломжтойгоор хийжээ. Мөн OpenAI-ийн дотоод баг дор хаяж хэдэн арван прототип туршиж, олон зуун объектыг эвдэх боломжтой ертөнц бүтээжээ. Artist-ууд Codex ашиглан Character Studio хэмээх тусгай хэрэгсэл хийж, нүүр хувирлыг тусад нь удирдах боломжтой болгожээ.\n\nХөгжүүлэгчдэд энэ нь бүтээлч туршилтын хурдыг нэмэгдүүлэх боломж боловч GPT-Ada одоогоор зөвхөн сонгогдсон түншүүдэд нээлттэй. Нийтэд гарах хувилбар, үнэ, API-ийн талаар мэдээлэл байхгүй тул одоогоор шууд ашиглах боломж хязгаарлагдмал юм.",
-   "published": "2026-12-21T05:44:00Z",
-   "added": "2026-12-21T14:30:57Z",
-   "ai": "claude:claude-haiku-5-5",
-   "score": 3
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "7f3fc4851aaf562e",
-   "subtopic": "anthropic",
-   "source": "Anthropic (Google News)",
-   "source_label": "WinBuzzer",
-   "url": "https://winbuzzer.com/2026/12/21/bun-1-5-adds-an-experimental-javascript-compiler-for-faster-startup-xcxwbn/",
-   "image": "https://winbuzzer.com/wp-content/uploads/2026/12/Bun-1.5-Claude-Code-Performance-Increase.webp",
-   "title": "Anthropic Owned Bun 1.5 Adds JavaScript Compiler, Boosting Claude Code Performance",
-   "summary_en": "Bun 1.5’s experimental compiler turns JavaScript and TypeScript into machine code before apps run, cutting startup time of Claude Code.",
-   "title_mn": "Bun 1.5 JavaScript-ийг машины код болгон урьдчилан хөрвүүлэх туршилтын компилятор нэмлээ",
-   "summary_mn": "Bun 1.5 нь JavaScript болон TypeScript кодыг ажиллахаас өмнө машины код болгон хөрвүүлэх туршилтын AOT компилятортой гарлаа. Bun-ийн туршилтаар Fastify серверийн эхлэх хугацаа 103 мс-ээс 22 мс болж буурчээ. Энэ нь CLI хэрэгсэл болон AI агентуудын давтан дуудалтад ач холбогдолтой.",
-   "body_mn": "Bun 1.5 нь туршилтын ahead-of-time (AOT) компилятортой анхны тогтвортой хувилбар болж гарсан. Шинэ bun compile командаар кодыг npm-ийн багцуудтай хамт машины командад хөрвүүлж, ажиллуулах үед JIT хөрвүүлэгч шаардлагагүй болдог.\n\nBun-ийн тестээр Fastify серверийн эхлэх хугацаа 103 миллисекундээс 22 миллисекунд болж буурсан байна. Prettier формат хийх ажлын CPU хугацаа JIT-ээр 434 миллисекунд, Node.js-ээр 359 миллисекунд байхад AOT-ээр 56 миллисекунд байв. Санах ойн хэрэглээ Fastify дээр 88 MiB-ээс 51 MiB болж буурчээ.\n\nГэхдээ урт хугацаанд ажилладаг серверт AOT хувилбар JIT-ээс бага хүсэлт боловсруулдаг. Bun-ийн хэмжилтээр Fastify дээр 20%, Express дээр 11% бага RPS гарсан. Тиймээс эхлэх хугацаа чухал CLI хэрэгсэл, serverless төрлийн ажлуудад илүү тохиромжтой.\n\nCiti-ийн инженер Albert Gao Hono аппликейшнээ туршихад AOT нь Bun-ийн bytecode кэшээс гурав дахин хурдан бэлэн болсон гэж мэдээлжээ. Энэ нь AI агент ижил хэрэгслийг олон удаа дуудах хэрэглээнд ашигтай байж болно.\n\nБун 1.5-ийн мэдээлэл нь гүйцэтгэлийн сайжруулалтыг хэмжих, build pipeline-аа шинэчлэхийг бодож буй хөгжүүлэгчдэд хэрэгтэй. Хэрэглэхээсээ өмнө туршилтын шинж чанартай болохыг анхаараарай.\n\nЭнэ мэдээ нь Anthropic-ийн Bun-тэй холбоотой мэдээллийн хүрээнд ч авч үзэх боломжтой.",
-   "published": "2026-12-21T14:23:41Z",
-   "added": "2026-12-21T14:30:57Z",
-   "ai": "claude:claude-haiku-5-5",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "a30644dbe260dafd",
-   "subtopic": "openai",
-   "source": "Hacker News",
-   "source_label": "Hacker News",
-   "url": "https://openai.com/index/voyager/",
-   "image": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png",
-   "title": "OpenAI Voyager announced",
-   "summary_en": "Article URL: https://openai.com/index/voyager/ Comments URL: https://news.ycombinator.com/item?id=50990681 Points: 133 # Comments: 90",
-   "title_mn": "OpenAI Voyager хөтөлбөрийг зарлаж, GPT-Ada загварыг эхний нь болгон нээлээ",
-   "summary_mn": "OpenAI компани компани болон судалгааны байгууллагуудад хамгийн шинэ AI чадваруудад хандах боломж олгох Voyager хөтөлбөрийг зарлав. Хөтөлбөрийн анхны загвар нь GPT-Ada бөгөөд программ хангамжийн оновчлол, чип загвар хийх зэрэг нарийн инженерчлэлийн ажилд ашиглагдаж байна.",
-   "body_mn": "OpenAI шинэ Voyager хөтөлбөрөө зарлаа. Энэ хөтөлбөр нь түнших байгууллагуудад AI-ийн хамгийн дээд түвшний шинэ чадваруудад эрт хандах боломж олгож, хамтран шинэ чадвар хөгжүүлэх зорилготой. OpenAI энэ хөтөлбөрөөр дамжуулан бүх хэрэглэгчдэд загваруудаа хурдан, аюулгүй гаргах туршлагаа хуваалцана гэж мэдэгдлээ.\n\nХөтөлбөрийн анхны загвар GPT-Ada бөгөөд OpenAI дотооддоо аль хэдийн ашиглаж байна. Компанийн мэдээлснээр энэ загвар аль хэдийн оновчтой болсон програм хангамжийг илүү сайжруулж, нэг инженер хоёр хоногийн дотор JavaScript engine бүтээж, одоо дотооддоо ашиглаж, үйлдвэрлэлд бэлтгэж байна. Түншлэгчдийн жишээнд PCB зохион байгуулалт, чиглүүлэлтийг хурдан хийж, олон удаагийн симуляци хийх боломж нээгдсэн гэж дурдсан байна.\n\nЭнэ нь хөгжүүлэгчдэд чухал, учир нь нэг загвар том программ хангамжийг бүтээх, кодыг оновчлох, нарийн техникийн асуудлыг шийдэх чадвараа харуулж байна. Гэхдээ мэдээнд GPT-Ada-ийн үнэ, API-ийн нэвтрэх нөхцөл, ерөнхий хэрэглэгчдэд нээгдэх хугацааг тодорхой дурдаагүй байна. Хөгжүүлэгчид Voyager-ийн дараагийн мэдээллийг хянаж байх нь зүйтэй.",
-   "published": "2026-12-21T13:58:01Z",
-   "added": "2026-12-21T15:01:05Z",
-   "ai": "claude:claude-haiku-5-5",
-   "score": 5
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "6bb05a02ab70ee60",
-   "subtopic": "ai-devtools",
-   "source": "GitHub Changelog",
-   "source_label": "GitHub Changelog",
-   "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/",
-   "image": "https://blog.github.com/media/changelog/gpt-ada-is-now-in-private-preview-for-github-copilot/social.png",
-   "title": "GPT-Ada is now in private preview for GitHub Copilot",
-   "summary_en": "OpenAI's GPT-Ada is now available in private preview for GitHub Copilot for a limited group of customers.",
-   "title_mn": "GPT-Ada загвар GitHub Copilot дээр private preview хэлбэрээр нээгдлээ",
-   "summary_mn": "GitHub Copilot-д OpenAI-ийн GPT-Ada загвар private preview хэлбэрээр орлоо. Энэ загвар нь урт хугацаатай, нарийн төвөгтэй код бичих ажилд зориулагдсан бөгөөд сонгодог аргууд хэрэгцээгүй болох үед санал болгож болно.",
-   "body_mn": "GitHub Copilot-д OpenAI-ийн GPT-Ada загвар хязгаарлагдмал бүлэг хэрэглэгчдэд private preview хэлбэрээр нээгдлээ. Copilot Business болон Enterprise хэрэглэгчдийн сонгосон бүлэгт энэ боломж олгогдоно. Хэрэглэгчид model picker-ээс GPT-Ada-г сонгож ашиглах боломжтой.\n\nGitHub-ийн мэдээлснээр GPT-Ada нь урт хугацаанд үргэлжлэх, нарийн төвөгтэй кодын ажилд зориулагдсан. Олон codebase дээрх алдааг мөрдөх, янз бүрийн засварыг харьцуулах, олон agent-ийг зохицуулах чадвартай гэж тодорхойлсон байна. Загвар бие даан ажиллаж, туршилт бүрийн үр дүнг ашиглан дараагийн алхмаа сонгох боломжтой.\n\nАдминистраторууд Copilot-ийн тохиргоонд model policy-гаар хэрэглэгчдийн хандалтыг удирдах боломжтой. Сонирхсон байгууллага GitHub account team-тэйгээ холбогдох шаардлагатай бөгөөд хүсэлтийг ашиглах тохиолдол болон багтаамжаар нь хянана. Хөгжүүлэгчдэд энэ нь ирээдүйн Copilot загваруудын хэрэглээг өөрчлөх магадлалтай тул анхаарах хэрэгтэй.",
-   "published": "2026-12-21T14:43:59Z",
-   "added": "2026-12-21T15:01:05Z",
-   "ai": "claude:claude-haiku-5-5",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "452ea2744bb0dc1f",
-   "subtopic": "ai-devtools",
-   "source": "GitHub Blog",
-   "source_label": "GitHub Blog",
-   "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
-   "image": "https://blog.github.com/media/blog/these-are-the-copilot-skills-github-employees-use-every-day/header.png",
-   "title": "These are the Copilot skills GitHub employees use every day",
-   "summary_en": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own.",
-   "title_mn": "GitHub-ийн ажилчид Copilot skill-үүдээ өдөр тутмын ажилдаа хэрхэн ашигладаг вэ",
-   "summary_mn": "GitHub-ийн ажилчид Copilot skill-ийг хэрхэн бүтээж, баримт шалгах, хэрэглэгчийн текстийн агуулга, видео тайлбар зэрэг ажлаа автоматжуулдаг тухай жишээ гарлаа. SKILL.md файлаар дамжуулан ажлын урсгалыг хуваалцах боломжтой.",
-   "body_mn": "GitHub нь өөрийн ажилчид Copilot skill-ийг өдөр тутмын ажилдаа хэрхэн ашигладаг талаар жишээнүүдийг нийтэлжээ. Skill гэдэг нь Copilot-д тодорхой ажлыг хэзээ, яаж хийхийг заасан SKILL.md файлтай фолдер юм.\n\nЖишээ нь GitHub Docs-ийн техникийн зохиогч Laura Coursen нэг текст хэсгийг өөрчлөхөд аль хуудсуудыг шалгах ёстойг олох skill бүтээсэн тухай юм. Тэр зөвхөн урьдчилсан бэлтгэлийг Copilot-д даалгаж, шүүлтийг өөрөө хийсээр байгаа гэдгийг онцолжээ. Мөн GitHub Legal-ийн Dan Velton AI-ийн хураангуйг эх баримттай харьцуулах skill ашигладаг бол Amanda Evans Kramer видео тайлбарыг TikTok болон Instagram Reels-ийн интерфэйсээс хол байрлуулах skill ашигладаг байна.\n\nХөгжүүлэгчдэд энэ нь skill-ийг .github/skills/ доор SKILL.md файлаар үүсгэж, багийнхаа хооронд pull request-ээр хянаж сайжруулах боломжтойг харуулж байна. Эхлээд жижиг, тодорхой ажлаас эхлэхийг зөвлөж байна.",
-   "published": "2026-12-21T16:00:00Z",
-   "added": "2026-12-21T16:29:09Z",
-   "ai": "claude:claude-haiku-5-5",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "a4c2559d0d7e69bb",
-   "subtopic": "vibe-coding",
-   "source": "Flavio Copes",
-   "source_label": "Flavio Copes",
-   "url": "https://flaviocopes.com/developing-taste/",
-   "image": "https://images.flaviocopes.com/developing-taste/og.jpg?v=06a0cf6b",
-   "title": "Can you develop good taste if AI does all the work?",
-   "summary_en": "Everyone says good taste is the most important skill for developers now. Here is how you actually build it when AI is writing the code.",
-   "title_mn": "AI код бичдэг үед програмистын мэдрэмж буюу taste-аа хэрхэн хөгжүүлэх вэ",
-   "summary_mn": "AI код бичих болсон үед програмистын гол чадвар нь сайн тэмдэглэгдсэн мэдрэмж буюу taste болж байгааг Flavio Copes тайлбарлажээ. Coding agent-тэй ажиллахдаа мэдрэмжээ хурцлах хэдэн практик зөвлөгөө өгчээ.",
-   "body_mn": "Flavio Copes AI код бичдэг болсон үед хөгжүүлэгчийн гол чадвар нь taste буюу сайн шийдлийг муунаас ялгах мэдрэмж болж байгаа гэж үзжээ. Түүний хэлснээр taste нь өмнө нь бүтээж, эвдэж, хялбарчилж, хожим харамсаж байсан туршлагаас бүрддэг.\n\nAI хурдан хувилбаруудыг харуулдаг тул мэдрэмжээ хөгжүүлэхэд тусалж чадна гэж тэр тайлбарлажээ. Гэвч AI-ийн баталсан тайлбарт хурдан итгэж, хэт амархан санал нийлдэг аюултай талтай. Тиймээс эхлээд өөрийнхөө сонголтыг бичиж, яагаад гэдгээ нэг өгүүлбэрээр тайлбарлахыг зөвлөжээ.\n\nПрактик зөвлөмжүүд нь: хоёр хувилбараас сонгож шалтгаан бичих, agent-аас огт өөр, илүү энгийн архитектур хүсэх, diff-ээ уншаад хэрэггүй helper болон нэмэлт сонголтуудыг устгах. Эдгээр нь coding agent ашиглаж байгаа хөгжүүлэгчид өнөөдөр туршиж болох энгийн алхмууд юм.",
-   "published": "2026-12-21T16:00:00Z",
-   "added": "2026-12-21T16:29:09Z",
-   "ai": "claude:claude-haiku-5-5",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "cb5d3471ecbefc80",
-   "subtopic": "vibe-coding",
-   "source": "Flavio Copes",
-   "source_label": "Flavio Copes",
-   "url": "https://flaviocopes.com/small-diffs/",
-   "image": "https://images.flaviocopes.com/small-diffs/og.jpg?v=a80754df",
-   "title": "The problem with asking AI for the smallest possible change",
-   "summary_en": "I want to be able to review one decision at a time. Asking a coding agent to touch as few files as possible can make that harder.",
-   "title_mn": "AI-аас хамгийн бага өөрчлөлт хүсэх нь яагаад асуудал үүсгэдэг вэ",
-   "summary_mn": "Flavio Copes coding agent-аас хамгийн жижиг diff хүсэхийн оронд асуудлын үндэсийг засахыг зөвлөжээ. Жишээ нь зураг домэйн солих build script-ийн алдаа юм.",
-   "body_mn": "Flavio Copes өөрийн блогийн зургийн домэйныг солиход хэдэн файл өөрчлөгдөх ёстой вэ гэсэн асуулт тавьжээ. Markdown нийтлэлд /images/ замтай зургууд байдаг бөгөөд build script нь тэдгээрийг бүтэн URL болгон хөрвүүлдэг.\n\nНэг нийтлэлд буруу домэйн байхад agent нэг мөрийн засвар хийж болно. Гэвч энэ нь яагаад тэр нийтлэлд л URL хатуу бичигдсэн бэ гэдэг асуултыг үлдээдэг. Харин build script-ийг засаад тест нэмбэл яг юу эвдэрсэн нь тодорхой харагдана.\n\nЗохиогчийн санал бол agent-д \"хамгийн бага өөрчлөлт\" биш, \"энэ асуудлыг шийдээрэй, хэдэн файл ч байсан\" гэж даалгах явдал юм. Гэхдээ тусдаа цэвэрлэгээг холихгүй байхын тулд pull request-ээ жижиг байлгахыг хэвээр үлдээхийг зөвлөжээ. Энэ нь vibe coding хийгчдэд практик сургамж болно.",
-   "published": "2026-12-21T16:00:00Z",
-   "added": "2026-12-21T16:29:09Z",
-   "ai": "claude:claude-haiku-5-5",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "88f30f6c0e1583bb",
-   "subtopic": "anthropic",
-   "source": "Anthropic (Google News)",
-   "source_label": "Anthropic",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DUUp6UUxRWFQwX0x3SGhuZ2VKZTFQUHRQZUhIeUIwcUR5aDI1V1drM2VGSWtmeHZkdFlDc2EtU2tGcHBJekkyTkRXdlhRMF9RY1N1dWJ1X0NaNGtPYmhj?oc=5",
-   "image": "",
-   "title": "Sharing our current approach to aligning Claude",
-   "summary_en": "",
-   "title_mn": "Anthropic Claude загварын аюулгүй байдлын талаар мэдээллээ",
-   "summary_mn": "Anthropic компани Claude загварыг төлөвшүүлэх, зөв чиглэлд оруулах өөрсдийн одоогийн арга барилаа олон нийттэй хуваалцлаа.",
-   "body_mn": "Anthropic компани Claude загварынхаа аюулгүй байдал, хиймэл оюун ухааныг хүн төрөлхтний үнэт зүйлтэй нийцүүлэх буюу алаймент (alignment) чиглэлээр баримталж буй өнөөгийн бодлого, арга барилаа албан ёсоор танилцууллаа. Энэхүү мэдээлэл нь хөгжүүлэгчид болон судлаачдад тус компанийн загваруудын цаад логик, хязгаарлалтыг ойлгоход чухал ач холбогдолтой юм. Компани цаашид загварынхаа аюулгүй байдлыг сайжруулахын зэрэгцээ хэрэглэгчдэд илүү ойлгомжтой байхыг зорьж байна.",
-   "published": "2026-12-21T17:54:12Z",
-   "added": "2026-12-21T18:01:03Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "1904f8bba1d14b26",
-   "subtopic": "gemini",
-   "source": "Google Developers Blog",
-   "source_label": "Google Developers Blog",
-   "url": "https://developers.googleblog.com/using-decision-models-with-a2ui/",
-   "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/01-banner_1.2e16d0ba.fill-1200x600.png",
-   "title": "Using decision models with A2UI",
-   "summary_en": "A2UI is an open protocol that lets an AI agent show a user interface instead of only text. The agent...",
-   "title_mn": "Google A2UI протоold шийдвэр гаргах загваруудыг дэмждэг боллоо",
-   "summary_mn": "Google компани A2UI Agent SDK-д зориулсан шийдвэр гаргах загварын өргөтгөлийг гаргажээ. Энэ нь хэрэглэгчийн интерфейсийн сонголтуудыг шийдвэр гаргах загварт даатгаснаар UI-г илүү хурдан бөгөөд хэмнэлттэй болгож байна.",
-   "body_mn": "Google компани хиймэл оюуны агент болон хэрэглэгчийн интерфейсийг холбодог A2UI протоколд зориулсан a2ui-agent-experimental багцыг PyPI санхүүжилтэд нэмлээ. Энэхүү шинэ өргөтгөл нь агент интерфэйс зурах үед гардаг бүх сонголт, бүрэлдэхүүн хэсгүүдийн шийдвэрийг LLM-ээс салгаж, тусгай шийдвэр гаргах загварт шилжүүлдэг байна.\n\nУламжлалт аргаар LLM нь дэлгэцийн зохион байгуулалт болон хэсгүүдийг нэг бүрчлэн гаргахдаа олон тооны token ашиглаж удаашруулдаг байсан бол шинэ аргаар параллель байдлаар асуултуудад хариулж, дэлгэцийг илүү хурдан ачаалах боломжийг олгож байна. Тухайлбал, Gemini Decision 2 загвар нь 262k хүртэлх token хүлээн авч, зураг, видео болон бусад өгөгдлийг боловсруулах чадвартай тул том хэмжээний каталоги бүхий системүүдэд илүү тохиромжтой аж.\n\nЭнэхүү шинэчлэлт нь хөгжүүлэгчдэд LLM-ийн ачааллыг бууруулах, UI үүсгэх процессыг илүү хурдан бөгөөд урьдчилан таамаглахуйц болгох боломжийг олгож байгаагаараа чухал ач холбогдолтой юм. Хөгжүүлэгчид одоо байгаа каталог болон LLM-ээ ашигласан хэвээр энэхүү өргөтгөлийг нэгтгэх боломжтой.",
-   "published": "2026-12-21T18:31:00Z",
-   "added": "2026-12-21T18:31:00Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
    "id": "a9854fca037869a6",
    "subtopic": "vercel-cloud",
    "source": "Vercel",
@@ -597,6 +397,26 @@
    "added": "2026-12-21T23:30:52Z",
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "c4be88a329f7690a",
+   "subtopic": "vibe-coding",
+   "source": "Simon Willison",
+   "source_label": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+   "image": "https://static.simonwillison.net/static/2026/alex-pelican.jpeg",
+   "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+   "summary_en": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period. The release is overshadowed by Anthropic's recent announcement of new restrictions on how their models can be used, best expressed in this tweet by Anthropic co-founder Sam McCandlish: Starting with our next Opus model, we’ll block research on LLM…",
+   "title_mn": "Claude Sonnet 5.6 болон Opus 5.6 гарлаа: Шинэ боломжууд ба туршилт",
+   "summary_mn": "Anthropic компани Claude Sonnet 5.6 болон Opus 5.6 загваруудыг гаргаж, хэрэглэгчдэд 2 дахин их лимит болон баярын урамшуулал олголоо. Шинэ загварууд илүү сайжирсан бүтээлч боломж, физикийн тооцоолол бүхий prompt гүйцэтгэх чадвартай болжээ. Гэвч AI загвараар өөрийгөө сайжруулах судалгааг хориглосон шинэ бодлого хөгжүүлэгчдийн дунд эсэргүүцэлтэй тулгараад байна.",
+   "body_mn": "Anthropic компани Христийн Мэндэлсний Баярын өмнөхөн Claude Sonnet 5.6 болон Claude Opus 5.6 шинэ загваруудаа танилцууллаа. Эдгээр загварууд нь өмнөх хувилбартаа яг ижил үнэтэй боловч хэрэглээний лимитийг 2 дахин нэмэгдүүлж, захиалагчдад баярын хугацаанд үнэгүй эрх олгожээ. Шинэ хувилбарууд нь маш нарийн төвөгтэй prompt болон физикийн тооцоолол шаардсан хөдөлгөөнт анимац хийх зэрэг бүтээлч ажилд илүү өндөр түвшинд ажиллаж байна.\n\nГэвч энэхүү шинэчлэлтийн хажуугаар Anthropic компани загваруудаа AI-г өөрөө урьдчилан бэлтгэх (pretraining) судалгаанд ашиглахыг хориглосон хатуу бодлого нэвтрүүлсэн нь шүүмжлэл дагууллаа. Компанийн тайлбарлаж буйгаар энэ нь аюулгүй байдлын үүднээс хийсэн алхам бөгөөд загварууд хэт ухаалаг болж хяналтаас гарахаас сэргийлэх аж. Гэсэн хэдий ч энэ нь гадны судлаачдад саад учруулж, зах зээлд өрсөлдөх боломжийг хязгаарлаж байна гэсэн үзэл бодол хөгжүүлэгчдийн дунд түгээмэл байна.\n\nПрактик хэрэглээний хувьд хөгжүүлэгчид Opus 5.6 загварын 'Medium' болон 'Max' effort түвшнийг ашиглан нарийн төвөгтэй UI анимац, физикийн загварчлал бүхий вэб аппликейшнуудыг амжилттай туршиж эхэлжээ. AI coding хэрэгслүүдийг ашиглан бүтээлч ажил хийхэд эдгээр шинэ загварууд илүү ухаалаг, чадвартай болсныг бодит жиргээ болон туршилтууд харуулж байна. Хөгжүүлэгчид шинэ лимитийн боломжийг ашиглан өөрийн төслүүд дээр туршилт хийх боломжтой болжээ.",
+   "published": "2026-12-21T23:47:39Z",
+   "added": "2026-12-22T00:01:05Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 5
   }
  }
 ]
