@@ -1,0 +1,17 @@
+{
+ "id": "b9dda2e9b8c9cd48",
+ "subtopic": "anthropic",
+ "source": "Hacker News",
+ "source_label": "Hacker News",
+ "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+ "image": "https://assets.claude.com/26405c035709d52fa89dc05b741a4bf2a229fac9.png?rect=0%2C72%2C3840%2C2016&w=2400&h=1260&fit=crop",
+ "title": "Claude Opus 5.6 requires data retention by default",
+ "summary_en": "Article URL: https://claude.com/changelog/claude-opus-5-6-data-retention Comments URL: https://news.ycombinator.com/item?id=51009951 Points: 168 # Comments: 84",
+ "title_mn": "Claude Opus 5.6 болон Sonnet 5.6: Хөгжүүлэгчдийн анхаарах чухал өөрчлөлтүүд",
+ "summary_mn": "Claude Opus 5.6 өгөгдөл хадгалалтыг анхдагчаар шаардаж эхэлсэн бол Sonnet 5.6-д thinking горим байнга идэвхтэй болжээ. Мөн бүтцэт гаралт (structured outputs) схемийг бүрэн хангахаа больсон байна.",
+ "body_mn": "Claude Opus 5.6 болон Sonnet 5.6 загваруудад шилжих гэж буй хөгжүүлэгчдийн хувьд нэн даруй анхаарах хэд хэдэн чухал өөрчлөлт оржээ. Хамгийн том өөрчлөлт нь Claude Opus 5.6 нь өгөгдөл хадгалах тохиргоог (data retention) анхдагч байдлаар шаардаж байгаа бөгөөд zero-data-retention (ZDR) эрхгүй байгууллагуудын хүсэлт хадгалалтыг идэвхжүүлэх хүртэл алдаа зааж эхэлж байна.\n\nҮүнээс гадна Claude Sonnet 5.6 загварт 'thinking' горим үргэлж асаалттай байхаар тохируулагдсан тул урьдчилсан сэтгэх үе шатыг алгасдаг байсан кодын хүсэлтүүдийг шинэчлэх шаардлагатай боллоо. Мөн хоёр загварын аль алинд нь Structured Outputs гаралт өмнөх шиг схемийг 100% баталгаатай хангахаа больсон тул валидацийн логикоо дахин нягтлахыг анхааруулж байна. Claude-ийн бодсон явцын дүгнэлт одоо нэг дор бүтнээрээ дамжигдаж ирдэг болжээ.\n\nХөгжүүлэгчийн хэрэгслүүдийн хувьд Claude Code-ийн fullscreen горимд гарнаас текст сонгох, холбоос нээх зэрэг боломжууд нэмэгдсэн байна. Харин туршилтын advisor функц 2027 оны 1-р сарын 5-наас эхлэн албан ёсны API-д анхдагчаар хаагдах тул шаардлагатай тохиолдолд environment variable-аар асаах хэрэгтэй болох юм.",
+ "published": "2026-12-22T17:21:32Z",
+ "added": "2026-12-22T18:01:02Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 5
+}
