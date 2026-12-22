@@ -1,0 +1,17 @@
+{
+ "id": "c6305a15ee9db1d6",
+ "subtopic": "ai-devtools",
+ "source": "openai/openai-python",
+ "source_label": "openai/openai-python",
+ "url": "https://github.com/openai/openai-python/releases/tag/v3.75.0",
+ "image": "https://opengraph.githubassets.com/4e56396c9b2bf91a064b33789402ee87c6323fba20d17385e674e020820a6271/openai/openai-python/releases/tag/v3.75.0",
+ "title": "openai-python v3.75.0",
+ "summary_en": "3.75.0 (2026-12-22) Features api: add model family and API source cost filters ( #4434 ) ( 0f1856b ) api: support image edits by saved request ID or image reference ( #4543 ) ( 309c255 ) embeddings: share verified billing pauses across async workers ( #4528 ) ( 16c8f48 ) examples: pace Responses workers sharing rate limits ( #4512 ) ( f1bed0b ) examples: share verified billing pauses across embedding workers ( #4511 ) ( d698833 ) examples: share verified billing pauses across Responses workers ( #4524 ) ( de8493f ) set a deadline for server-directed 429 retries ( #4544 ) ( e492c71 ) Bug…",
+ "title_mn": "openai-python v3.75.0 хувилбар гарлаа",
+ "summary_mn": "openai-python сангийн v3.75.0 хувилбар шинэчлэгдэж, загварын бүлэг болон API эх үүсвэрийн өртөг шүүлтүүрүүд, зураг засварлах функцүүд болон алдаа засварууд нэмэгдлээ.",
+ "body_mn": "OpenAI Python SDK-ийн шинэ v3.75.0 хувилбар албан ёсоор цацагдлаа. Энэхүү шинэчлэлтээр хөгжүүлэгчдэд зориулсан загварын бүлэг болон API эх үүсвэрийн өртөг шүүх боломж нэмэгдсэнээс гадна хадгалсан хүэлтийн ID эсвэл зургийн холбоосоор зураг засварлах ажлыг дэмждэг болсон байна.\n\nMөн суулгагдсан өгөгдлийн (embeddings) болон хариу илгээх хэсгүүдийн төлбөр тооцоо, хязгаарлалтын менежментийг сайжруулж, rate-limit дарааллын алдаануудыг зассан байна. SDK ашигладаг хөгжүүлэгчид үйл ажиллагааг тогтворжуулахын тулд энэхүү хувилбар руу шилжих боломжтой.",
+ "published": "2026-12-22T19:29:29Z",
+ "added": "2026-12-22T19:30:52Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

@@ -298,5 +298,65 @@
    "ai": "gemini:gemini-3.8-flash",
    "score": 3
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "bcb138e2775990be",
+   "subtopic": "openai",
+   "source": "OpenAI News",
+   "source_label": "OpenAI News",
+   "url": "https://openai.com/index/openai-safety-cases-update",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&h=900&fit=fill",
+   "title": "An update on OpenAI’s approach to safety cases",
+   "summary_en": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+   "title_mn": "OpenAI: Шинэ судалгааны ажлуудад аюулгүй байдлын үнэлгээ шаардаж эхэллээ",
+   "summary_mn": "OpenAI компани шинэ загвар бүтээх судалгаа, туршилтын ажлууд эхлэхээс өмнө аюулгүй байдлын үнэлгээ (safety case) хийлгэж, батлуулах журам нэвтрүүлжээ. Энэ нь загварын хүчин чадал нэмэгдэхэд дагаж гарах эрсдлийг хянахад чиглэж байна.",
+   "body_mn": "OpenAI Hugging Face дээр гарсан тохиолдлын дараа шинэ судалгааны ажил бүрт аюулгүй байдлын үнэлгээ шаардаж эхэлсэн байна. Энэхүү журам нь загварын сургалт болон ашиглалтын явцад үүсч болзошгүй эрсдлийг хянах, хязгаарлах зорилготой юм. Control Room хэмээх төвлөрсөн систем нь судалгааны дэд бүтцэд явагдаж буй загварын ажлуудыг автоматаар хянаж, үнэлгээ баталгаажсан эсэхийг шалгадаг.\n\nШинэ журам ёсоор судлаачид ажил эхлэхээс өмнө загварын уялдаа холбоо, аюулгүй байдлын хамгаалалт болон болзошгүй сөрөг зарим үйлдлийг хэрхэн хянах талаарх гурван үндсэн асуултад хариулж, баримт нотолгоо бүрдүүлэх ёстой. Үүнд дотоод аюулгүй байдлын зөвлөл болон удирдлагууд хяналт тавьж ажилладаг.\n\nЭнэхүү хатуу шалгуур нь судалгааны хурдыг эхэндээ сааруулж байсан ч аюулгүй байдлыг хангах гол хэрэгсэл болж байна. Хөгжүүлэгчид болон судлаачдын хувьд хиймэл оюун ухааны аюулгүй байдлын стандартыг чангатгаж буй энэ мэт өөрчлөлтүүд нь бүтээгдэхүүнийг зах зээлд гаргахаас өмнөх эрсдлийг бууруулахад чухал ач холбогдолтой юм.",
+   "published": "2026-12-22T12:00:00Z",
+   "added": "2026-12-22T19:30:52Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "485b3725f878d0a2",
+   "subtopic": "openai",
+   "source": "OpenAI News",
+   "source_label": "OpenAI News",
+   "url": "https://openai.com/index/chatgpt-financial-services-updates",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/7grEDs8TbEn0oohKk5BL6v/557f45a869cbd24edbaeea72e960d4c0/chatgpt-financial-services-updates-social.png?w=1600&h=900&fit=fill",
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "summary_en": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+   "title_mn": "OpenAI: Санхүүгийн салбарт зориулсан ChatGPT шинэ GPT-6.3 Astra загвараар шинэчлэгдлээ",
+   "summary_mn": "OpenAI санхүүгийн мэргэжилтнүүдэд зориулсан ChatGPT системээ сайжруулж, GPT-6.3 Astra загварыг нэвтрүүллээ. Энэ нь санхүүгийн нарийн төвөгтэй баримт бичгүүдийг шүүх, дүн шинжилгээ хийх чадварыг эрс сайжруулсан байна.",
+   "body_mn": "OpenAI санхүүгийн салбарын мэргэжилтнүүдэд зориулсан ChatGPT-ийн шинэчлэлээ зарлалаа. Шинээр нэмэгдсэн GPT-6.3 Astra загвар нь санхүүгийн үндэслэл, дүн шинжилгээ хийх чадвараараа өмнөх хувилбаруудаасаа илүү гарч, санхүүгийн баримт бичиг болон тайлангуудаас мэдээллийг илүү үр дүнтэй хайж нэгтгэх боломжийг олгож байна.\n\nЭнэхүү шинэчлэлтээр компаниудыг шүүх хэрэгслүүд, LSEG болон Grata Intelligence-ийн мэдээллүүдийг нэгтгэснээр хөрөнгө оруулагчид болон шинжээчдэд илүү нарийвчлалтай мэдээлэл өгөх юм. BBVA, Evercore, Millennium зэрэг томоохон санхүүгийн байгууллагуудтай хамтран ажилласны үрүнд бүтээгдсэн энэхүү загвар нь санхүүгийн далд тайлбар, зээлийн болон өрийн өөрчлөлтийг хялбархан олж илрүүлэх чадвартай.\n\nИнженерүүд болон санхүүгийн салбарын хөгжүүлэгчдийн хувьд энэ нь хиймэл оюун ухааныг санхүүгийн нарийн төвөгтэй өгөгдөлд ашиглах шинэ боломжийг нээж өгч байгаагаараа онцлог юм.",
+   "published": "2026-12-22T19:00:00Z",
+   "added": "2026-12-22T19:30:52Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "c6305a15ee9db1d6",
+   "subtopic": "ai-devtools",
+   "source": "openai/openai-python",
+   "source_label": "openai/openai-python",
+   "url": "https://github.com/openai/openai-python/releases/tag/v3.75.0",
+   "image": "https://opengraph.githubassets.com/4e56396c9b2bf91a064b33789402ee87c6323fba20d17385e674e020820a6271/openai/openai-python/releases/tag/v3.75.0",
+   "title": "openai-python v3.75.0",
+   "summary_en": "3.75.0 (2026-12-22) Features api: add model family and API source cost filters ( #4434 ) ( 0f1856b ) api: support image edits by saved request ID or image reference ( #4543 ) ( 309c255 ) embeddings: share verified billing pauses across async workers ( #4528 ) ( 16c8f48 ) examples: pace Responses workers sharing rate limits ( #4512 ) ( f1bed0b ) examples: share verified billing pauses across embedding workers ( #4511 ) ( d698833 ) examples: share verified billing pauses across Responses workers ( #4524 ) ( de8493f ) set a deadline for server-directed 429 retries ( #4544 ) ( e492c71 ) Bug…",
+   "title_mn": "openai-python v3.75.0 хувилбар гарлаа",
+   "summary_mn": "openai-python сангийн v3.75.0 хувилбар шинэчлэгдэж, загварын бүлэг болон API эх үүсвэрийн өртөг шүүлтүүрүүд, зураг засварлах функцүүд болон алдаа засварууд нэмэгдлээ.",
+   "body_mn": "OpenAI Python SDK-ийн шинэ v3.75.0 хувилбар албан ёсоор цацагдлаа. Энэхүү шинэчлэлтээр хөгжүүлэгчдэд зориулсан загварын бүлэг болон API эх үүсвэрийн өртөг шүүх боломж нэмэгдсэнээс гадна хадгалсан хүэлтийн ID эсвэл зургийн холбоосоор зураг засварлах ажлыг дэмждэг болсон байна.\n\nMөн суулгагдсан өгөгдлийн (embeddings) болон хариу илгээх хэсгүүдийн төлбөр тооцоо, хязгаарлалтын менежментийг сайжруулж, rate-limit дарааллын алдаануудыг зассан байна. SDK ашигладаг хөгжүүлэгчид үйл ажиллагааг тогтворжуулахын тулд энэхүү хувилбар руу шилжих боломжтой.",
+   "published": "2026-12-22T19:29:29Z",
+   "added": "2026-12-22T19:30:52Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
  }
 ]
