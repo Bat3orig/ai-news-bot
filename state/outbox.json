@@ -38,5 +38,45 @@
    "ai": "gemini:gemini-3.8-flash",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "5145c37d6b8519ad",
+   "subtopic": "vibe-coding",
+   "source": "Flavio Copes",
+   "source_label": "Flavio Copes",
+   "url": "https://flaviocopes.com/gemini-batch-api/",
+   "image": "https://images.flaviocopes.com/gemini-batch-api/og.jpg?v=be065634",
+   "title": "What I'd use the Gemini Batch API for",
+   "summary_en": "How I check hosting prices, edit video captions and turn articles into podcast episodes, and which parts of those jobs I'd send to Gemini at half price.",
+   "title_mn": "Gemini Batch API-г вебсайтын хостингийн үнийн мэдээллийг автоматаар шалгахад ашиглах нь",
+   "summary_mn": "Flavio Copes өөрийн вебсайтын хостингийн сонгогчид хадгалсан үнийн мэдээллийг шинэчлэхэд Gemini Batch API-г ашиглах аргачлалыг танилцуулжээ. Үнийн хуудсыг автоматаар шалгаж, өөрчлөлтийг харьцуулах санааг тайлбарлав.",
+   "body_mn": "Вебхөгжүүлэгч Flavio Copes хостингийн сонгогчдод хадгалсан тарифын мэдээлэл хуучирч байгааг шийдэхийн тулд Gemini Batch API ашиглах санаагаа хуваалцжээ. Үнийн хуудсыг гараар шалгах нь цаг их авдаг тул автомат шалгалт хэрэгтэй гэж үзжээ.\n\nТаны ажиллуулах арга нь хостинг үйлчилгээ бүрийн үнийн хуудасны текстийг татаж, хадгалсан тарифтай хамт Gemini-д нэг хүсэлт болгон илгээх явдал юм. Санах ой, CPU, дискийн хэмжээг хамт харьцуулснаар ижил нэртэй боловч өөр төлөвлөгөөг андуурахгүй байх боломжтой. Хэрэв төлөвлөгөө алга болсон бол тэмдэглэхийг хүсч болно.\n\nBatch API нь хүсэлтүүдийг нэг дор илгээж, үр дүнг хожим авах боломж олгодог бөгөөд оролт болон гаралтын токенд ердийн үнийн тал хувийг санал болгодог. Google 24 цагийн дотор хариулахыг зорьдог тул орой ажил эхлүүлж, өглөө ялгааг шалгах боломжтой. Гэхдээ хуудас зөв уншигдаагүй тохиолдлыг үнэ өөрчлөгдөөгүйтэй андуурахгүйн тулд жинхэнэ хуудсуудыг заавал шалгах хэрэгтэй гэж зөвлөжээ.",
+   "published": "2026-12-22T14:00:00Z",
+   "added": "2026-12-22T14:30:54Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "3df0162a4f68cdb9",
+   "subtopic": "gemini",
+   "source": "Google DeepMind",
+   "source_label": "Google DeepMind",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "image": "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w1200-h630-n-nu-rw",
+   "title": "Bringing real-time security oversight to AI agents",
+   "summary_en": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+   "title_mn": "Google DeepMind: AI агентын үйлдлийг бодит цагт хянах аюулгүй байдлын агент танилцуулав",
+   "summary_mn": "Google DeepMind нь AI агентын үйлдлийг ажиллахаас өмнө хянадаг аюулгүй байдлын агентаа танилцуулж, prompt injection халдлагаас хамгаалах чадварыг тайлбарлав. Агент нь Google-д олон саяас дээш хөгжүүлэгчийн үйлдлийг хамгаалж байгаа гэжээ.",
+   "body_mn": "Google DeepMind autonomous AI агентууд команд ажиллуулах, файл уншихад тулгарах аюулыг тайлбарлаж, үүнийг хамгаалах шинэ системээ танилцуулжээ. Хор хөнөөлтэй заавар вэб хуудас, баримт эсвэл кодын санд нуугдаж байж болно.\n\nЭнэ аюулгүй байдлын агент нь үйлдлийг урьдчилан шалгаж, ихэнх шийдвэрийг код болон дүрэмд суурилан гаргадаг. AI-г зөвхөн шаардлагатай үед сонгомлоор ашиглахаар зохион байгуулсан. Google-д олон саяас дээш дотоод хөгжүүлэгчийн үйлдлийг хамгаалж байгаа гэж мэдээлсэн байна.\n\nМөн Google Antigravity-ийн Auto горимд команд ажиллуулах, веб холбоос нээх үйлдлүүд болон Gemini апп дахь код ажиллуулах хэсэгт анх удаа нэвтрүүлсэн гэжээ. Агентууд хэрэглээнд гарахаас өмнө Open Source Insights зэрэг хэрэгслээр хортой код илрүүлдэг нь хөгжүүлэгчдэд хэрэгтэй. Тайланд хэрэглэгч хяналтаа хадгалах зорилготой гэж тодорхойлсон байна.",
+   "published": "2026-12-22T14:02:46Z",
+   "added": "2026-12-22T14:30:54Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
  }
 ]
