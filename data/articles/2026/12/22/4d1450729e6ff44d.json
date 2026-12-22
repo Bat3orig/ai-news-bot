@@ -1,0 +1,17 @@
+{
+ "id": "4d1450729e6ff44d",
+ "subtopic": "gh-rust",
+ "source": "GitHub Trending Rust",
+ "source_label": "GitHub Trending Rust",
+ "url": "https://github.com/apache/maka",
+ "image": "https://opengraph.githubassets.com/cf927c36a3ca5ae78b64ce5c60832f0b93a251389faffc6ceb795abadea5facd/apache/maka",
+ "title": "apache/maka",
+ "summary_en": "Apache Maka (Incubating) is a high-performance agent workspace that keeps a complete record of everything it did. https://maka.apache.org Apache Maka (Incubating) A local-first, native AI agent workspace — zero Electron. One Rust Runtime Host and one native UI engine across macOS, Windows, Linux, iOS, Terminal, and self-hosted Web , recording every run, approval, and tool receipt in an append-only SQLite log. English · 简体中文 Baka in action — dispatch parallel workers and triage approvals from one Waiting-on-you action queue…",
+ "title_mn": "maka: Electron ашиглахгүй, Rust дээр бичсэн локал AI agent workspace",
+ "summary_mn": "Apache Maka (Incubating) нь desktop, terminal, iOS болон web дээр ажилладаг локал AI agent workspace юм. Бүх ажиллагааг append-only SQLite лог дээр бүртгэдэг. Rust runtime host нь загварын ажиллагаа, зөвшөөрөл, OS sandbox болон төлвийг удирдана.",
+ "body_mn": "Apache Maka нь AI agent-үүдийг нэг дор ажиллуулах, тэдний ажлыг хянах зориулалттай нээлттэй эхийн workspace юм. Төслийн README-д Electron-д суурилсан чат интерфейс биш, нэг Rust Runtime Host дээр ажилладаг native UI гэдгийг онцолсон байна. Host нь загварын ажиллагаа, зөвшөөрөл, OS sandbox болон SQLite дээрх төлвийг хариуцдаг.\n\nГол онцлог нь ажиллаж байгаа ажлыг хаах, дахин нээхэд төлөв алдагддаггүй явдал юм. Desktop, Terminal, iOS болон Web интерфейсүүд нэг background host-той холбогддог тул ажлыг тасалгүйгээр гадаргуу хооронд шилжих боломжтой. Мөн параллель worker-уудыг эхлүүлж, зөвшөөрөл шаардсан үйлдлүүдийг нэг дороос шийдэх боломжтой гэж тайлбарласан.\n\nХөгжүүлэгчдэд энэ нь agent-ийн үйлдлийг хянах, аудит хийх, өөрийн plugin болон SDK-ээр өргөтгөх сонирхолтой суурь болж чадна. Apache Incubator-ийн дэмжлэгтэй төсөл тул лиценз болон засаглалын талаар README-ээс нарийвчилсан мэдээлэл авах боломжтой. Туршиж үзэхийн тулд төслийн вэбсайт болон Remote & Headless CLI заавруудыг уншиж болно.",
+ "published": "2026-12-22T08:01:17Z",
+ "added": "2026-12-22T08:01:17Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}

@@ -1,0 +1,17 @@
+{
+ "id": "b81ea0f95984f901",
+ "subtopic": "gh-rust",
+ "source": "GitHub Trending Rust",
+ "source_label": "GitHub Trending Rust",
+ "url": "https://github.com/anomalyco/rune",
+ "image": "https://opengraph.githubassets.com/ef4aa910e703d0c60f8982d2536f0632db2f3158be7d11c6b48196c05101983e/anomalyco/rune",
+ "title": "anomalyco/rune",
+ "summary_en": "Rune: Native UI framework Rune A native GPU-rendered Rust UI framework for macOS, Windows, Linux, iOS, Android and the web, with its own renderer, text, layout and springs. Every app can run headless, so an agent can render to PNG, dump the element tree and drive it with scripted input. fn view(s: &State, _: &mut Cx<State>) -> El { let t = tok::theme(true); let label = text(if s.on { \"Lights on\" } else { \"Lights off\" }) .font(type_::TITLE).color(t.text); let knob = el().key(\"knob\").size(18.0, 18.0).radius(9.0).fill(t.knob) .absolute(if s.on { 18.0 } else { 2.0 }, 2.0); let switch =…",
+ "title_mn": "anomalyco/rune: macOS, Windows, Linux, гар утас болон вэбд зориулсан Rust UI хүрээ",
+ "summary_mn": "Rune бол macOS, Windows, Linux, iOS, Android болон вэбд зориулсан GPU-д суурилсан Rust UI хүрээ юм. Энэ нь агентуудад зориулж элементүүдийн мод болон PNG дүрслэлийг толгойгүй (headless) горимд ажиллуулах боломжийг олгодог.",
+ "body_mn": "Rune бол macOS, Windows, Linux, iOS, Android болон вэб платформад зориулагдсан өөрийн гэсэн рендерр, текст болон байршлын систем бүхий GPU-д суурилсан Rust UI хүрээ юм. Энэ нь хөгжүүлэгчдэд хнд төвөгтэй тохиргоогүйгээр кросс-платформ апп бүтээх боломжийг олгодог.\n\nЭнэхүү хүрээний онцлог нь апп бүрийг толгойгүй (headless) горимд ажиллуулах боломжтой явдал юм. Ингэснээр хиймэл оюун ухааны агентууд PNG форматаар рендерлэж, элементүүдийн модыг шалгах замаар код болон UI-аа өөрсдөө турших боломж бүрддэг.\n\nТөслийн CLI хэрэгсэл болох rune-cli нь шинэ төсөл үүсгэх, халуун дахин ачаалах (hot-reload) болон пакет бэлтгэх ажлыг хялбаршуулдаг. MIT лицензтэйгээр хөгжиж буй энэхүү хүрээ нь UI хөгжүүлэлтийн шинэ хандлагыг санал болгож байна.",
+ "published": "2026-12-22T08:01:17Z",
+ "added": "2026-12-22T08:01:17Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

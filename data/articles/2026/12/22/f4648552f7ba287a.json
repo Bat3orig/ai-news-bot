@@ -1,0 +1,17 @@
+{
+ "id": "f4648552f7ba287a",
+ "subtopic": "gh-rust",
+ "source": "GitHub Trending Rust",
+ "source_label": "GitHub Trending Rust",
+ "url": "https://github.com/tokio-rs/tokio",
+ "image": "https://opengraph.githubassets.com/6d8604e323b664be57958f238ce839e695b8d59c9c8244fc33493f149e70ccc7/tokio-rs/tokio",
+ "title": "tokio-rs/tokio",
+ "summary_en": "A runtime for writing reliable asynchronous applications with Rust. Provides I/O, networking, scheduling, timers, ... https://tokio.rs Tokio A runtime for writing reliable, asynchronous, and slim applications with the Rust programming language. It is: Fast : Tokio's zero-cost abstractions give you bare-metal performance. Reliable : Tokio leverages Rust's ownership, type system, and concurrency model to reduce bugs and ensure thread safety. Scalable : Tokio has a minimal footprint, and handles backpressure and cancellation naturally. Website | Guides | API Docs | Chat Overview Tokio is an…",
+ "title_mn": "tokio: Rust хэлэнд зориулсан найдвартай asynchronous runtime",
+ "summary_mn": "Tokio нь Rust дээр найдвартай, хурдан, асинхрон програм бичихэд зориулсан runtime юм. Backpressure болон cancellation-ийг шууд зохицуулдаг. Axum, hyper, tonic зэрэг олон түгээмэл сангийн суурь болдог.",
+ "body_mn": "Tokio нь Rust хэлээр асинхрон, блоклодоггүй I/O програм бичихэд зориулсан event-driven platform юм. README-д түүнийг хурдан, найдвартай, томруулахад хялбар гэж тодорхойлсон байна. Rust-ийн ownership болон type system-ийг ашиглан threading алдааг багасгадаг гэж онцолжээ.\n\nTokio нь axum, hyper, tonic, tower зэрэг өргөн хэрэглэгддэг сангуудын суурь юм. Мөн tracing, mio, bytes, loom зэрэг холбогдох төслүүдийг дэмждэг. Repository нь олон crate-ээс бүрддэг бөгөөд crate бүр өөрийн changelog-тэй. Feature flag-уудыг Cargo.toml дээр тохируулж болно.\n\nMSRV-ийн бодлогыг тодорхой заасан байна. Доод хувилбар нь дор хаяж 6 сарын өмнө гарсан Rust байх ёстой бөгөөд одоогийн MSRV нь 1.85 гэж бичсэн байна. Сар бүр minor хувилбар гаргадаг тул backend болон сервисийн хөгжүүлэгчид шинэчлэлийн хуваарьт анхаарах хэрэгтэй. Хэрэв Rust дээр асинхрон сервис бичиж байгаа бол Tokio бол стандарт сонголт юм.",
+ "published": "2026-12-22T08:01:17Z",
+ "added": "2026-12-22T08:01:17Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 5
+}
