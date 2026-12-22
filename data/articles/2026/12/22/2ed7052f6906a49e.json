@@ -1,0 +1,17 @@
+{
+ "id": "2ed7052f6906a49e",
+ "subtopic": "anthropic",
+ "source": "Anthropic (Google News)",
+ "source_label": "Latin Times",
+ "url": "https://www.latintimes.com/anthropic-claude-opus-sonnet-5-6-model-routing-603271",
+ "image": "https://d.latintimes.com/en/full/596851/claude-opus-56-y-claude-sonnet-56.jpg",
+ "title": "Anthropic's new Claude models may redirect biology, cryptography and AI-training prompts to older versions",
+ "summary_en": "Anthropic has released Claude Opus 5.6 and Sonnet 5.6 at unchanged prices, adding stronger benchmark performance alongside safeguards that redirect some sensitive requests to older models.",
+ "title_mn": "Anthropic-ийн шинэ Claude Opus 5.6 ба Sonnet 5.6 загварууд биологи, криптографийн асуултыг хуучин хувилбарт чиглүүлнэ",
+ "summary_mn": "Anthropic хоёр шинэ загвар Opus 5.6 болон Sonnet 5.6-г гаргалаа. Биологи, криптограф зэрэг сэдэвт хүсэлтүүдийг шүүлтүүрийн дагуу хуучин хувилбарт шилжүүлдэг. Opus 5.6-ийн API үнэ $4/$20 байна.",
+ "body_mn": "Anthropic хоёр шинэ Claude загвар гаргасан. Opus нь илүү хүчирхэг, Sonnet нь хямд хувилбар юм. Opus шинэ чадвар, тухайлбал орон зайн үндэслэл, компьютер ажиллуулах, 3D загварчлал, кодоор зураг болон видео үүсгэх боломжийг онцолжээ. FrontierCode 2.0 дээр Opus 57.6%, Sonnet 52.1% оноо авсан.\n\nШинэ classifier шүүлтүүрүүд ямар нэг мэдрэмжтэй хүсэлтийг өмнөх хувилбарт шилжүүлдэг. Биологийн ажлыг ихэвчлэн Opus 5.5 эсвэл Sonnet 5.5 рүү, криптограф болон зарим дээд математикийн ажлыг Opus 5.5 эсвэл Sonnet 5.5 руу чиглүүлнэ. Харин зураг дээрх хор хөнөөлтэй хүсэлтийг шууд блоклодог. Компани trigger хувь нэг категорид 0.5%-иас доош гэж мэдэгдэв.\n\nХөгжүүлэгчдэд чухал зүйл: Opus 5.6-д pretraining-ийн ажлыг Opus 5.5 руу шилжүүлэх дүрэм нэмэгдсэн боловч энэ нь ердийн кодчилол болон fine-tuning-д хамаарахгүй гэж компани мэдэгдэв. Opus-ийн үнэ input 1 сая токенд $4, output 1 сая токенд $20, Sonnet хагас үнэтэй. Fast горим нь $8/$40.\n\nЭнэ өөрчлөлт нь зарим ажлыг хуучин загвартай хийхэд хүрч болзошгүйг хөгжүүлэгчид тооцох хэрэгтэй.",
+ "published": "2026-12-22T15:02:45Z",
+ "added": "2026-12-22T16:01:04Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 5
+}
