@@ -1,0 +1,17 @@
+{
+ "id": "a4ee74e23d901651",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/vercel-schedules-now-supports-the-container-runtime",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/21zzh51zMOtwKrM6IigWZX/615196669f5538408064bece7300f92b/schedules-container-runtime-og.png",
+ "title": "Vercel Schedules now supports the Container Runtime",
+ "summary_en": "Vercel Schedules can now run commands directly in a container. You can schedule scripts and binaries written in any language without setting up an HTTP server. To define a static schedule in vercel.json , specify the path to your Dockerfile, the command to run, and a cron expression. Each time the schedule fires, the command runs inside the container and receives the schedule details through environment variables. Scheduled commands on the Container Runtime are in public beta on all plans. Read the Schedules documentation to get started. Read more",
+ "title_mn": "Vercel Schedules нь контейнер ажиллуулах Container Runtime-ийг дэмждэг боллоо",
+ "summary_mn": "Vercel Schedules-ээр дамжуулан контейнер дотор скрипт, команд шууд хуваарилан ажиллуулах боломжтой боллоо. Хөгжүүлэгчид HTTP сервер тохируулах шаардлагагүйгээр дурын хэл дээр бичигдсэн кодоо cron хуваариар ажиллуулах боломжтой.",
+ "body_mn": "Vercel платформ өөрийн Schedules үйлчилгээндээ Container Runtime дэмжлэгийг нийтийн бета хувилбараар нэвтрүүллээ. Ингэснээр хөгжүүлэгчид ямар нэгэн HTTP сервер тохируулахгүйгээр дурын програмчлалын хэлээр бичигдсэн скрипт, хоёртын файлуудыг (binaries) контейнер дотор шууд төлөвлөгөөт цагаар ажиллуулах боломжтой болж байна.\n\nТохиргоог хийхийн тулд vercel.json файлд Dockerfile-ийн зам, ажиллуулах команд болон cron илэрхийллийг зааж өгөхөд хангалттай. Хуваарилагдсан хугацаа болоход тухайн команд контейнер дотор ажиллаж, хуваарийн дэлгэрэнгүй мэдээллийг орчны хувьсагчаар дамжуулан хүлээн авдаг.\n\nЭнэхүү шинэ боломж нь бүх багцын хэрэглэгчдэд нээлттэй бөгөөд өгөгдлийн сангийн индекс шинэчлэх, тогтмол хугацаанд ажиллах batch скриптүүдийг хялбархан удирдах боломжийг олгож байна.",
+ "published": "2026-12-21T00:00:00Z",
+ "added": "2026-12-22T02:30:50Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 3
+}
