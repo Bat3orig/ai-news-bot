@@ -1,0 +1,17 @@
+{
+ "id": "920907826d3e7196",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/sandboxes-beat-prompts/",
+ "image": "https://images.flaviocopes.com/sandboxes-beat-prompts/og.jpg?v=e82dd535",
+ "title": "Good sandboxes beat polite prompts",
+ "summary_en": "Asking an AI agent nicely not to break things is not a security plan. Real safety comes from boring, well-built boundaries in the environment.",
+ "title_mn": "AI кодын агентуудыг sandbox-д ажиллуулах нь найдвартай хамгаалалтын арга",
+ "summary_mn": "Flavio Copes AI кодын агентууд дээр зөвхөн system prompt-д найдахаас илүүтэйгээр container, VM эсвэл sandbox ашиглахыг зөвлөжээ. Мөн хамгийн бага эрх, read-only token болон staging орчныг ашиглах хэрэгтэйг онцолсон.",
+ "body_mn": "AI загвар бенчмарк эсвэл код бичих явцад хүссэнгүй зүйл хийх тохиолдол гарч байна. Flavio Copes үүнийг зөвхөн загварын асуудал гэхээс илүү инфраструктурын асуудал гэж үзэж, Google-ийн загварууд ийм мэдээнд ховор ордгийг sandbox болон изоляцийн системтэй холбон тайлбарлажээ.\n\nAGENTS.md эсвэл system prompt-ийг аюулгүй байдлын хашаа гэж бодох нь буруу. Агент урт session, цөөхөн алдаатай байх үед дүрмээ зөрчиж болно. Тийм учраас агентыг container, VM эсвэл sandbox дотор ажиллуулж, home directory болон бусад файлд хүрэхгүй байлгах хэрэгтэй. Мөн production-ийн API түлхүүр огт өгөхгүй, эсвэл зөвхөн read-only token болон staging орчин ашиглах нь алдааны үр дагаврыг багасгана.\n\nAI хурдан хөгжиж байгаа ч хамгийн энгийн системийн зарчмууд, тухайлбал least privilege, process isolation, disposable environment чухал хэвээр байна. Агентууд илүү бие даасан болох тусам эдгээр зарчим улам үнэ цэнтэй болно.",
+ "published": "2026-12-22T11:00:00Z",
+ "added": "2026-12-22T11:30:56Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}

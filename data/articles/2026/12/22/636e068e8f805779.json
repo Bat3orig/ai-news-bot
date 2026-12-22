@@ -1,0 +1,17 @@
+{
+ "id": "636e068e8f805779",
+ "subtopic": "packages",
+ "source": "JavaScript Weekly",
+ "source_label": "JavaScript Weekly",
+ "url": "https://javascriptweekly.com/issues/816",
+ "image": "https://res.cloudinary.com/cpress/image/upload/w_1280,e_sharpen:60,q_auto/fo6n6vhqgymv0nyi4kwl.jpg",
+ "title": "Bun 1.5 compiles JavaScript to machine code",
+ "summary_en": "#​816 — December 22, 2026 Read on the Web 🎄 Welcome to the final JSW of 2026. There are a few big news items, but then we're diving into a look back at how the year shaped up for JavaScript and the links you clicked most. We'll be back again on January 5. Thanks for reading! :-) __ Your editor, Peter Cooper JavaScript Weekly Bun 1.5 Released with Ahead-of-Time Compilation — bun compile can compile JS/TS apps into native executables that launch faster and use less memory (a warmed-up JIT can still win on throughput, though). Bun now also has a built-in type checker, linter, and formatter…",
+ "title_mn": "Bun 1.5 JavaScript-ийг машин кодод хөрвүүлдэг болж, Node.js 26 аюулгүй байдлын засвар гарлаа",
+ "summary_mn": "JavaScript Weekly-ийн сүүлийн дугаарт Bun 1.5-ын AOT хөрвүүлэлт, Node.js 26.15.1-ийн V8 JSON.parse эмзэг байдлын засвар, TypeScript 7.1-ийн content mapper API, Rollup 5.0 зэрэг гол технологийн мэдээг нэгтгэжээ.",
+ "body_mn": "Bun 1.5 гарсан бөгөөд bun compile командаар JavaScript болон TypeScript аппуудыг натив исполнэгдэх файл болгож хөрвүүлэх боломжтой боллоо. Ингэснээр аппууд илүү хурдан эхэлж, бага санах ой ашиглана. Bun одоо built-in type checker, linter, formatter-тэй болсон. Anthropic нь Bun-ыг эзэмшдэг бөгөөд Claude Code-г Bun-оор хөрвүүлэхэд санах ой болон CPU-ийн хэрэглээ ~40% буурсан гэжээ.\n\nNode.js 26.15.1 хувилбар критик эмзэг байдлыг засжээ. Буруу бүтэцтэй JSON-г JSON.parse-д дамжуулахад санах ой гэмтэж, DoS эсвэл зайнаас код ажиллуулах эрсдэлтэй байв. Node 26 дээр ажиллаж буй хэрэглэгчид шууд шинэчлэх хэрэгтэй. Node 24 болон 22 нь хуучин V8 ашигладаг тул нөлөөлөлд өртөөгүй.\n\nTypeScript 7.1-ийн content mapper API нь пакетуудад TOML, YAML, CSV, Markdown зэрэг TypeScript биш файлуудыг төрөлжсөн модуль болгон tsc болон редакторт танилцуулах боломж олгоно. Rollup 5.0 нь import attributes-ийг модулийн дүрслэлд оруулсан. webpack 5.114 нь Terser-ийг өөрийн хурдан minifier-ээр солиход minify хугацаа хагасаас дээш багасч болно. Энэ бүх өөрчлөлт хөгжүүлэгчдийн хэрэгсэл, build цагт шууд нөлөөлнө.",
+ "published": "2026-12-22T00:00:00Z",
+ "added": "2026-12-22T11:30:56Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}
