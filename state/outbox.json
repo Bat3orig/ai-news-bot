@@ -138,5 +138,65 @@
    "ai": "claude:claude-haiku-5-5",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "f9c770def2578704",
+   "subtopic": "ai-devtools",
+   "source": "GitHub Blog",
+   "source_label": "GitHub Blog",
+   "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+   "image": "https://blog.github.com/media/blog/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/header.png",
+   "title": "What if your data analytics agent can learn in between requests?",
+   "summary_en": "This is a first step toward a self-improving analytics agent.",
+   "title_mn": "GitHub-ийн Qubot аналитик агент хүсэлтүүдийн хооронд суралцдаг болжээ",
+   "summary_mn": "GitHub өгөгдлийн агент Qubot-д шөнийн болон долоо хоногийн автомат суралцах хоёр давталт нэмжээ. Туршилтаар хүнд асуултуудын нарийвчлал ойролцоогоор 20 хувийн поинтээр сайжирсан байна.",
+   "body_mn": "GitHub өмнө нь Copilot дээр суурилсан аналитик агент Qubot-ийг бүтээж, өгөгдлийн агуулах дахь асуултуудад илүү нарийн хариулдаг болгосон байв. Энэ нийтлэлд агент хүсэлт бүрийн хооронд суралцдаг хоёр автомат давталтыг хэрхэн бүтээснийг тайлбарлажээ.\n\nШөнийн автомат ажил нь хүмүүсийн бичсэн query-уудаас хайгддаг номын сан бүтээдэг. Энэ нь dashboard-ийн давтамжтай refresh, health check болон огнооноос бусад хэсэг нь давтагдсан query-уудыг шүүж, дараа нь агентаар тайлбарлуулж, өдрийн хуваалттай хүснэгтэд хадгалдаг. Долоо хоногийн автомат ажил нь Qubot-ийн session log-уудыг шалгаж, засварын саналыг pull request хэлбэрээр гаргадаг.\n\nТуршилтаар хүнд асуултуудын нарийвчлал ойролцоогоор 20 процентын поинтээр нэмэгдсэн бөгөөд хариултын хугацаа мэдэгдэхүйц өсөөгүй. Хөгжүүлэгчдэд энэ нь агентад контекст нэмэх нь заавал илүү ашигтай биш, шүүгдсэн, ашигтай мэдлэг хамгийн чухал болохыг харуулж байна.",
+   "published": "2026-12-22T16:00:00Z",
+   "added": "2026-12-22T16:30:53Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "5fcd86d9936a67e6",
+   "subtopic": "vibe-coding",
+   "source": "Flavio Copes",
+   "source_label": "Flavio Copes",
+   "url": "https://flaviocopes.com/fewer-npm-packages/",
+   "image": "https://images.flaviocopes.com/fewer-npm-packages/og.jpg?v=b0e3bc23",
+   "title": "I think I'll install fewer npm packages",
+   "summary_en": "A wide table on a phone is a good example of where I'd draw the line between writing my own code and installing a package.",
+   "title_mn": "npm багцын оронд coding agent-оор жижиг хэрэгслээ өөрөө бичих нь илүү дээр байж магадгүй",
+   "summary_mn": "Flavio Copes хүснэмжийн хүснэгтийг горизонтал гүйлгэх жижиг хэрэгслээ npm багц биш, coding agent-оор өөрөө бичжээ. Ийм жижиг хэрэгцээнд багц суулгахаас зайлсхийх нь засвар үйлчилгээг хөнгөвчилнэ гэж үзжээ.",
+   "body_mn": "Нийтлэлийн зохиолч блогынхоо өргөн хүснэгтийг утаснаас гүйлгэх шаардлагатай болсон. Өмнө нь ийм асуудлыг шийдэхийн тулд npm багц хайдаг байсан бол одоо coding agent-д хоёр хуудасны жишээ болон хүссэн HTML-ээ харуулж, хэрэгслээ өөрийн repo-д бичүүлдэг болжээ.\n\nЗохиолчийн үндэслэл нь багцын гаралтыг өөрийн override кодтой хольж ойлгох хэцүү болдогт оршдог. Хэрэв таны өөрийн wrapper код багцтай урт нь ойролцоо болвол хоёр зүйлийг санаж явах шаардлагатай болно. Харин Markdown parser зэрэг хүмүүс хамтран хэрэглэдэг бодит асуудлыг багцаар шийдэх нь зөв гэж үзжээ.\n\nХөгжүүлэгчдэд практик зөвлөгөө нь энгийн жижиг UI эсвэл build-ийн хэрэгцээг эхлээд agent-оор шийдэж үзэх, гэхдээ үр дүнг заавал шалгах явдал юм.",
+   "published": "2026-12-22T16:00:00Z",
+   "added": "2026-12-22T16:30:53Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "96f2a76544645b3e",
+   "subtopic": "vibe-coding",
+   "source": "Flavio Copes",
+   "source_label": "Flavio Copes",
+   "url": "https://flaviocopes.com/please-do-investigate/",
+   "image": "https://images.flaviocopes.com/please-do-investigate/og.jpg?v=0b95bc99",
+   "title": "Stop project-managing AI and give it a problem instead",
+   "summary_en": "When you tell a coding agent every step to take, you trap it inside your own habits. Giving it an open problem works much better.",
+   "title_mn": "coding agent-д урт алхам-алхмаар заавар биш, асуудлыг нь өгөх нь илүү үр дүнтэй",
+   "summary_mn": "Flavio Copes coding agent-д хэрэгжүүлэх алхмуудыг дэлгэрэнгүй заахын оронд асуудлыг нь тодорхойлж өгөх аргыг санал болгож байна. Жишээ нь хариултын хугацааг хурдасгах асуудал дээр өөрийн таамаглалыг хязгаарлахгүй байх нь үр дүнтэй гэжээ.",
+   "body_mn": "Зохиолч анх coding agent ашиглахдаа файл, сангийн импорт, функцийн алхмуудыг нарийн бичдэг байсан. Гэвч загварууд сайжрах тусам энэ арга үр дүнгүй болж, agent зөвхөн таны төсөөлсөн кодыг хурдан бичдэг болжээ. Тиймээс өөрийн таамаглалыг заахаас илүү зорилгоо тодорхой өгөх хэрэгтэй гэж үзэж байна.\n\nНийтлэлд Rails-ийн хөгжүүлэгчдийн \"please do investigate\" гэдэг зан заншил, мөн Tobi Lütke-ийн \"хангалттай амбицтай биш\" асуулт тавих арга дурдагдсан байна. Жишээлбэл 6 секундын тайланг хурдасгах асуудлыг agent-д өгөхөд энгийн кэш нэмэхээс илүү өгөгдлийн хэт их ачаалал, query давхардлыг олж магадгүй.\n\nГэхдээ агентын санал бүрийг шалгах нь хөгжүүлэгчийн үүрэг хэвээр байна. Шалгах боломжгүй бол асуудлыг нээлттэй үлдээх нь эрсдэлтэй. Харин мэдэгдэж буй жижиг засвар бол шууд заавар өгөх нь хурдан байдаг.",
+   "published": "2026-12-22T16:00:00Z",
+   "added": "2026-12-22T16:30:53Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
  }
 ]
