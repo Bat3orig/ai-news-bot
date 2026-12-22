@@ -1,0 +1,17 @@
+{
+ "id": "8236ae06705b24af",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/ffmpeg-wasm",
+ "image": "https://opengraph.githubassets.com/1/ffmpegwasm/ffmpeg.wasm",
+ "title": "FFmpeg, ported to WebAssembly, running video and audio conversion in the browser",
+ "summary_en": "You've probably been there: a user uploads a video and your server needs to transcode it before you can show it back. That means infrastructure, queueing, storage, and the inevitable bill for compute you only need for a few seconds per file. What if the conversion just happened on the user's machine... GitHub Repository: https://github.com/ffmpegwasm/ffmpeg.wasm",
+ "title_mn": "ffmpegwasm/ffmpeg.wasm: Веб хөтөч дээр WebAssembly ашиглан видео хөрвүүлэх",
+ "summary_mn": "ffmpeg.wasm нь FFmpeg сангийн үндсэн боломжуудыг WebAssembly болон JavaScript рүү хөрвүүлж, хэрэглэгчийн хөтөч дотор шууд видео, аудио боловсруулах боломжийг олгодог нээлттэй эх сурвалжтай төсөл юм.",
+ "body_mn": "ffmpeg.wasm нь алдартай FFmpeg хэрэгслийг WebAssembly технологи ашиглан хөтөч болон Node.js орчинд шууд ажиллуулах боломжийг олгодог хүчирхэг сан юм. Сервер талын дэд бүтцийн ачаалал болон хадгалалтын зардлыг бууруулж, хэрэглэгч файлуудаа өөрийн төхөөрөмж дээр шууд хөрвүүлэх боломжийг олгодог.\n\nТөсөл нь төрөлжсөн npm багцуудад хуваагдсан байдаг бөгөөд TypeScript тодорхойлолт, туслах хэрэгслүүд, үндсэн WebAssembly core болон олон урсгалт (multithreaded) core-уудыг шаардлагаараа сонгон суулгах боломжтой. Олон урсгалт хувилбар нь cros-origin isolation шаарддаг ч гүйцэтгэлийг мэдэгдэхүйц сайжруулдаг.\n\nВэб дээр суурилсан видео засварлагч, файл хөрвүүлэгч болон медиа файл боловсруулах ямар ч веб апп бүтээж буй хөгжүүлэгчдэд зайлшгүй шаардлагатай хэрэгсэл юм.",
+ "published": "2026-12-22T01:51:20Z",
+ "added": "2026-12-22T03:01:04Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

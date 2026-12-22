@@ -1,0 +1,17 @@
+{
+ "id": "a7836f07cca06097",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/aidlc-workflows",
+ "image": "https://opengraph.githubassets.com/1/awslabs/aidlc-workflows",
+ "title": "One AI-DLC core, native in Claude Code, Codex, Cursor, and more",
+ "summary_en": "You've probably had this experience: you ask an AI coding assistant to build something, it writes a bunch of code, and then you spend the next hour figuring out what it actually did, what it skipped, and whether any of it holds together. The assistant was happy to help — it just had no process. AI-D... GitHub Repository: https://github.com/awslabs/aidlc-workflows",
+ "title_mn": "aidlc/ai-dlc: Claude Code, Cursor, Codex болон бусад хэрэгслүүдэд зориулсан AI хөгжүүлэлтийн амьдралын мөчлөг",
+ "summary_mn": "AI-DLC нь хиймэл оюуны туслах хэрэгслүүдийг зохион байгуулалттай, баталгаажсан програм хангамжийн хүргэлтийн ажлын урсгал болгон хувиргадаг нэгдсэн платформ юм.",
+ "body_mn": "AI-DLC (AI-Driven Development Life Cycle) нь хөгжүүлэгчдэд AI туслахуудаасаа илүү зохион байгуулалттай, хяналттай үр дүн авахад туслах зорилготой нээлттэй эх сурвалжтай хэрэгсэл юм. Энэ нь Claude Code, Codex, Cursor, GitHub Copilot зэрэг олон төрлийн AI орчинд нэгэн зэрэг ажиллах чадвартай универсал ажлын урсгалыг санал болгодог.\n\nУг хэрэгслийн гол онцлог нь агентуудыг дураараа ажиллахыг зөвшөөрөхгүйгээр тодорхой зөвшөөрлийн цэгүүдэд (approval gates) зогсоож, хөгжүүлэгчийн хяналтыг алдагдуулахгүй байх явдал юм. aidlc команд мөрийн хэрэгслээр дамжуулан ямар ч төвөгтэй Node.js болон Bun хамааралгүйгээр шууд суулгаж тохируулах боломжтой.\n\nБагаараа янз бүрийн AI кодлох хэрэгслүүд ашигладаг боловч нэгдсэн стандартаар код бүтээхийг хүссэн хөгжүүлэгчдэд маш хэрэгтэй хэрэгсэл юм.",
+ "published": "2026-12-22T01:52:32Z",
+ "added": "2026-12-22T03:01:04Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

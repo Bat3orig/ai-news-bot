@@ -1,0 +1,17 @@
+{
+ "id": "c74e0a150acca00d",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/juggler",
+ "image": "https://opengraph.githubassets.com/1/juggler-ai/juggler",
+ "title": "A coding agent GUI that runs on your remote Linux box",
+ "summary_en": "You've got a Linux box somewhere—maybe in a closet, maybe in a datacenter—and you SSH into it to run your agent in tmux because that's where the code actually lives. It works, but you're squinting at a terminal, and the moment you close your laptop, you're flying blind. Juggler is a GUI for exactly ... GitHub Repository: https://github.com/juggler-ai/juggler",
+ "title_mn": "Juggler: Алсын Linux сервер дээр ажиллах AI кодинг агент хэрэгсэл",
+ "summary_mn": "Juggler нь Linux сервер эсвэл алсын машин дээр ажиллаж буй AI агентуудыг гар утас болон браузераас удирдах GUI интерфейс юм. Энэ нь кодыг өөрийн сервер дээр ажиллуулж, интерфэйсийг дурын төхөөрөмжөөс холбох боломж олгодог.",
+ "body_mn": "Juggler бол алсын Linux машин эсвэл дотоод сервер дээр ажиллаж буй кодинг агентуудад зориулсан хэрэглэгчийн интерфейс юм. Агент болон хөгжүүлэлтийн орчин сервер дээрээ ажиллах бөгөөд та хүссэн төхөөрөмжөөсөө буюу утас эсвэл браузераас холбогдож удирдах боломжтой.\n\nЭнэхүү хэрэгсэл нь Claude Code, OpenAI Codex, GitHub Copilot зэрэг олон төрлийн үйлчилгээ эсвэл локал модельтой холбогдон ажиллах чадвартай. Мөн Git нэгтгэл сайтай тул агентын хийсэн өөрчлөлтийг мөр мөрөөр нь хянаж, коммент бичих боломж олгодог.\n\nАюулгүй байдлын хувьд ямар нэгэн гуравдагч талын үйлчилгээ дамжихгүйгээр шууд таны серверээс модель руу хүсэлт явуулдгаараа давуу талтай.",
+ "published": "2026-12-22T01:53:21Z",
+ "added": "2026-12-22T03:01:04Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

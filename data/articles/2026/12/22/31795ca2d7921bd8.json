@@ -1,0 +1,17 @@
+{
+ "id": "31795ca2d7921bd8",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/lance",
+ "image": "https://opengraph.githubassets.com/1/lance-format/lance",
+ "title": "An open lakehouse format for multimodal AI with hybrid search and random access",
+ "summary_en": "You've got embeddings, images, and text all sitting in the same pipeline, and suddenly your query patterns don't fit neatly into a single tool. Vector search lives in one system, full-text search in another, and your analytics queries are somewhere else entirely. Lance is an open lakehouse format th... GitHub Repository: https://github.com/lance-format/lance",
+ "title_mn": "Lance: Multimodal AI-д зориулсан нээлттэй озероус формат",
+ "summary_mn": "Lance нь vector search, full-text search болон SQL аналитикийг нэг дор шийдвэрлэх зориулалттай multimodal AI өгөгдлийн формат юм. Rust хэлээр бичигдсэн бөгөөд DuckDB, Spark зэрэг олон хэрэгсэлтэй ажиллана.",
+ "body_mn": "Lance нь зураг, видео, текст болон вектор өгөгдлийг нэгтгэн хадгалах боломжтой нээлттэйlakehouse формат юм. Энэ нь вектор хайлт, BM25 full-text search болон SQL аналитикийг нэг өгөгдлийн сан дээр хослуулан ажиллах боломжийг олгодог.\n\nRust хэлээр бүтээгдсэн энэхүү формат нь Apache Arrow, Pandas, Polars, DuckDB, Spark зэрэг олон алдартай хэрэгслүүдийг дэмждэг. Parquet эсвэл Iceberg форматуудтай харьцуулахад санамсаргүй хандалт (random access) хурдаараа илүү давуу талтай.\n\nМөн автоматаар хувилбаржуулах, ACID гүйлгээ хийх боломжтой тул ML сургалт болон AI аппликейшн хөгжүүлэхэд маш тохиромжтой дэд бүтэц болж өгдөг.",
+ "published": "2026-12-22T01:54:17Z",
+ "added": "2026-12-22T03:01:04Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

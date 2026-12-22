@@ -1,0 +1,17 @@
+{
+ "id": "48e2dc1489371870",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/container",
+ "image": "https://opengraph.githubassets.com/1/apple/container",
+ "title": "Apple's container tool runs Linux containers as lightweight VMs on Mac",
+ "summary_en": "If you've ever wanted to run Linux containers on a Mac and found yourself fighting with a VM, a heavy daemon, or a runtime that doesn't feel native, you're not alone. Apple's `container` tool takes a different approach: it runs Linux containers as lightweight virtual machines, written in Swift and o... GitHub Repository: https://github.com/apple/container",
+ "title_mn": "apple/container-tools: Apple Silicon дээр Linux контейнерийг виртуал машин хэлбэрээр ажиллуулах",
+ "summary_mn": "Apple-ийн энэхүү хэрэгсэл нь macOS систем дээр Linux контейнеруудыг хөнгөн жинтэй виртуал машин хэлбэрээр, үндсэн Swift хэл дээр оновчтой ажиллуулдаг.",
+ "body_mn": "Mac компьютер дээр Linux контейнер ажиллуулах гэж хүндхэн виртуал машин эсвэл хүнд хэв шинжтэй демонтой ноцолдож байсан хөгжүүлэгчдэд зориулсан Apple-ийн албан ёсны контейнер хэрэгсэл юм. Энэ нь бүхэлдээ Swift хэлээр бичигдсэн бөгөөд Apple silicon процессорт нарийн оновчлогдсоноороо онцлог.\n\nOCI (Open Container Initiative) стандарттай бүрэн нийцдэг тул дурын стандарт репозитороос контейнер образ татаж авах, өөрсдийн бүтээснээ буцааж байршуулах боломжтой. Контейнер бүр хуваалцсан цөм ашиглахын оронд тусдаа хөнгөн виртуал машин дотор тусгаарлагдаж ажилладаг нь аюулгүй байдал болон гүйцэтгэлийг эрс сайжруулна.\n\nmacOS 26 болон түүнээс хойшхи хувилбаруудыг шаардах ба хөгжүүлэгчдэд Mac дээрээ Linux орчинг саадгүй үүсгэж, Docker болон OCI ажлын урсгалаа алдалгүйгээр хөгжүүлэлт хийх төгс боломжийг олгоно.",
+ "published": "2026-12-22T01:52:10Z",
+ "added": "2026-12-22T03:01:04Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

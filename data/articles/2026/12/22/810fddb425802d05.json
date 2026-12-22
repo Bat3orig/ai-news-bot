@@ -1,0 +1,17 @@
+{
+ "id": "810fddb425802d05",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/dasel",
+ "image": "https://opengraph.githubassets.com/1/tomwright/dasel",
+ "title": "Query and modify JSON, YAML, TOML, XML with one syntax",
+ "summary_en": "You've got a `config.yaml` in one service, a `package.json` in another, and some legacy TOML file that nobody wants to touch. Each one needs the same small edit, and each one drags you into a different tool, a different syntax, and a different set of quirks. Dasel is a command-line tool and Go libra... GitHub Repository: https://github.com/tomwright/dasel",
+ "title_mn": "tomwright/dasel: JSON, YAML, TOML, XML өгөгдлийг нэг дүрэм чанараар удирдах",
+ "summary_mn": "Dasel нь олон төрлийн бүтцийн өгөгдлийн файлуудыг нэгдсэн хэлээр шүүх, өөрчлөх болон хөрвүүлэх боломжийг олгодог Go хэлээр бичигдсэн команд мөрийн хэрэгсэл юм.",
+ "body_mn": "Dasel (Data-Select) нь хөгжүүлэгчдэд JSON, YAML, TOML, XML, CSV болон бусад олон төрлийн тохиргооны файлуудыг нэгдсэн ганц асуулгаар (query syntax) удирдах боломж олгодог хэрэгсэл юм. Төрөл бүрийн формат бүрт өөр өөр хэрэгсэл сурч цаг үрэхийн оронд ганцхан синтакс ашиглан өгөгдөл олборлох, шинэчлэх, устгах болон формат хооронд хөрвүүлэх боломжтой.\n\nGo хэлээр бичигдсэн тул ямар нэгэн хүндрэлтэй тохиргоо шаардахгүйгээр ганц бинар файл хэлбэрээр ажилладаг. Түүнчлэн файлын утгыг зөвхөн уншаад зогсохгүй байранд нь шууд өөрчлөх (in-place modification) чадвартай тул скрипт болон CI/CD пайплайнд ашиглахад нэн тохиромжтой.\n\nHomebrew болон өөр бусад суулгуураар хялбархан татаж авах боломжтой ба Go кодонд сан хэлбэрээр шууд импортлон ашиглаж болдог.",
+ "published": "2026-12-22T01:51:39Z",
+ "added": "2026-12-22T03:01:04Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

@@ -1,0 +1,17 @@
+{
+ "id": "aabfdcb94baeb3f1",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/jcode",
+ "image": "https://opengraph.githubassets.com/1/1jehuang/jcode",
+ "title": "jcode: parallel coding agents on one shared background process, ~0.67 MiB per extra session",
+ "summary_en": "You've probably tried running more than one coding agent at a time and watched your machine crawl. Each session spawns its own process, its own runtime, its own copy of everything — and suddenly eight gigabytes of RAM is gone. jcode takes a different approach: one shared background process, with eac... GitHub Repository: https://github.com/1jehuang/jcode",
+ "title_mn": "jcode: Нэгэн зэрэг олон кодинг агент ажиллуулах хэрэгсэл",
+ "summary_mn": "jcode нь нэг санах ойн процесс дээр олон кодинг агентыг зэрэг ажиллуулах боломжийг олгодог өндөр гүйцэтгэлтэй хэрэгсэл юм. Нэмэлт сесс бүр маш бага санах ой зарцуулдаг тул параллель байдлаар ажиллахад тохиромжтой.",
+ "body_mn": "jcode нь олон кодинг агентыг нэгэн зэрэг буюу параллель байдлаар ажиллуулахад зориулагдсан өндөр гүйцэтгэлтэй шийдэл юм. Уламжлалт аргаар сесс бүр тусдаа хүнд процесс үүсгэдэг бол энэ хэрэгсэл нь нэг суурь суурь процесс дээр бүх сессийг холбож санах ойн хэрэглээг эрс бууруулдаг.\n\nЖишээлбэл, тест хийх явцад олон сесс нэгэн зэрэг ажиллахад нэмэлт сесс бүр ердөө 1 мегабайт хүрэхгүй санах ой шаардах бөгөөд энэ нь laptop дээр олон агент зэрэг ажиллуулах боломжийг олгоно. Мөн видео оролт дэмжих ба GPT-6.3 Astra зэрэг модельтой хамтран ажиллах боломжтой.\n\nСуулгахад хялбар бөгөөд macOS, Linux, Windows үйлдлийн системүүдэд нэг команчаар суурилдаг. Шинэчлэлт болон хувилбарын хяналтыг хялбар удирдах боломжтой.",
+ "published": "2026-12-22T01:53:48Z",
+ "added": "2026-12-22T03:01:04Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

@@ -1,0 +1,17 @@
+{
+ "id": "cc0b9cb1954d9269",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/ziti",
+ "image": "https://opengraph.githubassets.com/1/openziti/ziti",
+ "title": "OpenZiti: zero-trust networking with dark services and cryptographic identity",
+ "summary_en": "You've probably spent time on this problem: you need to expose an internal service to a partner, a remote team, or a cloud workload, and the standard answer is still a VPN or a firewall rule. Both assume that if someone can reach the network, they can reach the service. OpenZiti takes a different po... GitHub Repository: https://github.com/openziti/ziti",
+ "title_mn": "openziti/ziti: Кристал хамгаалалттай тэг итгэлцлийн сүлжээний платформ",
+ "summary_mn": "OpenZiti нь Go хэлээр бичигдсэн, сүлжээний порт болон хандалтыг нууцалдаг тэг итгэлцлийн (zero-trust) нээлттэй эх сурвалжтай сүлжээний платформ юм.",
+ "body_mn": "OpenZiti нь дотоод үйлчилгээ болон үүлэн орчныг гадны халдлагаас хамгаалах зорилготой, криптограф таних тэмдэг дээр суурилсан тэг итгэлцлийн сүлжээний нээлттэй эх сурвалжтай платформ юм. Энэхүү төсөл нь уламжлалт VPN болон галт хананы сул талуудыг арилгаж, үйлчилгээг зөвхөн баталгаажсан үйлчлүүлэгчдэд л харагдахаар зохион бүтээжээ.\n\nАрхитектурын хувьд хянагч (controller), захын чиглүүлэгчид (edge routers) болон аппликейшн дотор шууд ажиллах SDK-уудаас бүрдэнэ. Хөгжүүлэгчид коддоо өөрчлөлт оруулахгүйгээр хөнгөн туннел ашиглан холбогдох боломжтой бөгөөд сервер дээр сонсож буй нээлттэй порт буюу халдлагын талбайг үгүй болгодог.\n\nAWS, Azure, GCP болон өөрийн серверүүдийг хооронд нь холбох нэгдсэн сүлжээ үүсгэхэд маш тохиромжтой. Ялангуяа MCP сервер болон хувийн LLM ашиглаж буй AI агент системүүдэд аюулгүй, нууцлагдмал холболт үүсгэхэд зориулагдсанаараа онцлог юм.",
+ "published": "2026-12-22T01:50:29Z",
+ "added": "2026-12-22T03:01:04Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

@@ -1,1 +1,42 @@
-[]
+[
+ {
+  "kind": "article",
+  "article": {
+   "id": "31795ca2d7921bd8",
+   "subtopic": "gh-oss",
+   "source": "Open Source Projects",
+   "source_label": "Open Source Projects",
+   "url": "https://www.opensourceprojects.dev/post/lance",
+   "image": "https://opengraph.githubassets.com/1/lance-format/lance",
+   "title": "An open lakehouse format for multimodal AI with hybrid search and random access",
+   "summary_en": "You've got embeddings, images, and text all sitting in the same pipeline, and suddenly your query patterns don't fit neatly into a single tool. Vector search lives in one system, full-text search in another, and your analytics queries are somewhere else entirely. Lance is an open lakehouse format th... GitHub Repository: https://github.com/lance-format/lance",
+   "title_mn": "Lance: Multimodal AI-д зориулсан нээлттэй озероус формат",
+   "summary_mn": "Lance нь vector search, full-text search болон SQL аналитикийг нэг дор шийдвэрлэх зориулалттай multimodal AI өгөгдлийн формат юм. Rust хэлээр бичигдсэн бөгөөд DuckDB, Spark зэрэг олон хэрэгсэлтэй ажиллана.",
+   "body_mn": "Lance нь зураг, видео, текст болон вектор өгөгдлийг нэгтгэн хадгалах боломжтой нээлттэйlakehouse формат юм. Энэ нь вектор хайлт, BM25 full-text search болон SQL аналитикийг нэг өгөгдлийн сан дээр хослуулан ажиллах боломжийг олгодог.\n\nRust хэлээр бүтээгдсэн энэхүү формат нь Apache Arrow, Pandas, Polars, DuckDB, Spark зэрэг олон алдартай хэрэгслүүдийг дэмждэг. Parquet эсвэл Iceberg форматуудтай харьцуулахад санамсаргүй хандалт (random access) хурдаараа илүү давуу талтай.\n\nМөн автоматаар хувилбаржуулах, ACID гүйлгээ хийх боломжтой тул ML сургалт болон AI аппликейшн хөгжүүлэхэд маш тохиромжтой дэд бүтэц болж өгдөг.",
+   "published": "2026-12-22T01:54:17Z",
+   "added": "2026-12-22T03:01:04Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "d7331db1ece93a20",
+   "subtopic": "kimi",
+   "source": "Hacker News",
+   "source_label": "Hacker News",
+   "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+   "image": "https://kimi-img.kimi.ai/pub/slides/kimi-fs/managed-assets/3ef3e780-1564-4652-bc42-698e775fc476.webp?x-tos-process=image%2Fresize%2Cm_fill%2Cw_1200%2Ch_630",
+   "title": "Kimi K3.2 Flash",
+   "summary_en": "Article URL: https://www.kimi.ai/blog/kimi-k3-2-flash Comments URL: https://news.ycombinator.com/item?id=51000756 Points: 115 # Comments: 25",
+   "title_mn": "Moonshot AI компани шинэ Kimi K3.2 Flash загвараа танилцууллаа",
+   "summary_mn": "Moonshot AI компани хурд болон өртөг хэмнэлтэд төвлөрсөн Kimi K3.2 Flash загвараа танилцууллаа. Энэ нь 1 сая токенийн контекст цонхтой бөгөөд API болон төрөл бүрийн чип дээр ажиллах боломжтой.",
+   "body_mn": "Moonshot AI компани хэрэглэгчдийн хүсэлтэд үндэслэн хурдан бөгөөд хямд өртөгтэй Kimi K3.2 Flash загвараа албан ёсоор танилцууллаа. Энэхүү загвар нь 1 сая токенийн контекст цонхыг дэмжих бөгөөд зураг болон видео оролттой ажиллах чадвартай юм.\n\nШинэ загвар нь код бичих, агент болон эрэл хайгуулын ажлуудад өндөр гүйцэтгэл үзүүлэхээс гадна API-аар дамжуулан оролт нь сая токен тутамд 0.30 ам доллар, гаралт нь 1.20 ам долларын өртөгтэйгөөр ашиглагдах юм. Мөн Huawei Ascend болон бусад чипүүдэд зориулан оновчлогджээ.\n\nKimi K3.2 Flash нь өндөр ачаалалтай баримт бичиг боловсруулах, браузер автоматжуулалт болон параллель агентуудын ажилд маш тохиромжтой бөгөөд хөгжүүлэгчид K3.1 Pro загвартай хамтатган дэд ажлуудад ашиглах боломжтой.",
+   "published": "2026-12-22T02:10:43Z",
+   "added": "2026-12-22T03:01:04Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 5
+  }
+ }
+]
