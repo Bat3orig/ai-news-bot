@@ -1,0 +1,17 @@
+{
+ "id": "f415254ba011f09f",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/ca1553a5392b0c412e932541/a4c239eb7212d55f88564c9f40e151c2/batch-processing-og.png",
+ "title": "Batch processing now available in beta on AI Gateway",
+ "summary_en": "Batch processing is now available in beta on AI Gateway for asynchronous text generation jobs like evaluations, classification, and bulk extraction. Batches are processed at each provider's discounted batch prices . Zero payload storage on Vercel: AI Gateway streams jobs straight to each provider's native batch API without storing prompts or responses. Drop-in SDKs and AI SDK: Point existing OpenAI Batch (for OpenAI models) or Anthropic Message Batches code at AI Gateway by changing baseURL , or run one AI SDK pipeline across all batch-capable models with webhooks . Unified spend and…",
+ "title_mn": "Vercel AI Gateway багц боловсруулалтын (Batch processing) бета хувилбарыг гаргалаа",
+ "summary_mn": "Vercel AI Gateway үнэлгээ, ангилал, өгөгдөл задлах зэрэг ажилд зориулсан Batch боловсруулалтыг нэвтрүүллээ. Энэ нь үйлчилгээ үзүүлэгчдийн хямдруулсан үнээр шууд ажиллана.",
+ "body_mn": "Vercel өөрийн AI Gateway платформдоо багц боловсруулалт буюу Batch processing горимын нийтийн бета хувилбарыг зарлалаа. Энэхүү боломж нь олон тооны үнэлгээ, текст ангилал, өгөгдлийг бөөнөөр задлах зэрэг синхрон бус, урт хугацааны ажиллагааг гүйцэтгэхэд зориулагдсан юм. Багц хүсэлтүүдийг OpenAI эсвэл Anthropic-ийн хямдруулсан үнэ бүхий batch API руу шууд чиглүүлдэг тул хөгжүүлэгчид зардлаа хэмнэх боломжтой.\n\nAI Gateway нь хүсэлтийн prompt болон үр дүнг Vercel дээр огт хадгалахгүй бөгөөд үйлчилгээ үзүүлэгч рүү шууд дамжуулдаг байна. Одоо байгаа OpenAI Batch эсвэл Anthropic Message Batches-ийн кодынхоо baseURL-ийг өөрчлөх замаар шууд AI Gateway-тэй холбох эсвэл AI SDK-г ашиглан олон моделийг нэг webhook сувгаар нэгтгэн удирдах боломжтой.\n\nХөгжүүлэгчид Vercel Workflows-той багц боловсруулалтыг холбосноор ямар нэг байнгын давталт (polling loop) үүсгэх шаардлагагүйгээр олон шатлалт найдвартай процесс үүсгэх боломжтой болж байна. Багц ажлууд ерөнхийдөө 24 цагийн дотор боловсруулагдаж дуусах зарчмаар ажиллана.",
+ "published": "2026-12-22T17:00:00Z",
+ "added": "2026-12-22T22:00:59Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}
