@@ -258,5 +258,45 @@
    "ai": "gemini:gemini-3.8-flash",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "f5effc3c6834d243",
+   "subtopic": "anthropic",
+   "source": "Hacker News",
+   "source_label": "Hacker News",
+   "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+   "image": "https://www.garygitton.com/assets/card_rattle_audit_og.png",
+   "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+   "summary_en": "Article URL: https://www.garygitton.com/notes/rattle-lineage-audit Comments URL: https://news.ycombinator.com/item?id=51010508 Points: 130 # Comments: 52",
+   "title_mn": "Anthropic-ийн Rattle хэлний кодын 70 гаруй хувь нь нээлттэй эхээс хөрвүүлэгдсэн байжээ",
+   "summary_mn": "Rattle програмчлалын хэлний 13.28 сая мөр кодод хийсэн аудит нь нийт кодын 70.3 хувь нь нээлттэй эхийн төслүүдээс шилжүүлэн хөрвүүлсэн хувилбар, харин цэвэр шинэ код ердөө 5.8 хувь байгааг илрүүлжээ.",
+   "body_mn": "Anthropic саяхан Rattle нэртэй шинэ системийн програмчлалын хэлээ Apache-2.0 нээлттэй лицензтэйгээр олон нийтэд дэлгэсэн билээ. Тэгвэл уг төслийн 57,870 файлын 13.2 сая мөр кодод бие даасан форенсик аудит хийхэд эхнээс нь цоо шинээр бичсэн код ердөө 5.8 хувь буюу ойролцоогоор 773 мянган мөр л байгаа нь тогтоогдсон байна.\n\nАудитын дүнгээр кодын 52 хувийг одоо байгаа 204 гаруй нээлттэй эхийн сангаас шууд хөрвүүлж, 18.3 хувийг CompCert, Coq зэрэг компилятор болон логик бүтцээс дахин хэрэгжүүлсэн байна. Мөн кодын 20.4 хувь нь CompCert, StarMalloc, RustHornBelt зэрэг судалгааны ажилд суурилсан хиймэл оюун ухаанаар үүсгэгдсэн баталгаажуулах скриптүүд байгаа аж.\n\nШалгалтын явцад C++ хэлний fast_float сангийн математикийн 668 тогтмолын 653 нь powers.rt файлд тэмдэгт бүрээрээ таарч байсан бөгөөд уг файлын эхэнд Anthropic өөрийн зохиогчийн эрхийн (copyright) тэмдэглэгээг тавьсан нь анхаарал татжээ. Энэ нь LLM ашиглан одоо байгаа сангуудыг өөр хэл рүү их хэмжээгээр хөрвүүлэхэд эх сурвалжийг дурдах (attribution) тал дээр гарч болзошгүй асуудлуудыг хөгжүүлэгчдэд сануулж байна.",
+   "published": "2026-12-22T17:56:45Z",
+   "added": "2026-12-22T19:01:02Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "9f108b9e36eabe12",
+   "subtopic": "vercel-cloud",
+   "source": "Vercel",
+   "source_label": "Vercel",
+   "url": "https://vercel.com/changelog/updates-to-vercel-agent-investigations-in-observability-plus",
+   "image": "https://vercel.com/api/dynamic-og?title=Updates%20to%20Vercel%20Agent%20Investigations%20in%20Observability%20Plus&format=changelog",
+   "title": "Updates to Vercel Agent Investigations in Observability Plus",
+   "summary_en": "For teams created on or after December 22, Observability Plus will no longer include 10 Vercel Agent Investigations per billing cycle. Existing teams keep their current allowance and pricing. For new teams, standard Vercel Agent pricing applies from the first investigation, whether it runs automatically or or is started manually. With Observability Plus and Vercel Agent enabled, Vercel Agent automatically investigates alerts with an initial severity of High or above by default. In Agent settings , you can choose which projects and alert severities trigger investigations or turn off…",
+   "title_mn": "Vercel Observability Plus багц дахь Agent Investigations-ийн нөхцөлийг өөрчлөв",
+   "summary_mn": "12-р сарын 22-ноос хойш шинээр бүртгүүлсэн багуудад Observability Plus багцын сар бүрийн 10 үнэгүй Agent Investigations эрх олгогдохгүй бөгөөд эхний шинжилгээнээс эхлэн төлбөр тооцогдоно.",
+   "body_mn": "Vercel платформ Observability Plus багцдаа багтдаг Vercel Agent Investigations боломжийн үнийн нөхцөлд өөрчлөлт орууллаа. 12-р сарын 22 болон түүнээс хойш шинээр үүсгэгдсэн багуудын хувьд төлбөрийн мөчлөг бүрт олгогддог байсан үнэ төлбөргүй 10 шалгалтын эрхийг цуцалж байна.\n\nЭнэхүү өөрчлөлт нь хуучин багуудад хамаарахгүй бөгөөд тэд одоогийн үнэ болон үнэгүй эрхээ хэвээр хадгална. Харин шинэ багуудын хувьд агент автоматаар болон гараар эхлүүлсэн эхний судалгаа шинжилгээнээс эхлэн стандарт тарифын дагуу төлбөр төлөхөөр болжээ.\n\nObservability Plus болон Vercel Agent идэвхжсэн үед систем анхны эрсдэлийн үнэлгээ нь High ба түүнээс дээш түвшний сэрэмжлүүлгийг автоматаар судалж эхэлдэг. Хөгжүүлэгчид агентын тохиргооноос аль төсөл, ямар түвшний алдаан дээр судалгаа эхлүүлэхийг сонгох эсвэл автомат шалгалтыг бүрэн унтраах боломжтой.",
+   "published": "2026-12-22T22:00:00Z",
+   "added": "2026-12-22T19:01:02Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 3
+  }
  }
 ]
