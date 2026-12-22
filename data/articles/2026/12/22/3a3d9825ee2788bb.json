@@ -1,0 +1,17 @@
+{
+ "id": "3a3d9825ee2788bb",
+ "subtopic": "anthropic",
+ "source": "Anthropic (Google News)",
+ "source_label": "Notebookcheck",
+ "url": "https://www.notebookcheck.net/Anthropic-announced-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+ "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Claude-5.5-structured-output-guarantee-vs.-later-models-in-Anthropics-documentation.png",
+ "title": "Anthropic announced Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+ "summary_en": "Claude 5.6 no longer guarantees structured JSON outputs. Moving past Claude 5.5 means paying for failed replies and hidden text, hitting new rate limits, and dealing with choppier streams in exchange for higher tool limits.",
+ "title_mn": "Anthropic: Claude 5.6 JSON гаралтын баталгааг болиулж, алдаа гарсан ч төлбөр нэхэмжилнэ",
+ "summary_mn": "Anthropic компани Claude 5.6 хувилбараас эхлэн JSON схем шаардлагыг бүрэн хангана гэсэн баталгааг гаргахаа больж, алдаатай гаралтын төлбөрийг хэрэглэгчдээр төлүүлэхээр болжээ. Шинэ загвар нь схем зөрчсөн тохиолдолд амжилттай гэж тэмдэглэгдэх ч хүссэн формат үүсгэхгүй байх магадлалтай.",
+ "body_mn": "Anthropic компани API хэрэглэгчдийнхээ дунд томоохон өөрчлөлт оруулж, Claude 5.6 загвараас эхлэн Structured Outputs буюу бүтэцжүүлсэн гаралтын баталгааг цуцалснаа зарлажээ. Шинэ баримт бичигт дурдсанаар, хэрэв загвар өгөгдсөн схемд яг таарсан хариу өгч чадахгүй бол шууд API нь хүсэлтийг амжилттай болсонд тооцож, дотроо тусгай алдааны тэмдэглэгээ үлдээх ажээ.\n\nХамгийн гол анхаарууштай зүйл нь схем шаардлага хангаагүй эсвэл алдаатай гарсан хүсэлтүүдэд ч хэрэглэгчээс төлбөр нэхэмжлэх юм. Мөн цаана нь үүссэн далд текстийн токенууд тооцоонд орох тул хөгжүүлэгчид max_tokens хязгаараа бараг хоёр дахин өсгөх шаардлагатай болж байна. Үүнээс гадна Claude 5.6 нь зарим талбарыг дур мэдэн зохиох, жагсаалтыг дутуу орхих зэрэг асуудал гаргаж болзошгүйг анхааруулжээ.\n\nХэдийгээр тус загвар нь нэг хүсэлтэд ашиглах строг хэрэгслийн хязгаарыг 20-оос 256 болгон нэмэгдүүлсэн сайн талтай ч, хөгжүүлэгчид JSON гаралтыг найдвартай авахын тулд гаргасан алдааг гараар шалгах шаардлагатай болж байна.",
+ "published": "2026-12-22T22:17:00Z",
+ "added": "2026-12-22T22:30:55Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}

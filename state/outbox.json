@@ -378,5 +378,85 @@
    "ai": "gemini:gemini-3.8-flash",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "44c2a97e0d115e54",
+   "subtopic": "gemini",
+   "source": "Google Developers Blog",
+   "source_label": "Google Developers Blog",
+   "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+   "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/meta_hydrogen_1200x630.2e16d0ba.fill-1200x600.jpg",
+   "title": "How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
+   "summary_en": "Reconciling 100+ data sources across Google's data center supply chain requires deterministic control and strict governance. This post walks through how we built a unified Agent Development Kit and Remote MCP platform over Spanner, BigQuery, and agent search in Gemini, serving both operations teams and IDE coding agents through one entry boundary IAM guardrail and concept first semantic router.",
+   "title_mn": "Google: ADK болон MCP ашиглан нийлүүлэлтийн сүлжээний AI платформыг бүтээжээ",
+   "summary_mn": "Google компани ERP болон үйлдвэрлэлийн мэдээллийг холбохын тулд Gemini, ADK, Model Context Protocol (MCP) ашиглан дотоод нийлүүлэлтийн сүлжээний AI платформыг бүтээжээ. Энэхүү систем нь үйл ажиллагааны багаж болон IDE дахь код бичих агентуудыг нэгдсэн хяналттай байдлаар хангадаг байна.",
+   "body_mn": "Google компани дата төвийн техник хэрэгслийн нийлүүлэлтийн сүлжээг удирдах зорилгоор Gemini 4 Hydrogen, Agent Development Kit (ADK) болон Model Context Protocol (MCP) технологи дээр суурилсан дотоод AI платформыг бүтээжээ. Тоног төхөөрөмжийн үйлдвэрлэлийн хугацаа 9-12 сараас дээш үргэлжилдэг бөгөөд олон зуун мэдээллийн эх үүсвэрийг нэгтгэхэд хүндрэлтэй байдаг тул уг платформыг хөгжүүлсэн байна.\n\nЭнэхүү шинэ платформ нь операторууд болон хөгжүүлэгчдэд зориулсан нэгдсэн Remote MCP давхаргыг бий болгож өгдөг. Захиалгат концепц дээр суурилсан семантик чиглүүлэгч (semantic router) нь олон төрлийн ERP систем болон бусад мэдээллийн сангуудаас үнэн зөв мэдээлэл татахад тусалдаг бөгөөд хийсвэр үр дүн гаргах алдаанаас сэргийлдэг.\n\nПлатформыг ашиглалтад оруулснаар инженерүүд болон шинжээчид AI туслахтай орчноос шууд хүсэлт илгээж, хуваарь болон нийлүүлэлтийн бүртгэлийг хэдхэн минутын дотор шалгах боломжтой болжээ. Энэ нь дата төвийн бүтээн байгуулалтын төлөвлөлтийг илүү ухаалаг, хурдан болгож байна.",
+   "published": "2026-12-22T22:30:55Z",
+   "added": "2026-12-22T22:30:55Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "445410874205c286",
+   "subtopic": "gemini",
+   "source": "Hacker News",
+   "source_label": "Hacker News",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Thought_Leadership_Roundtable_Option_02_-_Upd.width-1300.jpg",
+   "title": "Google got Gemini back to the frontier",
+   "summary_en": "Article URL: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/ Comments URL: https://news.ycombinator.com/item?id=51012173 Points: 108 # Comments: 32",
+   "title_mn": "Google DeepMind: Gemini загваруудыг зах зээлийн тэргүүлэгч түвшинд хэрхэн авчирсэн бэ",
+   "summary_mn": "Google DeepMind-ийн дэд ерөнхийлөгч Мелвин Жонсон компани хэрхэн үндсэн суурь дэд бүтцээ сайжруулж, Gemini Neon болон Helium загваруудыг гаргасан тухай ярьжээ. 100,000 гаруй Google инженерүүд өдөр тутмын ажилдаа агент хэлбэрийн ажлын урсгалыг ашиглаж байна.",
+   "body_mn": "Google DeepMind-ийн дараах сургалт (post-training) хариуцсан дэд ерөнхийлөгч Мелвин Жонсон сүүлийн үед гарсан Gemini Neon, Helium зэрэг шинэ загваруудын хөгжүүлэлтийн цаад түүхийг хуваалцжээ. Өнгөрсөн хугацаанд кодын чанар болон агентын чадамж дээр гарсан дутагдлыг засч, өгөгдлийн бааз болон үнэлгээний шугамаа шинээр боловсруулсан байна.\n\nЖонсоны хэлснээр, Google компани өөрийн 100,000 гаруй инженерүүдийг агент дээр суурилсан ажлын урсгалд шилжүүлж, өдөр тутмын хэрэглээнээс ирэх санал хүсэлтийг шуурхай тусгаж ажилласан нь загваруудын амжилтад чухал нөлөө үзүүлжээ. Ялангуяа хэт эрт зогсох эсвэл хэтрүүлэн ажиллах алдааг багасгахын тулд загварын зан төлөвийг нарийн хэмжиж сайжруулсан аж.\n\nТехник хангамж болон загварын судалгааг хооронд нь уялдуулан хөгжүүлж байгаа нь Google-д урт хугацааны давуу талыг өгч байна. TPU чип болон загварын багууд хамтран ажилласны үр дүнд хэрэглэгчдийн дунд Gemini загваруудын хэрэглээ дээд цэгтээ хүрээд байна.",
+   "published": "2026-12-22T19:47:35Z",
+   "added": "2026-12-22T22:30:55Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "d45e8a58f9bc2952",
+   "subtopic": "xai",
+   "source": "xAI (Google News)",
+   "source_label": "Crypto Briefing",
+   "url": "https://cryptobriefing.com/xai-grok-android-app-6806-prs-month/",
+   "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/22171212/library-xai-says-two-engineers-built-grok-s-android-app-with-6-8.jpg",
+   "title": "xAI says two engineers built Grok’s Android app with 6,806 merged PRs in a month",
+   "summary_en": "xAI says two engineers and seven Grok Build Projects merged 6,806 pull requests in a month to build Grok Build's Android companion app.",
+   "title_mn": "xAI: Хоёрхон инженер нэг сарын дотор Grok-ийн Android аппыг бүтээжээ",
+   "summary_mn": "xAI компани ердөө хоёр инженер долоон агентын төсөлтэй хамтран нэг сарын дотор Grok Android аппд зориулж 6,806 pull request нэгтгэсэн гэж мэдэгджээ. Уг апп нь хэрэглэгчдэд гар утсаараа дамжуулан үүлэн дэх код бичих агентуудыг удирдах боломжийг олгодог.",
+   "body_mn": "xAI компани хөгжүүлэгчийн хэрэгсэл болох Grok Build платформын Android хувилбарыг бүтээх явцаа хуваалцжээ. Компанийн мэдээлснээр ердөө хоёр инженер долоон зохицуулалттай Grok Build төслүүдийг удирдаж, нэг сарын дотор 6,806 ширхэг pull request нэгтгэсэн байна. Энэ нь өдөрт дунджаар 220 гаруй код өөрчлөлт хийсэн гэсэн үг юм.\n\nЭнэхүү хурдыг хадгалахын тулд автомат тестүүд болон агентуудаар код хянуулах процессыг өргөнөөр ашиглажээ. Мөн Kotlin хэл дээр бичихэд зориулсан тусгай бүтцийн дүрэм баримталснаар олон агентууд зэрэг ажиллах үед гарч болох кодын зөрүүг багасгасан байна.\n\nAndroid апп нь хэрэглэгчдэд гар утсаараа үүлэн дэх код бичих агентуудыг ажиллуулах, өөрчлөлтийг хянах, pull request батлах боломжийг олгодог. Android 9 болон түүнээс дээш хувилбар дээр ажиллах энэхүү апп нь одоо 0.7.x хувилбартай явж байна.",
+   "published": "2026-12-22T22:12:19Z",
+   "added": "2026-12-22T22:30:55Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "3a3d9825ee2788bb",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "Notebookcheck",
+   "url": "https://www.notebookcheck.net/Anthropic-announced-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+   "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Claude-5.5-structured-output-guarantee-vs.-later-models-in-Anthropics-documentation.png",
+   "title": "Anthropic announced Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+   "summary_en": "Claude 5.6 no longer guarantees structured JSON outputs. Moving past Claude 5.5 means paying for failed replies and hidden text, hitting new rate limits, and dealing with choppier streams in exchange for higher tool limits.",
+   "title_mn": "Anthropic: Claude 5.6 JSON гаралтын баталгааг болиулж, алдаа гарсан ч төлбөр нэхэмжилнэ",
+   "summary_mn": "Anthropic компани Claude 5.6 хувилбараас эхлэн JSON схем шаардлагыг бүрэн хангана гэсэн баталгааг гаргахаа больж, алдаатай гаралтын төлбөрийг хэрэглэгчдээр төлүүлэхээр болжээ. Шинэ загвар нь схем зөрчсөн тохиолдолд амжилттай гэж тэмдэглэгдэх ч хүссэн формат үүсгэхгүй байх магадлалтай.",
+   "body_mn": "Anthropic компани API хэрэглэгчдийнхээ дунд томоохон өөрчлөлт оруулж, Claude 5.6 загвараас эхлэн Structured Outputs буюу бүтэцжүүлсэн гаралтын баталгааг цуцалснаа зарлажээ. Шинэ баримт бичигт дурдсанаар, хэрэв загвар өгөгдсөн схемд яг таарсан хариу өгч чадахгүй бол шууд API нь хүсэлтийг амжилттай болсонд тооцож, дотроо тусгай алдааны тэмдэглэгээ үлдээх ажээ.\n\nХамгийн гол анхаарууштай зүйл нь схем шаардлага хангаагүй эсвэл алдаатай гарсан хүсэлтүүдэд ч хэрэглэгчээс төлбөр нэхэмжлэх юм. Мөн цаана нь үүссэн далд текстийн токенууд тооцоонд орох тул хөгжүүлэгчид max_tokens хязгаараа бараг хоёр дахин өсгөх шаардлагатай болж байна. Үүнээс гадна Claude 5.6 нь зарим талбарыг дур мэдэн зохиох, жагсаалтыг дутуу орхих зэрэг асуудал гаргаж болзошгүйг анхааруулжээ.\n\nХэдийгээр тус загвар нь нэг хүсэлтэд ашиглах строг хэрэгслийн хязгаарыг 20-оос 256 болгон нэмэгдүүлсэн сайн талтай ч, хөгжүүлэгчид JSON гаралтыг найдвартай авахын тулд гаргасан алдааг гараар шалгах шаардлагатай болж байна.",
+   "published": "2026-12-22T22:17:00Z",
+   "added": "2026-12-22T22:30:55Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 5
+  }
  }
 ]
