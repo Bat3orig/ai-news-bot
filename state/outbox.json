@@ -1,1 +1,22 @@
-[]
+[
+ {
+  "kind": "article",
+  "article": {
+   "id": "bba48a070f23b97c",
+   "subtopic": "nestjs",
+   "source": "nestjs/nest",
+   "source_label": "nestjs/nest",
+   "url": "https://github.com/nestjs/nest/releases/tag/v12.7.5",
+   "image": "https://opengraph.githubassets.com/1367dc3ee1e85ff8e0c88ff8a1abfc0791d1d2018ed57070e3aa1fb834aa4bc6/nestjs/nest/releases/tag/v12.7.5",
+   "title": "nest v12.7.5",
+   "summary_en": "v12.7.5 (2026-12-22) Notable changes Security update @nestjs/platform-ws uses ws 8.23.2, which fixes two denial-of-service vulnerabilities in ws : GHSA-rx28-c24h-x234 and GHSA-w7p6-25gg-jppr – #18949 Behaviour change on Fastify app.useBodyParser('text/plain') without a parser function gives the handler a string, as Fastify's own text/plain parser does. It used to give a Buffer . If you need the bytes, read req.rawBody with rawBody: true , or pass your own parser function – #18987 Lifecycle hooks The hooks of an instance that several modules hold, for example through a factory that returns a…",
+   "title_mn": "NestJS v12.7.5: ws багцын DoS эмзэг байдлыг засаж, lifecycle hook болон microservices-ийн зан үйлийг өөрчиллөө",
+   "summary_mn": "NestJS v12.7.5 хувилбар @nestjs/platform-ws дээрх ws 8.23.2 багцыг шинэчилж, хоёр denial-of-service эмзэг байдлыг засжээ. Мөн lifecycle hook, microservices-ийн async scope, Fastify text/plain-ийн зан үйл өөрчлөгдсөн тул шинэчлэхдээ шалгах шаардлагатай.",
+   "body_mn": "NestJS v12.7.5 нь аюулгүй байдлын шинэчлэлтээр онцлогдож байна. @nestjs/platform-ws багц ws 8.23.2 хувилбарыг ашигладаг болсон бөгөөд энэ нь GHSA-rx28-c24h-x234 болон GHSA-w7p6-25gg-jppr гэсэн хоёр denial-of-service эмзэг байдлыг засдаг.\n\nЗарим зан үйлийн өөрчлөлт нь шинэчлэхдээ анхаарах шаардлагатай. Fastify дээр app.useBodyParser('text/plain') функцийг parser-гүйгээр ашиглахад handler нь өмнөх Buffer-ийн оронд string хүлээн авдаг болсон. Хэрэв байтууд хэрэгтэй бол rawBody: true тохиргоотой req.rawBody-г уншиж эсвэл өөрийн parser функцээ өгөх хэрэгтэй. Мөн нэг instance-ийг хэд хэдэн модуль ашигладаг үед lifecycle hook-ууд өмнөх шиг модуль бүрт биш, нэг удаа ажиллах болсон.\n\nMicroservices дээр мессеж бүр өөрийн async scope-оор ажиллана. Node.js 22 болон түүнээс доош хувилбарт guard-ийн AsyncLocalStorage#enterWith() тохиргоо дараагийн мессежид үлдэх асуудал байсан бөгөөд одоо энэ засагдсан. Түүнчлэн lazy-loaded модулиудын request-scoped глобал enhancer-үүд controller дээр зөв dependency-тэй ажиллана.\n\nНэмэлт анхааруулга болгож, durable provider REQUEST-ийг оруулж байгаа бол ContextIdStrategy-ийн attach() payload буцаахгүй бол NestJS анхааруулга гаргадаг. Энэ нь provider нь эхний хүсэлтийн өгөгдлийг хадгалж үлдэж болзошгүйг илтгэнэ. Мөн routeConflictPolicy-ийн shadow горим (анхдагчаар унтраалттай) дээр wildcard-ийн араас сегмент орсон зөрчлийг одоо илрүүлдэг болсон.\n\nХөгжүүлэгчид төслийн Fastify, microservices болон lazy модулийн тохиргоог шалгаж, шинэчлэхийн өмнө тестээ ажиллуулах нь зүйтэй.",
+   "published": "2026-12-22T12:56:14Z",
+   "added": "2026-12-22T13:01:21Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 5
+  }
+ }
+]
