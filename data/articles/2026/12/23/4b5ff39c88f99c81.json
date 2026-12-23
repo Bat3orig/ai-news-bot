@@ -1,0 +1,17 @@
+{
+ "id": "4b5ff39c88f99c81",
+ "subtopic": "gh-rust",
+ "source": "GitHub Trending Rust",
+ "source_label": "GitHub Trending Rust",
+ "url": "https://github.com/dani-garcia/vaultwarden",
+ "image": "https://opengraph.githubassets.com/2f6fd9922d2f0b4902f714177c343a1e6212837fa0da18e818c7aa126e5eed71/dani-garcia/vaultwarden",
+ "title": "dani-garcia/vaultwarden",
+ "summary_en": "Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs An alternative server implementation of the Bitwarden Client API, written in Rust and compatible with official Bitwarden clients [ disclaimer ], perfect for self-hosted deployment where running the official resource-heavy service might not be ideal. Important When using this server, please report any bugs or suggestions directly to us (see Get in touch ), regardless of whatever clients you are using (mobile, desktop, browser...). DO NOT use the official Bitwarden support channels. Features A nearly…",
+ "title_mn": "dani-garcia/vaultwarden: Rust дээр бичигдсэн хөнгөн Bitwarden сервер",
+ "summary_mn": "Vaultwarden нь Bitwarden API-тай бүрэн нийцдэг, Rust дээр бичигдсэн хөнгөн жинтэй өөр хувилбарын сервер юм. Системийн нөөц бага шаарддаг тул хувийн сервер болон Raspberry Pi дээр ажиллуулахад нэн тохиромжтой.",
+ "body_mn": "Vaultwarden (хуучнаар bitwarden_rs) нь нууц үг хадгалагч Bitwarden системийн албан ёсны API-тай бүрэн нийцдэг, Rust хэл дээр бичигдсэн хөнгөн сервер юм. Албан ёсны Bitwarden сервер нь нөөц их шаарддаг бол Vaultwarden нь бага хүчин чадалтай сервер эсвэл гэрийн сервер дээр бие даан ажиллахад зориулагдсан.\n\nТус төсөл нь албан ёсны Bitwarden-ийн бүх клиент буюу гар утас, десктоп аппликейшн болон хөтчийн өргөтгөлүүдтэй шууд холбогдон ажилладаг. Веб кэш (web-vault) ашиглах үед Web Crypto API-ийн аюулгүй байдлыг хангах үүднээс заавал HTTPS протокол шаарддаг бөгөөд reverse proxy ард байрлуулахыг зөвлөдөг.\n\nVaultwarden-ийг ажиллуулах хамгийн хялбар арга бол Docker эсвэл Podman ашиглан албан ёсны бэлэн контейнер имижийг татаж ажиллуулах явдал юм. Хэрэглэгчид өгөгдлийн хавтсыг холбож, энгийн docker-compose.yaml файл үүсгэснээр нууц үгийн серверээ бүрэн хувийн хяналтдаа авах боломжтой.",
+ "published": "2026-12-23T07:30:57Z",
+ "added": "2026-12-23T07:30:57Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

@@ -1,0 +1,17 @@
+{
+ "id": "57e9b5f48dc8218f",
+ "subtopic": "gh-python",
+ "source": "GitHub Trending Python",
+ "source_label": "GitHub Trending Python",
+ "url": "https://github.com/sirkirby/unifi-mcp",
+ "image": "https://repository-images.githubusercontent.com/970267776/0b161a3e-0d6b-4bcb-90b1-08531cbaff34",
+ "title": "sirkirby/unifi-mcp",
+ "summary_en": "MCP servers & Graph API for the UniFi suite of applications, Network, Protect, and Access https://unifimcp.com/ UniFi MCP Ask your bot or AI assistant about your UniFi network, cameras, doors and storage, and let it make changes when you say so. Connect a bot Give Grok Bot, Claude, ChatGPT or another always-on bot a safe way to see your UniFi home. On your computer, with Node.js 22 or newer, run: npx unifi-mcp-worker connect It sets up a private relay in your own free Cloudflare account, then shows you the two commands to run on a device that stays on at home, such as a Raspberry Pi, NAS or…",
+ "title_mn": "sirkirby/unifi-mcp: UniFi сүлжээ, камерыг удирдах MCP сервер болон залгаасууд",
+ "summary_mn": "UniFi MCP нь Claude, Codex болон бусад AI агентуудад UniFi-ийн төхөөрөмжүүдийг аюулгүйгээр хянах, тохируулах боломж олгодог MCP серверүүдийн цуглуулга юм. Cloudflare relay болон тусдаа API серверийг багтаажээ.",
+ "body_mn": "UniFi MCP нь өөрийн UniFi сүлжээ, хяналтын камер, хаалганы систем болон өгөгдлийн сангуудыг AI туслахууд болон агентуудад аюулгүй холбож өгөх зориулалттай Model Context Protocol (MCP) серверүүдийн цуглуулга юм. Үүний тусламжтайгаар Claude Code эсвэл Codex зэрэг хэрэгслүүдээр дамжуулан сүлжээний төлөвөө шалгах, асуудал шийдэх боломж бүрдэнэ.\n\nЭнэхүү систем нь сүлжээний портыг гадагш нээх шаардлагагүйгээр хувийн Cloudflare дансаар дамжуулан найдвартай релей үүсгэдэг бөгөөд анхдагч тохиргоогоор ботуудад зөвхөн унших эрх олгогддог. Мөн Claude болон Codex дээр шууд ажиллах нэмэлт залгаасууд (plugins) дагалдах бөгөөд uv хэрэгслийг ашиглан локал түвшинд удирдах боломжтой.\n\nТүүнчлэн бие даасан өөр автоматжуулалт хийхэд зориулан unifi-api-server гэсэн REST болон GraphQL дэмждэг API үйлчилгээг оруулсан байна. Ухаалаг гэр болон сүлжээний дэд бүтцээ AI агентаар удирдуулах хүсэлтэй хөгжүүлэгчид уг төслийг Node.js 22 орчинд суулган ашиглах боломжтой.",
+ "published": "2026-12-23T07:30:57Z",
+ "added": "2026-12-23T07:30:57Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

@@ -1,0 +1,17 @@
+{
+ "id": "754595d3bef49bf4",
+ "subtopic": "gh-python",
+ "source": "GitHub Trending Python",
+ "source_label": "GitHub Trending Python",
+ "url": "https://github.com/NVIDIA/TensorRT-LLM",
+ "image": "https://opengraph.githubassets.com/960b1b6aafe546be7d58a7e495236671bf963b5a5ac7c47036f39fc94f6c5e75/NVIDIA/TensorRT-LLM",
+ "title": "NVIDIA/TensorRT-LLM",
+ "summary_en": "TensorRT LLM provides users with an easy-to-use Python API to define Large Language Models (LLMs) and supports state-of-the-art optimizations to perform inference efficiently on NVIDIA GPUs. TensorRT LLM also contains components to create Python and C++ runtimes that orchestrate the inference execution in a performant way. https://nvidia.github.io/TensorRT-LLM TensorRT LLM TensorRT LLM optimizes inference for LLMs and Visual Gen models with specialized kernels for common operations, an efficient runtime, and a pythonic framework that enables you to customize and extend the system…",
+ "title_mn": "NVIDIA/TensorRT-LLM: LLM инференсийг хурдасгах нээлттэй сан",
+ "summary_mn": "TensorRT-LLM нь том хэлний загваруудын инференсийн гүйцэтгэлийг NVIDIA GPU дээр хамгийн дээд түвшинд оновчлох нээлттэй эхийн сан юм. Blackwell болон Vera Rubin архитектурт нийцсэн шинэ оновчлолууд багтсан байна.",
+ "body_mn": "NVIDIA TensorRT-LLM нь их хэмжээний хэлний загваруудын (LLM) инференс болон видео үүсгэх загваруудын гүйцэтгэлийг NVIDIA-ийн график процессорууд дээр дээд зэргээр хурдасгах зориулалттай сан юм. Уг сан нь DeepSeek, Llama, Qwen зэрэг орчин үеийн томоохон загваруудыг дэмжин өргөн хэрэглэгддэг.\n\nТөслийн сүүлийн үеийн шинэчлэлтүүдээр видео кодлолтыг хурдасгах WinoVAE, 4-бит анхаарлын механизм DeCo-Attention, болон KV кэшийг сайжруулсан KVCacheManagerV2 зэрэг олон дэвшилтэт технологиудыг нэвтрүүлжээ. Мөн Vera Rubin болон Blackwell чипүүдэд зориулсан тархмал санах ойн оновчлол, NVFP4 MLA болон MoE загваруудын параллел холболтыг сайжруулсан байна.\n\nЭнэхүү төсөл нь хиймэл оюуны загваруудыг продакшн түвшинд хямд бөгөөд өндөр бүтээмжтэйгээр үйлчилгээнд гаргах шаардлагатай AI инженерүүдэд нэн тохиромжтой. GitHub дээрх нээлттэй эх сурвалжийг ашиглан өөрийн серверийн тохиргоонд нийцүүлэн build хийж ажиллуулах бүрэн боломжтой.",
+ "published": "2026-12-23T07:30:57Z",
+ "added": "2026-12-23T07:30:57Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 5
+}
