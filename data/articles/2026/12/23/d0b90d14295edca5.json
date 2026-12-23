@@ -1,0 +1,17 @@
+{
+ "id": "d0b90d14295edca5",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/pi-roam/",
+ "image": "https://images.flaviocopes.com/pi-roam/og.jpg?v=9c2563c7",
+ "title": "How to build a shared app with Pi Roam and use it from your phone",
+ "summary_en": "Install Pi Roam on your machine, prompt the agent to build a shared trip packing list plugin with persistent storage and role tests, and open it from your phone.",
+ "title_mn": "Pi Roam-аар хуваалцдаг апп бүтээж, утаснаасаа ашиглах алхмууд",
+ "summary_mn": "Pi Roam бол өөрийн машин дээр сервер ажиллуулж, агентаар жижиг хувийн программ бүтээх, холбоосоор хуваалцах alpha хувилбар юм. Нийтлэлд trips.packing-list plugin-ийг алхам алхмаар бүтээх жишээг үзүүлнэ.",
+ "body_mn": "Pi Roam бол Earendil компанийн 2026 оны 12 дугаар сарын 21-ний өдөр зарласан alpha хувилбар бөгөөд хэрэглэгч өөрийн компьютер дээр сервер ажиллуулж, агентаар plugin-апп бүтээж, ажлын талбараа холбоосоор хуваалцах боломжтой. Энэ нь өгөгдлийн сан, нэвтрэлт, WebSocket тохируулахгүйгээр хамтран ашиглах жижиг хэрэгслийг бүтээхэд зориулагдсан.\n\nPi Roam нь Pi CLI-ийн хажууд ажилладаг бөгөөд Pi CLI нь ганц хэрэглэгчийн терминал кодчилолд, Pi Roam нь хэд хэдэн хүнтэй хуваалцах төлөв, эрх, веб интерфэйсд зориулагдсан. Plugin-ийн нэр нь kebab-case хэлбэртэй байх ёстой бөгөөд pi. болон earendil. угтвартай нэрүүд нөөцөлсөн байдаг.\n\nСуулгалт нь macOS програм эсвэл терминалаас серверийг суулгаж, pi-roam командаар эхлүүлэх замаар хийгдэнэ. Серверт нэвтрэх эзэмшигчийн холбоос нэг удаагийн бөгөөд нууц байлгах ёстой. Загварын үйлчилгээ үзүүлэгчийн тохиргоог Global, Settings хэсэгт хийж, дараа нь pi-roam status болон pi-roam stop командуудыг ашиглана.\n\nАнхаарах зүйл: Pi Roam одоогоор sandbox-гүй alpha тул агентууд таны хэрэглэгчийн бүх эрхээр командууд ажиллуулж болно. Тиймээс хуваалцах ажлын талбараа хувийн кодчилолын сешнээс тусад нь байлгаж, эхлээд өөрийн хоёр хөтөчөөр эрхийн туршилт хийхийг зөвлөж байна.",
+ "published": "2026-12-23T14:00:00Z",
+ "added": "2026-12-23T14:30:55Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}
