@@ -1,0 +1,17 @@
+{
+ "id": "177aeaf039abe794",
+ "subtopic": "openai",
+ "source": "Hacker News",
+ "source_label": "Hacker News",
+ "url": "https://news.ycombinator.com/item?id=51027707",
+ "image": "",
+ "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+ "summary_en": "Today I have been doing a fun, Christmas-themed mini CTF: https://rootkit.zone/challenges/ Separately, I have Daybreak Blue access, and thought I'd test to see if the Anthropic enshittification is contagious. tl;dr it is. Even with Daybreak enabled, 6.1-Sol refused to break the XOR \"encryption\" in challenge 2. To be clear, XOR encryption is not encryption, and it is trivial to defeat: https://cryptopals.com/sets/1/challenges/6 To test it further I pointed it at the binary for challenge 3, which is a go binary and as soon as Daybreak 6.1-Sol caught wind of crypto it promptly clammed right up…",
+ "title_mn": "OpenAI загварууд крипто болон CTF сорилтод хязгаарлалт тавьж эхэлжээ",
+ "summary_mn": "Хөгжүүлэгчдийн туршилтаар OpenAI болон бусад платформын загварууд XOR шифрлэлт эсвэл квиз сорилтын код задлах явцад криптографийн элементүүдтэй таарахдаа шууд ажиллахаас татгалзаж эхэлжээ.",
+ "body_mn": "Хөгжүүлэгчдийн зүгээс хиймэл оюун ухааны туслахууд кодыг шинжлэх, ялангуяа CTF буюу хакердах сорилтуудын үеэр хэт болгоомжилж, аюулгүй байдлын нэрийн дор хязгаарлалт тавьж байгааг шүүмжилж байна. Тухайлбал, энгийн XOR шифрлэлтийг тайлах эсвэл Go хэл дээр бичигдсэн хоёртын кодыг шалгах явцад модель криптографийн шинж тэмдэг илэрсэн гэх шалтгаанаар туслахаас татгалзжээ.\n\nЭнэ нь хөгжүүлэгчдэд код засварлах, туршилт хийхэд хүндрэл учруулж байгаа бөгөөд загваруудын хэт хатуу шүүлтүүр нь бүтээмжид сөргөөр нөлөөлж эхэлснийг онцолсон байна. Зарим хөгжүүлэгчид ийм хязгаарлалтаас зайлсхийхийн тулд хаалттай буюу цензургүй загваруудыг орон нутагтаа ажиллуулах шаардлагатай болж байгааг дурджээ.",
+ "published": "2026-12-23T19:26:21Z",
+ "added": "2026-12-23T22:01:00Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}
