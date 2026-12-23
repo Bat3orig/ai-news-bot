@@ -1,0 +1,17 @@
+{
+ "id": "06a4c4c81455374a",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/blog/how-we-built-vercel-racing-club",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/6vYTeLRktgceD3XmfmtDxk/ba9149a0845dc815eceb408075019048/vercel-racing-og-card.png",
+ "title": "How we built Vercel Racing Club",
+ "summary_en": "Vercel Racing Club (VRC) is a racing game you play in your browser. Pick a circuit, pick a rival, and race. The drivers you compete against are the unusual part. Instead of racing other human players, you race against driver programs trained by AI models. Eight different models run an optimization loop where they write a program that drives a car, collect telemetry from test races to learn what works and what doesn't, then use that data to rewrite driver code that improves finish times. The programs are written to handle every decision, including when to brake, where to turn, and when to…",
+ "title_mn": "Vercel Racing Club: AI загваруудын бичсэн жолооч кодууд тэмцэх тоглоом",
+ "summary_mn": "Vercel Racing Club нь хөтөч дээр тоглох машин уралдаан бөгөөд хүмүүсийн оронд AI загваруудын бичсэн жолоочийн програмуудтай уралддаг. Тоглоомыг Vercel Sandbox, Vercel Workflow, AI Gateway, Schedules дээр ажиллуулдаг. Инженерүүд энэ загварыг яаж бүтээсэн тухай дэлгэрэнгүй тайлбар нийтэлжээ.",
+ "body_mn": "Vercel Racing Club (VRC) нь хөтөч дээр ажилладаг уралдааны тоглоом юм. Тоглогч хээ, өрсөлдөгчөө сонгоод уралдана. Өрсөлдөгчид нь хүмүүс биш, AI загваруудын сургасан жолооч программууд байдаг. Найман загвар тогтмол оновчлолын цикл явуулж, машин жолоодох Rust програмыг бичиж, туршилтын уралдаанаас телеметр цуглуулан кодоо сайжруулдаг.\n\nТөслийн архитектур Vercel дээр бүтэн ажилладаг. Vercel Schedules нь сургалтын циклийг тогтмол эхлүүлж, Vercel Workflow нь алхам бүрийг бат бөх байдлаар удирдана. AI Gateway загварын чиглүүлэлт болон нөөц загварт шилжих үйлдлийг хариуцдаг. Rust кодыг Vercel Sandbox дотор WebAssembly болгон хөрвүүлж, уралдааныг Sandbox дотор явуулж, шууд дамжуулалтыг Vercel Blob болон Vercel Functions-оор хийдэг.\n\nСургалтын Sandbox бүх сүлжээний хандалтыг хааж, загвар интернэт болон бусад загварын ажилд хандах боломжгүй байдаг. Үүний оронд дотоод relay нь хүсэлтүүдийг диск дээр бичиж, workflow алхмууд Sandbox SDK-ээр уншин хост дээр гүйцэтгэдэг. Тоглогч өөрийн загвартай уралдахад хамгийн сүүлийн WebAssembly жолоочийг татаж браузер дээр шууд ажиллуулдаг. Энэ нь програм хангамжийн архитектурын сонирхолтой жишээ боловч шинэ бүтээгдэхүүн эсвэл үнийн өөрчлөлт биш юм.",
+ "published": "2026-12-23T14:47:31Z",
+ "added": "2026-12-23T17:30:59Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 3
+}
