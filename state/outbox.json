@@ -238,5 +238,25 @@
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 3
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "dddab44a620fba77",
+   "subtopic": "vercel-cloud",
+   "source": "Vercel",
+   "source_label": "Vercel",
+   "url": "https://vercel.com/changelog/vercel-drives-are-now-accessible-without-a-sandbox",
+   "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/2CVst0vFIzjBL3TCQTHUAZ/cf758d54b4acded12c08570fd9deb6dc/vercel-drives-without-a-sandbox-og.png",
+   "title": "Vercel Drives are now accessible without a Sandbox",
+   "summary_en": "You can now read and write files in Vercel Drives without starting a sandbox. Access Files with the SDK Use the REST API , JavaScript and Python SDKs, or Vercel CLI to upload files before an agent runs, download its results, or back up the drive. It's possible to read and write files, list directories, and check file sizes and types. The JavaScript SDK ( @vercel/drives ) now includes drive.fs . If you’ve used node:fs/promises or sandbox.fs , you’ll recognize methods like readFile() and writeFile() . The Python SDK ( vercel-drives ) supports both synchronous and asynchronous file operations…",
+   "title_mn": "Vercel Drives-г Sandbox ашиглахгүйгээр шууд уншиж, бичих боломжтой боллоо",
+   "summary_mn": "Хөгжүүлэгчид одоо Vercel Drives-д хадгалагдсан файлуудыг REST API, JavaScript болон Python SDK эсвэл CLI ашиглан Sandbox ачаалахгүйгээр шууд удирдах боломжтой боллоо.",
+   "body_mn": "Vercel платформын шинэ шинэчлэлтээр хөгжүүлэгчид Vercel Drives дахь файлуудыг Sandbox орчин үүсгэх шаардлагагүйгээр шууд уншиж, бичих боломжтой болсныг зарлалаа. Ингэснээр агентууд ажиллахаас өмнө файл байршуулах, үр дүнг татаж авах, нөөц хуулбар үүсгэх ажлыг илүү хялбар гүйцэтгэх юм.\n\nJavaScript хэл дээрх @vercel/drives багц нь node:fs/promises болон sandbox.fs-тэй ижил төстэй readFile(), writeFile() зэрэг аргуудыг агуулсан drive.fs функцийг санал болгож байна. Харин Python SDK (vercel-drives) нь синхрон болон асинхрон горимыг дэмжих бөгөөд async block хаагдахад өөрчлөлтийг автоматаар хадгална.\n\nМөн Linux систем дээр FUSE 3 ашиглан дурын snapshot-ийг зөвхөн унших горимоор (read-only) локал хавтас хэлбэрээр холбох боломжтой болсон. Энэ нь хөгжүүлэгчдэд локал хэрэгслүүдээ ашиглан дискний өгөгдлийг шууд шалгах боломжийг олгож байгаагаараа онцлог юм.",
+   "published": "2026-12-23T20:52:00Z",
+   "added": "2026-12-23T23:01:03Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
  }
 ]
