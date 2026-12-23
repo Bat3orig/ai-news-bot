@@ -158,5 +158,45 @@
    "ai": "claude:claude-haiku-5-5",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "da6bc98dfa54e5b8",
+   "subtopic": "vibe-coding",
+   "source": "Flavio Copes",
+   "source_label": "Flavio Copes",
+   "url": "https://flaviocopes.com/tables-mcp/",
+   "image": "https://images.flaviocopes.com/tables-mcp/og.jpg?v=4588343b",
+   "title": "How to use Tables and its built-in MCP server on macOS",
+   "summary_en": "Install Tables on your Mac and connect its built-in MCP server to T3 Code to edit spreadsheets, recalculate formulas, and keep native undo.",
+   "title_mn": "Tables болон түүний MCP сервер ашиглан macOS дээр код бичих нь",
+   "summary_mn": "Apple silicon Mac төхөөрөмжид зориулсан Rust болон Rune хэлээр бичигдсэн Tables хүснэгтийн апп нь суулгагдсан MCP сервертэй бөгөөд хиймэл оюун ухааны агент шууд засвар хийх боломжийг олгодог.",
+   "body_mn": "Tables бол macOS системд зориулсан Rust болон Rune хэлээр бичигдсэн уугуул хүснэгтийн программ юм. Энэ нь локал хүснэгт хадгалах, CSV импортлох/экспортлох боломж олгохоос гадна суурилуулсан MCP серверийг дэмждэг тул код бичих агент нүдэн дэх өгөгдлийг шууд засварлах боломжтой байдаг.\n\nЭнэхүү серверийг T3 Code эсвэл Claude Code дээр ашиглахын тулд Tables програмыг /Applications хавтсанд байрлуулж, агентад тухайн орчны серверийг бүртгүүлэх зааварчилгааг өгөх хэрэгтэй. Жишээлбэл, шинэ workshop төсөв үүсгэж, түүний утгуудыг агентаар дамжуулан өөрчлөх, томьёог шалгах явцыг хялбархан гүйцэтгэж болно.\n\nАгент нь create_path, write_cells, read_table зэрэг хэрэгслүүдийг ашиглан хүснэгтийн өгөгдлийг уншиж, шинэчлэх үйлдэл хийдэг. Хэрэв хүсвэл өөрчлөлтийг Command-Z товчлуураар шууд буцаах боломжтой бөгөөд энэ нь хиймэл оюун ухааны агентуудтай ажиллах ажлын урсгалыг илүү ухаалаг болгодог байна.",
+   "published": "2026-12-23T18:56:59Z",
+   "added": "2026-12-23T19:01:02Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 5
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "f73f4d479461d698",
+   "subtopic": "qwen",
+   "source": "Qwen (Google News)",
+   "source_label": "MLQ.ai",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZlFMMm56cHhMZVkxMEVnY2pIem11TURkYi0wczlNMmJuMjNUdE0wQXNoZ0RNc3ZOTm9aQzdSRjZJZk9BbWJSUzh1Z2l4b3BuczBFZl9WYXllTm11SVk0LVJPM1oyQXYyWkNnS24zZ1RxVGp4dkRfMVdkem53QWpDejgzX1k3WkxZWDhRRXZKeWk1S1BQWWtDeDhRZw?oc=5",
+   "image": "",
+   "title": "SenseNova's open 4B Qwen-based model plays games by scoring candidate moves",
+   "summary_en": "",
+   "title_mn": "SenseNova-ийн нээлттэй 4B Qwen загвар тоглоом тоглох чадвартай болжээ",
+   "summary_mn": "SenseNova компани Qwen загварт суурилсан 4B хэмжээтэй нээлттэй загварыг гаргасан нь боломжит нүүдлийг үнэлэх замаар тоглоом тоглох чадвартай ажээ.",
+   "body_mn": "SenseNova компани Qwen архитектур дээр суурилсан 4B хэмжээтэй шинэ нээлттэй хиймэл оюун ухааны загварыг танилцууллаа. Энэхүү загвар нь боломжит нүүдлүүдийг үнэлж дүгнэх замаар тоглоом тоглох шийдвэр гаргах чадвартай юм.\n\nХөгжүүлэгчид болон судлаачдын хувьд жижиг хэмжээтэй боловч тодорхой логик шийдвэр гаргах чадвартай энэхүү загвар нь олон төрлийн хэрэглээнд туршиж үзэхэд тохиромжтой шийдэл болж байна.",
+   "published": "2026-12-23T18:57:53Z",
+   "added": "2026-12-23T19:01:02Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
  }
 ]
