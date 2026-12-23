@@ -38,5 +38,65 @@
    "ai": "claude:claude-haiku-5-5",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "6da9e11a3431eb39",
+   "subtopic": "vibe-coding",
+   "source": "Flavio Copes",
+   "source_label": "Flavio Copes",
+   "url": "https://flaviocopes.com/agent-memory-in-code/",
+   "image": "https://images.flaviocopes.com/agent-memory-in-code/og.jpg?v=b4de5168",
+   "title": "What I want my coding agent to forget",
+   "summary_en": "When I change my mind about how a project works, I want the next agent to pick up the change without having to find an old conversation.",
+   "title_mn": "Коoding agent-уудад зориулсан дүрэм журам ба санах ойн удирдлага",
+   "summary_mn": "Програмчлалын agent-ууд өөрийн хүсэл сонирхол, дүрэм журмыг санах ойд хадгалахаас илүүтэйгээр репозитор дотроо код хэлбэрээр тодорхойлох нь яагаад чухал болохыг тайлбарлав.",
+   "body_mn": "Кодинг agent-ууд бидний өмнө өгсөн зааварчилгааг санаж ажиллах нь дөхөм байдаг ч энэ нь заримдаа хүсээгүй үр дүнг авчирдаг. Жишээ нь, блог нийтлэл бүрт заавал зураг оруулах ёстой гэсэн хуучин дүрэм санах ойд үлдсэнээс болж энгийн үг үсгийн алдаа зассан ч deploy хийхэд саад болох асуудал үүсдэг байна.\n\nТиймээс эдгээр дүрэм журмыг чат санах ой буюу global folder дотор биш, харин тухайн төслийнхөө репозитор дотор код хэлбэрээр байрлуулах нь илүү найдвартай юм. Ингэснээр өөр agent ашигласан ч эсвэл төслөө өөрчилсөн ч шинэ дүрэм автоматаар үйлчилж, Git түүхээс хуучин өөрчлөлтийг хялбар сэргээх боломжтой болно.\n\nХэрэв agent ямар нэгэн хүсээгүй үйлдэл хийвэл энэ нь аль нэг хуучин санах ойн тохиргооноос шалтгаалсан эсэхийг шалгаж байх хэрэгтэй. Зааварчилгааг кодын сан дотроо хадгалснаар багийн гишүүд болон төсөлд хамгийн тохиромжтой бөгөөд уян хатан орчин бүрдэх юм.",
+   "published": "2026-12-23T16:00:00Z",
+   "added": "2026-12-23T16:30:59Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "b211914e9313c03c",
+   "subtopic": "vibe-coding",
+   "source": "Flavio Copes",
+   "source_label": "Flavio Copes",
+   "url": "https://flaviocopes.com/skill-cost/",
+   "image": "https://images.flaviocopes.com/skill-cost/og.jpg?v=cddd5cb4",
+   "title": "Every AI skill you install has a cost",
+   "summary_en": "Installing agent skills globally feels free, until overlapping instructions quietly confuse your agent. Here is how to think about skill budgets and scope.",
+   "title_mn": "AI agent-уудын skill суулгахын давуу тал болон нуугдмал зардал",
+   "summary_mn": "Agent skill-үүдийг олноор нь суулгах нь санах ойн болон зааврын зөрчилдөөнд хүргэж болзошгүй тул тэдгээрийг хэрхэн зөв удирдах талаар зөвлөв.",
+   "body_mn": "Agent skill-үүдийг ашиглахад тун хялбар бөгөөд хэрэгтэй үед agent өөрөө тохирох чадварыг сонгож ажиллуулдаг. Гэвч глобал хавтсандаа шаардлагагүй олон skill олноор нь суулгах нь хүсээгүй үр дүн гаргах эрсдэлтэй байдаг.\n\nAgent хүсэлтийг хүлээж авахаас өмнө суулгасан бүх skill-ийн нэр, тайлбарыг уншиж танилцдаг. Хэрэв ижил төстэй тайлбартай skill-үүд олон байвал agent аль горимыг ашиглахаа мэдэхгүй төөрөгдөх буюу буруу дүрэмжүүлэлт хийх магадлал өндөр аж. Энэ нь кодын алдааг засахад сөргөөр нөлөөлж болзошгүй.\n\nТиймээс тодорхой төсөлд зориулсан skill-үүдийг глобал хавтас бус тухайн төслийнхөө орон нутгийн хавтсанд шилжүүлэх хэрэгтэй. Хэрэв тогтмол ашиглагддаг бол жинхэнэ утгаар нь глобал болгон дэвшүүлж, тайлбарыг нь нарийн тодорхойлох нь агентын ажиллагааг илүү тогтвортой болгоно.",
+   "published": "2026-12-23T16:00:00Z",
+   "added": "2026-12-23T16:30:59Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "b18c24d524bdd771",
+   "subtopic": "vibe-coding",
+   "source": "Flavio Copes",
+   "source_label": "Flavio Copes",
+   "url": "https://flaviocopes.com/glm-5-4/",
+   "image": "https://images.flaviocopes.com/glm-5-4/og.jpg?v=44acc5da",
+   "title": "GLM-5.4 open weights: how looped layers work, the license, and hosting",
+   "summary_en": "Z.ai released GLM-5.4's 780 GB open weights on Hugging Face. Here is how its 26 + 28 twice + 24 looped layers work, what the custom license says, and when to rent vs self-host.",
+   "title_mn": "Z.ai GLM-5.4 загварын нээлттэй жингүүд болон техникийн онцлогууд",
+   "summary_mn": "Z.ai компани GLM-5.4 нээлттэй жингүүдийг олон нийтэд гаргаж, API үйлчилгээг нээсний зэрэгцээ давхарласан үе шаттай архітектурын шинэчлэлтүүдийг танилцууллаа.",
+   "body_mn": "Z.ai компани GLM-5.4 загварынхаа нээлттэй жингүүдийг Hugging Face дээр байршуулж, албан ёсоор нээлттэй болголоо. Хэрэглэгчид glm-5.4 API-г сая оролт тутамд 1.40 ам.доллар, гаралт тутамд 4.40 ам.доллараар дуудах эсвэл 780 ГБ хэмжээтэй чекпойнтыг татаж авах боломжтой болж байна.\n\nGLM-5.4 нь Mixture-of-Experts архитектуртай бөгөөд үндсэн 78 үеийг хэсэглэн хувааж, тооцооллын гүнийг үр ашигтайгаар нэмэгдүүлжээ. Энэ нь KV санах ойн хэт ачааллаас зайлсхийхийн тулд тусгай оновчлол болон vLLM, SGLang серверийг дэмжих тусгай kernel-үүдийг ашигладаг байна. Загварын лиценз нь үндсэн MIT эсвэл Apache 2.0 биш бөгөөд тусгай хязгаарлалттай GLM-5.4 лицензээр хамгаалагдсан аж.\n\nХэдийгээр жингүүд нь татаж авахад нээлттэй болсон ч олон GPU бүхий дата цөмийн дэд бүтэц шаардах тул бие даан хост хийхээс илүүтэйгээр албан ёсны API-г ашиглах нь хөгжүүлэгчдэд илүү хэмнэлттэй хувилбар юм.",
+   "published": "2026-12-23T16:25:00Z",
+   "added": "2026-12-23T16:30:59Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 5
+  }
  }
 ]
