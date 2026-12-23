@@ -18,5 +18,25 @@
    "ai": "claude:claude-haiku-5-5",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "b6a3b54c93a28bcb",
+   "subtopic": "ai-devtools",
+   "source": "Hacker News",
+   "source_label": "Hacker News",
+   "url": "https://github.com/erfanzar/inferrex",
+   "image": "https://opengraph.githubassets.com/71d908efd791210cd456a3400e93de86378598f0216b241f24e3b89283dbb250/erfanzar/inferrax",
+   "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+   "summary_en": "Article URL: https://github.com/erfanzar/inferrex Comments URL: https://news.ycombinator.com/item?id=51022963 Points: 104 # Comments: 16",
+   "title_mn": "Inferrax: Apple Silicon дээр 95B MoE загварыг 23 GiB санах ойд ажиллуулдаг Rust-р бичсэн LLM движк",
+   "summary_mn": "Inferrax нь Rust болон Metal 4.1 дээр бичигдсэн, Python эсвэл llama.cpp шаардлагагүй LLM inference движк юм. MLX SafeTensors checkpoint-уудыг mmap-аар уншиж, 95B-A7B MoE загварыг ойролцоогоор 23 GiB санах ойд ажиллуулдаг. OpenAI болон Anthropic-тэй нийцсэн сервер тул Claude Code-ийг шууд холбож болно.",
+   "body_mn": "Inferrax бол зөвхөн Apple Silicon-д зориулсан, inference-д чиглэсэн LLM движк бөгөөд OpenAI болон Anthropic API-тай нийцсэн HTTP/SSE сервер агуулдаг. Энэ нь MLX SafeTensors checkpoint-уудыг хуулбарлахгүйгээр read-only mmap-аар уншдаг. Зохиогчийн мэдээлснээр 46.55 GiB хэмжээтэй 95B-A7B MoE загварыг Apple MLX-ээр бүтнээр нь ачаалахад 42.6 GiB санах ой шаардагдаж, 32-36 GiB Pro загвартай Mac дээр ажиллахгүй.\n\nInferrax нь токен бүрт зөвхөн 512 туршилтын экспертийн 10-ыг идэвхжүүлдэг MoE архитектурыг ашиглаж, сүүлийн үеийн экспертүүдийг SSD-ээс кэшлэх замаар санах ойг хэмнэдэг. --expert-cache-mib тохиргоонд 19456 гэж заасан үед нийт санах ойн хэмжээ 23.19 GiB байх ба full-RAM Apple MLX-ээс 1.55 дахин хурдан гэж бичжээ. Кэшийг багасгахад хурд буурч, системийн swap-руу орох эрсдэлгүй гэж тайлбарласан байна. Мөн rolling prefix caching, streaming reasoning болон tool-call parser-үүд багтсан.\n\nХөгжүүлэгчдэд энэ нь локал дээр том MoE загвар ажиллуулах боломжийг нээж өгч байна. Гэхдээ зөвхөн Apple Silicon macOS дээр ажиллах, текстэд хязгаарлагдсан, MIT лицензтэй гэдгийг анхаарах хэрэгтэй. Бенчмарк болон reproduction script нь BENCHMARKS.md-д байгаа.",
+   "published": "2026-12-23T13:43:24Z",
+   "added": "2026-12-23T16:01:02Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
  }
 ]
