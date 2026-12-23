@@ -1,0 +1,17 @@
+{
+ "id": "a8c8bfeb806d7811",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/ios-test-simulators/",
+ "image": "https://images.flaviocopes.com/ios-test-simulators/og.jpg?v=a4b4f985",
+ "title": "How to give each iOS test run its own simulator",
+ "summary_en": "Satellites can create a simulator for a command and delete it when that command finishes.",
+ "title_mn": "AI агентууд iOS тестээ нэг симуляторт хийхгүйн тулд тус бүрт нь симулятор өгөх нь",
+ "summary_mn": "Хэд хэдэн AI агент нэг аппыг тестлэхэд нэг симуляторыг хуваалцвал тест бие биенээ эвдэж болно. Satellites ашиглан тест бүрт шинэ симулятор өгч, xcodebuild-д SIM_UDID-ээр дамжуулах аргыг тайлбарлаж байна.",
+ "body_mn": "Хоёр агент нэг аппыг зэрэг ажиллуулахад нэг симулятор дээр тестүүд бие биенийхээ session-ийг устгаж болно. Тэр алдаа заримдаа гарч, заримдаа алга болдог тул олоход хэцүү. Тусдаа working directory өгөхөд ч хоёр нь нэг симулятор руу чиглэж болно.\n\nЗохиолч Satellites ашиглан тест бүрт шинэ симулятор үүсгэж, ажил дууссаны дараа устгахыг санал болгож байна. Шаардлагатай зүйл нь Xcode 16 эсвэл түүнээс дээш, iOS simulator runtime, Python 3.9 эсвэл түүнээс дээш. Команд нь SIM_UDID орчны хувьсагчийг уншдаг тул тэр утгыг xcodebuild-д дамжуулахдаа single quote ашиглах хэрэгтэй.\n\nМөн тест тус бүр өөрийн эхлэх төлөвөө бэлтгэх ёстой гэж зөвлөж байна. Сервер дээрх sign out нь бусад session-ийг устгадаг бол агент тус бүрт өөр тест account хэрэгтэй. Олон build нэгэн зэрэг ажиллахаас сэргийлэхийн тулд heavy-slot-ийг командын гадна талд нь байрлуулж болно.\n\nЭнэ нь AI агентаар тест бичиж буй хөгжүүлэгчдэд практик ач холбогдолтой заавар юм.",
+ "published": "2026-12-23T17:28:57Z",
+ "added": "2026-12-23T18:01:04Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}

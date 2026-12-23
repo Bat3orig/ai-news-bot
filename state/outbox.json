@@ -118,5 +118,45 @@
    "ai": "claude:claude-haiku-5-5",
    "score": 3
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "a8c8bfeb806d7811",
+   "subtopic": "vibe-coding",
+   "source": "Flavio Copes",
+   "source_label": "Flavio Copes",
+   "url": "https://flaviocopes.com/ios-test-simulators/",
+   "image": "https://images.flaviocopes.com/ios-test-simulators/og.jpg?v=a4b4f985",
+   "title": "How to give each iOS test run its own simulator",
+   "summary_en": "Satellites can create a simulator for a command and delete it when that command finishes.",
+   "title_mn": "AI агентууд iOS тестээ нэг симуляторт хийхгүйн тулд тус бүрт нь симулятор өгөх нь",
+   "summary_mn": "Хэд хэдэн AI агент нэг аппыг тестлэхэд нэг симуляторыг хуваалцвал тест бие биенээ эвдэж болно. Satellites ашиглан тест бүрт шинэ симулятор өгч, xcodebuild-д SIM_UDID-ээр дамжуулах аргыг тайлбарлаж байна.",
+   "body_mn": "Хоёр агент нэг аппыг зэрэг ажиллуулахад нэг симулятор дээр тестүүд бие биенийхээ session-ийг устгаж болно. Тэр алдаа заримдаа гарч, заримдаа алга болдог тул олоход хэцүү. Тусдаа working directory өгөхөд ч хоёр нь нэг симулятор руу чиглэж болно.\n\nЗохиолч Satellites ашиглан тест бүрт шинэ симулятор үүсгэж, ажил дууссаны дараа устгахыг санал болгож байна. Шаардлагатай зүйл нь Xcode 16 эсвэл түүнээс дээш, iOS simulator runtime, Python 3.9 эсвэл түүнээс дээш. Команд нь SIM_UDID орчны хувьсагчийг уншдаг тул тэр утгыг xcodebuild-д дамжуулахдаа single quote ашиглах хэрэгтэй.\n\nМөн тест тус бүр өөрийн эхлэх төлөвөө бэлтгэх ёстой гэж зөвлөж байна. Сервер дээрх sign out нь бусад session-ийг устгадаг бол агент тус бүрт өөр тест account хэрэгтэй. Олон build нэгэн зэрэг ажиллахаас сэргийлэхийн тулд heavy-slot-ийг командын гадна талд нь байрлуулж болно.\n\nЭнэ нь AI агентаар тест бичиж буй хөгжүүлэгчдэд практик ач холбогдолтой заавар юм.",
+   "published": "2026-12-23T17:28:57Z",
+   "added": "2026-12-23T18:01:04Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "063f1610867ec890",
+   "subtopic": "vibe-coding",
+   "source": "Flavio Copes",
+   "source_label": "Flavio Copes",
+   "url": "https://flaviocopes.com/raycast-agents/",
+   "image": "https://images.flaviocopes.com/raycast-agents/og.jpg?v=e7e5767b",
+   "title": "How to use Claude Code and Codex in Raycast Agents",
+   "summary_en": "A tour of Raycast’s new Mac app, what you get for free, and how to go from a bug you can see in the browser to a change you can review.",
+   "title_mn": "Raycast Agents дээр Claude Code болон Codex хоёуланг нэг threads-д ашиглах нь",
+   "summary_mn": "Raycast Agents-д Claude Code-оор дебаг хийгээд, дундуур нь Codex руу сольж, харилцаагаа үргэлжлүүлэх боломжтой болсон. Mac дээр хэрэглэх апп нь үнэгүй хувилбартай бөгөөд MCP холболт, дэлгэц хардаг функц багтсан.",
+   "body_mn": "Raycast Agents нь Claude Code-оор асуудал дебаг хийж эхэлээд, дунд нь Codex рүү сольж, ярианы түүхээ хадгалах боломжийг олгоно. Сонгосон модель солигдсон ч холбогдсон файлууд, tool-ууд, харилцааны түүх хэвээр үлддэг.\n\nАппыг Mac-д суулгах шаардлагатай бөгөөд macOS 26 эсвэл түүнээс дээш хувилбар хэрэгтэй гэж зохиолч тэмдэглэжээ. Зохиолч Sequoia 15.7.7 дээр суулгах оролдлого амжилтгүй болсон тул тайлбар нь Raycast-ийн демо дээр суурилсан. Апп нь MCP-ээр Linear зэрэг гадны tool-д холбогдож, дэлгэцийг харж, браузер удирдаж чадна.\n\nAPI түлхүүрээр төлбөр төлөх эсвэл өөрийн Claude, ChatGPT эрхээ ашиглах боломжтой. Threads нь локал дээр хадгалагддаг ч Auto горим болон shared projects нь Raycast-ийн сервер ашигладаг. Shared projects нь early access дээр байгаа бөгөөд ирээдүйд төлбөртэй болно гэж тэмдэглэсэн байна.",
+   "published": "2026-12-23T17:28:57Z",
+   "added": "2026-12-23T18:01:04Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
  }
 ]
