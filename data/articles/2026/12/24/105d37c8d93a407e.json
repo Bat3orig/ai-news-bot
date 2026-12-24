@@ -1,0 +1,17 @@
+{
+ "id": "105d37c8d93a407e",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/blood/",
+ "image": "https://images.flaviocopes.com/blood/og.jpg?v=3cc81402",
+ "title": "A deep dive into the Blood programming language",
+ "summary_en": "How the Blood programming language handles memory safety without lifetimes, typed effects, built-in verification, WebAssembly sizes, and pre-alpha limits.",
+ "title_mn": "Blood: AI агентуудад ээлтэй, шинэ түвшний системийн програмчлалын хэл",
+ "summary_mn": "OpenCode-ийн баг санах ойн аюулгүй байдлыг GC болон lifetime тэмдэглэгээгүйгээр шийдсэн Blood хэлийг танилцууллаа. Уг хэл нь AI агентуудтай шууд ажиллахад зориулагдсан SKILL.md зааврыг цугтаа агуулжээ.",
+ "body_mn": "OpenCode-ийг хөгжүүлэгч Anomaly баг шинэ системийн програмчлалын хэл Blood-ийг нээлттэй эхээр танилцууллаа. Энэхүү хэл нь Rust шиг garbage collector-гүй, өндөр хурдтай бөгөөд хамгийн гол нь Rust-ийн lifetime бичиглэлгүйгээр хөрвүүлэгчийн түвшинд санах ойн аюулгүй байдлыг хангадгаараа онцлогтой юм.\n\nBlood нь анхнаасаа AI coding агентуудтай хамтран ажиллахад зориулагдаж бүтээгдсэн бөгөөд эх кодын сан дотроо skills/blood/SKILL.md файл болон офлайн зааварчилгааны blood guide командыг суулгасан байна. Энэ нь кодинг агентуудад дүрмийг зөрчихгүйгээр, аюулгүй санах ойн бүтцийг хурдан бичих боломжийг олгож байна.\n\nХөгжүүлэгчид өөрсдийн AI агентууддаа Blood хэлний skill-ийг зааж өгөн турших боломжтой бөгөөд одоогоор өөрөө өөрийгөө хөрвүүлдэг (self-hosting) хөрвүүлэгч болон bgrep, bfd зэрэг CLI хэрэгслүүд бэлэн болжээ.",
+ "published": "2026-12-24T08:00:00Z",
+ "added": "2026-12-24T08:31:12Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 3
+}

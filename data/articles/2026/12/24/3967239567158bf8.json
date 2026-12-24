@@ -1,0 +1,17 @@
+{
+ "id": "3967239567158bf8",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/codex-persistent-mode/",
+ "image": "https://images.flaviocopes.com/codex-persistent-mode/og.jpg?v=663438cc",
+ "title": "How to use persistent mode in Codex",
+ "summary_en": "How to use persistent mode in the Codex CLI with /persistent, write a bounded prompt for a flaky-test hunt, steer or stop a long turn, and check the result.",
+ "title_mn": "Codex CLI-ийн persistent mode: Хүнд алдаануудыг бие даан засах шинэ горим",
+ "summary_mn": "OpenAI Codex CLI-д /persistent горим нэмэгдэж, олон цагаар бие даан ажиллах боломжтой боллоо. GPT-6.3 Astra загвар дээр тулгуурласан энэ горимоор дахин давтагдах алдаа, урт шалгалтуудыг автоматаар гүйцэтгэх боломжтой.",
+ "body_mn": "OpenAI Codex CLI-ийн 0.178 хувилбараас эхлэн нэмэгдсэн persistent горим нь нэг хариултын хязгаарыг халж, загварт 24 цаг хүртэл тасралтгүй код турших, алдааг хайх боломж олгож байна. Одоогоор энэ горимыг GPT-6.3 Astra загвар дэмждэг.\n\nЭнэ горим нь ялангуяа заримдаа л гарч ирдэг хүнд flaky test болон урт build шаарддаг ажлуудад тохиромжтой. Хэрэв процесс дуусахыг хүлээх шаардлагатай бол CLI нь автоматаар Sleeping горимд шилжиж token зарцуулалтаа зогсоодог нь зардал хэмнэх том давуу тал юм.\n\nТуршиж үзэхийн тулд CLI-ээ шинэчлээд codex --worktree тушаалаар шинэ Git worktree үүсгэн орох хэрэгтэй. Үүний дараа терминал дээрээ /persistent гэж бичин горимоо асаагаад даалгавраа өгөхөд хангалттай. Үндсэн коддоо нөлөөлөхгүйн тулд тусдаа clone эсвэл worktree дээр ажиллуулахыг зөвлөж байна.",
+ "published": "2026-12-24T08:00:00Z",
+ "added": "2026-12-24T08:31:12Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 5
+}
