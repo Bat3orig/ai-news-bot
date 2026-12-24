@@ -1,0 +1,17 @@
+{
+ "id": "da0ca0778ba13f17",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/monitor-delivery-health-for-vercel-drains",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/V3pUrohB2tZdUdqK2IsZl/2835292771b71969a46600184e933a0d/monitor-delivery-health-for-vercel-drains-og.jpg",
+ "title": "Monitor delivery health for Vercel Drains",
+ "summary_en": "Drains settings now show a live status for each drain based on its deliveries in the last 24 hours. In the dashboard, each drain now has its own details page, with the drain’s configuration, its recent changes, and charts showing delivery volume and failure rate for up to the last 7 days. Drain statuses are also available via CLI with vercel drains list . You or your agent can see and analyze deliveries across all your drains by querying the same data as the dashboard charts with vercel metrics and vercel.drain_delivery : Drain status and delivery data is available to all Pro and Enterprise…",
+ "title_mn": "Vercel Drains-ийн хүргэлтийн эрүүл мэндийг хянах боломж нэмэгдлээ",
+ "summary_mn": "Vercel Drains тохиргооны хуудсанд сүүлийн 24 цагийн хүргэлтэд суурилсан шууд статус харагдах боломжтой боллоо. Тус бүр drain-д дэлгэрэнгүй хуудас, 7 хүртэл хоногийн хүргэлтийн тоо болон алдааны хувийн графикууд нэмэгдсэн.",
+ "body_mn": "Vercel Drains-ийн тохиргооны хуудсанд drain бүрийн статус одоо шууд харагдана. Статус нь сүүлийн 24 цагийн хүргэлтэд суурилна.\n\nDashboard дээр drain бүр өөрийн дэлгэрэнгүй хуудастай боллоо. Тэнд drain-ийн тохиргоо, сүүлийн өөрчлөлтүүд, мөн хамгийн ихдээ 7 хоногийн хүргэлтийн эзлэхүүн болон алдааны хувийг харуулсан графикууд байна.\n\nCLI-аар vercel drains list командыг ажиллуулан статусуудыг харах боломжтой. Мөн vercel metrics болон vercel.drain_delivery ашиглан dashboard-ийн графиктай ижил өгөгдлийг хайж, шинжлэх боломжтой. Хөгжүүлэгч болон AI агент хоёулаа үүнийг ашиглаж болно.\n\nЭнэ өөрчлөлт нь Pro болон Enterprise багуудад боломжтой бөгөөд Observability Plus шаардлагагүй.",
+ "published": "2026-12-24T05:00:00Z",
+ "added": "2026-12-24T13:30:57Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 3
+}
