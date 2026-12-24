@@ -178,5 +178,25 @@
    "ai": "gemini:gemini-3.8-flash",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "fcd30b53b6d5085b",
+   "subtopic": "ai-devtools",
+   "source": "GitHub Changelog",
+   "source_label": "GitHub Changelog",
+   "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+   "image": "https://blog.github.com/media/changelog/automations-cron-trigger-and-more-in-copilot-for-jetbrains/header.png",
+   "title": "Automations cron trigger and more in Copilot for JetBrains",
+   "summary_en": "This update brings inline chat handoff, more scheduling options for automations, and new ways to start remote sessions in GitHub Copilot for JetBrains. It also adds MCP elicitation support and lets y…",
+   "title_mn": "JetBrains IDEs-д зориулсан GitHub Copilot шинэчлэгдлээ",
+   "summary_mn": "JetBrains орчны GitHub Copilot нэмэлтэд automations-д зориулсан cron триггер, MCP elicitation болон inline чатыг үндсэн чат руу шилжүүлэх боломжууд нэмэгдлээ. Мөн алсын зайн серверийн сесс эхлүүлэх, дотоод сүлжээний прокси тохиргоог сайжруулсан байна.",
+   "body_mn": "JetBrains IDE-уудад зориулсан GitHub Copilot өргөтгөлд хөгжүүлэгчдийн ажлыг хөнгөвчлөх хэд хэдэн чухал шинэчлэлт орлоо. Тухайлбал, кодын мөр доторх inline chat-аас \"Continue in Chat\" товчийг дарж тухайн яриаг хадгалагдаагүй өөрчлөлтүүдтэй нь хамт үндсэн Copilot Chat талбар руу хялбархан шилжүүлэх боломжтой болов.\n\nМөн автоматжуулалтын ажлуудыг (automations) тодорхой хуваарийн дагуу ажиллуулах cron триггер нэмэгдсэн ба ажиллаж буй процессыг дэлгэрэнгүй хуудаснаас нь шууд зогсоох боломж бүрджээ. Үүнээс гадна холбогдсон алсын серверийн орчинд чат сессийг шууд эхлүүлэх, мөн бусад Copilot клиентийг өөрийн машин дээрээ сесс нээхийг зөвшөөрөх тохиргоонууд багтсан байна.\n\nАгентын хувьд MCP сервер хэрэгслийн дуудлагын явцад нэмэлт мэдээлэл шаардвал Copilot агент үүнийг чат дээр формоор үзүүлж хэрэглэгчээс хариулт авах (MCP elicitation) дэмжлэг нэвтэрчээ. Түүнчлэн дотоод MCP сервер зэрэг хаягуудыг проксигоос чөлөөлөх \"No proxy for\" сүлжээний тохиргоо нэмэгдэж, код хянах болон сэдвийн өнгөний харагдацын алдаануудыг зассан байна.",
+   "published": "2026-12-24T19:35:18Z",
+   "added": "2026-12-24T20:01:17Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 3
+  }
  }
 ]
