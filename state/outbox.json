@@ -18,5 +18,65 @@
    "ai": "claude:claude-haiku-5-5",
    "score": 3
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "c22faf3169029e78",
+   "subtopic": "vibe-coding",
+   "source": "Flavio Copes",
+   "source_label": "Flavio Copes",
+   "url": "https://flaviocopes.com/google-search-console-mcp/",
+   "image": "https://images.flaviocopes.com/google-search-console-mcp/og.jpg?v=fa4efdae",
+   "title": "Testing Google's Search Console MCP server",
+   "summary_en": "What Google's Search Console MCP endpoint exposes, how its GENERATIVE_AI scope behaves across dimensions, and how to connect with OAuth.",
+   "title_mn": "Google Search Console MCP сервертэй AI хайлтын өгөгдлийг хэрхэн шалгах вэ",
+   "summary_mn": "Google Search Console-ийн MCP endpoint нь AI хайлтын (GENERATIVE_AI) клик, impression, CTR өгөгдлийг хуудас, огноо, улс, төхөөрөмжөөр харуулдаг. Харин query болон SEARCH_APPEARANCE-ээр бүлэглэх боломжгүй, average position бүрэн алга.",
+   "body_mn": "Google Search Console-д MCP endpoint нэвтэрсэн бөгөөд https://searchconsole.googleapis.com/mcp хаягаар стандарт MCP JSON-RPC протоколоор ажилладаг. Зохиогч desktop OAuth токен болон webmasters.readonly scope ашиглан шууд HTTPS хүсэлт илгээж, сервер ямар tool-уудыг өгдгийг шалгасан байна.\n\nНийт гурван tool байна. sites_list-ээр property-ийн яг siteUrl утгыг авах нь хамгийн эхний алхам. query tool-д scope параметрээр OVERALL болон GENERATIVE_AI-г харьцуулах боломжтой. OVERALL нь dimensions хоосон үед clicks, impressions, CTR, average position буцаадаг бол GENERATIVE_AI-д average position орхигдсон байна.\n\nДимензийн хувьд GENERATIVE_AI горимд PAGE, DATE, COUNTRY, DEVICE амжилттай ажилладаг боловч QUERY болон SEARCH_APPEARANCE-ээр бүлэглэхэд алдаа гарна. Тиймээс аль хуудас AI үр дүнд клик авч байгааг харж болох ч хайлтын үг нуугдмал хэвээр байна.\n\nЭнэ сервер нь хурдан ad-hoc шалгалтад тохиромжтой. Харин автомат dashboard эсвэл scheduled скриптэд REST API-г шууд ашиглах нь илүү тогтвортой эсэхийг эхлээд бодож үзэх хэрэгтэй.\n\nДамжуулах: Google Cloud төсөлд OAuth идэвхжүүлж, bearer токен илгээх чадвартай MCP клиент эсвэл HTTP клиент хэрэгтэй.",
+   "published": "2026-12-24T14:00:00Z",
+   "added": "2026-12-24T14:30:56Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "584ef7e23e146f19",
+   "subtopic": "vibe-coding",
+   "source": "Flavio Copes",
+   "source_label": "Flavio Copes",
+   "url": "https://flaviocopes.com/lemo-opuscar/",
+   "image": "https://images.flaviocopes.com/lemo-opuscar/og.jpg?v=fce93835",
+   "title": "How to pick a video style with Lemo-Opuscar",
+   "summary_en": "Use the Lemo-Opuscar gallery, clickable demo stills, and STYLE.md guides in your browser to choose a video style and draft a one-shot brief before rendering.",
+   "title_mn": "Lemo-Opuscar-оос видеоны стиль сонгох арга: FIFO дараалал жишээ",
+   "summary_mn": "Lemo-Opuscar нь кодын агентад зориулсан 99 киноны стильтэй браузерийн галерей юм. Зохиогч FIFO дараалалд зориулсан тайлбар видеоны хоёр ойр стиль Sketchnote ба Whiteboard Explainer-ийг харьцуулжээ.",
+   "body_mn": "Lemo-Opuscar бол 15 станц дээр хуваагдсан 99 киноны стильтэй браузерийн галерей бөгөөд стиль бүр богино демо кино, дарж болох зургууд болон GitHub дээрх STYLE.md заавартай. Зохиогч FIFO дараалалд гурван хэвлэх ажил A, B, C-г жишээ болгож авсан.\n\nХайлтын хайрцгаар / товчийг дарж use case-ээ бичих, эсвэл Station 03 Sketch & Board-оос зурсан диаграмтай стиль сонгож болно. Зохиогч Sketchnote (No. 17) ба Whiteboard Explainer (No. 15)-ийг харьцуулсан. Хоёулаа цагаан дэвсгэр дээр зураас зурдаг боловч Whiteboard Explainer-д соронзон объект зөвхөн хөдөлдөг, Sketchnote-д бүх зураг үлддэг гэдгийг STYLE.md-аас харж болно.\n\nХэрэв уншигч A гарах үед элементүүд байрнаасаа шилжиж байгааг харах ёстой бол Whiteboard Explainer тохиромжтой. Харин бүх төлөвийг нэг хуудсанд харуулах бол Sketchnote илүү сайн. Зохиогчийн зөвлөгөөгөөр бүтэн киног үүсгэхээс өмнө хамгийн хэцүү хэсгийн 15 секундын shot-ыг эхлээд туршиж үзэх нь зүйтэй.\n\nLemo-Opuscar README-д бүтэн кино үүсгэхэд агент 30-60 минут болон их хэмжээний токен зарцуулдаг гэж дурдсан байна.",
+   "published": "2026-12-24T14:00:00Z",
+   "added": "2026-12-24T14:30:56Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "4d306ba03e4d0de8",
+   "subtopic": "vibe-coding",
+   "source": "Flavio Copes",
+   "source_label": "Flavio Copes",
+   "url": "https://flaviocopes.com/t3-code-two-macs/",
+   "image": "https://images.flaviocopes.com/t3-code-two-macs/og.jpg?v=78a67f42",
+   "title": "Two ways to use a spare Mac with T3 Code",
+   "summary_en": "Should a spare Mac run coding agents as a remote T3 Code worker or pool RAM with your laptop for one local LLM? A practical look at both setups.",
+   "title_mn": "Нэмэлт Mac-аа T3 Code-д хоёр аргаар ашиглах нь",
+   "summary_mn": "Зохиогч ажлын ширээн дээрх нэмэлт Mac-аа T3 Code-д хоёр аргаар ашиглах төлөвлөгөөгөө танилцуулжээ: алсын кодын агент эсвэл хоёр Mac-ын санах ойг нэгтгэх. Гол ялгаа нь ажлыг хаана гүйцэтгэх вэ гэдэгт оршино.",
+   "body_mn": "Зохиогч Zach Coleman хоёр M1 MacBook Pro-г Thunderbolt 4-өөр холбож нэг локал загвар ажиллуулсан тухай постоос санаа авчээ. Харин зохиогч өөрийн ширээн дээр зөвхөн нэг Mac байгаа тул төлөвлөгөөгөө цаасан дээр боловсруулж байна.\n\nНэгдүгээр арга бол нэмэлт Mac дээр T3 Code серверийг фон сервис болгон суулгаж, ноутбукаас Tailscale эсвэл T3 Connect-ээр холбох явдал юм. Энэ тохиолдолд агент тухайн Mac дээрх checkout-д ажиллаж, browser тест, Node, Playwright зэрэг хэрэгслийг тэнд бэлтгэх шаардлагатай. Хөдөлгүүрийн хязгаар өөрчлөгдөхгүй.\n\nХоёрдугаар арга бол Settings → Environments-д холбоотой орчнуудыг линкийн тохиргоогоор холбож, delegate_task-аар нэг ажлыг нөгөө Mac-д шилжүүлэх эсвэл Load balancing-ээр шинэ thread бүрийг автоматаар хуваарилах явдал юм. Зохиогч эдгээрийг ажлын жишээн дээр харьцуулсан.",
+   "published": "2026-12-24T14:00:00Z",
+   "added": "2026-12-24T14:30:56Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 3
+  }
  }
 ]

@@ -1,0 +1,17 @@
+{
+ "id": "4d306ba03e4d0de8",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/t3-code-two-macs/",
+ "image": "https://images.flaviocopes.com/t3-code-two-macs/og.jpg?v=78a67f42",
+ "title": "Two ways to use a spare Mac with T3 Code",
+ "summary_en": "Should a spare Mac run coding agents as a remote T3 Code worker or pool RAM with your laptop for one local LLM? A practical look at both setups.",
+ "title_mn": "Нэмэлт Mac-аа T3 Code-д хоёр аргаар ашиглах нь",
+ "summary_mn": "Зохиогч ажлын ширээн дээрх нэмэлт Mac-аа T3 Code-д хоёр аргаар ашиглах төлөвлөгөөгөө танилцуулжээ: алсын кодын агент эсвэл хоёр Mac-ын санах ойг нэгтгэх. Гол ялгаа нь ажлыг хаана гүйцэтгэх вэ гэдэгт оршино.",
+ "body_mn": "Зохиогч Zach Coleman хоёр M1 MacBook Pro-г Thunderbolt 4-өөр холбож нэг локал загвар ажиллуулсан тухай постоос санаа авчээ. Харин зохиогч өөрийн ширээн дээр зөвхөн нэг Mac байгаа тул төлөвлөгөөгөө цаасан дээр боловсруулж байна.\n\nНэгдүгээр арга бол нэмэлт Mac дээр T3 Code серверийг фон сервис болгон суулгаж, ноутбукаас Tailscale эсвэл T3 Connect-ээр холбох явдал юм. Энэ тохиолдолд агент тухайн Mac дээрх checkout-д ажиллаж, browser тест, Node, Playwright зэрэг хэрэгслийг тэнд бэлтгэх шаардлагатай. Хөдөлгүүрийн хязгаар өөрчлөгдөхгүй.\n\nХоёрдугаар арга бол Settings → Environments-д холбоотой орчнуудыг линкийн тохиргоогоор холбож, delegate_task-аар нэг ажлыг нөгөө Mac-д шилжүүлэх эсвэл Load balancing-ээр шинэ thread бүрийг автоматаар хуваарилах явдал юм. Зохиогч эдгээрийг ажлын жишээн дээр харьцуулсан.",
+ "published": "2026-12-24T14:00:00Z",
+ "added": "2026-12-24T14:30:56Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 3
+}
