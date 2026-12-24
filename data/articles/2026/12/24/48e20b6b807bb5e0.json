@@ -1,0 +1,17 @@
+{
+ "id": "48e20b6b807bb5e0",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/skyfall/",
+ "image": "https://images.flaviocopes.com/skyfall/og.jpg?v=eabeaa3e",
+ "title": "A deep dive into Skyfall",
+ "summary_en": "How Skyfall controls a Mac locally on Apple's Neural Engine, what its published benchmarks measure, and where its limits are.",
+ "title_mn": "Skyfall: Apple silicon дээр ажилладаг локал Mac удирдлагын хэрэгсэл",
+ "summary_mn": "Apple-ийн Neural Engine дээр ажилладаг Gemma загварт суурилсан Swift 6 цэсний самбарын апп гарлаа. Энэ нь Mac компьютерыг локал байдлаар хурдан удирдах боломж олгоно.",
+ "body_mn": "Skyfall бол Apple silicon Mac дээр шууд ажилладаг, локал байдлаар Mac компьютерыг удирдах боломжтой шинэ Swift 6 цэсний самбарын апп юм. Энэ нь үүлэн дээр суурилсан агентуудаас 2-3 дахин хурдан ажиллаж, хэрэглэгчийн хүсэлтийг маш богино хугацаанд гүйцэтгэх чадвартай.\n\nЭнэхүү апп нь ажлаа гүйцэтгэхдээ Google-ийн Gemma загварын нарийн тохируулсан хувилбарыг ашигладаг бөгөөд macOS Accessibility болон LiteRT-LM технологиор дамжуулан дэлгэц дээрх товчлуур, цэсүүдийг уншиж товшилт хийдэг. Мөн шаардлагатай үед офлайн дуу таних систем болон дэлгэцийн зургийг ашигладаг байна.\n\nХөгжүүлэгчид болон хэрэглэгчид үүнийг ашиглан өөрийн төхөөрөмж дээрээ үнэ төлбөргүйгээр хиймэл оюун ухааны тусламжтайгаар үйлдлийн системээ удирдах шинэ боломжийг туршиж үзэх боломжтой болж байна.",
+ "published": "2026-12-24T11:00:00Z",
+ "added": "2026-12-24T11:30:56Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
