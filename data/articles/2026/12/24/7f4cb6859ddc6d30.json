@@ -1,0 +1,17 @@
+{
+ "id": "7f4cb6859ddc6d30",
+ "subtopic": "ai-devtools",
+ "source": "ollama/ollama",
+ "source_label": "ollama/ollama",
+ "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc0",
+ "image": "https://opengraph.githubassets.com/31e57df4b0a2ca18fd51bbf83814cceaa36e81ddc12c3a982470c7319bc908fb/ollama/ollama/releases/tag/v0.40.26-rc0",
+ "title": "ollama v0.40.26",
+ "summary_en": "What's Changed mlxrunner: isolate the scoring scratch cache test from host memory pressure by @jmorganca in #20734 openai: buffer streamed Responses API text and reasoning by item by @jmorganca in #20733 parsers: preserve explicit Glimmer calls to undeclared tools by @jmorganca in #20728 openai: accept blank tool call arguments by @milennalim in #20595 docs: clarify cloud model authentication by @ParthSareen in #20763 nemochonk: address review follow-ups by @jaingaurav in #20663 integration: reuse setupVisionModel for text and OCR tests by @jaingaurav in #20726 mlxrunner: reject CUDA startup…",
+ "title_mn": "Ollama v0.40.26 хувилбар шинэ боломжуудтай гарлаа",
+ "summary_mn": "Ollama v0.40.26 хувилбар нь агентын үндсэн runtime, JSON форматтай чат хадгалах боломж болон код засвар сайжруулалтыг багтаав.",
+ "body_mn": "Ollama хэрэгслийн шинэ v0.40.26 хувилбар хөгжүүлэлтэд гарлаа. Энэхүү шинэчлэлтээр agent буюу агентын үндсэн runtime нэмэгдсэн нь хөгжүүлэгчдэд орон нутгийн орчинд хиймэл оюун ухааны агентуудыг илүү хялбар ажиллуулах боломжийг олгож байна.\n\nМөн ollama run -x командын тусламжтайгаар чатыг JSON форматтайгаар хадгалах, ачаалах боломжтой болсон бөгөөд оролт болон текпийн сонголтыг илүү сайжруулсан байна. Түүнчлэн Muse Glimmer болон OpenAI хэрэгслүүдийн интеграцчилал, мөн MLX runner болон CUDA холбоотой алдаануудыг зассан байна.\n\nЭнэхүү хувилбар нь орон нутгийн хиймэл оюун ухааны загваруудыг ашиглаж буй болон туршиж буй хөгжүүлэгчдэд илүү тогтвортой ажиллагааг санал болгож байгаа юм.",
+ "published": "2026-12-24T04:43:37Z",
+ "added": "2026-12-24T05:00:58Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}
