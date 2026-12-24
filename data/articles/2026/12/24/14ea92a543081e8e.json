@@ -1,0 +1,17 @@
+{
+ "id": "14ea92a543081e8e",
+ "subtopic": "ai-devtools",
+ "source": "Hacker News",
+ "source_label": "Hacker News",
+ "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+ "image": "https://e2b.dev/api/og?title=Firecracker%20vs.%20gVisor%20for%20AI%20Agent%20Sandboxes",
+ "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+ "summary_en": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 107 # Comments: 58",
+ "title_mn": "AI агентэд зориулсан sandbox: Firecracker ба gVisor технологийн харьцуулалт",
+ "summary_mn": "AI агентуудад зориулсан виртуал орчин болох Firecracker болон gVisor технологиудын ажиллах зарчим, кернелийн тусгаарлалт, аюулгүй байдлын ялгааг хэлэлцлээ.",
+ "body_mn": "Өгөгдлийн сан ажиллуулж, тест шалгах, Docker имиж бүтээх чадвартай AI агент бүрт тусгай Linux кернел шаардлагатай байдаг. Firecracker нь sandbox бүрт зориулж тусдаа кернел гаргаж өгдөг бол gVisor нь тогтмол хэрэгслүүдтэй ажилладаг агент болон NVIDIA GPU ашиглахад илүү тохиромжтой шийдэл юм.\n\nFirecracker нь Rust хэлээр бичигдсэн виртуал машины монитор бөгөөд Linux KVM ашиглан микроВМ ажиллуулдаг. Sandbox доторх код нь систем дуудлагаа зөвхөн зочин кернел рүү илгээдэг тул хост кернелээс бүрэн тусгаарлагддаг. Мөн jailer болон cgroups ашиглан процессийг аюулгүй байдлаар хязгаарладаг байна.\n\nХарин gVisor нь Go хэлээр бичигдсэн хэрэглэгчийн зай дахь програм кернел юм. Sentry нэртэй үндсэн хэсэг нь систем дуудлагыг хүлээж авч зохицуулдаг бөгөөд аюулгүй байдлын үүднээс шууд хост руу дамжуулдаггүй. Энэ нь хөгжүүлэгчдэд AI агентын аюулгүй байдал болон гүйцэтгэлийг зөв хослуулахад чухал ойлголт өгдөг.",
+ "published": "2026-12-23T19:56:25Z",
+ "added": "2026-12-24T01:01:18Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

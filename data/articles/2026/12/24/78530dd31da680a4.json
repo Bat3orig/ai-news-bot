@@ -1,0 +1,17 @@
+{
+ "id": "78530dd31da680a4",
+ "subtopic": "anthropic",
+ "source": "Anthropic (Google News)",
+ "source_label": "Anthropic",
+ "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
+ "image": "https://assets.claude.com/6f1fe9e147a704ba9678586955c90b04af7c297e.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
+ "title": "Tools for building a golden library for all of mathematics",
+ "summary_en": "Our engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library and how he hopes it might help mathematicians.",
+ "title_mn": "Математикийн баталгаажуулалтад зориулсан Claude болон Lean хэрэгслүүд",
+ "summary_mn": "Anthropic компани математикийн теоремуудыг Lean хэл дээр албан ёсоор шалгах, автоматжуулах чиглэлээр Claude загваруудыг ашиглаж буй туршлагаасаа хуваалцлаа.",
+ "body_mn": "Математикийн бодолтыг байгалийн хэлнээс Lean програмчлалын хэл рүү шилжүүлж, компьютерээр алхам нэг бүрчлэн шалгах процессыг формализаци гэнэ. Сүүлийн үед AI загварууд Фермагийн сүүлчийн теорем болон Риманы гипотез зэрэг төвөгтэй бодлогуудыг Lean хэл дээр албан ёсоор баталж чадаж байгаа юм.\n\nГэсэн хэдий ч орчин үеийн математикийн салбарт суурь тодорхойлолтуудыг зөв гаргаж ирэх нь хамгийн том сорилт хэвээр байна. Жишээлбэл, квант топологийн салбарын кобордизмын гипотезийг томьёолохын тулд л гэхэд 15,661 мөр Lean код бичих шаардлагатай болсон юм. Anthropic-ийн судлаачид Claude Opus 5.5, 5.6 болон Claude Fable 5.2 загваруудыг ашиглан квант топологийн суурь тодорхойлолт, теорем, таамаглалуудыг багтаасан хуваалцсан сан буюу золотын санг хамтран бүтээжээ.\n\nЭнэхүү сан нь одоогоор 385 түүхэн теорем, 36 өндөр түвшний таамаглал болон бусад батлагдсан үр дүнгүүдийг агуулж байна. Энэ нь хиймэл оюун ухааныг математикийн хатуу үнэн зөв байдал, судалгаанд үр дүнтэй ашиглах шинэ боломжийг нээж өгч байна.",
+ "published": "2026-12-23T20:49:09Z",
+ "added": "2026-12-24T01:01:18Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
