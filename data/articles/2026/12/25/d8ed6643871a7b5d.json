@@ -1,0 +1,17 @@
+{
+ "id": "d8ed6643871a7b5d",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/1password-claude-code/",
+ "image": "https://images.flaviocopes.com/1password-claude-code/og.jpg?v=36dd21b2",
+ "title": "How to use 1Password with Claude Code without pasting API keys",
+ "summary_en": "Connect Claude Code to 1Password Environments over MCP so it can inspect variable names and manage mounts while real secret values stay in 1Password.",
+ "title_mn": "Claude Code-д 1Password ашиглан API түлхүүрээ хамгаалах арга",
+ "summary_mn": "Claude Code ашиглан хөгжүүлэлт хийхдээ API түлхүүрээ чат руу хуулахгүйгээр 1Password-ийн Developer Tools MCP серверийг холбон орчны хувьсагчдыг аюулгүй удирдах шийдэл гарлаа.",
+ "body_mn": "Claude Code агенттай ажиллах үед build алдаа засах эсвэл шинэ үйлчилгээ холбоход орчны хувьсагч (env vars) зайлшгүй шаардагддаг. Хөгжүүлэгчид ихэвчлэн API түлхүүрээ чат руу шууд хуулах эсвэл plain-text .env файлыг агентад нээж уншуулах тохиолдол гардаг нь нууц түлхүүрүүд загвар нийлүүлэгч рүү илгээгдэх болон харилцан ярианы түүхэнд бичигдэх ноцтой эрсдэл үүсгэдэг.\n\nЭнэ асуудлыг шийдэхийн тулд 1Password-ийн Claude Code-д зориулсан Developer Tools плагиныг ашиглаж болно. Энэхүү плагин нь Claude Code-ийг локал 1Password Environments MCP сервертэй холбодог. Энэхүү бүтцийн давуу тал нь MCP сервер нууцын бодит утгыг агентад хэзээ ч буцааж өгөхгүй бөгөөд зөвхөн орчны нэрс, хувьсагч байгаа эсэхийг шалгах, .env маунт бэлдэх боломжийг олгодог.\n\nХөгжүүлэгчид үүнийг туршихын тулд 1Password десктоп аппликейшны Settings > Developer цэсээс \"Integrate with MCP clients\" тохиргоог идэвхжүүлэх хэрэгтэй. Үүний дараа терминалаас Claude Code сесс дотроо /plugin командаар 1Password Developer Tools-ийг хайж суулгаад, /mcp командаар холболтоо шалгах боломжтой.\n\nАгент анх удаа тодорхой нэг орчны хувьсагч руу хандах үед 1Password десктоп апп дээрээс хэрэглэгчээс баталгаажуулах цонх гаргаж зөвшөөрөл авдаг тул нууцлал найдвартай хамгаалагдана.",
+ "published": "2026-12-25T11:00:00Z",
+ "added": "2026-12-25T11:30:54Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}
