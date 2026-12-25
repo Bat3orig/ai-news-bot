@@ -1,0 +1,17 @@
+{
+ "id": "a7b33be9e7cfa081",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/coding-agent-prompts/",
+ "image": "https://images.flaviocopes.com/coding-agent-prompts/og.jpg?v=e6b4f469",
+ "title": "Useful prompts to run with coding agents",
+ "summary_en": "A living list of prompts you can hand to a coding agent to audit your codebase, speed up tests and CI, cut waste, and improve your setup.",
+ "title_mn": "Coding agent-д зориулсан 10 засвар хийх prompt-ийн жагсаалт",
+ "summary_mn": "Flavio Copes Theo Browne-ийн хуваалцсан 10 maintenance prompt-ийг өөрийн блогтоо хуулж, coding agent-ээр код цэвэрлэх, тест тайрах, CI хурдасгах ажлыг хийх боломжийг харуулжээ. Тэрээр эдгээрийг нэг газар хадгалж, цаашид нэмэх санаатай байна.",
+ "body_mn": "Coding agent-ийн субъект дээр үлдсэн хэрэглээний хязгаар ашиглагдахгүй орхигдох тохиолдол олон байдаг. Ийм үед repository-гоо цэвэрлэх ажлыг агентад өгөх нь ухаалаг сонголт. Flavio Copes энэ зорилгоор ашиглах бэлэн prompt-уудын жагсаалтаа нээлттэй хуудас болгон хөгжүүлэхээр шийдсэн.\n\nЭнэ анхны багц нь Theo Browne-ийн X дээрх нэг thread-ээс авсан арав prompt-оос бүрдэнэ. Theo эдгээрийн ихэнхийг өөрийн codebase дээр ажиллуулж, тусламж их болсныг хэлжээ. Flavio эдгээрийг эх хэвээр нь эшлэлтэйгээр хуулсан.\n\nПrompt-уудын дотор агентын өмнөх session-үүдийг шинжилж, удаан скрипт, build алхам, lookup-уудыг олох, давхардсан DB query, хэрэггүй background job, хэт олон тест, удаан CI зэргийг хайх ажлууд багтана. Нэг prompt нь агентад хоёр дахь thread нээж, бодит, хэмжигдэх гүйцэтгэлийн сайжруулалт хайхыг шаарддаг. Мөн LLM-ийн нэмдэг хэрэггүй defensive wrapper, давхар коммент, ашиглагдаагүй compatibility shim зэргийг илрүүлэх prompt бий.\n\nЗөвлөмжийн нэг чухал зүйл нь billing, auth, migration, өгөгдөл устгах гэх мэт эрсдэлтэй хэсгүүд автоматаар хасагдаж, хүнд үлддэг явдал юм. Мөн агентад PR нээх эсвэл бага эрсдэлтэй өөрчлөлтийг auto-merge хийхийг зөвшөөрөхдөө production repository дээр тодорхой хязгаар тавих хэрэгтэйг анхааруулжээ.\n\nЭхлээд prompt #1-ээр локал agent config-оо тохируулж, дараа нь идэвхтэй repo-ийн асуудалд тохирсон нэгийг сонгож туршиж үзэхийг зөвлөж байна.",
+ "published": "2026-12-25T07:40:00Z",
+ "added": "2026-12-25T08:00:59Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}
