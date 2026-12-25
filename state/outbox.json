@@ -138,5 +138,25 @@
    "ai": "claude:claude-haiku-5-5",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "e39f4b11549dc5af",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "Coinpaper",
+   "url": "https://coinpaper.com/41287/open-ai-vs-anthropic-which-ai-model-offers-better-value",
+   "image": "https://imagecodex.com/v1/coinpaper/media/f827a1fb-510c-421b-8359-3486b63a370e.png",
+   "title": "OpenAI vs. Anthropic: Which AI Model Offers Better Value?",
+   "summary_en": "Compare OpenAI and Anthropic's flagship AI models, API pricing, reasoning capabilities and real-world costs to understand which offers better value.",
+   "title_mn": "OpenAI болон Anthropic: Шинэ тэргүүлэх загваруудын үнэ ба чадварын харьцуулалт",
+   "summary_mn": "OpenAI-ийн GPT-6.3 Astra болон Anthropic-ийн Claude Opus 5.6 загваруудын API зардал, benchmark үзүүлэлтүүдийг харьцуулжээ. Opus 5.6 нь программчлал болон ерөнхий үнэлгээгээр тэргүүлж байгаа бол Astra шинжлэх ухааны тооцоолол дээр давуу байна.",
+   "body_mn": "OpenAI болон Anthropic компаниуд хамгийн сүүлийн үеийн флагман загварууд болох GPT-6.3 Astra, Claude Opus 5.6 болон Sonnet 5.6-аа зах зээлд нийлүүлж, өрсөлдөөн улам ширүүслээ. API үнийн хувьд GPT-6.3 Astra нь сая оролтын токенд $8, гаралтад $40 үнэтэй байгаа бол Claude Opus 5.6 нь $4 ба $20, Sonnet 5.6 нь $2 ба $10 үнэтэй байна. 1 тэрбум токен (800 сая оролт, 200 сая гаралт) боловсруулахад Astra ойролцоогоор $14,400 зардал гаргах бол Opus 5.6 нь $7,200, харин Sonnet 5.6 ердөө $3,600 болох тооцоо гарчээ.\n\nArtificial Analysis-ийн бие даасан шалгалтаар Claude Opus 5.6 нь Intelligence Index үзүүлэлтээр 65 оноо авч, Astra-ийн 61 оноог давсан байна. Ялангуяа код бичих автоматжуулалтын чиглэлээр Opus 5.6 илүү өндөр үр дүнтэй байгаа бөгөөд Terminal-Bench 4.1 дээр 73%, FrontierCode-AA 2.0 дээр 51% амжилт үзүүлжээ. Нөгөө талд OpenAI нь шинжлэх ухааны судалгааны чиглэлээр хүчтэй хэвээр байгаа ба Terminal-Bench-Science шалгалтад Astra 83% авсан бол Opus 5.6 нь 78% авчээ.\n\nМөн OpenAI нь удаан хугацаагаар тасралтгүй сэтгэх persistent reasoning боломжийг танилцуулснаар математикийн судалгааны шалгалтын оноогоо 67.3%-аас 78.5% болгон өсгөсөн байна. Хөгжүүлэгчдийн хувьд ердийн баримт бичиг боловсруулах эсвэл код бичихэд Claude-ийн загварууд зардал, чадварын хувьд хэмнэлттэй хувилбар болж байгаа бол гүнзгий судалгаа, видео шинжилгээнд Astra илүү давуу талтай байж болохыг уг харьцуулалт харуулж байна.",
+   "published": "2026-12-25T20:43:43Z",
+   "added": "2026-12-25T21:00:59Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 4
+  }
  }
 ]
