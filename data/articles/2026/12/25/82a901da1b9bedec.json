@@ -1,0 +1,17 @@
+{
+ "id": "82a901da1b9bedec",
+ "subtopic": "gh-python",
+ "source": "GitHub Trending Python",
+ "source_label": "GitHub Trending Python",
+ "url": "https://github.com/anthropics/skills",
+ "image": "https://opengraph.githubassets.com/82d5487ff0454c553ed8f58b5ea874fc7743aa7552f103c45b0e2164b7ee8805/anthropics/skills",
+ "title": "anthropics/skills",
+ "summary_en": "Public repository for Agent Skills Note: This repository contains Anthropic's implementation of skills for Claude. For information about the Agent Skills standard, see agentskills.io . Skills Skills are folders of instructions, scripts, and resources that Claude loads dynamically to improve performance on specialized tasks. Skills teach Claude how to complete specific tasks in a repeatable way, whether that's creating documents with your company's brand guidelines, analyzing data using your organization's specific workflows, or automating personal tasks. For more information, check out: What…",
+ "title_mn": "anthropics/skills: Claude туслахад зориулсан динамик ур чадварын сан",
+ "summary_mn": "Anthropic компани Claude хиймэл оюун ухаанд зориулсан ур чадваруудын албан ёсны санг нээлттэй болголоо. Энэ нь тусгай даалгавруудыг гүйцэтгэх зааварчилгаа, скриптүүдийг агуулдаг.",
+ "body_mn": "Anthropic компани Claude хиймэл оюун ухааны туслахын гүйцэтгэлийг нарийн мэргэжлийн даалгаврууд дээр сайжруулах зорилгоор ашигладаг динамик ур чадваруудын санг GitHub дээр байршуулжээ. Энэхүү санд бүтээлч ажил, техникийн туршилт болон бизнесийн ажлын урсгалыг автоматжуулах олон төрлийн хэрэгслүүд багтсан байна.\n\nУр чадвар бүр нь SKILL.md файлыг агуулсан бие даасан хавтас хэлбэрээр бүтээгдсэн бөгөөд Claude эдгээрийг хэрэгцээтэй үедээ динамикаар ачаалж ажилладаг. Мөн DOCX, PDF, PPTX, XLSX файлуудыг боловсруулах чадваруудыг нээлттэй эх сурвалж хэлбэрээр оруулсан нь хөгжүүлэгчдэд томоохон жишээ болж байна.\n\nХөгжүүлэгчид уг санг Claude Code плагин зах зээл эсвэл Claude API ашиглан өөрсдийн төслүүдэд хялбархан бүртгэж, захиалгат ур чадваруудыг нэмж оруулах боломжтой. Энэ нь хиймэл оюун ухааны агентуудыг илүү уян хатан, хэрэглээнд бэлэн болгоход чиглэгдсэн чухал алхам юм.",
+ "published": "2026-12-25T11:01:01Z",
+ "added": "2026-12-25T11:01:01Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

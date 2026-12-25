@@ -1,0 +1,17 @@
+{
+ "id": "1fd729751fd7a243",
+ "subtopic": "gh-rust",
+ "source": "GitHub Trending Rust",
+ "source_label": "GitHub Trending Rust",
+ "url": "https://github.com/pydantic/monty",
+ "image": "https://opengraph.githubassets.com/0d181a1484b129afda4fd6428fb9dd34cefc2ae03cad6bc540d16d505b5c3a53/pydantic/monty",
+ "title": "pydantic/monty",
+ "summary_en": "A secure Python sandbox, written in Rust, for code written by AI. https://pydantic.dev/docs/monty/ Monty A secure Python sandbox, written in Rust, for code written by AI. Monty avoids the latency, complexity and cost of a container based sandbox for running LLM generated code. It comes in two forms: OSS Monty , the MIT licensed Python 3.15 sandbox you install as a package, and Agent Sandboxes , the same sandbox hosted in Pydantic Logfire. A new OSS Monty sandbox takes under 1ms from a running pool (Agent Sandboxes: about 20ms , over the network) compared to around 1500ms for a sandbox…",
+ "title_mn": "pydantic/monty: Хиймэл оюун ухааны кодод зориулсан хурдан бөгөөд аюулгүй Python sandbox",
+ "summary_mn": "Monty бол LLM-ийн үүсгэсэн кодыг контейнерийн сааталгүйгээр ердөө 1 миллисекундэд ажиллуулах зориулалттай Rust хэл дээр бичигдсэн аюулгүй Python sandbox юм.",
+ "body_mn": "Pydantic багийн бүтээсэн Monty нь хиймэл оюун ухааны үүсгэсэн кодыг ажиллуулахад гардаг контейнерийн саатал, төвөгтэй байдал болон өртгийг эрс багасгах зорилготой sandbox юм. Энэ нь OSS Monty (MIT лицензтэй Python 3.15 sandbox) болон Pydantic Logfire дээр суурилсан Agent Sandboxes гэсэн хоёр хэлбэрээр хэрэглэгчдэд хүрч байна.\n\nШинэ OSS Monty sandbox нь контейнер үйлчилгээ дунджаар 1500 миллисекунд шаарддаг бол ердөө 1 миллисекундэд ажиллаж эхэлдэгээрээ гайхалтай хурдтай. Sandbox дотор файлын систем, орчны хувьсагч болон сүлжээ огт байхгүй бөгөөд зөвхөн хөгжүүлэгчийн дамжуулсан функцүүдээр дамжин хост руу ханддаг.\n\nPython хэл дээр AI агент бүтээхэд зориулагдсан Pydantic AI стекын нэг хэсэг болох уг хэрэгсэл нь Go болон Dart/Flutter хэлний холболтуудыг ч дэмждэг. Хиймэл оюун ухааны бичсэн кодыг аюулгүй бөгөөд үр дүнтэйгээр туршихыг хүссэн хөгжүүлэгчдэд энэхүү Rust сан маш хэрэгтэй шийдэл юм.",
+ "published": "2026-12-25T11:01:01Z",
+ "added": "2026-12-25T11:01:01Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

@@ -1,0 +1,17 @@
+{
+ "id": "deec1081721e2a55",
+ "subtopic": "gh-js",
+ "source": "GitHub Trending TypeScript",
+ "source_label": "GitHub Trending TypeScript",
+ "url": "https://github.com/anthropics/sandbox-runtime",
+ "image": "https://opengraph.githubassets.com/2c46447078509b87fd5bbc636d2be58aebafa6770f304e1e44e4787e9628c0a2/anthropics/sandbox-runtime",
+ "title": "anthropics/sandbox-runtime",
+ "summary_en": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container. Anthropic Sandbox Runtime (srt) A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container. srt uses native OS sandboxing primitives ( sandbox-exec on macOS, bubblewrap on Linux) and proxy-based network filtering. It can be used to sandbox the behaviour of agents, local MCP servers, bash commands and arbitrary processes. Beta Research Preview The Sandbox…",
+ "title_mn": "anthropics/sandbox-runtime: AI агентуудад зориулсан хөнгөн жинтэй sandbox",
+ "summary_mn": "Anthropic компани Claude Code хэрэгсэлд зориулан бүтээсэн srt (Sandbox Runtime) нээлттэй эх сурвалжийн төслийг танилцууллаа. Энэ нь контейнер ашиглахгүйгээр файлын систем болон сүлжээний хандалтыг хязгаарлах OS түвшний хөнгөн sandbox хэрэгсэл юм.",
+ "body_mn": "Anthropic компани хиймэл оюун ухаант агентуудын аюулгүй байдлыг сайжруулах зорилгоор srt (Sandbox Runtime) хэмээх шинэ нээлттэй эх сурвалжтай төслийг олон нийтийн хүртээл болголоо. Энэхүү хэрэгсэл нь macOS дээрх sandbox-exec, Linux дээрх bubblewrap зэрэг үйлдлийн системийн уугуул primitives ашиглан дурын процессуудад файлын систем болон сүлжээний хандалтын хязгаарлалт тогтоодог.\n\nЭнэхүү сан нь хөгжүүлэгчдэд зориулсан CLI болон сан хэлбэрээр ажиллах ба ялангуяа Model Context Protocol (MCP) серверүүдийн чадавхыг хязгаарлахад нэн тохиромжтой. Анхдагч байдлаар бүх сүлжээний хандалтыг хааж, зөвхөн тодорхой домэйнүүдийг зөвшөөрөх загвараар ажилладаг нь агент системүүдийг илүү найдвартай болгодог.\n\nФайлын болон сүлжээний тусгаарлалт нь хортой процессуудаас нууц түлхүүр болон мэдээллийг хамгаалахад чухал үүрэгтэй. Linux болон macOS системүүд дээр прокси сервер ашиглан урсгалыг хянадаг байна. Хөгжүүлэгчид Claude Code болон бусад агент системүүдийн аюулгүй байдлыг хангах зорилгоор энэхүү туршилтын хувилбарыг туршиж үзэх боломжтой.",
+ "published": "2026-12-25T11:01:01Z",
+ "added": "2026-12-25T11:01:01Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

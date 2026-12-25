@@ -1,0 +1,17 @@
+{
+ "id": "141a10b3096f8078",
+ "subtopic": "gh-rust",
+ "source": "GitHub Trending Rust",
+ "source_label": "GitHub Trending Rust",
+ "url": "https://github.com/opengeos/RustGIS",
+ "image": "https://repository-images.githubusercontent.com/1413549354/bb27ba2f-4b20-4353-9d18-414f27e203a2",
+ "title": "opengeos/RustGIS",
+ "summary_en": "A fast, free and open-source GIS in pure Rust. https://rustgis.app RustGIS A fast, free and open-source GIS in pure Rust for mapping, analyzing and sharing geospatial data. Native on Windows, macOS and Linux, and in your web browser. Your data stays on your machine unless you send it to an AI model you choose, and every action is a command you can script. Why RustGIS Fast and small. One native program, drawn on the GPU, with no runtime to install and no server to run. Runs everywhere. The same app on Windows, macOS and Linux, compiled to WebAssembly at web.rustgis.app with nothing to…",
+ "title_mn": "RustGIS: Rust-ээр бичигдсэн, үнэгүй нээлттэй эхийн GIS програм",
+ "summary_mn": "RustGIS бол газрын зургийн өгөгдлийг шинжлэх, харуулах, хуваалцах зориулалттай, цэвэр Rust-ээр бичигдсэн үнэгүй GIS юм. Windows, macOS, Linux болон вэб хөтөч дээр ажиллана. Python болон командын мөрөөр бүх үйлдлийг скрипт болгож ажиллуулах боломжтой.",
+ "body_mn": "RustGIS бол геопорталын өгөгдөл боловсруулах, харуулах, хуваалцахад зориулсан нээлттэй эхийн GIS програм юм. Төсөл нь цэвэр Rust-ээр бичигдсэн бөгөөд десктоп болон вэб хувилбартай. Өгөгдөл таны компьютер дээр үлддэг, харин та сонгосон AI загварт илгээх тохиолдолд л гадагш гарна гэж тайлбарласан байна.\n\nГол боломжуудад нь GeoTIFF болон COG растр, 3D глобус ба төсөлд тохирсон проекц, XYZ, WMS болон vector tile суурь зураг, layout болон PDF экспорт зэрэг орно. Мөн node canvas дээр хэрэгслүүдийг холбож нэг дор ажиллуулах Model Designer, sandbox-лагдсан плагин систем байна. Команд бүр id-тай тул скрипт болгох боломжтой бөгөөд Python багцаар (pip install rustgis) мөн Jupyter notebook-д ижил движгийг ашиглаж болно.\n\nТөслийн архитектур нь давхаргатай crate-үүдээс бүрдэж, CI нь формат, clippy, тест болон бусад шалгалтыг хийдэг. Хөгжүүлэгчдэд сонирхолтой зүйл бол агент, хувь хүний ажилд зориулсан AGENTS.md тэмдэглэл байгаа явдал юм.\n\nГеопорталын инженер, судлаачид, GIS-ийн нээлттэй эхийн хэрэгсэл сонирхогчдод энэ төсөл QGIS болон ArcGIS-ийн хувилбар болж чадах эсэхийг туршиж үзэх сонирхолтой. Харин нийтлэлд дурдсанаар тохиргоо, гүйцэтгэлийн үнэлгээг өөрөө шалгах шаардлагатай.",
+ "published": "2026-12-25T11:01:01Z",
+ "added": "2026-12-25T11:01:01Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 3
+}
