@@ -1,0 +1,17 @@
+{
+ "id": "a9e9c89122a33ab0",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/agent-hud-open",
+ "image": "https://opengraph.githubassets.com/1/jazzenchen/agent-hud-open",
+ "title": "Every AI agent session in one browser page, served from your own machine",
+ "summary_en": "You've got Claude Code in one terminal, Codex in another, maybe a third agent session running somewhere in the background. One of them is waiting on a permission prompt you haven't noticed. Another finished ten minutes ago and you didn't see the reply. Keeping track of it all gets messy fast — and t... GitHub Repository: https://github.com/jazzenchen/agent-hud-open",
+ "title_mn": "agent-hud-open: Claude Code, Codex зэрэг AI agent-ийн бүх session-ийг нэг browser хуудсанд хянах",
+ "summary_mn": "Agent HUD бол өөрийн компьютер дээрээс ажилладаг нээлттэй эхийн workbench бөгөөд Claude Code, Codex зэрэг agent-ийн session-үүдийг нэг хуудсанд харуулна. Permission хүсэлтэд Allow эсвэл Deny дарах, хэрэглээний квотыг хянах боломжтой. Үйлчилгээ гуравдагч талын cloud-д дамжуулахгүй.",
+ "body_mn": "Олон AI coding agent зэрэг ажиллуулдаг хөгжүүлэгчид permission хүсэлт хүлээж байгаа эсвэл дууссан session-ээ хараахан анзаардаггүй байх нь элбэг. Agent HUD нь энэ асуудлыг нэг browser хуудсаар шийдэхээр бүтээгдсэн нээлттэй эхийн төсөл юм. Session-ууд project-оор бүлэглэгдэж, agent бүрийн лого харагдана. Ажиллаж байгаа, дууссан, хариу хүлээж буй төлөвийг ялгаж харуулна.\n\nХуудсаас шууд tool call-ыг зөвшөөрөх эсвэл татгалзах, асуултад хариулах, шинэ session эхлүүлэх боломжтой. Дэлгэцийн ирмэг дээрх gleam нь аль agent завгүй, аль нь хүлээж байгааг харуулна. Hover хийхэд квот, сүүлийн 24 цагийн token хэрэглээ гарч ирнэ. iPhone, Apple Watch аппликейшн болон Timeline харагдац ч байна.\n\nХуудсыг гадны cloud биш таны компьютер өөрөө үйлчилдэг тул agent-ийн session болон tool-ийн зөвшөөрлийг гуравдагч үйлчилгээгээр дамжуулахыг хүсэхгүй хүмүүст тохиромжтой. Локал сүлжээнд холбогдсон утас, таблет, бусад компьютерээс ч нээж болно.\n\nSuite нь агент-агностик тул нэгээс олон agent ашигладаг хүнд хамгийн ашигтай. Нэг agent-тэй хүнд энэ нь илүү байж магадгүй. Суулгалтын командыг README-с, татаж авах хаягийг agenthud.app/mac-аас авна уу. Эх код github.com/jazzenchen/agent-hud-open хаягт байна.",
+ "published": "2026-12-25T01:55:31Z",
+ "added": "2026-12-25T03:01:02Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}

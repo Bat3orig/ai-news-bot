@@ -1,0 +1,17 @@
+{
+ "id": "cc388a314914d9db",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/mediapipe",
+ "image": "https://opengraph.githubassets.com/1/google-ai-edge/mediapipe",
+ "title": "On-device ML pipelines on Android, iOS, web, desktop, and IoT",
+ "summary_en": "You've trained something useful, and now you're staring at the deployment problem: your phone is not a server, your browser is not a GPU cluster, and your IoT device has roughly the memory of a postage stamp. MediaPipe is Google's open-source answer to that problem — a toolkit for building and shipp... GitHub Repository: https://github.com/google-ai-edge/mediapipe",
+ "title_mn": "MediaPipe: Android, iOS, web, desktop болон IoT дээр ажиллах ML pipeline-уудыг бүтээх open source toolkit",
+ "summary_mn": "Google-ийн open source MediaPipe нь төхөөрөмж дээр ажиллах машин сургалтын pipeline-уудыг mobile, web, desktop болон IoT төхөөрөмжид бэлэн шийдлээр эсвэл доод түвшний framework-ээр бүтээх боломж олгоно. Vision, audio, text, genai зэрэг бэлэн solution-ууд байдаг. MediaPipe Studio-оор загваруудаа браузер дээрээс туршиж, benchmark хийж болно.",
+ "body_mn": "MediaPipe бол Google-ийн нээлттэй эхийн төсөл бөгөөд загвар сургасны дараа түүнийг утас, вэб, desktop болон IoT төхөөрөмж дээр хэрхэн ажиллуулах асуудлыг шийдэхээр бүтээгдсэн. README-д энэ нь Android, iOS, web, desktop, edge төхөөрөмж болон IoT-д зориулсан загвар боловсруулах, нэвтрүүлэх бүрэн багц гэж тодорхойлогдсон.\n\nТөслийн хоёр давхарга байдаг. Эхнийх нь MediaPipe Solutions бөгөөд audio classification, decision, genai (LLM inference), retrieval, text classification, vision (object detection) зэрэг домэйнээр ангилагдсан бэлэн номын сан болон загварууд юм. Хэрэв стандарт тохиргоо таарахгүй бол кодыг нь өөрчлөх боломжтой. Хоёр дахь давхарга нь MediaPipe Framework бөгөөд packets, graphs, calculators гэсэн гурван үндсэн ойлголттой доод түвшний систем юм. Түүгээр өөрийн график бүтээж болно. Жишээ аппликейшнууд C++, Android, iOS дээр бэлэн байна.\n\nЭнэ бүтэц нь хөгжүүлэгчид өндөр түвшний хялбар API болон доод түвшний уян хатан фреймворкийн хооронд сонгох шаардлагагүй гэсэн үг юм. Жишээлбэл объект илрүүлэгчээр эхэлж, дараа нь custom график хэрэгтэй болоход доош нь бууж болно. Утас болон вэб дээр ижил функц хэрэгтэй бол хоёр тусдаа inference стек хадгалах шаардлагагүй болно.\n\nMediaPipe Studio нь браузер дээр загваруудыг харах, туршиж, benchmark хийх боломжтой хэрэгсэл юм. Ингэснээр аль solution таарч байгааг шийдэхэд хугацаа багасна.\n\nБаримтжуулалтыг developers.google.com/edge/mediapipe хаягаас, код github.com/google-ai-edge/mediapipe хаягаас авах боломжтой.",
+ "published": "2026-12-25T01:55:02Z",
+ "added": "2026-12-25T03:01:02Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}

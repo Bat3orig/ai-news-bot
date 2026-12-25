@@ -1,0 +1,17 @@
+{
+ "id": "507fc16faf859526",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/vibe-trading",
+ "image": "https://opengraph.githubassets.com/1/hkuds/vibe-trading",
+ "title": "A personal trading agent with backtesting and algorithmic trading built in",
+ "summary_en": "You've probably had the thought: what if an AI agent could actually trade for you, or at least run the numbers before you commit real capital? The hard part isn't the idea, it's the scaffolding—backtesting infrastructure, market data plumbing, an execution layer. Vibe-Trading is a project from HKUDS... GitHub Repository: https://github.com/hkuds/vibe-trading",
+ "title_mn": "Vibe-Trading: Backtesting болон алгоритмт арилжаа агуулсан хувийн арилжааны агент",
+ "summary_mn": "Vibe-Trading бол backtesting болон алгоритмт арилжааг нэг дор агуулсан нээлттэй эхийн хувийн арилжааны агент юм. Python 3.11+, FastAPI болон React 19 дээр бүтээгдсэн бөгөөд PyPI-д vibe-trading-ai нэрээр байрлана.",
+ "body_mn": "HKUDS-ийн боловсруулсан Vibe-Trading бол backtesting болон алгоритмт арилжааг нэг системд нэгтгэсэн хувийн арилжааны агент юм. Суулгах нь PyPI-ийн vibe-trading-ai багцаар хийгдэнэ гэж README-д заасан.\n\nТехнологийн хувьд Python 3.11+, FastAPI backend болон React 19 frontend ашигласан. Төслийн README-д GitHub topic-ийн эрэмбэ дурдагдсан ч энэ мэдээнд архитектурын дэлгэрэнгүй, стратеги хэрхэн тодорхойлдог талаар мэдээлэл дутуу байна.\n\nХөгжүүлэгчдэд энэ төсөл backtesting-ээс live арилжаа руу шилжих хоосон зайг бөглөх оролдлого болж байна. MIT лицензтэй тул арилжааны бүтээгдэхүүнд ашиглахад хялбар. Гэхдээ санхүүгийн эрсдэлтэй тул бодит мөнгөөр туршихаасаа өмнө кодыг сайтар шалгах хэрэгтэй.",
+ "published": "2026-12-25T01:51:17Z",
+ "added": "2026-12-25T03:01:02Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 3
+}

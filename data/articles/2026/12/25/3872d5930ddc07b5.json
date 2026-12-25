@@ -1,0 +1,17 @@
+{
+ "id": "3872d5930ddc07b5",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/distrobox",
+ "image": "https://opengraph.githubassets.com/1/89luca89/distrobox",
+ "title": "Run any Linux distro in a container, with full host integration",
+ "summary_en": "You've got a workflow that depends on a specific toolchain, or maybe a piece of software that only ships for a distribution you're not running. Dual-booting is heavy, virtual machines are heavier, and chroot setups get fiddly fast. Distrobox is an answer to that: it puts any Linux distribution insid... GitHub Repository: https://github.com/89luca89/distrobox",
+ "title_mn": "Distrobox: Ямар ч Linux дистрибутивыг контейнерт host-той бүрэн холбож ажиллуулна",
+ "summary_mn": "Distrobox нь сонгосон Linux дистрибутивыг контейнерт үүсгэж, HOME директор, GUI, аудио, USB төхөөрөмжийг хосттой хуваалцдаг. podman, docker эсвэл lilipod дээр ажилладаг.",
+ "body_mn": "Distrobox бол дурын Linux дистрибутивыг контейнерт үүсгэж, хосттой нягт холбодог хэрэгсэл юм. Өөрөө контейнерийн runtime биш, podman, docker эсвэл lilipod-ийг ашигладаг.\n\nКонтейнер нь хэрэглэгчийн HOME директор, гадны хадгалах төхөөрөмж, USB, X11 болон Wayland графикийн апп, аудиог хуваалцдаг. distrobox-create, distrobox-enter, distrobox-export, distrobox-host-exec зэрэг командууд байдаг.\n\nХуучин эсвэл шинэ дистрибутивын багцыг хостын суулгалтад хүргүйгээр ашиглах боломжтой. README нь аюулгүй байдлын үр дагаврын тухай хэсэгтэй. Тиймээс HOME болон төхөөрөмжийн хуваалцалтыг анхааралтай тохируулах хэрэгтэй.",
+ "published": "2026-12-25T01:54:27Z",
+ "added": "2026-12-25T03:01:02Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 3
+}

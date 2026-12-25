@@ -1,0 +1,17 @@
+{
+ "id": "3b046fd2677fc855",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/anarlog",
+ "image": "https://opengraph.githubassets.com/1/fastrepl/anarlog",
+ "title": "An open-source meeting notepad that listens to your device audio, no bot",
+ "summary_en": "You know the drill: another meeting, another calendar invite with a bot sitting in the participant list, and another transcript living somewhere on someone else's server. What if your notepad just... listened to your device audio instead? That's the premise behind anarlog, an open-source alternative... GitHub Repository: https://github.com/fastrepl/anarlog",
+ "title_mn": "anarlog: Bot оруулахгүйгээр төхөөрөмжийн аудиог сонсдог нээлттэй эхийн уулзалтын тэмдэглэл",
+ "summary_mn": "anarlog бол Granola-ийн нээлттэй эхийн альтернатив бөгөөд уулзалтад bot оруулахгүйгээр төхөөрөмжийн аудиог сонсдог. Тэмдэглэлээ локал SQLite-д хадгалдаг, MIT лицензтэй.",
+ "body_mn": "anarlog бол уулзалтын AI тэмдэглэлийн нээлттэй эхийн апп юм. Уулзалтад bot оруулахын оронд төхөөрөмжийн аудиог шууд сонсдог тул хурлын жагсаалтад харагдахгүй.\n\nТранскрипцийг төхөөрөмж дээрээ хийж болно, тэмдэглэлээ локал SQLite сангийн дэлгүүрт хадгална. Төсөл MIT лицензтэй. macOS 15+ дээр тогтвортой, Windows 10/11 x64 болон Linux дээр бета хувилбартай.\n\nСуулгалт нь macOS дээр Homebrew cask, Windows дээр WinGet болон Visual C++ runtime, Debian/Ubuntu дээр APT, Arch дээр PKGBUILD, бусад дээр AppImage гэх мэт олон замтай. Энэ нь хөгжүүлэгчдэд болон уулзалт ихтэй техникийн хэрэглэгчдэд зориулагдсан.",
+ "published": "2026-12-25T01:53:55Z",
+ "added": "2026-12-25T03:01:02Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 3
+}

@@ -1,0 +1,17 @@
+{
+ "id": "5a730199232695ac",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/synthadoc",
+ "image": "https://opengraph.githubassets.com/1/axoviq-ai/synthadoc",
+ "title": "An LLM wiki that cites sources and keeps itself accurate",
+ "summary_en": "You've got a pile of PDFs, spreadsheets, slide decks, and meeting transcripts, and somewhere in there is a knowledge base you keep meaning to build. The usual options are a wiki nobody updates or a chatbot that confidently makes things up. Synthadoc sits in between: it compiles your raw documents in... GitHub Repository: https://github.com/axoviq-ai/synthadoc",
+ "title_mn": "Synthadoc: эшлэл бүхий, өөрийгөө шинэчилдэг LLM wiki движк",
+ "summary_mn": "Synthadoc бол PDF, спредшийт, видео болон AI session бүртгэлийг Markdown wiki болгон эмхэтгэдэг Python нээлттэй эхийн төсөл юм. Хариулт бүр эх сурвалжийн мөртэй холбогддог, зөрчил илрүүлдэг.",
+ "body_mn": "Synthadoc бол LLM ашиглан өгөгдлөө бүтэцтэй Markdown wiki болгон эмхэтгэдэг домэйнээс үл хамаарах движк юм. Python 3.11+ дээр бичигдсэн бөгөөд PDF, спредшийт, PowerPoint, вэб хуудас, видео, .jsonl AI session бүртгэлийг дэмждэг.\n\nГол онцлог нь хариулт бүр эх сурвалжийн мөр хүртэл иш татдаг явдал юм. Эх сурвалжуудын хоорондын зөрчлийг илрүүлж, орфан хуудсуудыг тэмдэглэдэг. v1.6.0-д 79 CLI команд, 12 MCP tool, Obsidian плагин багтсан.\n\nWiki нь локал Markdown файл тул өгөгдөл түгжигдэхгүй. Аудит бүртгэл болон зардлын хязгаар зэрэг удирдлагын функц нэмэгдсэн. Суулгалт PyPI болон Docker-оор хийгдэнэ.",
+ "published": "2026-12-25T01:52:19Z",
+ "added": "2026-12-25T03:01:02Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 3
+}

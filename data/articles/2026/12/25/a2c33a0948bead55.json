@@ -1,0 +1,17 @@
+{
+ "id": "a2c33a0948bead55",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/inferrax",
+ "image": "https://opengraph.githubassets.com/1/erfanzar/inferrax",
+ "title": "A 95B-A7B MoE in ~23 GiB, no llama.cpp, no Python",
+ "summary_en": "You've got a 32 or 36 GiB Mac, and you want to run a 95B-parameter MoE locally. The checkpoint is 46.55 GiB on disk. Conventional runtimes want to load or fault the whole thing into unified memory, which overflows your machine and starts thrashing macOS swap. Inferrax takes a different route: it's a... GitHub Repository: https://github.com/erfanzar/inferrax",
+ "title_mn": "Inferrax: Apple Silicon дээр 95B MoE загварыг ~23 GiB санах ойд ажиллуулах Rust движк",
+ "summary_mn": "Inferrax нь Rust болон Metal 4.1 дээр бичсэн, зөвхөн inference хийдэг движк юм. 95B-A7B MoE загварыг SafeTensors-ээс mmap-аар уншиж, ~23 GiB unified memory-д багтаана гэж мэдээлсэн.",
+ "body_mn": "Inferrax бол Apple Silicon дээр зориулсан, зөвхөн inference хийдэг Rust болон Metal 4.1 движк юм. Python, MLX runtime, llama.cpp шаардахгүй. MLX SafeTensors checkpoint-ийг read-only mmap-аар уншдаг.\n\nМөн MoE-ийн зөвхөн ашиглагдаж буй expert-үүдийг fixed-size Metal slab pool-д хадгалдаг. README-ийн мэдээлснээр 95B-A7B загвар ~23 GiB санах ойд багтаж, 0 B swap гэж заасан. Харьцуулахад Apple MLX 42.6 GiB ашигласан гэж дурдсан.\n\nOpenAI болон Anthropic-тай нийцтэй сервер агуулдаг тул ANTHROPIC_BASE_URL тохируулаад Claude Code-оос ашиглаж болно. DFlash2 болон MTP speculative decoding дэмждэг. Зөвхөн macOS Apple Silicon дээр ажиллана. Benchmark аргачлал BENCHMARKS.md-д байгаа.",
+ "published": "2026-12-25T01:53:27Z",
+ "added": "2026-12-25T03:01:02Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 3
+}
