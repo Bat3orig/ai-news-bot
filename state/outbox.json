@@ -1,1 +1,62 @@
-[]
+[
+ {
+  "kind": "article",
+  "article": {
+   "id": "8664fc5f20b95982",
+   "subtopic": "vibe-coding",
+   "source": "Flavio Copes",
+   "source_label": "Flavio Copes",
+   "url": "https://flaviocopes.com/boris-cherny-claude-code-2026/",
+   "image": "https://images.flaviocopes.com/boris-cherny-claude-code-2026/og.jpg?v=c7a4290d",
+   "title": "My take on Boris Cherny's new Claude Code workflow",
+   "summary_en": "Boris Cherny shared how his Claude Code workflow changed in 2026, from terminal tabs to cloud Projects, routines, and auto mode. Here is a breakdown of all 12 habits and where I agree or disagree.",
+   "title_mn": "Claude Code-ийг хэрхэн үр дүнтэй ашиглах тухай Boris Cherny-гийн шинэ арга барил",
+   "summary_mn": "Claude Code-ийн зохиогч Boris Cherny терминалын олон таб ашиглахаа больж, үүргээ үүлэн орчинд болон Claude апп руу шилжүүлсэн тухайгаа хуваалцжээ.",
+   "body_mn": "Claude Code-ийг бүтээгч Boris Cherny өөрийн ажлын арга барилаа өөрчилж, олон терминал хооронд үсчихээ больсон байна. Тэрээр ажлынхаа 95 хувийг Claude десктоп апп доторх Projects хэсэгт хийж, ихэнх процессийг үүлэн орчинд буюу cloud дээр ажиллуулдаг болжээ.\n\nХөгжүүлэгчид энэ аргаас санаа авч, олон терминал дээр нэг нэгээр нь хяналт тавихын оронд томоохон зорилго өгч дэд агентлагуудаар ажлыг гүйцэтгүүлэх боломжтой. Гэхдээ веб апп болон уугуул (native) десктоп апп хөгжүүлэх явцад үүлэн орчин болон локал орчны ялгааг анхаарах хэрэгтэй юм.\n\nМөн автомат горимыг (auto mode) ашигласнаар багажны дуудлага бүрээр гараар зөвшөөрөл өгөх шаардлагагүй болж, цаг хэмнэдэг. Хөгжүүлэгчид өөрсдийн төсөл дээр энэхүү төвлөрсөн болон автоматжуулсан хандлагыг туршиж үзэх боломжтой.",
+   "published": "2026-12-25T14:00:00Z",
+   "added": "2026-12-25T14:30:52Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "0e7a17f16aa967d5",
+   "subtopic": "vibe-coding",
+   "source": "Flavio Copes",
+   "source_label": "Flavio Copes",
+   "url": "https://flaviocopes.com/microsoft-photos-ai-rebuild/",
+   "image": "https://images.flaviocopes.com/microsoft-photos-ai-rebuild/og.jpg?v=9a5520ca",
+   "title": "What Microsoft got right rebuilding Windows 11 Photos with AI agents",
+   "summary_en": "Microsoft rebuilt the Windows 11 Photos front end with AI agents. Here is what broke after the hackathon, how they verified 47,000-photo scrolling, and what I would copy.",
+   "title_mn": "Microsoft Windows 11 Photos аппыг AI агентлагуудаар шинэчлэн бүтээсэн нь",
+   "summary_mn": "Microsoft компани Windows 11 Photos аппын шинэ хувилбарыг AI агентуудын тусламжтайгаар богино хугацаанд бүтээсэн туршлагаасаа хуваалцжээ.",
+   "body_mn": "Microsoft компани Windows 11 үйлдлийн системийн Photos аппын үндсэн хэсгийг AI агентуудыг ашиглан амжилттай шинэчлэн бүтээжээ. Хакертоноос хойш ердөө таван долоо хоногийн дотор 1,000 гаруй commit хийгдсэн нь агентууд код бичих хурдыг хэрхэн нэмэгдүүлж байгааг харуулж байна.\n\nГэсэн хэдий ч код олноор үүсгэх нь хурдан боловч түүнийг шалгах, алдааг засах процесс хамгийн чухал сорилт болсон байна. Багийнхан кодыг шууд холихоос сэргийлж, системийн хатуу хил хязгаар тогтоож, агент дахин алдаа гаргахаас сэргийлсэн дүрмийг бий болгожээ.\n\nХөгжүүлэгчид AI ашиглан код бичихдээ зөвхөн шуурхай команд өгөх бус, тест болон линтер дүрмээр дамжуулан чанарыг баталгаажуулах нь чухал болохыг энэ туршлага харуулж байна.",
+   "published": "2026-12-25T14:00:00Z",
+   "added": "2026-12-25T14:30:52Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "132fa033161461c3",
+   "subtopic": "vibe-coding",
+   "source": "Flavio Copes",
+   "source_label": "Flavio Copes",
+   "url": "https://flaviocopes.com/neon-effort-eval/",
+   "image": "https://images.flaviocopes.com/neon-effort-eval/og.jpg?v=f57f5541",
+   "title": "Testing whether Gemini 4 Neon actually needs high reasoning effort",
+   "summary_en": "I audited 4,040 of my own Gemini 4 Neon runs, turned 8 real tasks into a Node.js eval across low, medium, and high effort, and found medium matched high at 24/24 for 38% less cost.",
+   "title_mn": "Gemini 4 Neon загварт өндөр түвшний reasoning хэрэгтэй эсэх тухай туршилт",
+   "summary_mn": "Хөгжүүлэгч өөрийн локал туршлага дээр үндэслэн Gemini 4 Neon загварын reasoning түвшнийг өөрчлөн туршиж, зардал болон хурдыг харьцуулжээ.",
+   "body_mn": "AI загваруудын reasoning буюу бодолтын түвшнийг хэт өндөр тавих нь үргэлж сайн үр дүн авчирдаггүй болохыг хөгжүүлэгч өөрийн түүх болон автомат тестүүдэд үндэслэн туршиж үзжээ. Gemini 4 Neon загварыг ашиглан хийсэн туршилтаар Medium буюу дунд түвшний тохиргоо нь High буюу өндөр түвшинтэй ижил үр дүнд хүрсэн атлаа хамаагүй хямд тусч, хурдан ажилласан байна.\n\nТуршилтаар энгийн болон алгоритмын кодын даалгавруудад High тохиргоо нь илүү их токен зарцуулж, хугацаа алдаж байв. Харин Low болон Medium тохиргоог ашиглах нь API зардлыг хэмнэхээс гадна хүлээх хугацааг эрс багасгадаг.\n\nХөгжүүлэгчид өдөр тутмын кодын ажлууд болон агентуудын дуудлагад reasoning түвшнийг оновчтой сонгож, тестийн тусламжтайгаар үр дүнг нь шалгаж хэвшвэл зохистой юм.",
+   "published": "2026-12-25T14:00:00Z",
+   "added": "2026-12-25T14:30:52Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ }
+]
