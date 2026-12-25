@@ -1,0 +1,17 @@
+{
+ "id": "a76801e4aadb3dcc",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/openresearch",
+ "image": "https://opengraph.githubassets.com/1/alphaxiv/openresearch",
+ "title": "A local-first harness for agents that review literature and run experiments",
+ "summary_en": "You've probably tried pointing an AI agent at a research question and watching it confidently summarize papers it never read, or claim it ran experiments it couldn't possibly run. The gap between \"agent that talks about research\" and \"agent that does research\" is wide, and most tooling doesn't close... GitHub Repository: https://github.com/alphaxiv/openresearch",
+ "title_mn": "OpenResearch: Судалгааны агентүүдэд зориулсан local-first систем",
+ "summary_mn": "AlphaXiv багийн бүтээсэн OpenResearch нь хиймэл оюун ухааны агентүүдэд шинжлэх ухааны уран зохиол шүүх, таамаглал дэвшүүлэх, туршилт явуулах боломжийг олгодог desktop аппликейшн юм.",
+ "body_mn": "OpenResearch бол судалгааны агентүүдэд зориулсан local-first систем бөгөөд хөгжүүлэгчдэд зориулсан шинэ хэрэгсэл юм. Энэхүү аппликейшн нь агентүүдэд судалгааны материал шүүх, таамаглал боловсруулах, туршилт хийх болон судалгааны үр дүн гаргах ажлыг нэгдмэл орчинд гүйцэтгэх боломжийг олгодог.\n\nЭнэхүү төсөл нь cloud үйлчилгээ биш харин таны өөрийн машин дээр ажилладагデスкtop апп хэлбэрээр гарсан нь нууцлал болон туршилтын өгөгдлийг хамгаалахад чухал давуу талтай. MacOS, Windows болон Linux (x86_64, ARM64) платформ дээр дэмжигдэн ажиллах ба alphaXiv болон Trackio чартуудтай холбогдон ажиллах чадвартай.\n\nХөгжүүлэгчдийн хувьд энэ хэрэгсэл нь зөвхөн нэг удаагийн prompt илгээх бус харин судалгааны процессыг цуврал алхмаар автоматжуулах боломжийг олгодог. Төслийг туршиж үзэхийн тулд албан ёсны GitHub репозитор дээрх release хэсгээс өөрийн үйлдлийн системд тохирох хувилбарыг татаж ашиглахыг зөвлөж байна.",
+ "published": "2026-12-25T06:07:40Z",
+ "added": "2026-12-25T07:30:53Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
