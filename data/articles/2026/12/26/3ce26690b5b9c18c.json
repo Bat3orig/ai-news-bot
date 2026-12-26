@@ -1,0 +1,17 @@
+{
+ "id": "3ce26690b5b9c18c",
+ "subtopic": "gh-rust",
+ "source": "GitHub Trending Rust",
+ "source_label": "GitHub Trending Rust",
+ "url": "https://github.com/storytold/craft-libs",
+ "image": "https://opengraph.githubassets.com/136f00056442711e70fd49c27c53e7191fed3576937dc09ffa9c8bd3919a854b/storytold/craft-libs",
+ "title": "storytold/craft-libs",
+ "summary_en": "Rust libraries for the Craft Apps Craft App Libraries This repo contains libraries used by the various Craft Apps. It's a Rust monorepo workspace, and the libraries can be included by any Craft Apps that need them. In the future this may grow to include non-Rust library code. If any libraries grow beyond Craft App usage, eg. RAW format support, they may be promoted out and into their own libraries for the broader ecosystem to take advantage of. Release status (2026-12-22): the workspace uses version 0.1.0 and contains 278 crate manifests. The planned release tag v0.1.0 is not yet published…",
+ "title_mn": "storytold/craft-libs: Craft аппликейшнүүдэд зориулсан Rust сангуудын моносистем",
+ "summary_mn": "Энэхүү Rust моносистем нь янз бүрийн Craft апп-уудад ашиглагддаг 278 гаруй crate манифест бүхий сангуудын цуглуулга юм. Үүнд платформ, After Effects төслүүд, хиймэл оюун ухааны үйлчилгээ болон агентын хэрэгслүүд багтаж байна.",
+ "body_mn": "craft-libs нь Craft төрлийн аппликейшнүүдийг хөгжүүлэхэд шаардлагатай нийтлэг сангуудыг нэгтгэсэн Cargo моносистем юм. Уг сан нь Rust 1.95 болон түүнээс дээш хувилбарыг шаарддаг бөгөөд UI интеграцчилалд egui сан ашигладаг.\n\nЭнэхүү санд craft-platform, craft-aep (After Effects төслүүдийг боловсруулах), craft-agent (апп доторх агентын цонх болон MCP холболт), craft-ai зэрэг олон төрлийн дэд сангууд багтсан байна. Хөгжүүлэгчид өөрсдийн аппликейшнд шаардлагатай сангуудыг хувилбарын түвшинд холбож ашиглах боломжтой.\n\nRust хэл дээр нарийн төвөгтэй desktop аппликейшн болон хиймэл оюун ухааны хэрэгслүүд хөгжүүлж буй багуудад зориулсан код дахин ашиглах боломжийг нэмэгдүүлсэн бүтээгдэхүүн юм.",
+ "published": "2026-12-26T07:30:53Z",
+ "added": "2026-12-26T07:30:53Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

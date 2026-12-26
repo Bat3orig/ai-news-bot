@@ -1,0 +1,17 @@
+{
+ "id": "dd9ffac5f72be140",
+ "subtopic": "gh-rust",
+ "source": "GitHub Trending Rust",
+ "source_label": "GitHub Trending Rust",
+ "url": "https://github.com/uutils/coreutils",
+ "image": "https://opengraph.githubassets.com/f2c01b3f4dcdf6838d3192433f427190cb56ccc8a98bf58ec9ea2735dada7350/uutils/coreutils",
+ "title": "uutils/coreutils",
+ "summary_en": "Cross-platform Rust rewrite of the GNU coreutils https://uutils.org uutils coreutils uutils coreutils is a cross-platform reimplementation of the GNU coreutils in Rust . While all programs have been implemented, some options might be missing or different behavior might be experienced. We provide prebuilt binaries, manpages, and shell completions at https://github.com/uutils/coreutils/releases/latest . Bug reporters should build and test the latest commit on the main branch. Minimal compatible glibc version is same with ubuntu-latest runner. Use coreutils-*-musl if coreutils-*-gnu is not…",
+ "title_mn": "uutils/coreutils: Rust хэл дээр бичигдсэн GNU Coreutils-ийн орлуулагч",
+ "summary_mn": "uutils coreutils нь GNU coreutils багцын Rust хэл дээрх кросс-платформ хувилбар юм. Энэхүү төсөл нь Linux, macOS, Windows болон бусад системүүдэд зориулсан нэгдсэн хэрэгслүүдийг санал болгодог.",
+ "body_mn": "uutils coreutils нь уламжлалт GNU coreutils хэрэгслүүдийг Rust хэл дээр шинээр бичсэн төсөл бөгөөд хөгжүүлэгчдэд илүү аюулгүй, найдвартай кросс-платформ орчныг бүрдүүлж өгдөг. Бүх үндсэн програмууд хэрэгжсэн бөгөөд Linux системүүдэд сууриар орж эхэлж байгаа нь энэ төслийн цар хүрээ өргөжиж буйг илтгэнэ.\n\nЭнэхүү хэрэгсэл нь скрипт болон командуудыг Linux, macOS, *BSD, Windows болон WASI орчин хооронд ямар нэгэн асуудалгүйгээр шилжүүлэх боломжийг олгодог. Хөгжүүлэгчид Cargo эсвэл GNU Make ашиглан хялбархан бүтээж, өөрийн системд тохируулан хэрэгслүүдийг сонгож суулгах боломжтой.\n\nRust хэлний санах ойн аюулгүй байдал болон өндөр гүйцэтгэлийг ашигладаг тул системийн админууд болон хөгжүүлэгчдэд найдвартай суурь хэрэгсэл болж өгдөг.",
+ "published": "2026-12-26T07:30:53Z",
+ "added": "2026-12-26T07:30:53Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
