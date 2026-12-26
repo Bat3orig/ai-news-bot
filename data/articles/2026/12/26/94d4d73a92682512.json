@@ -1,0 +1,17 @@
+{
+ "id": "94d4d73a92682512",
+ "subtopic": "ai-devtools",
+ "source": "GitHub Changelog",
+ "source_label": "GitHub Changelog",
+ "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/",
+ "image": "https://blog.github.com/changelog-social/improvements.jpg",
+ "title": "Secret scanning adds Anthropic and Baseten detectors",
+ "summary_en": "This update expands secret scanning's detection coverage:",
+ "title_mn": "GitHub-ийн Secret scanning системд Anthropic болон Baseten илрүүлэгчид нэмэгдлээ",
+ "summary_mn": "GitHub Secret scanning болон push protection үйлчилгээнд Anthropic болон Baseten-ийн API түлхүүрүүдийг илрүүлэх шинэ хамгаалалт нэмэгдлээ. Энэ нь нууц мэдээлэл алдагдахаас урьдчилан сэргийлэхэд тусална.",
+ "body_mn": "GitHub компани Secret scanning болон push protection үйлчилгээнийхээ хамрах хүрээг өргөжүүлж, Anthropic болон Baseten API түлхүүрүүдийг илрүүлэх шинэ детекторуудыг нэмжээ. Олон нийтийн болон хувийн репозиторуудад дээрх үйлчилгээний API түлхүүрүүд санамсаргүй байдлаар байршуулсан тохиолдолд систем автоматаар илрүүлж, зохих арга хэмжээ авах боломжтой болж байна.\n\nТухайлбал, Baseten API түлхүүр олдвол GitHub түншлэлийн хөтөлбөрийн хүрээнд Baseten компанид мэдэгдэж, түлхүүрийг хүчингүй болгох эсвэл шинэчлэх арга хэмжээ авдаг байна. Мөн push protection идэвхтэй үед эдгээр нууц мэдээллийг агуулсан коммитуудыг шууд блоклох юм.\n\nЭнэхүү шинэчлэлт нь олон нийтийн репозиторуудад үнэ төлбөргүй ажиллах бөгөөд байгууллагын хувийн болон дотоод репозиторуудад GitHub Secret Protection үйлчилгээний хүрээнд ашиглагдах ажээ. Хөгжүүлэгчид кодын сандаа аюулгүй байдлыг сайжруулахад уг шинэчлэлт чухал хувь нэмэр оруулна.",
+ "published": "2026-12-26T20:43:11Z",
+ "added": "2026-12-26T21:01:06Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}
