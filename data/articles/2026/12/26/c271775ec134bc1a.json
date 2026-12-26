@@ -1,0 +1,17 @@
+{
+ "id": "c271775ec134bc1a",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/databases/",
+ "image": "https://images.flaviocopes.com/modern-databases/og.jpg?v=c662cbd2",
+ "title": "Databases for web apps: PostgreSQL, SQLite, Drizzle, and Supabase",
+ "summary_en": "The complete guide to web databases: choosing SQLite vs PostgreSQL vs Supabase, WAL mode, EXPLAIN ANALYZE indexing benchmarks, Drizzle ORM migrations, Row Level Security, and backups.",
+ "title_mn": "Вэб апп хөгжүүлэхэд зориулсан PostgreSQL, SQLite, Drizzle болон Supabase",
+ "summary_mn": "Соло хөгжүүлэгчид болон жижиг багуудад зориулсан харилцан хамааралтай өгөгдлийн сангуудын сонголт, тохиргоо, гүйцэтгэлийг сайжруулах аргуудыг авч үзжээ. SQLite болон PostgreSQL 17-ийн гүйцэтгэлийг жишиж, индекс болон өгөгдлийн сангийн шилжилт хийх практик зөвлөгөө өгсөн байна.",
+ "body_mn": "Орчин үеийн ихэнх вэб аппликейшнд тархсан NoSQL кластер эсвэл тусгай event bus хэрэг болдоггүй бөгөөд тодорхой хязгаарлалт, индекс, найдвартай нөөцлөлт бүхий реляцион өгөгдлийн сан илүү үр дүнтэй байдаг. SQLite болон PostgreSQL нь хөгжүүлэгчдийн ихэнх хэрэгцээг бүрэн хангаж байна.\n\nSQLite нь Node.js 22 орчинд шууд ажиллахаас гадна Cloudflare D1 дээр ашиглахад маш хялбар бөгөөд WAL горим болон зохих индексүүдийг тохируулснаар өндөр ачааллыг амжилттай давдаг. Харин олон сервер зэрэг бичих үйлдэл хийх эсвэл TIMESTAMPTZ, JSONB, Row Level Security зэрэг дэвшилтэт боломжууд шаардлагатай үед PostgreSQL стандарт сонголт болдог.\n\nDrizzle ORM нь SQL хэлийг нуугдуулалгүйгээр хөгжүүлэгчдэд TypeScript төрлийн аюулгүй байдлыг хангаж өгдөг. Supabase нь удирдахад хялбар PostgreSQL-ийг баталгаажуулалт, файл хадгалах сан болон realtime сувгуудтай хамтад нь санал болгодог байна. Өгөгдлийн сангийн бүтцэд өөрчлөлт оруулахдаа шууд зогсолтгүй ажиллах expand-and-contract загварыг ашиглах нь чухал юм.",
+ "published": "2026-12-26T08:00:00Z",
+ "added": "2026-12-26T08:30:51Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

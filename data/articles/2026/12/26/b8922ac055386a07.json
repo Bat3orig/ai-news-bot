@@ -1,0 +1,17 @@
+{
+ "id": "b8922ac055386a07",
+ "subtopic": "qwen",
+ "source": "Qwen (Google News)",
+ "source_label": "The Decoder",
+ "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
+ "image": "https://the-decoder.com/wp-content/uploads/2026/12/cale_qwen.jpg",
+ "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
+ "summary_en": "Project Cale has isolated a \"reasoning core\" with just around 3 billion parameters from Alibaba's 35-billion-parameter Qwen model without retraining it. Even after the team removed 97 percent of its MoE neurons, the model could still solve logic problems and use tools, though it lost factual knowledge. The developers hope to bring powerful AI models to laptops and smartphones that can run them locally.",
+ "title_mn": "Qwen загварын 97 хувийн нейроныг хассан ч логик сэтгэлгээ нь хадгалагдав",
+ "summary_mn": "Cale төслийн хөгжүүлэгчид Alibaba-гийн 35 тэрбум параметр бүхий Qwen загварын тусгай MoE нейронуудын 97 хувийг хасч, дахин сургалтгүйгээр үндсэн логик сэтгэлгээг нь авч үлджээ. Ингэснээр хөгжүүлэгчид хүчирхэг AI загваруудыг гар утас болон зөөврийн компьютер дээр ажиллуулах боломжтой болж байна.",
+ "body_mn": "Cale төслийн хөгжүүлэгчид Alibaba компанийн бүтээсэн 35 тэрбум параметр бүхий Qwen хиймэл оюуны загварын холимог шинжээч буюу MoE нейронуудын бараг 97 хувийг ямар нэгэн дахин сургалтгүйгээр математик аргаар цөөлж, ердөө 2.99 тэрбум параметр бүхий үндсэн логик цөмийг нь гаргаж авчээ.\n\nЭнэхүү хэмжээг багасгасан загвар нь нийслэл хотуудын нэрс зэрэг зарим баримтат мэдээллээ алдсан хэдий ч мэдэхгүй зүйлээ худал хэлэхээс илүүтэйгээр шууд хүлээн зөвшөөрөх чадвартай болсон байна. Түүнчлэн логик бодлого бодох, хүснэгт нэгтгэх, тооцоолуур ашиглан алдаагаа өөрөө засах зэрэг чадваруудаа хадгалж үлджээ.\n\nТөслийн код одоогоор GitHub дээр нээлттэй байгаа бөгөөд хөгжүүлэгчид үүнийг улам боловсронгуй болгосноор хэрэглэгчид өөрсдийн зөөврийн компьютер болон ухаалаг утас дээрээ хүчирхэг AI загваруудыг локал хэлбэрээр ажиллуулах боломж бүрдэнэ гэж найдаж байна.",
+ "published": "2026-12-26T08:00:06Z",
+ "added": "2026-12-26T08:30:51Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}
