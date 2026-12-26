@@ -1,0 +1,17 @@
+{
+ "id": "944bfb32a1e45e09",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/amp-skills/",
+ "image": "https://images.flaviocopes.com/amp-skills/og.jpg?v=fba3fdc1",
+ "title": "How to sync your local Agent Skills to Amp Orbs",
+ "summary_en": "Sync local SKILL.md folders to Amp's hosted Personal Skills repository automatically with a small Git script and cron, so every fresh Orb loads your skills.",
+ "title_mn": "Локал Agent Skills-үүдээ Amp Orbs руу хэрхэн синк хийх вэ",
+ "summary_mn": "Amp Orb шинэ алсын машин дээр асахдаа локал ~/.agents/skills хавтсыг харахгүй тул хувийн skill-үүд алга болдог. Энэ нийтлэлд Amp-ийн Personal Skills repo руу автоматаар синк хийх алхмуудыг танилцуулж байна.",
+ "body_mn": "Энэ нийтлэлийн зохиогч Mac болон VPS дээрээ 53 Agent Skills хадгалдаг бөгөөд шинэ Amp Orb нээхэд тэдгээр нь алга байсан гэж дурдсан байна. Orb нь GitHub repo-ийн checkout-тай шинэ алсын машин шиг асдаг тул хэрэглэгчийн home хавтсыг огт дагуулдаггүй. Синк тохируулсны дараа шинэ Orb дээр 53 skill нэр таарч, 342 текст файл ачаалагдсан.\n\nAmp skill-ийг гурван газраас илрүүлдэг. Машины локал хавтсууд зөвхөн тэр компьютер дээр байдаг. Төслийн .agents/skills хавтас нь GitHub checkout-тай хамт явдаг. Харин Amp-ийн Personal Skills repo нь таны бүртгэл дор байдаг хувийн Git repo бөгөөд шинэ thread болон Orb бүрт автоматаар ачаалагдана. Чухал дүрэм нь hosted repo-д skill бүр шууд үндэст <name>/SKILL.md хэлбэрээр байх ёстой, хавтасны нэр нь YAML frontmatter дахь name-тай таарах ёстой.\n\nЖишээ болгон readme-link-check skill-ийг авч үзсэн. Энэ skill нь README.md дахь файлын замууд repo-д байгаа эсэхийг шалгана. Amp account-тайгаа холбогдсон skill repo-уудыг amp skill repositories командаар харж, Git URL-ийг авна. Хэрэв персонал skill байгаа бол amp clone user-skills-ээр тусдаа хавтсанд клон хийж болно. Git credential helper-ийг нэг удаа тохируулснаар plain git командууд нэвтрэх боломжтой.\n\nСкриптийн зарчим нь нэг skill-ийн SKILL.md-г эх сурвалж болгон хуулж, checkout дээр зөвхөн тэр файлыг commit хийх явдал юм. Скрипт эхлэхээсээ өмнө working tree цэвэр эсэхийг шалгаж, rsync эсвэл устгахгүй. Хэрэв өөрчлөлт байхгүй бол commit хийхгүй.",
+ "published": "2026-12-26T16:00:00Z",
+ "added": "2026-12-26T16:30:54Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}
