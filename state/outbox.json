@@ -18,5 +18,45 @@
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 5
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "13839c175622c9ed",
+   "subtopic": "qwen",
+   "source": "Qwen (Google News)",
+   "source_label": "Arageek",
+   "url": "https://www.arageek.com/en/developers-strip-97-of-neurons-from-alibabas-qwen-model-and-keep-its-reasoning-core",
+   "image": "https://cdn.arageek.com/en-magazine/arageek-en-2026-12-26-1225-qwen-neurons.jpg",
+   "title": "Developers strip 97% of neurons from Alibaba’s Qwen model and keep its reasoning core",
+   "summary_en": "The Cale project cut Alibaba's 35-billion-parameter Qwen model to about 2.99 billion parameters without retraining, keeping its reasoning skills.",
+   "title_mn": "Alibaba-гийн Qwen загварын нейроны 97 хувийг хасаж, хэсгийг нь үлдээжээ",
+   "summary_mn": "Cale багийн хөгжүүлэгчид Alibaba-гийн 35 тэрбум параметр бүхий Qwen загвараас нейроны 97 орчим хувийг хасч, 2.99 тэрбум параметр бүхий үндсэн гомдлыг үлдээв.",
+   "body_mn": "Cale төслийн хөгжүүлэгчид Alibaba компаниудын бүтээсэн 35 тэрбум параметр бүхий Qwen загварыг дахин сургалт болон fine-tuning хийхгүйгээр ердөө 2.99 тэрбум параметр болгон багасгажээ. Багийнхан хэрэглэгчийн янз бүрийн оролтыг боловсруулдаг MoE (mixture-of-experts) нейронуудын 97 орчим хувийг устгаад, үлдсэн жинг нь математикийн аргаар тохируулж загварын үндсэн сэтгэх цөмийг хадгалж үлдсэн байна.\n\nҮүний үр дүнд загвар зарим баримтат мэдээллээ алдсан хэдий ч логик бодлого бодох, хүснэгт нэгтгэх, тооны машин ашиглан алдаагаа засах зэрэг сэтгэх чадвараа хадгалж үлдсэн байна. Багийнхан энэ арга нь хүмүүст том серверт найдалгүйгээр зөөврийн компьютер болон ухаалаг утсан дээрээ хүчирхэг AI загваруудыг орон нутагт ажиллуулах боломжийг олгоно гэж найдаж байна.\n\nЭнэхүү төсөл одоогоор эхэн үе шатандаа яваа бөгөөд вэб хайлтын явцад зарим алдаа гаргах зэрэг дутагдалтай талуудтай байгаа аж. Cale төслийн код GitHub дээр нээлттэй байгаа ба хөгжүүлэгчид үүнийг улам сайжруулахаар ажиллаж байна.",
+   "published": "2026-12-26T10:30:45Z",
+   "added": "2026-12-26T14:31:01Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 5
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "3e2d873f4517d4b0",
+   "subtopic": "vibe-coding",
+   "source": "Flavio Copes",
+   "source_label": "Flavio Copes",
+   "url": "https://flaviocopes.com/claude-3d-builds/",
+   "image": "https://images.flaviocopes.com/claude-3d-builds/og.jpg?v=8f79c175",
+   "title": "A deep dive into Claude 3D Builds",
+   "summary_en": "Claude 3D Builds lets you design, simulate, and export 3D-printable objects in chat. Learn how it works, its export catches, and how it compares to SolidCraft.",
+   "title_mn": "Claude 3D Builds ашиглан чатаар 3D объект загварчилж, симуляци хийх нь",
+   "summary_mn": "Anthropic компани Claude 3D Builds хэмээх шинэ боломжийг зарласан бөгөөд хэрэглэгчид чатаар физик объект тайлбарлаж, симуляци хийх боломжтой болжээ.",
+   "body_mn": "Anthropic компани Claude Opus 5.6 болон Claude Sonnet 5.6 загваруудын хамтаар Claude 3D Builds нэртэй шинэ артефакт горимыг танилцуулжээ. Энэхүү хэрэгслийн тусламжтайгаар хэрэглэгчид чатаар физик объектыг тайлбарлан бичиж, суурилуулсан физикийн симуляциэр хэрхэн хөдөлж байгааг шалгаад 3D принтер рүү илгээх эсвэл CAD програм руу татах боломжтой файлуудыг гаргаж авах боломжтой.\n\nЭнэ функц нь одоогоор Pro, Max болон Ultra багцуудад бета байдлаар ажиллаж байна. Хэрэглэхийн тулд Settings цэс рүү орж Capabilities хэсгээс Create and edit files сонголтыг идэвхжүүлэх шаардлагатай. Үүний дараа та объект ямар зориулалттай болох, ямар хэмжээтэй байх ёстойг тодорхой бичиж өгөөрэй. Загвар үүссэний дараа та чатаар засвар оруулах эсвэл шууд загвар дээр гараараа өөрчлөлт хийх боломжтой.\n\nШинэ загварууд нь Try it хэсэгтэй байх бөгөөд виртуал орчинд объектынхоо хөдөлгөөн болон физик шинж чанарыг туршиж үзэх боломжийг олгоно. Жишээлбэл, өлгүүр дээрх зүйлийг татах эсвэл дугуйтай тоглоомыг түлхэж арааны эргэлтийг харах боломжтой бөгөөд стресс тест хийж эвдрэх цэгийг тооцоолох боломжтой юм.",
+   "published": "2026-12-26T14:00:00Z",
+   "added": "2026-12-26T14:31:01Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
  }
 ]
