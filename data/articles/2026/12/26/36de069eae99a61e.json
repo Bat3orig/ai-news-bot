@@ -1,0 +1,17 @@
+{
+ "id": "36de069eae99a61e",
+ "subtopic": "gh-js",
+ "source": "GitHub Trending TypeScript",
+ "source_label": "GitHub Trending TypeScript",
+ "url": "https://github.com/rmyndharis/OpenWA",
+ "image": "https://repository-images.githubusercontent.com/1147961398/14eda86e-f6e4-411e-8cd5-51abc9000d4e",
+ "title": "rmyndharis/OpenWA",
+ "summary_en": "Free, Open Source, Self-Hosted WhatsApp API Gateway https://www.open-wa.org OpenWA Open Source WhatsApp API Gateway Features • Quick Start • Storage • Docs • API • Contributing Sponsored by Wati, an official WhatsApp API option Want to send WhatsApp stably, without unofficial-client risks? Use Wati's official WhatsApp API: a managed cloud API with no self-hosting required, where you can start chats with customers who've opted in, using approved message templates. REST API, webhooks and an MCP server for MCP-compatible AI agents are built in. Start for free → · No credit card required ✨ Why…",
+ "title_mn": "OpenWA: Өөрийн дэд бүтцэд ажилладаг, нээлттэй эхтэй WhatsApp API gateway",
+ "summary_mn": "OpenWA бол хамааралгүй, нээлттэй эхтэй WhatsApp API gateway юм. SQLite, PostgreSQL, Local, S3 болон Redis-ийг тохиргоогоор сонгож болно. Сессэд хамаарсан API түлхүүр, MCP сервер зэрэг онцлогтой.",
+ "body_mn": "OpenWA нь хөгжүүлэгчдэд мессежийн дэд бүтцээ бүрэн удирдах боломж олгодог, нээлттэй эхтэй WhatsApp API gateway юм. GitHub Trending-ийн TypeScript жагсаалтад гарсан байна. Төлбөртэй хязгаарлалтгүй, vendor lock-in-гүй гэж зохиогчид онцолжээ.\n\nСистем нь pluggable архитектуртай. Өгөгдлийн сангаа SQLite эсвэл PostgreSQL, медиа хадгалалтаа Local эсвэл S3, queue, rate limit, WebSocket-ийг Redis-ээр зохицуулах боломжтой. Эдгээрийг аппликэйшны кодыг өөрчлөлгүй тохиргооноор солино.\n\nAPI түлхүүрийг session болон chat түвшинд хязгаарлаж болно. Жишээ нь AI агентад зөвхөн тодорхой бүлгүүдэд хандах түлхүүр өгч, бусад чатыг харах боломжгүй болгож болно. Мөн /events WebSocket-ээр зөвхөн тухайн чатын үйл явдлыг хүлээн авна. Баримтад LID mapping-ийн аюулгүйн дүрмүүд болон scripts/backup.sh нь зөвхөн локал медиаг нөөцлөх тухай тайлбарлагдсан байна.\n\nWhatsApp-ийн албан ёсны бус клиентын эрсдлээс зайлсхийхийг хүсэгчид энэ төслийг судлах хэрэгтэй. S3 бакетыг тусад нь нөөцлөх шаардлагатай гэдгийг анхаараарай.",
+ "published": "2026-12-26T08:00:59Z",
+ "added": "2026-12-26T08:00:59Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}
