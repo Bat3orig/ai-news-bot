@@ -1,0 +1,17 @@
+{
+ "id": "00ad12bf5728a8b2",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/lvgl",
+ "image": "https://opengraph.githubassets.com/1/lvgl/lvgl",
+ "title": "A dependency-free C graphics library for building MCU UIs",
+ "summary_en": "You've got a microcontroller, a small display, and a firmware project that's already tight on memory. Now someone wants a user interface with sliders and charts. Do you really need a heavyweight graphics stack with a dozen dependencies to pull that off? That's the question LVGL answers, and it answe... GitHub Repository: https://github.com/lvgl/lvgl",
+ "title_mn": "lvgl: Микроконтроllер болон суулгагдсан системд зориулсан C график сан",
+ "summary_mn": "LVGL нь ямар ч гадаад хамааралгүй, санах ой бага шаарддаг C график сан юм. Энэ нь микроконтроллер дээр хэрэглэгчийн интерфейс бүтээх боломжийг олгож, олон төрлийн дэлгэц дээр ажилладаг.",
+ "body_mn": "LVGL нь микроконтроллер болон суулгагдсан системд зориулсан үнэ төлбөргүй, нээлттэй эх сурвалжтай график сан бөгөөд ямар ч гадаад хамааралгүйгээр ажиллахаараа онцлог юм. Энэ нь C хэл дээр бичигдсэн бөгөөд C++ хэлтэй бүрэн нийцдэг.\n\nУг сан нь 30 гаруй үндсэн элементүүд, загварчлалын систем, Flexbox болон Grid байрлалуудыг дэмждэг. Хамгийн багадаа 32 kB RAM болон 128 kB флаш санах ойд багтах чадвартай тул нөөц хязгаарлагдмал төхөөрөмжүүдэд төгс тохирно.\n\nNXP, Espressif, Renesas зэрэг томоохон чип үйлдвэрлэгчид болон Zephyr зэрэг RTOS төслүүд үүнийг аль хэдийн нэгтгэсэн байна. XML-д суурилсан LVML хэрэгслийг ашиглан хөгжүүлэлт хийх боломжтой.",
+ "published": "2026-12-27T01:54:30Z",
+ "added": "2026-12-27T03:01:16Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

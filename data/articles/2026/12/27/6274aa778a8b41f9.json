@@ -1,0 +1,17 @@
+{
+ "id": "6274aa778a8b41f9",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/remove-ai-watermarks",
+ "image": "https://opengraph.githubassets.com/1/wiltodelta/remove-ai-watermarks",
+ "title": "A CLI for checking provenance and stripping AI watermarks from your own files",
+ "summary_en": "You generated an image, edited it, and now you're wondering: is there a hidden tag in there saying where it came from? Is that little sparkle in the corner a label you need to remove? Provenance metadata is baked into more AI output than most people realize, and until now, checking it meant digging ... GitHub Repository: https://github.com/wiltodelta/remove-ai-watermarks",
+ "title_mn": "remove-ai-watermarks: AI усан тэмдэг болон мета өгөгдлийг шалгаж арилгах CLI",
+ "summary_mn": "remove-ai-watermarks нь зураг, видео, аудио файлуудад шингэсэн хиймэл оюуны усан тэмдэг болон мета өгөгдлийг илрүүлж арилгах Python хэлний хэрэгсэл юм.",
+ "body_mn": "Хиймэл оюун ашиглан үүсгэсэн контент руу далд мета өгөгдөл болон харагдах тэмдэглэгээнүүд автоматаар шингэдэг. remove-ai-watermarks нь Эдгээр усан тэмдгийг шалгах, цэвэрлэх боломжийг олгодог команд мөрийн хэрэгсэл юм.\n\nЭнэхүү Python CLI хэрэгсэл нь зөвхөн зураг төдийгүй видео, аудио файлуудад үүссэн тэмдэглэгээг илрүүлж арилгадаг. Үндсэн багц нь CPU дээр ажиллах мета өгөгдлийн функцүүдийг агуулдаг бол нэмэлт өргөтгөлүүдээр дамжуулан GPU ашиглан далд усан тэмдгийг бүрмөсөн цэвэрлэх боломжтой.\n\nКонтент бүтээгчид болон өөрийн бүтээлийн мета өгөгдлийг цэвэрлэхийг хүссэн хөгжүүлэгчдэд хэрэгтэй хэрэгсэл юм.",
+ "published": "2026-12-27T01:53:39Z",
+ "added": "2026-12-27T03:01:16Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

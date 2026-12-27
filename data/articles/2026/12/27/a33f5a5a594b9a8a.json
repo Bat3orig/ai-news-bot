@@ -1,0 +1,17 @@
+{
+ "id": "a33f5a5a594b9a8a",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/cvengine",
+ "image": "https://opengraph.githubassets.com/1/hevnsnt/cvengine",
+ "title": "cvENGINE checks every new CVE against your hosts and keeps the proof",
+ "summary_en": "You've probably been there: a new CVE drops, the slack channel lights up, and someone asks whether it affects you. You've got a fleet of hosts, a scanner that spits out findings, and a pile of advisories that all sound urgent. cvENGINE is an attempt to answer that question properly — watching the CV... GitHub Repository: https://github.com/hevnsnt/cvengine",
+ "title_mn": "cvENGINE: Шинэ CVE эмзэгдлийг өөрийн сервер дээр шалгаж баталгаажуулах хэрэгсэл",
+ "summary_mn": "cvENGINE нь CVE мэдээллийн урсгалыг тасралтгүй хянаж, таны системд ямар эмзэгдэл нөлөөлж байгааг бодит нотолгоотойгоор шалгадаг өөртөө байршуулах боломжтой платфор юм.",
+ "body_mn": "Шинэ CVE эмзэгдэл гарахад тэр нь таны серверийн дэд бүтцэд бодитойгоор нөлөөлөх эсэхийг олж тогтоох нь аюулгүй байдлын инженерүүдийн хувьд төвөгтэй байдаг. cvENGINE нь CVE мэдээллийн санг цаг тутамд шалгаж, таны сервер дээрх хувилбаруудтай тулгаж шалгадаг нээлттэй эх сурвалжтай платформ юм.\n\nУг хэрэгсэл нь Docker Compose ашиглан хялбар суурилдаг бөгөөд эмзэгдлийг илрүүлэхдээ зөвхөн анхааруулга өгөөд зогсохгүй, бодит хүсэлт явуулж шалгасан нотолгоог үлдээдэг. Мөн Anthropic, OpenAI эсвэл Ollama ашиглан локал хиймэл оюун холбож, хуурамч сэрэмжлүүлгийг бууруулах боломжтой.\n\nДэд бүтцийн аюулгүй байдлыг хангах, эмзэгдлийг бодитойгоор үнэлэхэд хөгжүүлэгчид болон DevOps багуудад тустай хэрэгсэл юм.",
+ "published": "2026-12-27T01:52:17Z",
+ "added": "2026-12-27T03:01:16Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

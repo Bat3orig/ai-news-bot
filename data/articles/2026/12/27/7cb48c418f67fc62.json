@@ -1,0 +1,17 @@
+{
+ "id": "7cb48c418f67fc62",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/future-agi",
+ "image": "https://opengraph.githubassets.com/1/future-agi/future-agi",
+ "title": "Turning agent traces, evals, and simulations into agent improvements",
+ "summary_en": "You've built an agent. It works—mostly. But when it misbehaves in production, can you actually trace what happened, evaluate whether the fix worked, and turn that feedback loop into a better agent without stitching together five different tools? That's the problem Future AGI is aimed at, and it's an... GitHub Repository: https://github.com/future-agi/future-agi",
+ "title_mn": "Future AGI: Хиймэл оюуны агентыг өөрөө сайжруулах дэд бүтэц",
+ "summary_mn": "Future AGI нь агентын ажиллагааны ул мөр (traces), үнэлгээ, симуляцийг ашиглан хиймэл оюуны агентуудыг тасралтгүй сайжруулах нээлттэй эх сурвалжтай дэд бүтэц юм.",
+ "body_mn": "Хиймэл оюуны агент бүтээсний дараа тэдгээрийн алдааг олж засварлах, үнэлэх үйл явц олон төрлийн багаж ашиглахыг шаарддаг. Future AGI нь энэхүү мэдээллийн урсгалыг нэгтгэж, агентыг өөрөө өөрийгөө сайжруулах гогцоо (feedback loop) үүсгэх зорилготой платформ юм.\n\nApache 2.0 лицензтэй уг төсөл нь Docker ашиглан өөрийн сервер дээр бүрэн байршуулж ажиллах боломжтойгоос гадна Python, TypeScript, Java, Go, C# зэрэг олон хэлний SDK-уудыг дэмждэг. Мөн OpenTelemetry стандарт дээр суурилсан нь хөгжүүлэгчдэд өөрсдийн системд нэгтгэхэд дөхөм болно.\n\nАгентын гүйцэтгэлийг хянаж, производ орчинд гарах алдаанаас урьдчилан сэргийлэхэд энэхүү дэд бүтэц чухал үүрэг гүйцэтгэнэ.",
+ "published": "2026-12-27T01:51:17Z",
+ "added": "2026-12-27T03:01:16Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

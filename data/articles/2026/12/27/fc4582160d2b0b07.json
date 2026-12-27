@@ -1,0 +1,17 @@
+{
+ "id": "fc4582160d2b0b07",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/agent-wechat",
+ "image": "https://opengraph.githubassets.com/1/thisnick/agent-wechat",
+ "title": "WeChat with no official app: desktop, CLI, HTTP API, and AI agents",
+ "summary_en": "You've got a WeChat account, you've got a Linux box, and you'd like to script something against it. Or maybe you just want a desktop client that doesn't require the official app running in the background. Either way, you've probably run into the same wall: there's no clean programmatic path in. Agen... GitHub Repository: https://github.com/thisnick/agent-wechat",
+ "title_mn": "Agent WeChat: WeChat-ийг албан бус буюу CLI, API болон AI агент хэлбэрээр ашиглах хэрэгсэл",
+ "summary_mn": "Agent WeChat нь Rust хэл дээр бичигдсэн WeChat клиент бөгөөд албан ёсны апп шаардалгүйгээр десктоп, CLI, HTTP API болон AI агент хэлбэрээр ашиглах боломжийг олгодог.",
+ "body_mn": "WeChat үйлчилгээг програмчлалаар удирдах эсвэл Linux дээр албан ёсны апп суулгахгүйгээр ашиглахыг хүссэн хөгжүүлэгчдэд зориулсан Agent WeChat төсөл гаржээ. Энэ нь албан ёсны клиентийн GUI дээр товших эсвэл дэлгэц хусах аргаар бус, протоколыг нь шууд ашигладаг тул шинэчлэлт гарах бүрт эвдэрдэггүй давуу талтай.\n\nЭнэхүү төсөл нь Rust хэлээр бичигдсэн wechat-protocol сан дээр суурилдаг бөгөөд десктоп апп, CLI, HTTP/WebSocket API болон хиймэл оюуны агентад зориулсан плъгин зэрэг олон төрлийн интерфейсийг санал болгодог. Мессеж бичих, дуут тэмдэглэл илгээх, медиа файлуудтай ажиллах зэрэг өргөн боломжтой.\n\nWeChat интеграци хийх шаардлагатай хөгжүүлэгчдэд энэхүү төсөл найдвартай шийдэл байж чадна.",
+ "published": "2026-12-27T01:52:45Z",
+ "added": "2026-12-27T03:01:16Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

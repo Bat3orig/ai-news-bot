@@ -1,0 +1,17 @@
+{
+ "id": "ca46d33d229ce414",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/osx-kvm",
+ "image": "https://opengraph.githubassets.com/1/kholia/osx-kvm",
+ "title": "Building a Virtual Hackintosh with QEMU and OpenCore",
+ "summary_en": "You've got a Linux workstation, a spare afternoon, and a curiosity about macOS that doesn't involve buying a Mac Mini. Can you actually get a Virtual Hackintosh running on top of QEMU? The OSX-KVM project (kholia's well-known repository) exists to answer that with a documented, reproducible process—... GitHub Repository: https://github.com/kholia/osx-kvm",
+ "title_mn": "OSX-KVM: Linux дээр QEMU болон OpenCore ашиглан macOS виртуал машин үүсгэх",
+ "summary_mn": "OSX-KVM нь Linux дээр QEMU болон KVM ашиглан macOS үйлдлийн системийг виртуал машинаар ажиллуулах скрипт, баримт бичгийн цуглуулга юм.",
+ "body_mn": "Linux хөгжүүлэгчид macOS орчинд тест хийх шаардлага гарвал Mac төхөөрөмж худалдаж авахгүйгээр OSX-KVM төслийг ашиглаж болно. Энэхүү төсөл нь OpenCore ачаалагч болон QEMU виртуалчлалыг хослуулан macOS-ийг Linux дээр амжилттай ажиллуулах боломжийг олгодог.\n\nУг репозиторид шаардлагатай скриптүүд, тохиргоонууд болон албан ёсны суулгагч татах хэрэгслүүд багтсан байдаг. Хөгжүүлэгчид CPU-ийн виртуалчлалын дэмжлэг (Intel VT-x эсвэл AMD SVM) болон тодорхой заавруудыг хангасан байх шаардлагатай.\n\nЭнэ нь macOS дээр суурилсан апп болон хэрэгслүүдийг Linux дээрээс тестлэхэд тустай нээлттэй эх сурвалжтай шийдэл юм.",
+ "published": "2026-12-27T01:51:51Z",
+ "added": "2026-12-27T03:01:16Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}
