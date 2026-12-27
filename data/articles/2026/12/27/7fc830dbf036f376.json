@@ -1,0 +1,17 @@
+{
+ "id": "7fc830dbf036f376",
+ "subtopic": "gh-rust",
+ "source": "GitHub Trending Rust",
+ "source_label": "GitHub Trending Rust",
+ "url": "https://github.com/huggingface/funes",
+ "image": "https://opengraph.githubassets.com/0917bb1184dc9170e898d295ee3505b524c92d7495d73311e82151e84889ccb2/huggingface/funes",
+ "title": "huggingface/funes",
+ "summary_en": "Durable, searchable memory of your past agent sessions. funes Durable memory for your AI coding agents. funes indexes your past sessions across all of them and lets any agent recall the past decisions, rationale, and findings. Your memory is a dataset you can publish to the Hugging Face Hub — then any machine, teammate, or agent can recall from it. Put a question to a memory and borrow a coding agent to answer it: funes recalls the relevant sessions, hands them over, and you get one grounded answer that names the sessions it drew from — nothing installed. Here it reads the public…",
+ "title_mn": "huggingface/funes: AI код бичих агентуудад зориулсан бат бөх санах ойн сан",
+ "summary_mn": "Funes нь таны AI код бичих агентуудын өмнөх сессүүдийг индексэлж, шийдвэр болон үндэслэлүүдийг санах боломжийг олгодог Hugging Face экосистемийн Rust хэрэгсэл юм.",
+ "body_mn": "Hugging Face-ийн бүтээсэн funes нь AI код бичих агентуудад зориулсан байнгын санах ойн (durable memory) үүрэг гүйцэтгэдэг шинэ хэрэгсэл юм. Энэ нь янз бүрийн агентуудын өмнөх сессүүдийг цуглуулж, индексжүүлснээр ямар ч агент өмнөх шийдвэр болон олдруудыг эргэн санах боломжийг олгодог.\n\nFunes-ийг ашигласнаар Claude Code, Codex зэрэг өөр өөр агентууд нэгдсэн санах ойг хуваалцаж ажилладаг. Сесс бүрийн дараа автоматаар шинэчлэгдэж байдаг бөгөөд орон нутгийн санах ойг Hugging Face Hub руу нийтэлж бусадтай хуваалцах боломжтой.\n\nЭнэхүү хэрэгсэл нь Rust хэл дээр бичигдсэн бөгөөд хөгжүүлэгчдэд агентуудынхаа ажлын явцыг алдалгүйгээр олон хэрэгслийн хооронд чөлөөтэй шилжих боломжийг олгодог.",
+ "published": "2026-12-27T11:30:51Z",
+ "added": "2026-12-27T11:30:51Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}

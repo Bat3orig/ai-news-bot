@@ -1,0 +1,17 @@
+{
+ "id": "24d2ebb24ff35b75",
+ "subtopic": "gh-python",
+ "source": "GitHub Trending Python",
+ "source_label": "GitHub Trending Python",
+ "url": "https://github.com/openai/whisper",
+ "image": "https://opengraph.githubassets.com/2e21c61a7716419fd37298d42f54362664d19a935d514ae7ced423f6336eb4e8/openai/whisper",
+ "title": "openai/whisper",
+ "summary_en": "Robust Speech Recognition via Large-Scale Weak Supervision Whisper [Blog] [Paper] [Model card] [Colab example] Whisper is a general-purpose speech recognition model. It is trained on a large dataset of diverse audio and is also a multitasking model that can perform multilingual speech recognition, speech translation, and language identification. Approach A Transformer sequence-to-sequence model is trained on various speech processing tasks, including multilingual speech recognition, speech translation, spoken language identification, and voice activity detection. These tasks are jointly…",
+ "title_mn": "openai/whisper: Яриаг текст рүү хөрвүүлэх ерөнхий зориулалтын AI загвар",
+ "summary_mn": "OpenAI-ийн бүтээсэн Whisper нь олон хэл дээр яриа таних, орчуулах болон хэл тодорхойлох чадвартай Transformer суурьтай яриа боловсруулах загвар юм.",
+ "body_mn": "Whisper бол олон төрлийн дуу авианы өгөгдөл дээр сургагдсан, олон хэлний яриа таних, яриа орчуулах болон дуу авианы идэвхжилийг илрүүлэх чадвартай ерөнхий зориулалтын загвар юм. Энэ нь олон үе шаттай уламжлалт дамжуулах шугамыг нэг загвараар орлодог.\n\nЭнэхүү сан нь Python болон PyTorch дээр суурилсан бөгөөд tiktoken, ffmpeg зэрэг хэрэгслүүдийг ашигладаг. Загварын хэмжээнээс хамааран хурд болон нарийвчлалын хувьд ялгаатай сонголтуудыг санал болгодог бөгөөд хамгийн сүүлийн үеийн turbo хувилбар нь өндөр хурдаар ажиллах боломжийг олгодог.\n\nХөгжүүлэгчид pip суулгацуудыг ашиглан Whisper-ийг өөрийн төсөлдөө суулгаж, дуу авианы файлыг хялбархан текст болгон хөрвүүлэх боломжтой.",
+ "published": "2026-12-27T11:30:51Z",
+ "added": "2026-12-27T11:30:51Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

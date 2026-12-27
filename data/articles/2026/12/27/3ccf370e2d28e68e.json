@@ -1,0 +1,17 @@
+{
+ "id": "3ccf370e2d28e68e",
+ "subtopic": "gh-rust",
+ "source": "GitHub Trending Rust",
+ "source_label": "GitHub Trending Rust",
+ "url": "https://github.com/influxdata/influxdb",
+ "image": "https://opengraph.githubassets.com/efd849d6dce1d43d9df3c9dcea7a9e6904afa01faa8c072de042c9147f7cc867/influxdata/influxdb",
+ "title": "influxdata/influxdb",
+ "summary_en": "Scalable datastore for metrics, events, and real-time analytics https://influxdata.com InfluxDB 3 Core Open source time series database for real-time events, analytics, and monitoring--powered by Apache Arrow, DataFusion, and Parquet. InfluxDB 3 Core is a database built to collect, process, transform, and store event and time series data. It is ideal for use cases that require real-time ingest and fast query response times to build user interfaces, monitoring, and automation solutions. Common use cases include: Monitoring sensor data Server monitoring Application performance monitoring…",
+ "title_mn": "InfluxDB: Бодит цагийн өгөгдөл болон анализд зориулсан Rust суурьтай өгөгдлийн сан",
+ "summary_mn": "InfluxDB 3 Core нь Apache Arrow, DataFusion, Parquet технологи дээр суурилсан бодит цагийн үйл явдал болон цаг хугацааны цувааны өгөгдлийн сан юм. Энэ нь хурдан хайлт хийх, хянах самбар бүтээх болон автоматжуулалтын шийдлүүдэд маш тохиромжтой.",
+ "body_mn": "InfluxDB 3 Core нь бодит цагийн горимд өгөгдөл хүлээн авах, боловсруулах, хадгалах зорилгоор бүтээгдсэн өндөр бүтээмжтэй нээлттэй эх сурвалжтай өгөгдлийн сан юм. Систем нь Apache Arrow, DataFusion болон Apache Parquet формат дээр тулгуурлан ажилладаг тул хэрэглэгчийн интерфейс болон аналитик хяналтын самбаруудад маш хурдан хариу өгдөг.\n\nЭнэхүү өгөгдлийн сангийн гол онцлогуудад S3, Azure, GCP эсвэл орон нутгийн диск дээр Apache Parquet форматаар хадгалах, SQL, InfluxQL болон Flight SQL хэлбэрээр асуулга явуулах боломж багтана. Мөн HTTP протокол ашиглан 8181 порт дээр өгөгдөл бичих бөгөөд InfluxDB 1.x болон 2.x хувилбаруудын API-тай бүрэн нийцдэг байна.\n\nУг төсөл нь зөвхөн лицензтэй Apache 2 эсвэл MIT хувилбараар хөгжүүлэгддэг бөгөөд олон нийтийн дэмжлэгтэйгээр хөгжиж байна. Хөгжүүлэгчид Docker болон Debian, RPM пакежууд ашиглан уг систем суулгаж турших боломжтой.",
+ "published": "2026-12-27T11:30:51Z",
+ "added": "2026-12-27T11:30:51Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

@@ -1,0 +1,17 @@
+{
+ "id": "bec68bd795809b5e",
+ "subtopic": "gh-python",
+ "source": "GitHub Trending Python",
+ "source_label": "GitHub Trending Python",
+ "url": "https://github.com/NVIDIA/warp",
+ "image": "https://opengraph.githubassets.com/d290096a6e812d43b12c83bbd5da233cf36e95a9ed270eb1ee96188a403dec78/NVIDIA/warp",
+ "title": "NVIDIA/warp",
+ "summary_en": "A Python framework for GPU-accelerated simulation, robotics, and machine learning. https://nvidia.github.io/warp/stable/ NVIDIA Warp Documentation | Changelog Warp is a Python framework for GPU-accelerated simulation, robotics, and machine learning. Warp takes regular Python functions and JIT compiles them to efficient kernel code that can run on the CPU or GPU. Warp comes with a rich set of primitives for physics simulation, robotics, geometry processing, and more. Warp kernels are differentiable and can be used as part of machine-learning pipelines with frameworks such as PyTorch, JAX and…",
+ "title_mn": "NVIDIA/warp: GPU хурдасгуур бүхий физик симуляци болон ML-д зориулсан Python сан",
+ "summary_mn": "NVIDIA Warp нь Python функцүүдийг JIT компиляци ашиглан CPU эсвэл GPU дээр үр дүнтэй ажиллах кернел код болгон хөрвүүлдэг GPU хурдасгууртай фреймворк юм.",
+ "body_mn": "NVIDIA/warp нь робот техник, геометр боловсруулалт болон физик симуляцид зориулагдсан Python фреймворк юм. Энэ нь хөгжүүлэгчдийн бичсэн энгийн Python функцүүдийг JIT (Just-In-Time) аргаар хөрвүүлж, CPU эсвэл GPU дээр өндөр хурдтайгаар ажиллуулдаг.\n\nWarp нь ялгах боломжтой (differentiable) кернелүүдийг агуулдаг бөгөөд PyTorch, JAX зэрэг машин сургалтын фреймворктой хослуулан ашиглах боломжтой. Мөн Windows, Linux, macOS (Apple Silicon CPU) дээр ажиллах боломжтойホイール-уудыг PyPI дээрээс санал болгодог.\n\nХөгжүүлэгчид pip install warp-lang тушаалаар суулгаж, physics simulation болон GPU програмчлалын жишээнүүдийг туршиж үзэх боломжтой.",
+ "published": "2026-12-27T11:30:51Z",
+ "added": "2026-12-27T11:30:51Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
