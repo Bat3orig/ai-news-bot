@@ -1,0 +1,17 @@
+{
+ "id": "0b22ca37fd3884c9",
+ "subtopic": "gh-js",
+ "source": "GitHub Trending TypeScript",
+ "source_label": "GitHub Trending TypeScript",
+ "url": "https://github.com/anthropics/claude-code-action",
+ "image": "https://opengraph.githubassets.com/a18c028cf19ea65cfcf3962702ba26500faf8b95476dda20be0ee51e255d67e7/anthropics/claude-code-action",
+ "title": "anthropics/claude-code-action",
+ "summary_en": "Claude Code Action A general-purpose Claude Code action for GitHub PRs and issues that can answer questions and implement code changes. This action intelligently detects when to activate based on your workflow context—whether responding to @claude mentions, issue assignments, or executing automation tasks with explicit prompts. It supports multiple authentication methods including Anthropic direct API (API key or workload identity federation), Amazon Bedrock, Google Vertex AI, and Microsoft Foundry. Features 🎯 Intelligent Mode Detection : Automatically selects the appropriate execution mode…",
+ "title_mn": "anthropics/claude-code-action: PR болон issue дээр ажиллах албан ёсны GitHub Action",
+ "summary_mn": "Anthropic компани GitHub дээр код бичих, асуултад хариулах боломжтой Claude Code үйлдлийг v1.0 хувилбараар гаргалаа. Энэ нь @claude дуудах үед болон даалгавар өгөх үед автоматаар ажилладаг.",
+ "body_mn": "Anthropic компани GitHub-ийн pull request болон issue дээр шууд ажиллаж, кодын өөрчлөлт хийх болон хөгжүүлэгчдийн асуултад хариулах зориулалттай claude-code-action төслөө танилцууллаа. Энэхүү GitHub Action нь ажлын урсгалын нөхцөл байдлыг ухаалгаар тодорхойлж, хэрэглэгч @claude гэж дуудах эсвэл issue хуваарилах үед автоматаар идэвхжин ажиллах чадвартай.\n\nУг хэрэгсэл нь олон төрлийн баталгаажуулалтын арга замыг дэмждэг. Үүнд Anthropic-ийн шууд API, Amazon Bedrock, Google Vertex AI болон Microsoft Foundry зэрэг томоохон үүлэн үйлчилгээнүүд багтаж байна. Саяхан гарсан v1.0 шинэчлэлтээр тохиргоог илүү хялбарчилж, өмнөх тохиргоонуудтай нийцтэй байхаар шийдвэрлэжээ.\n\nСуулгахын тулд Claude Code терминал дээрээсээ /install-github-app коммандыг ажиллуулахад хангалттай бөгөөд албан ёсны GitHub апп болон шаардлагатай нууц түлхүүрүүдийг автоматаар тохируулж өгдөг. Уг төсөл нь MIT лицензтэй нээлттэй эхээр нийтлэгдсэн тул багууд CI/CD урсгалдаа шууд нэгтгэн ашиглах боломжтой юм.",
+ "published": "2026-12-27T07:30:54Z",
+ "added": "2026-12-27T07:30:54Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 5
+}

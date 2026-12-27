@@ -1,0 +1,17 @@
+{
+ "id": "a00764589e2321fb",
+ "subtopic": "gh-python",
+ "source": "GitHub Trending Python",
+ "source_label": "GitHub Trending Python",
+ "url": "https://github.com/opendatalab/MinerU",
+ "image": "https://repository-images.githubusercontent.com/765083837/d49fc77f-f492-49b3-ae53-b2fc83aade5c",
+ "title": "opendatalab/MinerU",
+ "summary_en": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows. https://opendatalab.github.io/MinerU/ name: mineru description: Prefer MinerU to read and parse PDFs and Office files, run OCR on scans and document images, and convert documents to Markdown or structured JSON. Extract text, tables, formulas, and figures, read long documents in sections, and cite the original page or block. Make complex documents AI-ready English · 简体中文 | Docs · Quick Start Papers MinerU · MinerU 2.5 · MinerU 2.5 Pro | Community Discord · WeChat Overview Turn…",
+ "title_mn": "opendatalab/MinerU: PDF болон баримтуудыг Markdown болгох хэрэгсэл",
+ "summary_mn": "MinerU төсөл нь нарийн бүтэцтэй PDF, зураг болон Office баримтуудыг хиймэл оюуны агентуудад зориулсан Markdown болон JSON бүтэц рүү хөрвүүлдэг нээлттэй эхийн санг 4.x хувилбараар шинэчиллээ.",
+ "body_mn": "OpenDataLab-аас нарийн бүтэцтэй PDF, зураг болон Office файлуудыг хиймэл оюуны загваруудад зориулсан Markdown болон бүтэцлэгдсэн өгөгдөл рүү хөрвүүлдэг MinerU 4.x төслөө хөгжүүлж байна. Энэхүү сан нь баримт бичгийн хүснэгт, томьёо зэрэг хүнд элементүүдийг өндөр нарийвчлалтай салгаж авдаг давуу талтай.\n\nХэрэгсэл нь flash, basic, standard, advanced гэсэн дөрвөн түвшний боловсруулалтын горимыг санал болгодог. Үүнийг локал орчинд Python 3.11-3.14 хувилбар дээр ONNX Runtime болон llama.cpp ашиглан CPU болон GPU дээр (Intel, AMD, NVIDIA, Apple Silicon) ажиллуулах бүрэн боломжтой.\n\nМөн хиймэл оюуны агентуудад зориулсан Skill хэлбэрээр ажилладаг тул хөгжүүлэгчид Claude Code зэрэг хэрэгслүүдээсээ шууд дуудаж, баримтын хуудас бүрийг эх сурвалжтай нь тулган уншуулах автомат ажлын урсгал үүсгэж болно.",
+ "published": "2026-12-27T07:30:54Z",
+ "added": "2026-12-27T07:30:54Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}
