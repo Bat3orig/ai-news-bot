@@ -1,0 +1,17 @@
+{
+ "id": "656676dd04c0734d",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/antigravity-apps/",
+ "image": "https://images.flaviocopes.com/antigravity-apps/og.jpg?v=674ce6f4",
+ "title": "Google Antigravity Apps: free Cloud Run hosting, setup, and limits",
+ "summary_en": "How Antigravity Apps deploys full-stack web apps to Google Cloud Run from Remote Agents, what the 10-app Starter Tier includes, and the account and domain catches to know first.",
+ "title_mn": "Google Antigravity Apps ашиглан chat-аас шууд Cloud Run дээр байршуулах боломжтой боллоо",
+ "summary_mn": "Google компани chat хэсгээс шууд Google Cloud Run дээр full-stack веб апп байршуулах Antigravity Apps үйлчилгээг гаргалаа. Энэхүү хэрэгсэл нь үнэгүй 10 app бүхий Starter Tier эрхтэй бөгөөд тохиргоо хийхэд хялбар байна.",
+ "body_mn": "Google компани шинээр Google Antigravity Apps үйлчилгээг нэвтрүүлсэн бөгөөд хөгжүүлэгчид чат хэсгээс шууд веб аппаа бүтээж, Google Cloud Run дээр амьд .cloud.run HTTPS линк болгон байршуулах боломжтой боллоо. Энэ нь орон нутгийн уулзалтын бүртгэлийн хуудас эсвэл бусад веб төслүүдийг хурдан боловсруулахад тохиромжтой юм.\n\nЭнэхүү шинэ боломж нь зөвхөн Google-ийн үүлэн орчинд ажилладаг Remote Agents дотор ажилладаг бөгөөд хөгжүүлэгч өөрийн лаптоп дээр gcloud auth login хийх шаардлагагүйгээр чатан дотроос Google Cloud эрхээ холбох боломжтой. Starter Tier түвшинд хөгжүүлэгчид ямар ч төлбөргүйгээр 10 хүртэлх апп байршуулах эрхтэй бөгөөд шаардлагатай үед Google Maps болон Google Workspace API-уудтай холбох боломжтой.\n\nАппликейшнд ямар нэгэн өөрчлөлт оруулахын тулд чат дээрээ агентад шууд даалгавар өгч Cloud Run сервис рүү шинэчлэн байршуулж болно. Баруун талын Apps sidecar цэснээс амьд төлөвийг шалгах, дэд домэйн холбох болон ашигласан эрхээ хянах боломжтой юм.",
+ "published": "2026-12-27T08:50:00Z",
+ "added": "2026-12-27T09:01:00Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
