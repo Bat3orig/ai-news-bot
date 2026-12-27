@@ -1,0 +1,17 @@
+{
+ "id": "5d47da364d233eb5",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/google-ai-studio-build/",
+ "image": "https://images.flaviocopes.com/google-ai-studio-build/og.jpg?v=ac557e00",
+ "title": "Google AI Studio Build: 50 million apps and how it fits with coding agents",
+ "summary_en": "What 50 million apps in Google AI Studio Build means for browser app builders, how to build, export, and deploy an app with it, and when to switch to Antigravity or Claude Code.",
+ "title_mn": "Google AI Studio Build: 50 сая апп ба AI coding agent-ууд",
+ "summary_mn": "Google AI Studio Build хэрэгслээр 2-р сараас хойш 50 сая гаруй апп бүтээгджээ. Хөтөч дотор ажилладаг энэхүү хэрэгсэл нь туршилтын болон түр зуурын хэрэглээний аппуудыг хялбар бүтээх боломжийг олгодог.",
+ "body_mn": "Google AI Studio Build платформоор хэрэглэгчид 50 сая гаруй апп бүтээсэн нь хөтөч дээр суурилсан хөгжүүлэлтийн цар хүрээг харуулж байна. Энэ нь өдөрт дунджаар 160,000 гаруй апп үүсч байна гэсэн үг бөгөөд ихэнх нь энгийн вэб утилити, прототип эсвэл түр зуурын хэрэгслүүд юм.\n\nЭнэхүү хэрэгсэл нь шинэ төсөл эхлүүлэхэд шаардлагатай npm init, bundler тохируулах болон хостинг хайх зэрэг хүндрэлүүдийг байхгүй болгож байна. Ганцхан хүсэлт илгээгээд л React frontend болон Node.js backend бүхий бүрэн бүтэн төслийг браузер дотор шууд ажиллуулах боломжтой.\n\nЖишээлбэл, хүнсний бүтээгдэхүүний жагсаалт нэгтгэх жижиг апп хийхэд Build горим сервер болон клиент хэсгийг автоматаар холбож өгдөг. GEMINI_API_KEY сервер талдаа нууц байдлаар хадгалагдах бөгөөд responseSchema ашиглан хүссэн JSON бүтцээ найдвартай авах боломжтой.\n\nХөтөч дээрх туршилтууд хөгжсөөр локал Git репозитори буюу Antigravity, Claude Code зэрэг код бичих агент руу шилжих боломжтой байдаг. Энэ нь хөгжүүлэгчдэд ямар ч саад тотгоргүйгээр санаагаа турших боломжийг олгож байна.",
+ "published": "2026-12-27T14:00:00Z",
+ "added": "2026-12-27T14:30:51Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

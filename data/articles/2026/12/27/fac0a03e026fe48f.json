@@ -1,0 +1,17 @@
+{
+ "id": "fac0a03e026fe48f",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/openai-sound-generation/",
+ "image": "https://images.flaviocopes.com/openai-sound-generation/og.jpg?v=cf70b95b",
+ "title": "OpenAI sound generation in ChatGPT and Codex",
+ "summary_en": "OpenAI added native stereo sound generation to ChatGPT and Codex. I tested it in the Codex CLI, checked the 48 kHz WAV output, and looked at its limits.",
+ "title_mn": "OpenAI ChatGPT болон Codex-т дуу гаргах функц нэмлээ",
+ "summary_mn": "OpenAI нь ChatGPT болон Codex-т төрөлх дуу үүсгэх функцийг нэмсэн байна. Хөгжүүлэгчид текст ашиглан дууны эффект, орчны чимээ болон хөгжим үүсгэж, аудио файлуудыг дискэнд хадгалах боломжтой болжээ.",
+ "body_mn": "OpenAI компани ChatGPT болон Codex системдээ байгалийн дуу чимээ, хөгжим, яриа үүсгэх чадварыг нэмсэн тухай зарлалаа. Хэрэглэгчид хүссэн дуу авиагаа тайлбарлан бичиж, цаг хугацааны хуваарилалт хийх замаар стерео аудио гаргаж авах боломжтой болж байна.\n\nCodex CLI болон GPT-6.3 Astra загварыг ашиглан туршиж үзэхэд codex exec команчаар дуу үүсгэх хүсэлт илгээж, rain.wav файлыг системд амжилттай хадгалжээ. Энэ нь 48 kHz, 16-бит стерео чанартай аудио бөгөөд дараа нь үргэлжлүүлэн сайжруулах боломжтой rain.dat файлыг хамт үүсгэдэг байна.\n\nСистем нь дууны түвшинг хэмжиж, аянга цахилгаан болон бусад чимээг зохих цагт нь оруулах чадвартай. OpenAI энэ хэрэгслийг хөгжүүлэгчдэд зориулж sound.generate_audio болон sound.get_audio_result API хэлбэрээр хангасан бөгөөд Codex дотор шууд ажилладаг.\n\nАюулгүй байдлын үүднээс OpenAI хоёр төрлийн ангилгуур ашиглан хүсэлт болон үүссэн аудиог шалгадаг байна. Мөн үүссэн файл бүр Google DeepMind-ийн SynthID усан тэмдэглэгээтэй байдаг тул хуурамч дуу авиаг хянах боломжтой ажээ.",
+ "published": "2026-12-27T14:00:00Z",
+ "added": "2026-12-27T14:30:51Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}
