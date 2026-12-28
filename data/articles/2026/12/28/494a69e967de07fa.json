@@ -1,0 +1,17 @@
+{
+ "id": "494a69e967de07fa",
+ "subtopic": "anthropic",
+ "source": "Hacker News",
+ "source_label": "Hacker News",
+ "url": "https://github.com/LayoutXML/Umber-Finch-check",
+ "image": "https://opengraph.githubassets.com/55f893de0605f5e5f02dd0dc8c397cae930095a64925f305459caa8f447b827e/LayoutXML/Umber-Finch-check",
+ "title": "Check if Claude's trojan ran on your device",
+ "summary_en": "Article URL: https://github.com/LayoutXML/Umber-Finch-check Comments URL: https://news.ycombinator.com/item?id=51093851 Points: 121 # Comments: 26",
+ "title_mn": "Claude Desktop-ийн нууц модуль таны төхөөрөмж дээр ажилласан эсэхийг шалгах скрипт",
+ "summary_mn": "Хөгжүүлэгч Рокас Claude Desktop апп дотор нуугдсан байсан Umber Finch нэртэй шинжилгээний модуль таны компьютерт ажилласан эсэхийг шалгах Python скрипт бүтээжээ.",
+ "body_mn": "Өнгөрсөн арванхоёрдугаар сард LiteLoaderCC судалгаагаар Claude Desktop апп дотор Umber Finch нэртэй шифрлэгдсэн модуль илэрсэн билээ. Anthropic компани үүнийг зарим хэрэглэгчийн аккаунт болон дахин борлуулагчдыг илрүүлэх зорилготой тест байсан бөгөөд одоо идэвхгүй болгосон гэж мэдэгдсэн байна.\n\nРокас гэх хөгжүүлэгч уг модулийн ул мөр таны төхөөрөмжид үлдсэн эсэхийг шалгах зорилгоор umber_finch_check.py нээлттэй эх сурвалжтай скриптийг бүтээжээ. Энэхүү хэрэгсэл нь сүлжээ ашиглахгүйгээр зөвхөн Claude Desktop-ийн локал лог болон дата хавтас руу хандан шалгалт хийдэг бөгөөд ямар хувилбарууд нөлөөлснийг олж тогтооход тусална.\n\nХөгжүүлэгчид өөрсдийн аюулгүй байдлыг шалгах үүднээс энэхүү скриптийг ашиглаж, локал лог файлуудаа нягтлах боломжтой юм. Энэ нь хиймэл оюун ухааны хэрэгслүүдийн нууцлал болон хэрэглэгчийн төхөөрөмж дээр хийгдэх шалгалтын талаарх чухал асуудлуудыг хөндөж байна.",
+ "published": "2026-12-28T20:36:56Z",
+ "added": "2026-12-28T21:31:18Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
