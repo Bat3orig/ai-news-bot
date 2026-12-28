@@ -1,0 +1,17 @@
+{
+ "id": "05e0cb6f4258a6c1",
+ "subtopic": "ai-devtools",
+ "source": "Hacker News",
+ "source_label": "Hacker News",
+ "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+ "image": "",
+ "title": "FastAPI now supports MCP (powered by FastMCP)",
+ "summary_en": "Article URL: https://fastapi.tiangolo.com/tutorial/mcp/ Comments URL: https://news.ycombinator.com/item?id=51086720 Points: 115 # Comments: 32",
+ "title_mn": "FastAPI одоо MCP серверийг шууд дэмжиж байна (FastMCP-ээр)",
+ "summary_mn": "FastAPI фреймворк app.mcp() функцээр Model Context Protocol (MCP) сервер үүсгэх боломжтой боллоо. @mcp.tool декораторт оруулсан функцийг AI туслахууд tool хэлбэрээр дуудах боломжтой. FastAPI dependency-ууд MCP tool-д автоматаар хамаарахгүй тул хамгаалалтаа тусад нь тохируулах шаардлагатай.",
+ "body_mn": "FastAPI-д MCP (Model Context Protocol) дэмжлэг нэмэгдлээ. Энэ протокол нь AI хэрэглээнүүдэд сервер дээрх tool-уудыг олж мэдэх, ашиглах боломж олгодог. FastAPI хэрэглэгчид FastMCP-д суурилсан app.mcp() функцээр /mcp замд MCP сервер үүсгэж, @mcp.tool декораторыг ашиглан функцээ AI туслахад tool болгон ил гаргаж болно.\n\nЖишээ нь онлайн дэлгүүрийн нөөц шалгах функц юм. Энэ функцийг @app.get замтай нэг дор хэрэглэж, MCP серверийг app.mcp(\"/assistant\") гэж нэрлэж болно. Ингэснээр HTTP API болон MCP tool хоёулаа ижил функцийг ашиглана. Клиент Streamable HTTP-ээр холбогдох бөгөөд FastMCP CLI-аар tool-уудын жагсаалтыг шалгаж болно.\n\nАнхааруулах зүйл бий. FastAPI-ийн Depends() болон глобал dependency-ууд MCP tool-д хамаарахгүй. Тиймээс API дээр нэвтрэлт шаардсан ч get_stock tool нээлттэй үлдэж магадгүй. Хамгаалалтын хувьд app.mcp(auth=...) дээр FastMCP-ийн auth provider тохируулах хэрэгтэй. Мөн MCPDepends-ээр dependency-г MCP талд тусад нь холбож болно.\n\nЭнэ өөрчлөлт нь FastAPI аппликейшнээ нэг кодын сангаар AI туслахад ил гаргах боломжийг бууруулдаг тул backend хөгжүүлэгчдэд ач холбогдолтой. Public домэйн дээр ажиллуулбал FASTAPI_PUBLIC_URL орчны хувьсагчийг тохируулах хэрэгтэй. FastAPI Cloud дээр энэ утгыг автоматаар тавьдаг.",
+ "published": "2026-12-28T12:43:26Z",
+ "added": "2026-12-28T18:01:09Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 5
+}
