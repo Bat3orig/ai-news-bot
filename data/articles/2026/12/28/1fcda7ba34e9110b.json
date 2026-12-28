@@ -1,0 +1,17 @@
+{
+ "id": "1fcda7ba34e9110b",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/pi-web",
+ "image": "https://opengraph.githubassets.com/1/agegr/pi-web",
+ "title": "A browser UI for the pi coding agent, sharing its local sessions",
+ "summary_en": "If you've been living in the terminal with a coding agent, you know the tradeoff: it's fast and scriptable, but reviewing a long session, comparing branches of a conversation, or poking around project files means a lot of scrolling and not much clicking. Pi Web is a local browser UI for the pi codin... GitHub Repository: https://github.com/agegr/pi-web",
+ "title_mn": "pi-web: pi coding agent-ийн терминалын сессийг хөтөчөөс удирдах локал UI",
+ "summary_mn": "Pi Web нь pi coding agent-ийн локал хөтчийн интерфэйс бөгөөд терминалын тохиргоо болон сессийн файлуудыг хуулбарлахгүйгээр ашигладаг. Салбарлах хоёр арга, сессийн лавлагаа, Git worktree дэмждэг. Node.js 22.19.0 эсвэл дээш хувилбар шаардлагатай.",
+ "body_mn": "Pi Web бол pi coding agent-д зориулсан локал хөтчийн интерфэйс юм. Терминалд ажиллах хурдан, скриптлэх боломжтой ч урт сессийг шалгах, салбарлах, файл харахад хүндрэлтэй гэдгийг шийдэхийг зорьжээ. Энэ нь терминалын тохиргоо болон сессийн файлуудыг хуулбарлахгүй, ижил орчноос уншдаг.\n\nГол онцлог нь хоёр төрлийн салбарлалт юм. New session нь өмнөх мессежээс бие даасан шинэ сессийн файл үүсгэдэг. Edit from here нь одоогийн сессийн дотор салбар үүсгэдэг. Мөн composer дээр # тэмдэгт ашиглан бусад сессийн тодорхой хэсгийг контекст болгож оруулах боломжтой нь context budget хэмнэхэд ашигтай.\n\nФайлын хувьд Git diff, Markdown, зураг, аудио, PDF, DOCX-ийг урьдчилан харах боломжтой бөгөөд автоматаар шинэчлэгддэг. Git worktree-г sidebar-аас сонгож, нэг репозиторын сессүүдийг бүлэглэн харуулна. Provider login, API key, model, plugin болон skill-ийг UI-аас тохируулна.\n\nСуулгах арга нь desktop app (Mac, Windows) эсвэл npm багц юм. npm-ээр суулгахад Node.js 22.19.0 эсвэл түүнээс дээш хувилбар хэрэгтэй. Сервер нь 127.0.0.1:30141 дээр ажиллаж, интерфэйс нь англи, хятад, солонгос, орос, араб хэлийг дэмжинэ. Шинэчлэхдээ эхлээд pi-web stop, дараа нь pi-web update гэж ажиллуулна.\n\nЭнэ хэрэгсэл нь pi-тай ажилладаг хөгжүүлэгчид, ялангуяа олон сессэй, worktree-тэй ажилладаг хүмүүст тустай. Локал байдлаараа өгөгдлөө гадагш гаргахгүй гэдгийг онцолж болно.",
+ "published": "2026-12-28T01:50:33Z",
+ "added": "2026-12-28T06:31:08Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}
