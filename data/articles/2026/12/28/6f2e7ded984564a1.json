@@ -1,0 +1,17 @@
+{
+ "id": "6f2e7ded984564a1",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/react-player",
+ "image": "https://opengraph.githubassets.com/1/cookpete/react-player",
+ "title": "One React component for playing file paths, HLS, DASH, YouTube, Vimeo and more",
+ "summary_en": "You've got a video URL from YouTube, a Vimeo embed, maybe a raw HLS stream, and you need all of them to play in your React app without wiring up five different SDKs yourself. That's the problem ReactPlayer solves. It's a single React component that takes a URL, figures out what kind of media it's po... GitHub Repository: https://github.com/cookpete/react-player",
+ "title_mn": "cookpete/react-player: React аппликейшнд зориулсан видео тоглуулагч компонент",
+ "summary_mn": "ReactPlayer нь YouTube, Vimeo, HLS, DASH болон олон төрлийн видео файлуудыг нэг компонентоор тоглуулах боломжийг олгодог. Шинэ v3 хувилбар нь архитектурын шинэчлэлттэйгээр гарчээ.",
+ "body_mn": "ReactPlayer бол React аппликейшнд видео болон аудио стрим тоглуулахад ашиглагддаг алдартай нээлттэй эх сурвалжтай компонент юм. Хөгжүүлэгчид олон янзын видео үйлчилгээний SDK холбохын оронд зөвхөн src хаяг дамжуулахад л хангалттай.\n\nУг компонент нь YouTube, Vimeo, Wistia, Mux болон төрөл бүрийн файлын зам, HLS, DASH стримүүдийг автоматаар таньж ажилладаг. API нь энгийн байхаар бүтээгдсэн бөгөөд тоглуулах хурд, дууны түвшин, гогцоо болон бусад eventi-үүдийг удирдах өргөн боломжтой.\n\nШинэ v3 хувилбар нь цоо шинэ архитектуртайгаар гарсан бөгөөд өмнөх хувилбаруудтай бүрэн нийцэхгүй тул шилжилтийн гарын авлагыг ашиглах шаардлагатай. Төслийн засвар үйлчилгээг одоо Mux баг хариуцаж байгаа нь тогтвортой хөгжүүлэлтийг баталгаажуулж байна.",
+ "published": "2026-12-28T01:55:47Z",
+ "added": "2026-12-28T03:00:59Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

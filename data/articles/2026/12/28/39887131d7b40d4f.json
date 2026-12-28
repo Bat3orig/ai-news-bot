@@ -1,0 +1,17 @@
+{
+ "id": "39887131d7b40d4f",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/lusor",
+ "image": "https://opengraph.githubassets.com/1/lusor-ai/lusor",
+ "title": "Drive real iPhone and Android apps from Claude, Cursor, or code",
+ "summary_en": "You've got an AI agent that can write code, but can it actually use the apps on your phone? Simulators are great for testing the stuff you build, but they don't tell you much about how real apps behave when they're signed in, synced, and full of your actual data. Lusor is an open-source project that... GitHub Repository: https://github.com/lusor-ai/lusor",
+ "title_mn": "Lusor: Бодит iPhone болон Android аппликейшнуудыг AI agent-уудаар удирдах сан",
+ "summary_mn": "Lusor нь Claude, ChatGPT, Cursor зэрэг AI agent-ууд болон кодоор дамжуулан бодит iOS болон Android төхөөрөмж дээрх аппликейшнуудыг автоматжуулах, турших боломж олгодог нээлттэй эх сурвалжтай хэрэгсэл юм.",
+ "body_mn": "Симулятор дээр апп турших нь бодит хэрэглэгчийн аккаунт, өгөгдөл, апп сторын орчныг бүрэн дуурайж чаддаггүй. Lusor нь Claude, ChatGPT, Cursor зэрэг AI agent-ууд болон өөрийн бичсэн кодоор дамжуулан бодит хөдөлгөөнт төхөөрөмж дээрх аппуудыг удирдах, автоматжуулах боломжийг олгодог open-source төсөл юм.\n\nЭнэхүү хэрэгсэл нь @lusor/sdk болон npx lusor-ai CLI хэлбэрээр ажилладаг бөгөөд Android төхөөрөмжтэй Wi-Fi эсвэл USB adb-ээр ямар нэгэн төвөгтэй тохиргоогүйгээр шууд холбогддог. Харин iPhone хувьд Xcode эсвэл албан ёсны бета апп ашиглан холболт хийх боломжтойгоор бүтээгдсэн байна.\n\nAI agent-уудад зориулсан алсын MCP endpoint-ийг дэмждэг тул agent таны утсан дээрх аппыг нээж, тестийн даалгавруудыг бие даан гүйцэтгэх чадвартай. AndroidWorld болон бусад хүндрүүлсэн тестүүд дээр өндөр оноо авсан үр дүнтэй.\n\nХэрэв та гар утасны апп хөгжүүлж буй бөгөөд AI agent ашиглан автомат тест хийх, хэрэглэгчийн урсгалыг шалгах сонирхолтой байгаа бол Lusor-г туршиж үзэх хэрэгтэй. Дэлгэрэнгүй заавар болон кодын санг GitHub дээрх lusor-ai/lusor хаягаас олох боломжтой.",
+ "published": "2026-12-28T01:54:45Z",
+ "added": "2026-12-28T03:00:59Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}

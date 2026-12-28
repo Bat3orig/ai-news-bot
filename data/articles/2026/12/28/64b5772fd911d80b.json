@@ -1,0 +1,17 @@
+{
+ "id": "64b5772fd911d80b",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/ai-pose-gallery-zh",
+ "image": "https://opengraph.githubassets.com/1/anhao/ai-pose-gallery-zh",
+ "title": "14,022 张 AI 绘画参考图，中文化，还带 ComfyUI 节点和零安装 MCP",
+ "summary_en": "If you've ever tried to keep a consistent character across a series of AI-generated images, you know the drill. You've got a pose reference site open in one tab, a costume gallery in another, and a portrait collection somewhere else — all of them in Japanese, all of them scattered. The ai-pose-galle... GitHub Repository: https://github.com/anhao/ai-pose-gallery-zh",
+ "title_mn": "ai-pose-gallery-zh: AI зураг үүсгэхэд зориулсан лавлах сан болон MCP хэрэгсэл",
+ "summary_mn": "Энэхүү төсөл нь AI дүрс бүтээхэд зориулсан 14,000 гаруй өндөр нарийвчлалтай зураг, дүрийн загвар, ComfyUI интеграцчилал болон шууд ажиллах MCP endpoint-ийг санал болгодог.",
+ "body_mn": "ai-pose-gallery-zh бол AI зураг үүсгэх явцад дүрийн тогтвортой байдлыг хангах зорилготой олон талт лавлах сан болон ажлын талбар юм. Энд 7,000 гаруй лавлах бичлэг бүхий 14,022 өндөр нарийвчлалтай зураг, дүрийн дизайн, поз болон хувцасны сан багтсан байна.\n\nТөсөл нь React 19, Tailwind CSS 4, TypeScript болон shadcn/ui ашиглан бүтээгдсэн вэб аппликейшн хэлбэрээр ажиллахаас гадна ComfyUI custom node болон Remote MCP endpoint дэмждэг. Хэрэглэгчид поз болон гүний зураг (depth map) ашиглан ControlNet дээр суурилсан нарийвчлалтай бүтээл хийх боломжтой.\n\nМөн Google Gemini, OpenAI, Qwen болон ComfyUI зэрэг олон төрлийн протокoлуудыг дэмждэг бөгөөд MCP үйлчилгээгээр дамжуулан ямар ч суулгацгүйгээр шууд холбогдож хайлт хийх боломжтой нь хөгжүүлэгчдэд маш тохиромжтой.",
+ "published": "2026-12-28T01:56:47Z",
+ "added": "2026-12-28T03:00:59Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

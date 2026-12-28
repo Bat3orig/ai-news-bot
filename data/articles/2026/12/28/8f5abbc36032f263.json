@@ -1,0 +1,17 @@
+{
+ "id": "8f5abbc36032f263",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/himalaya",
+ "image": "https://opengraph.githubassets.com/1/pimalaya/himalaya",
+ "title": "A CLI for managing email with one query language across every backend",
+ "summary_en": "If you've ever tried to script anything against your email, you know the pain: every provider speaks a different dialect. IMAP here, JMAP there, some vendor-specific API in between, and suddenly your little automation script has turned into a pile of backend-specific hacks. Himalaya is a command-lin... GitHub Repository: https://github.com/pimalaya/himalaya",
+ "title_mn": "Himalaya: Бүх цахим шуудангийн серверт нэг ижил синтаксаар ажиллах CLI хэрэгсэл",
+ "summary_mn": "Himalaya нь IMAP, JMAP, Gmail, Outlook зэрэг олон төрлийн email серверүүдийг нэгдсэн CLI болон query хэлээр удирдах боломж олгодог хэрэгсэл юм. REPL болон MCP сервер дэмждэг тул script болон AI agent-уудад холбоход тохиромжтой.",
+ "body_mn": "Өөрийн скрипт болон автоматжуулалтад имэйл үйлчилгээ холбох гэхэд үйлчилгээ бүр өөр өөр протокол, API шаарддаг нь хөгжүүлэгчдэд төвөгтэй байдаг. Himalaya нь энэ асуудлыг шийдэж, ямар ч цахим шуудангийн бэкэнд дээр нэг ижил API болон query хэлээр ажиллах боломжийг олгодог команд мөрийн хэрэгсэл юм.\n\nЭнэхүү хэрэгсэл нь IMAP, SMTP, JMAP, Gmail, Microsoft Graph зэрэг протоколуудыг бүрэн дэмжихээс гадна Maildir, mbox зэрэг дотоод санг дэмждэг. TOML файлаар дамжуулан олон аккаунт тохируулах ба нууц үгээ password manager-ээс автоматаар татах боломжтой.\n\nJSON форматаар бүх командын үр дүнг гаргах чадвартай тул скрипт болон AI агенттай холбож ашиглахад маш тохиромжтой. Мөн MCP (Model Context Protocol) сервер дэмждэг нь орчин үеийн LLM agent-уудтай шууд хамтран ажиллах боломжийг бүрдүүлдэг.\n\nХэрэв та терминал дээрээс имэйлээ бүрэн удирдах эсвэл автоматжуулалтын скрипт бичих гэж байгаа бол Himalaya нь хамгийн тохиромжтой хэрэгсэл юм. Debian, Ubuntu болон бусад Linux түгээлтүүдэд зориулсан албан ёсны багцуудыг төслийн репозитороос суулгаж болно.",
+ "published": "2026-12-28T01:53:51Z",
+ "added": "2026-12-28T03:00:59Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

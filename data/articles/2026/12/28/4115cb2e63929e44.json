@@ -1,0 +1,17 @@
+{
+ "id": "4115cb2e63929e44",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/proxmoxve",
+ "image": "https://opengraph.githubassets.com/1/community-scripts/proxmoxve",
+ "title": "700+ Proxmox VE install scripts, one command each",
+ "summary_en": "You've got a Proxmox host running, and now you want to spin up Home Assistant, or a reverse proxy, or a media server. You could create the container yourself, work through the networking, install the dependencies, and debug the config files — or you could paste a single command into the Proxmox shel... GitHub Repository: https://github.com/community-scripts/proxmoxve",
+ "title_mn": "Proxmox VE Community Scripts: 700+ аппликейшнийг нэг команчаар суулгах сан",
+ "summary_mn": "Proxmox VE болон Incus орчинд Home Assistant, медиа сервер зэрэг 700 гаруй аппликейшнийг нэг команчаар контейнер эсвэл VM хэлбэрээр үүсгэж суулгах автомат скриптүүдийн цуглуулга юм.",
+ "body_mn": "Proxmox сервер дээрээ шинэ үйлчилгээ, контейнер асаахын тулд сүлжээний тохиргоо хийж, dependency суулгах нь 제раа цаг шаардсан ажил байдаг. Community Scripts PVE сан нь Home Assistant, reverse proxy, олон төрлийн сервер хэрэгслүүдийг нэгхэн команчаар Proxmox сервер дээрээ автоматаар үүсгэж суулгах боломжийг олгодог.\n\nЭнэхүү төсөл нь энгийн shell скриптүүд биш бөгөөд тусдаа хуваалцсан engine дээр суурилдаг тул Proxmox VE болон Incus платформ дээр нэг ижил байдлаар ажилладаг. Хэрэглэгч өөрийн хүсэлтээр энгийн эсвэл дэвшилтэт тохиргоогоор контейнер үүсгэх сонголттой.\n\nСуулгасан контейнер бүр update хийх командтай байдаг нь цаашид засвар үйлчилгээ хийхэд маш хялбар болгодог. Гэсэн хэдий ч скриптүүд сервер дээр root эрхээр ажилладаг тул хэрэглэгч ажиллуулахаасаа өмнө кодтой танилцахыг төслийн баг зөвлөдөг.\n\nГэр болон оффисын сервер дээрээ олон төрлийн үйлчилгээг хурдан бөгөөд хялбар байдлаар байрлуулахыг хүссэн хөгжүүлэгчдэд зайлшгүй байх ёстой хэрэгсэл юм. Дэлгэрэнгүй заавар болон скриптүүдийг community-scripts.org болон GitHub дээрээс үзэх боломжтой.",
+ "published": "2026-12-28T01:54:16Z",
+ "added": "2026-12-28T03:00:59Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

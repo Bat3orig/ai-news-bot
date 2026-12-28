@@ -1,0 +1,17 @@
+{
+ "id": "6c603d41d851479f",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/tinyasr",
+ "image": "https://opengraph.githubassets.com/1/dkaraush/tinyasr",
+ "title": "Speech recognition in ~32 MiB: 75 languages, streaming + second pass, runs in WASM",
+ "summary_en": "You've probably been there: you want on-device speech recognition, but the models are hundreds of megabytes and the inference stack is a pile of dependencies. tinyasr takes a different approach—quantized INT4 models around 30-38 MiB that cover 75 languages and run on mobile, desktop, and in the brow... GitHub Repository: https://github.com/dkaraush/tinyasr",
+ "title_mn": "tinyasr: 75 хэл дээр ажилладаг, 32 MiB хэмжээтэй Rust яриа таних сан",
+ "summary_mn": "Rust хэлээр бичигдсэн tinyasr нь 75 хэлийг дэмждэг, ердөө 32 MiB орчим хэмжээтэй INT4 квантчилсан загвар бүхий яриа таних сан юм. Гар утас, десктоп болон WebAssembly орчинд ямар нэг гадны хамааралгүйгээр шууд ажиллана.",
+ "body_mn": "Төхөөрөмж дээрээ яриа таних үйлдэл суулгах гэхэд загварууд нь зуу зуун мегабайтаар хэмжигдэж, олон төрлийн санах ойн хамаарал шаардах тоо томшгүй олон тохиолдол байдаг. tinyasr нь энэхүү асуудлыг шийдэж, 75 хэл, аялгууг дэмждэг 30-38 MiB хэмжээтэй INT4 квантчилсан загваруудыг санал болгож байна.\n\nЭнэхүү библиотек нь Rust хэлээр бичигдсэн бөгөөд ямар нэгэн гадны хамааралгүйгээр гар утас, десктоп болон хөтөч дээр WebAssembly ашиглан ажилладаг. Шууд дамжуулалт (streaming) болон бичлэгийг төгсгөл рүү нь илүү нарийвчлалтайгаар шалгах хоёр горимыг дэмждэг бөгөөд Silero VAD ашиглан дуу чимээ, чимээгүй байдлыг ялгаж цаг үрдэггүй.\n\nГүйцэтгэлийн хувьд Apple Silicon болон ARM процессор дээр маш хурдан ажиллаж, жишээ нь M5 Pro дээр бодит хурдаас 155 дахин хурдан ажиллах чадвартай байна. Мөн C API-тай тул Rust хэл рүү орох шаардлагагүйгээр уугуул аппликейшнүүдэд шууд холбож ашиглах боломжтой.\n\nХэрэв та ямар нэгэн хүнд санах ойн ачаалалгүйгээр төхөөрөмж дээрээ яриа таних систем нэгтгэхээр хайж байгаа бол tinyasr нь маш сайн сонголт юм. Туршиж үзэх веб демо болон загваруудыг HuggingFace болон GitHub дээрх dkaraush/tinyasr хуудаснаас олж болно.",
+ "published": "2026-12-28T01:51:35Z",
+ "added": "2026-12-28T03:00:59Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

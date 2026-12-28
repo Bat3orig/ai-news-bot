@@ -1,0 +1,17 @@
+{
+ "id": "93ee6c5b99ebeddb",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/justauth",
+ "image": "https://opengraph.githubassets.com/1/justauth/justauth",
+ "title": "JustAuth: a third-party login helper library that skips all the SDK boilerplate",
+ "summary_en": "You've built the app, the database is humming along, and then someone asks for \"Login with GitHub.\" Suddenly you're knee-deep in OAuth redirects, state parameters, token exchanges, and a different SDK for every platform you support. JustAuth is a Java library that takes that whole pile of work and t... GitHub Repository: https://github.com/justauth/justauth",
+ "title_mn": "JustAuth: Гуравдагч талын нэвтрэлтийн SDK-уудыг хялбарчлах Java сан",
+ "summary_mn": "JustAuth нь Java хөгжүүлэгчдэд зориулсан гуравдагч талын нэвтрэлтийн (OAuth) хэрэгсэл юм. GitHub, Google, WeChat зэрэг олон платформын нэвтрэлтийг хэдхэн мөр код болон Maven сангаар хялбархан нэгтгэх боломж олгоно.",
+ "body_mn": "Аппликейшн хөгжүүлж дуусаад олон төрлийн сошиал нэвтрэлт (OAuth) холбох болгонд тус бүрийн SDK, токен солилцох логик бичих нь ихээхэн цаг бардаг. JustAuth нь энэ бүх төвөгтэй ажиллагааг нэгтгэж, хөгжүүлэгчдэд цөөн хэдэн аргачлалаар ашиглах боломжийг олгодог Java библиотек юм.\n\nЭнэхүү сан нь GitHub, Gitee, Google, Facebook, WeChat зэрэг дотоод болон олон улсын олон арван платформуудыг дэмждэг. Ямар нэгэн хүнд хүрээний фреймворк шаардахгүй бөгөөд Maven-ээр дамжуулан энгийн dependency хэлбэрээр татаж авах боломжтой.\n\nМөн өөрийн хүссэн HTTP клиентийг сонгох боломжийг олгодог нь төслийн архитектурт давуу тал болдог. OAuth state параметрийн хуваарилагдсан (distributed) орчныг дэмжих зорилгоор өөрийн кэш системийг залгах боломжтойгоор шийдсэн нь том системд ашиглахад тохиромжтой.\n\nХэрэв та олон төрлийн сошиал нэвтрэлт шаардсан Java төсөл хөгжүүлж байгаа бол JustAuth нь таны цагийг ихээхэн хэмнэх болно. Дэлгэрэнгүй баримтжуулалт болон зааврыг албан ёсны веб сайт болон GitHub repository дээрээс үзэх боломжтой.",
+ "published": "2026-12-28T01:53:06Z",
+ "added": "2026-12-28T03:00:59Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
