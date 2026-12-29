@@ -1,0 +1,17 @@
+{
+ "id": "37c14635df4d6cb4",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/codepilot",
+ "image": "https://opengraph.githubassets.com/1/op7418/codepilot",
+ "title": "A desktop AI agent client with 17+ providers, MCP, and session rewind",
+ "summary_en": "You've probably got a browser tab open for each model you use, a terminal running one CLI agent, and a config file somewhere that you're afraid to touch. Switching between Anthropic, a local Ollama instance, and whatever Chinese provider your team just signed off on shouldn't require three separate ... GitHub Repository: https://github.com/op7418/codepilot",
+ "title_mn": "CodePilot: 17+ AI үйлчилгээ, MCP болон session буцаах боломжтой десктоп клиент",
+ "summary_mn": "CodePilot нь олон төрлийн AI үйлчилгээг нэг цонхонд нэгтгэсэн кросс-платформ десктоп клиент юм. Энэ нь Anthropic, Ollama, OpenAI болон Хятадын олон провайдерийг дэмждэг.",
+ "body_mn": "CodePilot бол macOS, Windows, Linux үйлдвэрийн системүүдэд зориулсан кросс-платформ десктоп аппликейшн бөгөөд 17 гаруй AI провайдерийг нэг интерфейсээр холбох боломжийг олгодог. Энэхүү хэрэгсэл нь шууд API (Anthropic, OpenRouter), үүлэн платформ (AWS Bedrock, Google Vertex AI), орон нутгийн Ollama болон Хятадын хэд хэдэн провайдерийг дэмждэг байна.\n\nҮндсэн чатын цонхноос гадна туслахын ажлын талбар, пэрсона файлууд, мөн Telegram, Discord, WeChat зэрэг мессенжерүүдийг холбох алсын гүүр зэрэг олон боломжтой. Мөн MCP серверүүдийг ажиглах мониторинг, сессийг өмнөх шат руу нь буцаах (checkpoint rewind) болон token хэрэглээг хянах функцууд багтжээ.\n\nЭнэхүү клиент нь олон төрлийн AI загваруудыг хооронд нь сольж ашиглах шаардлагатай хөгжүүлэгчдэд зориулагдсан бөгөөд контекст алдалгүйгээр провайдер хооронд шилжих боломж олгодог. GitHub дээр нээлттэй эх үүсвэртэйгээр хөгжүүлэгдэж байна.",
+ "published": "2026-12-29T01:50:32Z",
+ "added": "2026-12-29T03:01:02Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

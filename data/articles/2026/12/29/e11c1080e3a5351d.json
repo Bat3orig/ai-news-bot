@@ -1,0 +1,17 @@
+{
+ "id": "e11c1080e3a5351d",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/omnigent",
+ "image": "https://opengraph.githubassets.com/1/omnigent-ai/omnigent",
+ "title": "One orchestration layer over Claude Code, Codex, Cursor, and more",
+ "summary_en": "You've probably got a favorite coding agent by now. Maybe it's Claude Code, maybe Codex, maybe you've got a subscription to one and an API key for another, and a teammate who swears by something else entirely. The problem isn't picking one—it's that they don't talk to each other, they don't follow y... GitHub Repository: https://github.com/omnigent-ai/omnigent",
+ "title_mn": "Omnigent: Claude Code, Codex, Cursor зэрэг AI кодын агентуудыг нэг интерфэйсээр удирдах нээлттэй эхийн систем",
+ "summary_mn": "Omnigent нь Claude Code, Codex, Cursor, GitHub Copilot, Kiro зэрэг олон AI кодын агентыг нэг давхаргаар удирдах Python пакет юм. Сесс нь терминал, браузер, macOS аппын хооронд синк хийгдэж, олон агент нэг сессэд ажиллах боломжтой. Policy систем болон cloud sandbox-ийг дэмжинэ.",
+ "body_mn": "Хөгжүүлэгчид нэг бол Claude Code, нэг бол Codex, эсвэл өөр агент ашигладаг бөгөөд тэдгээр нь хоорондоо холбогддоггүй. Omnigent нь эдгээрийг нэг orchestration давхаргаар холбож, \"meta-harness\" гэж өөрийгөө тодорхойлдог. Дэмждэг агентуудад Claude Code, Codex, Cursor, OpenCode, Goose, GitHub Copilot, Devin, Kiro, Qwen Code болон бусад багтана. YAML-аар өөрийн агент тодорхойлж болно.\n\nСессүүд терминал, браузер, утсан дээр синк хийгдэж, мессеж, дэд агент, терминал, файлууд хамт шилждэг. Нэг сессэд хэд хэдэн агент ажиллуулж, нэг нь нөгөөгийнхөө ажлыг шалгах боломжтой. Policy-оор агент ямар үйлдэл хийж болохыг серверийн, агентын эсвэл чатын түвшинд хязгаарлана. Modal, E2B, Daytona, Kubernetes зэрэг олон sandbox дэмжинэ.\n\nSuulgalt нь нэг pip-ийн командаар хийгдэх боломжтой. Apache 2.0 лицензтэй бөгөөд CLI, браузерийн интерфэйс, macOS десктоп апп байна. Databricks CLI-г суулгах нөхцөлтэй гэж суулгах заавар дээр дурдсан байна. Хэд хэдэн AI агентыг нэг дор удирдах хүсэлтэй хөгжүүлэгчдэд сонирхолтой хэрэгсэл юм.",
+ "published": "2026-12-29T01:56:30Z",
+ "added": "2026-12-29T03:01:02Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}

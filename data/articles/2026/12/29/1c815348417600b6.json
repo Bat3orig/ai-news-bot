@@ -1,0 +1,17 @@
+{
+ "id": "1c815348417600b6",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/jetson-containers",
+ "image": "https://opengraph.githubassets.com/1/dusty-nv/jetson-containers",
+ "title": "Modular CUDA container builds for AI/ML packages on Jetson",
+ "summary_en": "If you've ever tried to get a modern AI/ML stack running on an NVIDIA Jetson, you know the pain. The wheels aren't always there, the versions don't line up, and you end up spelunking through forum threads from two years ago hoping someone solved your exact problem. The jetson-containers project is a... GitHub Repository: https://github.com/dusty-nv/jetson-containers",
+ "title_mn": "jetson-containers: NVIDIA Jetson дээр AI/ML багцуудыг модульчлан контейнерт угсардаг систем",
+ "summary_mn": "jetson-containers бол NVIDIA Jetson төхөөрөмжид зориулсан модульчлагдсан контейнер угсралтын систем юм. PyTorch, vLLM, llama.cpp, SGLang зэрэг олон AI/ML багцыг хамтад нь эсвэл хэрэгтэйг нь сонгож угсарна. Дагалдах PyPI индекс нь Jetson-д зориулсан wheel файлуудыг нийлүүлдэг.",
+ "body_mn": "Jetson дээр орчин тогтооход wheel файл байхгүй, хувилбарууд таарахгүй байх нь түгээмэл асуудал. jetson-containers төсөл нь энэ бүх асуудлыг контейнер угсралтын системээр шийддэг. Багц бүр өөр директорид байдаг тул хэрэгтэйгээ л сонгож угсарч болно.\n\nЖагсаалтад PyTorch, TensorFlow, JAX, ONNX Runtime, DeepStream зэрэг ерөнхий ML багцууд багтсан. LLM хэсэгт vLLM, SGLang, llama.cpp, ollama, text-generation-inference, FlashAttention, DeepSpeed зэрэг олон сангууд байна. Алсын зайн visual-language болон vision трансформер загварууд мөн дэмжигдэнэ.\n\nТөслийн PyPI индекс нь pypi.jetson-ai-lab.io хаягт байрладаг бөгөөд зөвхөн Dockerfile биш, Jetson-д зориулсан wheel файлуудыг мөн нийлүүлдэг. Edge төхөөрөмж дээр AI ажиллуулах хөгжүүлэгчдэд энэ нь хугацаа хэмнэх ашигтай хэрэгсэл юм. Дэлгэрэнгүйг github.com/dusty-nv/jetson-containers хаягаас үзнэ үү.",
+ "published": "2026-12-29T01:55:31Z",
+ "added": "2026-12-29T03:01:02Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}

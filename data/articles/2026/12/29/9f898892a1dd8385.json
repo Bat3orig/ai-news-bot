@@ -1,0 +1,17 @@
+{
+ "id": "9f898892a1dd8385",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/blood",
+ "image": "https://opengraph.githubassets.com/1/anomalyco/blood",
+ "title": "A native/Wasm language with incremental checks and compile-time ownership",
+ "summary_en": "You know the loop. You change one line, hit save, and then sit there while the whole test suite crawls through files that couldn't possibly have been affected. Or you write a function, and it quietly reaches out to the file system, and now your test has to mock something you never declared. Blood is... GitHub Repository: https://github.com/anomalyco/blood",
+ "title_mn": "Blood: Инкрементал шалгалт болон компиляцийн үеийн өмчлөл бүхий хэл",
+ "summary_mn": "Blood нь Native болон WebAssembly рүү хөрвүүлдэг, хурдан шалгалт болон өмчлөлийн систем бүхий шинэ програмчлалын хэл юм. Энэ нь санах ойн менежментийг хялбарчилж, тестийн хурдыг сайжруулдаг.",
+ "body_mn": "Blood бол原生 болон WebAssembly руу хөрвүүлдэг, санах ойн garbage collector-гүй ерөнхий зориулалтын програмчлалын хэл юм. Гол онцлог нь хөгжүүлэгчийн ажлын урсгалыг түргэсгэх зорилгоор инкрементал шалгалт (incremental checking) хийж, өөрчлөгдөөгүй тестүүдийг алгасаж ажилладагт оршино.\n\nХэл нь компиляцийн үед өмчлөлийг шалгах чадвартай боловч Rust хэл шиг төвөгтэй lifetime параметрүүдийг шаарддаггүйгээрээ давуу талтай. Мөн файл систем, цаг зэрэг үйлчилгээний хамаарлыг компиляцийн түвшинд шийдэж өгдөг тул тест бичихэд илүү хялбар болдог.\n\nmacOS, Linux болон WebAssembly платформ дээр ажилладаг бөгөөд жижиг payload хэмжээтэйгээрээ онцлог. Хөгжүүлэгчид хурдан хариу үйлдэл авах, санах ойн аюулгүй байдлыг хангах зорилгоор ашиглах боломжтой.",
+ "published": "2026-12-29T01:51:05Z",
+ "added": "2026-12-29T03:01:02Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

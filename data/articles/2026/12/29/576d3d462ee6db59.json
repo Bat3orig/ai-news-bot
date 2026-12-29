@@ -1,0 +1,17 @@
+{
+ "id": "576d3d462ee6db59",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/traccia-py",
+ "image": "https://opengraph.githubassets.com/1/traccia-ai/traccia-py",
+ "title": "OpenTelemetry-based Python SDK for tracing, evaluating, and governing AI agents",
+ "summary_en": "So your agent just made 47 tool calls, burned through $12 of tokens, and you have no idea what it actually did. Or maybe you're shipping to production and someone from legal is asking how you'd prove your agent complies with the EU AI Act. Either way, you're staring at a gap: the tooling for AI agen... GitHub Repository: https://github.com/traccia-ai/traccia-py",
+ "title_mn": "Traccia: AI агентуудыг хянах, үнэлэх, удирдах OpenTelemetry дээр суурилсан Python SDK",
+ "summary_mn": "Traccia бол OpenAI, Anthropic, Gemini, Groq клиентүүдийг автоматаар хянадаг нээлттэй эхийн Python SDK юм. Trace, токен, зардал, хугацааг бүртгэж, OTLP-тэй нийцтэй аль ч backend руу илгээнэ. Мөн evaluate(), prompt удирдлага болон дуудлагын өмнө ажилладаг governance давхарга багтсан.",
+ "body_mn": "AI агент ажиллаж байхад хэдэн дуудлага хийснийг, хэр их токен зарцуулснаа мэдэх нь хэцүү. Traccia нь init() функцээр OpenAI, Anthropic, Gemini, Groq клиентүүдийг патч хийж, дуудлага бүрийн модель, токен, зардал, prompt болон хариултыг span хэлбэрээр бүртгэдэг. Үр дүнг Traccia платформ, Jaeger, Grafana, Tempo зэрэг OTLP backend, эсвэл терминалд гаргаж болно.\n\nevaluate() функц нь датасет дээр агентыг ажиллуулж хариултуудыг үнэлдэг. Локалд акаунтгүйгээр ажиллах боломжтой. README-д чанар буурах эсвэл зардал, хугацааны хязгаар хэтрэх үед pull request-ийг амжилтгүй болгох боломжийг дурдсан байна. Мөн prompt-уудыг хувилбарлаж, ажиллах үед ачаалах функц багтжээ.\n\nGovernance давхарга нь LLM болон tool дуудлагыг гүйцэтгэхээс өмнө шалгадаг бөгөөд зардал хэтэрсэн, давтагдаж байгаа агентыг зогсоож болно. EU AI Act болон HIPAA-д зориулсан Compliance Hub-ийн нотолгоо цуглуулах функц ч бий. Агент систем production-д гаргах хөгжүүлэгчдэд сонирхолтой сан юм.",
+ "published": "2026-12-29T01:56:02Z",
+ "added": "2026-12-29T03:01:02Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}

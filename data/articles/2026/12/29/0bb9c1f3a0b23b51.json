@@ -1,0 +1,17 @@
+{
+ "id": "0bb9c1f3a0b23b51",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/jantt",
+ "image": "https://opengraph.githubassets.com/1/ahmadhassan-bted/jantt",
+ "title": "Gantt charts from declarative JSON, with AI editing and six synced views",
+ "summary_en": "You've probably been here: someone asks for a project timeline, and you end up fighting a spreadsheet, dragging bars around in a tool that costs more than your laptop, or hand-editing an XML file that looks like it was designed in 1998. Jantt takes a different approach—it treats your Gantt chart as ... GitHub Repository: https://github.com/ahmadhassan-bted/jantt",
+ "title_mn": "jantt: JSON-оор тодорхойлсон Gantt диаграм, AI туслахтай, зургаан синк харагдац",
+ "summary_mn": "Jantt бол TypeScript-ээр бичигдсэн нээлттэй эхийн Gantt диаграмын хөдөлгүүр юм. Төслийн хуваарийг JSON-оор тодорхойлж, зургаан синк харагдац болон AI туслахаар засварлах боломжтой. Core багц нь npm дээр @jantt/core нэрээр нийтлэгдсэн бөгөөд хамаарал цөөн.",
+ "body_mn": "Төслийн хуваарь гаргахад ихэвчлэн таблиц эсвэл төлбөртэй хэрэгсэл ашигладаг. Jantt нь Gantt диаграмыг declarative JSON хэлбэрээр тодорхойлж, түүнийг интерактив цагийн хуулга болгон харуулдаг нээлттэй эхийн хөдөлгүүр юм. Төслийн гол өгөгдөл нь энгийн JSON файл тул хувилбарын удирдлагад оруулах, харьцуулах, программаар үүсгэх боломжтой.\n\nСанд зургаан синк харагдац, JSON засварлагч, чирэх-унагах замаар JSON-г автоматаар шинэчлэх функц бий. Хамаарлын сумыг 90 градусын өнцгөөр чиглүүлдэг бөгөөд README-д 100,000 даалгаврыг Canvas дээр гаргах боломжтой гэж тодорхойлсон байна. Ажлын календарьт суурилсан критикал зам шинжилгээ ч орсон.\n\nCore багцын хамаарал цөөн бөгөөд тэр нь fflate компресс сан юм. MIT лицензтэй, вэб апп, Android APK болон PWA хэлбэрээр ашиглах боломжтой. Локал ажиллуулахад Node.js ^20.19 эсвэл >=22.12 шаардлагатай. Хөгжүүлэгчид @jantt/core сангийн API тайлбарыг npm болон README-с үзэж болно.",
+ "published": "2026-12-29T01:54:57Z",
+ "added": "2026-12-29T03:01:02Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}
