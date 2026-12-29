@@ -118,5 +118,45 @@
    "ai": "claude:claude-haiku-5-5",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "23581d7e906c4e13",
+   "subtopic": "qwen",
+   "source": "Hacker News",
+   "source_label": "Hacker News",
+   "url": "https://github.com/simeronAI/marlin",
+   "image": "https://opengraph.githubassets.com/21197fbc557d058fb88cc64f97fd01b1f3f8f1f34d38eff2100cbca8ae26810c/simeronAI/marlin",
+   "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+   "summary_en": "Article URL: https://github.com/simeronAI/marlin Comments URL: https://news.ycombinator.com/item?id=51105330 Points: 133 # Comments: 42",
+   "title_mn": "Marlin-4B: Хөнгөн жинтэй, өндөр хурдтай шинэ нээлттэй загвар гарлаа",
+   "summary_mn": "2.6 GB хэмжээтэй Marlin-4B загвар нь олон төрлийн тест дээр өндөр үзүүлэлт үзүүлж, хөгжүүлэгчдэд хүртээмжтэй боллоо.",
+   "body_mn": "Konstantinos Sarantinos болон Gregory Sarantinos нар Marlin хэмээх шинэ үеийн давталттай хэлний загварын гэр бүл болон PyTorch сангийн шинэ хувилбарыг танилцууллаа. Marlin-4B загвар нь ердөө 2.6 GB хэмжээтэй хэдий ч олон улсын GPQA Diamond, MATH-500, HumanEval зэрэг тестүүдэд өндөр амжилт үзүүлж чаджээ.\n\nЭнэхүү загвар нь NVIDIA-ийн өөрийн нэр дээрх өгөгдлөөр сургагдсан бөгөөд llama.cpp болон Ollama хэрэгслүүдээр дамжуулан хялбархан ажиллуулах боломжтой. Мөн хөгжүүлэгчид Hugging Face Space болон Google Colab дээр шууд туршиж үзэх боломжтой юм.\n\nApache-2.0 лицензээр нээлттэй гарсан энэхүү загвар нь хөгжүүлэгчдэд локал орчинд өндөр хурдтайгаар AI загвар ажиллуулах шинэ боломжийг олгож байна.",
+   "published": "2026-12-29T15:45:09Z",
+   "added": "2026-12-29T17:30:53Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 5
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "5b7fb33f99ed0337",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "The New Stack",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBjLWZqeV9iZmtXS0lnT2w5d2RkMXVzYUY2bVU0M2QxejVjSVRUbXNLNGE4ZFBvOFA2ckxlRm5YWWxHVVhZZkIwNkNJZ3cxVWFLT3dsT2twbw?oc=5",
+   "image": "",
+   "title": "Claude Opus 5.6 vs. Fable 5.2: Anthropic says Opus is the better coder now, so we tested it",
+   "summary_en": "",
+   "title_mn": "Claude Opus 5.6 болон Fable 5.2: Аль загвар нь илүү сайн код бичиж байна вэ?",
+   "summary_mn": "Anthropic компанийн шинээр гаргасан Claude Opus 5.6 загварын код бичих чадварыг Fable 5.2-тай харьцуулж туршиж үзжээ.",
+   "body_mn": "Anthropic компани өөрийн шинэ флагман загвар болох Claude Opus 5.6-г гаргаснаар код бичих чадвараараа зах зээлд тэргүүлэгч байр суурь эзэлж эхэлсэн билээ. Шинэ загвар нь программ хангамж хөгжүүлэх болон алдаа олох чадвараараа өмнөх хувилбаруудаасаа эрс сайжирсан байна.\n\nThe New Stack сайтаас уг загварын код бичих чадварыг Fable 5.2 загвартай харьцуулан бодит туршилт хийж үзжээ. Туршилтаар шинэ загвар нь програм хангамж хөгжүүлэгчдийн өдөр тутмын ажилд хэрхэн тусалж, нарийн төвөгтэй логик алдааг хэрхэн олж засварлаж байгааг харуулсан байна.\n\nХөгжүүлэгчдийн хувьд AI туслахын код бичих чадвар сайжирснаар бүтээмж өсөх боловч үүнийг дагаад үнэ болон өгөгдөл хадгалах бодлогын өөрчлөлтүүдийг анхаарах шаардлагатай болж байна.",
+   "published": "2026-12-29T16:32:08Z",
+   "added": "2026-12-29T17:30:53Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
  }
 ]

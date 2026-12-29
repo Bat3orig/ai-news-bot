@@ -1,0 +1,17 @@
+{
+ "id": "23581d7e906c4e13",
+ "subtopic": "qwen",
+ "source": "Hacker News",
+ "source_label": "Hacker News",
+ "url": "https://github.com/simeronAI/marlin",
+ "image": "https://opengraph.githubassets.com/21197fbc557d058fb88cc64f97fd01b1f3f8f1f34d38eff2100cbca8ae26810c/simeronAI/marlin",
+ "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+ "summary_en": "Article URL: https://github.com/simeronAI/marlin Comments URL: https://news.ycombinator.com/item?id=51105330 Points: 133 # Comments: 42",
+ "title_mn": "Marlin-4B: Хөнгөн жинтэй, өндөр хурдтай шинэ нээлттэй загвар гарлаа",
+ "summary_mn": "2.6 GB хэмжээтэй Marlin-4B загвар нь олон төрлийн тест дээр өндөр үзүүлэлт үзүүлж, хөгжүүлэгчдэд хүртээмжтэй боллоо.",
+ "body_mn": "Konstantinos Sarantinos болон Gregory Sarantinos нар Marlin хэмээх шинэ үеийн давталттай хэлний загварын гэр бүл болон PyTorch сангийн шинэ хувилбарыг танилцууллаа. Marlin-4B загвар нь ердөө 2.6 GB хэмжээтэй хэдий ч олон улсын GPQA Diamond, MATH-500, HumanEval зэрэг тестүүдэд өндөр амжилт үзүүлж чаджээ.\n\nЭнэхүү загвар нь NVIDIA-ийн өөрийн нэр дээрх өгөгдлөөр сургагдсан бөгөөд llama.cpp болон Ollama хэрэгслүүдээр дамжуулан хялбархан ажиллуулах боломжтой. Мөн хөгжүүлэгчид Hugging Face Space болон Google Colab дээр шууд туршиж үзэх боломжтой юм.\n\nApache-2.0 лицензээр нээлттэй гарсан энэхүү загвар нь хөгжүүлэгчдэд локал орчинд өндөр хурдтайгаар AI загвар ажиллуулах шинэ боломжийг олгож байна.",
+ "published": "2026-12-29T15:45:09Z",
+ "added": "2026-12-29T17:30:53Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}
