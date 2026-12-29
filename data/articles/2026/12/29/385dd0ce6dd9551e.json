@@ -1,0 +1,17 @@
+{
+ "id": "385dd0ce6dd9551e",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/voidzero-perf-playbook/",
+ "image": "https://images.flaviocopes.com/voidzero-perf-playbook/og.jpg?v=7f46142c",
+ "title": "VoidZero's 44 prompts and how we give tips to coding agents now",
+ "summary_en": "VoidZero published 44 prompts to upgrade JavaScript tooling with a coding agent. A look at how the prompts are built, what they guard against, and why dev tips now target agents.",
+ "title_mn": "VoidZero-ийн JavaScript хэрэгслүүдийг сайжруулах 44 prompt-ын цуглуулга",
+ "summary_mn": "VoidZero компани JavaScript болон Vite экосистемийн хэрэгслүүдийг AI кодинг агентаар дамжуулан шинэчлэх, хурдасгах 44 prompt-ын цуглуулгыг нээлттэй болголоо.",
+ "body_mn": "Сүүлийн жилүүдэд хөгжүүлэгчид шилжилт хийх зааварчилгааг өөрөө уншиж гараараа тохируулахын оронд AI агентад даалгах хандлага түгээмэл болж байна. VoidZero компаниас perf.voidzero.dev сайт дээр JavaScript болон Vite экосистемийн хэрэгслүүдийг оновчлох, хурдасгах 44 ширхэг prompt-ын цуглуулгыг олон нийತэд хүргэлээ.\n\nЭнэхүү цуглуулга нь хөгжүүлэгчдэд вэб хуудсаар дамжуулан хүссэн prompt-оо шүүж харах боломжийг олгохоос гадна AI агентуудад зориулж бүх prompt-ыг нэгтгэсэн index.md болон llms.txt хэлбэрээр бэлтгэжээ. Rolldown, Vite, Vitest, Oxc зэрэг VoidZero-ийн хэрэгслүүдийг хамарсан 6 төрлийн ангилалтай бөгөөд аюулгүй, орон нутгийн түвшинд өөрчлөлт хийхэд зориулагдсан байна.\n\nТа эдгээр prompt-оос өөрийн төсөлд хэрэгтэйг нь сонгон аваад AI кодинг агентдаа хуулж өгөн шалгуулах боломжтой. Тухайлбал Prettier-ийг илүү хурдан хэрэгслээр солих, CI дээр зөвхөн холбогдох тестүүдийг ажиллуулах зэрэг ажлыг агент автоматаар гүйцэтгэж, үр дүнг нь танд тайлагнах юм.",
+ "published": "2026-12-29T14:00:00Z",
+ "added": "2026-12-29T14:31:01Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}

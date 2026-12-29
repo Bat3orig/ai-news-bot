@@ -18,5 +18,45 @@
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "7d8ff6e861287e4f",
+   "subtopic": "vibe-coding",
+   "source": "Flavio Copes",
+   "source_label": "Flavio Copes",
+   "url": "https://flaviocopes.com/gemini-docs-mcp-skills/",
+   "image": "https://images.flaviocopes.com/gemini-docs-mcp-skills/og.jpg?v=9ac36957",
+   "title": "How to set up Gemini API Docs MCP and Agent Skills",
+   "summary_en": "Connect coding agents to live Gemini API documentation and SDK rules with the Gemini Docs MCP server, official Agent Skills, and Markdown docs.",
+   "title_mn": "Gemini API-д зориулсан Docs MCP серверийг хэрхэн тохируулах вэ",
+   "summary_mn": "Google компани Gemini API-ийн шинэ SDK болон загваруудыг кодинг агенттай зөв ашиглахад зориулж албан ёсны Docs MCP сервер, Agent Skills болон Markdown төгсгөлийн цэгүүдийг гаргалаа.",
+   "body_mn": "Хэрэв та кодинг агентад шинэ төсөл дээр Gemini API холбохыг даалгавал хуучин SDK эсвэл аль хэдийн deprecate болсон загварууд руу хандах алдаа гаргадаг. Учир нь хуучин өгөгдлөөр сургагдсан загварууд client.interactions.create аргуудыг ашиглахын оронд хуучин generateContent руу ханддаг байна. Үүнийг шийдвэрлэхийн тулд Google албан ёсоор гурван зүйлийг гаргажээ.\n\nҮүнд https://gemini-api-docs-mcp.dev хаягтай байршуулсан Gemini API Docs MCP сервер, google-gemini/gemini-skills репозитор болон хөгжүүлэгчдэд зориулсан Markdown баримт бичгүүд багтаж байна. Туршилтаар энэхүү аргыг хэрэглэснээр агент илүү цөөн токен зарцуулж, зөв код бичих магадлал нь 96.3% хүртэл өссөн байна.\n\nУг MCP серверийг суулгахын тулд Claude Code дээр claude mcp add, Codex дээр codex mcp add командуудыг ашигланшууд холбох боломжтой. Мөн VS Code дээр ажиллаж байгаа бол төслийн үндсэн хавтас доторх .vscode/mcp.json файлд тохиргоог нэмж өгөх хэрэгтэй. Ингэснээр таны ашиглаж буй AI агент баримт бичгийг бодит цаг хугацаанд шалгаж, хамгийн сүүлийн үеийн API шаардлагаар код бичих болно.",
+   "published": "2026-12-29T14:00:00Z",
+   "added": "2026-12-29T14:31:01Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 5
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "385dd0ce6dd9551e",
+   "subtopic": "vibe-coding",
+   "source": "Flavio Copes",
+   "source_label": "Flavio Copes",
+   "url": "https://flaviocopes.com/voidzero-perf-playbook/",
+   "image": "https://images.flaviocopes.com/voidzero-perf-playbook/og.jpg?v=7f46142c",
+   "title": "VoidZero's 44 prompts and how we give tips to coding agents now",
+   "summary_en": "VoidZero published 44 prompts to upgrade JavaScript tooling with a coding agent. A look at how the prompts are built, what they guard against, and why dev tips now target agents.",
+   "title_mn": "VoidZero-ийн JavaScript хэрэгслүүдийг сайжруулах 44 prompt-ын цуглуулга",
+   "summary_mn": "VoidZero компани JavaScript болон Vite экосистемийн хэрэгслүүдийг AI кодинг агентаар дамжуулан шинэчлэх, хурдасгах 44 prompt-ын цуглуулгыг нээлттэй болголоо.",
+   "body_mn": "Сүүлийн жилүүдэд хөгжүүлэгчид шилжилт хийх зааварчилгааг өөрөө уншиж гараараа тохируулахын оронд AI агентад даалгах хандлага түгээмэл болж байна. VoidZero компаниас perf.voidzero.dev сайт дээр JavaScript болон Vite экосистемийн хэрэгслүүдийг оновчлох, хурдасгах 44 ширхэг prompt-ын цуглуулгыг олон нийತэд хүргэлээ.\n\nЭнэхүү цуглуулга нь хөгжүүлэгчдэд вэб хуудсаар дамжуулан хүссэн prompt-оо шүүж харах боломжийг олгохоос гадна AI агентуудад зориулж бүх prompt-ыг нэгтгэсэн index.md болон llms.txt хэлбэрээр бэлтгэжээ. Rolldown, Vite, Vitest, Oxc зэрэг VoidZero-ийн хэрэгслүүдийг хамарсан 6 төрлийн ангилалтай бөгөөд аюулгүй, орон нутгийн түвшинд өөрчлөлт хийхэд зориулагдсан байна.\n\nТа эдгээр prompt-оос өөрийн төсөлд хэрэгтэйг нь сонгон аваад AI кодинг агентдаа хуулж өгөн шалгуулах боломжтой. Тухайлбал Prettier-ийг илүү хурдан хэрэгслээр солих, CI дээр зөвхөн холбогдох тестүүдийг ажиллуулах зэрэг ажлыг агент автоматаар гүйцэтгэж, үр дүнг нь танд тайлагнах юм.",
+   "published": "2026-12-29T14:00:00Z",
+   "added": "2026-12-29T14:31:01Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 5
+  }
  }
 ]

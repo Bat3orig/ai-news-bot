@@ -1,0 +1,17 @@
+{
+ "id": "7d8ff6e861287e4f",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/gemini-docs-mcp-skills/",
+ "image": "https://images.flaviocopes.com/gemini-docs-mcp-skills/og.jpg?v=9ac36957",
+ "title": "How to set up Gemini API Docs MCP and Agent Skills",
+ "summary_en": "Connect coding agents to live Gemini API documentation and SDK rules with the Gemini Docs MCP server, official Agent Skills, and Markdown docs.",
+ "title_mn": "Gemini API-д зориулсан Docs MCP серверийг хэрхэн тохируулах вэ",
+ "summary_mn": "Google компани Gemini API-ийн шинэ SDK болон загваруудыг кодинг агенттай зөв ашиглахад зориулж албан ёсны Docs MCP сервер, Agent Skills болон Markdown төгсгөлийн цэгүүдийг гаргалаа.",
+ "body_mn": "Хэрэв та кодинг агентад шинэ төсөл дээр Gemini API холбохыг даалгавал хуучин SDK эсвэл аль хэдийн deprecate болсон загварууд руу хандах алдаа гаргадаг. Учир нь хуучин өгөгдлөөр сургагдсан загварууд client.interactions.create аргуудыг ашиглахын оронд хуучин generateContent руу ханддаг байна. Үүнийг шийдвэрлэхийн тулд Google албан ёсоор гурван зүйлийг гаргажээ.\n\nҮүнд https://gemini-api-docs-mcp.dev хаягтай байршуулсан Gemini API Docs MCP сервер, google-gemini/gemini-skills репозитор болон хөгжүүлэгчдэд зориулсан Markdown баримт бичгүүд багтаж байна. Туршилтаар энэхүү аргыг хэрэглэснээр агент илүү цөөн токен зарцуулж, зөв код бичих магадлал нь 96.3% хүртэл өссөн байна.\n\nУг MCP серверийг суулгахын тулд Claude Code дээр claude mcp add, Codex дээр codex mcp add командуудыг ашигланшууд холбох боломжтой. Мөн VS Code дээр ажиллаж байгаа бол төслийн үндсэн хавтас доторх .vscode/mcp.json файлд тохиргоог нэмж өгөх хэрэгтэй. Ингэснээр таны ашиглаж буй AI агент баримт бичгийг бодит цаг хугацаанд шалгаж, хамгийн сүүлийн үеийн API шаардлагаар код бичих болно.",
+ "published": "2026-12-29T14:00:00Z",
+ "added": "2026-12-29T14:31:01Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}
