@@ -1,0 +1,17 @@
+{
+ "id": "f2f71b6555ae4977",
+ "subtopic": "ai-devtools",
+ "source": "openai/openai-python",
+ "source_label": "openai/openai-python",
+ "url": "https://github.com/openai/openai-python/releases/tag/v3.77.0",
+ "image": "https://opengraph.githubassets.com/d8a7bb82cfae491368e2d0f5129e0db1960127d03b345465be303a8ed7e4f736/openai/openai-python/releases/tag/v3.77.0",
+ "title": "openai-python v3.77.0",
+ "summary_en": "3.77.0 (2026-12-29) Compatibility notes Video inputs. In stable and beta Responses requests, omit prompt_cache_breakpoint when you do not need it. The field remains optional, but type checkers now reject an explicit None . Model pagination. On a Models page, next_page_info() still returns None for compatibility. Use next_page_info(include_cursor=True) to inspect the next request or has_next_page() to check for more results. Both clients support these methods. Features Models. List models with cursor pagination and automatic iteration. Use after , limit , and order to control the results. (…",
+ "title_mn": "OpenAI Python SDK v3.77.0 гарлаа: gpt-6.2-cyber дэмжлэг болон агент алдааны удирдлага",
+ "summary_mn": "openai-python v3.77.0 хувилбарт gpt-6.2-cyber төрлийн дэмжлэг, курсор хуудаслалт, агентын шинэ алдаа зохицуулалтууд болон байгууллагын тохиргооны API нэмэгдэв.",
+ "body_mn": "OpenAI албан ёсны Python сангаа v3.77.0 хувилбар болгон шинэчиллээ. Энэхүү хувилбарт AllModels болон ResponsesModel төрлүүдэд шинээр gpt-6.2-cyber загварыг албан ёсоор оруулж өгсөн байна. Мөн загваруудын жагсаалтыг курсор pagination болон автомат давталтаар (after, limit, order ашиглан) удирдах боломжтой болжээ.\n\nАгентын системүүдэд чиглэсэн хэд хэдэн томоохон өөрчлөлт орсон байна. Агент сесс дээр хэрэглэгч, хөгжүүлэгч, туслахын мессежүүдээс гадна өмнөх функцийн дуудлагуудын гаралтыг эхлүүлэх үед дамжуулах боломжтой болсон бөгөөд api_key_spend_limit_exceeded, audio_input_unavailable зэрэг алдаануудыг зохицуулах тусгай шийдлүүд нэмэгдсэн байна. Түүнчлэн agent.session.async_action_requested шинэ webhook эвент нэвтэрчээ.\n\nБусад өөрчлөлтүүдээс дурдвал байгууллагын профайл болон түвшний тохиргоог synchronous болон asynchronous клиентээр удирдах боломжтой болсон ба видео оролтын prompt_cache_breakpoint талбарт explicit None утга оноох үед type checker алдаа заадаг болж өөрчлөгдсөн байна.",
+ "published": "2026-12-30T20:52:45Z",
+ "added": "2026-12-30T21:01:17Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}
