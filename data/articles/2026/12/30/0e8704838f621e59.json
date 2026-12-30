@@ -1,0 +1,17 @@
+{
+ "id": "0e8704838f621e59",
+ "subtopic": "gh-python",
+ "source": "GitHub Trending Python",
+ "source_label": "GitHub Trending Python",
+ "url": "https://github.com/google/langextract",
+ "image": "https://opengraph.githubassets.com/3023069222406ef31cce18ff8a8ae5389336ffc5ff7d24c0b3f4a3686e55c4dc/google/langextract",
+ "title": "google/langextract",
+ "summary_en": "A Python library for extracting structured information from unstructured text using LLMs with precise source grounding and interactive visualization. https://pypi.org/project/langextract/ LangExtract Table of Contents Introduction Why LangExtract? Quick Start Installation API Key Setup for Cloud Models Adding Custom Model Providers Using OpenAI Models Using Local LLMs with Ollama More Examples Romeo and Juliet Full Text Extraction Medication Extraction Radiology Report Structuring: RadExtract Community Providers Contributing Testing How to Cite Disclaimer Introduction LangExtract is a Python…",
+ "title_mn": "langextract: LLM-ээр бүтэцгүй текстээс бүтэцтэй мэдээлэл гаргадаг Python сан",
+ "summary_mn": "LangExtract нь Google-ийн Python сан бөгөөд LLM ашиглан эмнэлгийн тэмдэглэл, тайлан зэрэг текстээс заасан талбаруудыг гаргана. Гаргасан өгөгдөл эх текстэд grounded байдаг. gemini-3.5-flash загварыг санал болгодог.",
+ "body_mn": "LangExtract бол өгүүлбэрийн дагуу LLM-ээр бүтэцгүй баримтаас мэдээлэл гаргадаг Python сан юм. Жишээ: эмнэлгийн тэмдэглэл эсвэл тайлангаас гол мэдээлэл авч, эх текстэд хамааруулж байрлуулна. Хөгжүүлэгч промптоо бичиж, нэг жишээ өгөхөд хангалттай.\n\nLLM нь жишээний текстийг буруугаар гаргах эрсдэлтэй тул grounding шалгалт хийгддэг. Эх текстээс олдоогүй гаргалтын char_interval нь None болно. Үүнийг шүүж, зөвхөн баталгаатай үр дүнг авах боломжтой. Гаралтыг .jsonl файлд хадгалаад, HTML визуалчлал үүсгэж болно.\n\nREADME-д Gemini 3.5 Flash-ыг анхдагч загвараар санал болгож, өндөр ачаалалтай үед төлбөртэй түвшин хэрэгтэйг тэмдэглэсэн. Том текстүүдийг URL-аас боловсруулах, параллель ажиллуулах боломжтой. Gemini загваруудын ашиглалтын хугацаа дуусах огнооны талаар баримт бичгийг шалгах хэрэгтэй.",
+ "published": "2026-12-30T08:01:00Z",
+ "added": "2026-12-30T08:01:00Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}

@@ -1,0 +1,17 @@
+{
+ "id": "63f784d06acc8e23",
+ "subtopic": "gh-js",
+ "source": "GitHub Trending TypeScript",
+ "source_label": "GitHub Trending TypeScript",
+ "url": "https://github.com/shinyobjectz/raea",
+ "image": "https://repository-images.githubusercontent.com/1424671157/9e9abd4d-fcdd-4c35-993e-6e4eef1881d2",
+ "title": "shinyobjectz/raea",
+ "summary_en": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows. https://renderanything.ai Install · Website · Guide · Benchmark · Releases Render Anything makes videos, ads, motion graphics and games on your own computer. Your AI agent does the editing, and you say what to change. The engine and its command are called raea . The picture above is a film it drew: 180 frames in 0.8 seconds, from one file of code . Get it Mac (Apple silicon) and Linux (x86_64): curl -fsSL…",
+ "title_mn": "raea: AI агентаар видео, сурталчилгаа, 3D болон тоглоом үүсгэдэг рендер движок",
+ "summary_mn": "raea бол видео, сурталчилгаа, motion graphics болон тоглоом компьютер дээрээ үүсгэх нээлттэй хэрэгсэл юм. Claude Code, Codex зэрэг агентууд командаар ажиллаж, Solid болон Three.js-ээр бичсэн сценийг рендерлэнэ. 0.3 хувилбар нь жижиг, хурдан болсон.",
+ "body_mn": "raea нь видео, сурталчилгаа, motion graphics, 3D болон тоглоомыг өөрийн компьютер дээр гаргах зориулалттай движок болон түүний команд юм. Хэрэглэгч AI агентдаа юу засахыг хэлэхэд агент тухайн ур чадварыг дагалдах skill-ээс сурч, команд ажиллуулна. Бүх материал нь текст, видео, 3D, дуу нэг сценд багтаж, Solid болон Three.js-ээр бичигдэнэ.\n\nГрафикийн чипээр зурдаг бөгөөд Mac дээр ray tracing техник ашиглана. Бусад төхөөрөмж WebGPU-ээр ажиллана. Хувилбар 0.3-т Mac-ийн татлага 328 MB-аас 55 MB болж, 10 секундын сурталчилгааг үүсгэх хугацаа 5.3 секундээс 2.1 секунд болсон гэж зохиогчид мэдээлсэн.\n\nLinux дээр системийн FFmpeg ашиглана, Bun хэрэгтэй. 0.3 нь 0.2-оос бичигдэж дахин эхэлсэн тул 0.2-ийн React төслүүдийг ажиллуулахгүй. Үүний оронд 0.2 нь desktop апп зэрэг зарим онцлогтой хэвээр байна. Лиценз нь FSL-1.1-ALv2 бөгөөд хоёр жилийн дараа Apache 2.0 болдог. Программист, контент үүсгэгчдэд агент дээр суурилсан видео автоматжуулалт хийх боломж өгнө.",
+ "published": "2026-12-30T08:01:00Z",
+ "added": "2026-12-30T08:01:00Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}

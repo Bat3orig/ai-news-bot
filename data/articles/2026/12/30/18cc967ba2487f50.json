@@ -1,0 +1,17 @@
+{
+ "id": "18cc967ba2487f50",
+ "subtopic": "gh-python",
+ "source": "GitHub Trending Python",
+ "source_label": "GitHub Trending Python",
+ "url": "https://github.com/MatthewPDingle/GTOpen",
+ "image": "https://opengraph.githubassets.com/8ab2eb43585c8b5993a25cc21874d65f3d59c4d1766e66cfdd0a3d1ef8ce7a39/MatthewPDingle/GTOpen",
+ "title": "MatthewPDingle/GTOpen",
+ "summary_en": "GTOpen — open-source GTO poker solver: heads-up postflop CFR (CPU/CUDA), multiway Preflop Lab with limps & any sizings, player profiling & max-exploitation. Rust + zero-install web UI. https://gtopen.org GTOpen gtopen.org : a tour with pictures and a solved flop to try in your browser. An open-source GTO solver for no-limit hold'em that runs on your own machine. It solves heads-up postflop trees exactly, with node locking, aggregate flop reports, turn and river reports and a view that shows why each hand bets. It solves preflop for 2 to 9 players with rake, antes, straddles and ICM, and it…",
+ "title_mn": "GTOpen: Локал машин дээр ажиллах нээлттэй эхтэй GTO покер солвер",
+ "summary_mn": "GTOpen бол no-limit hold'em-ийн нээлттэй эхтэй GTO солвер юм. Postflop модыг үнэн зөв шийдэж, preflop-ийг 2-9 тоглогчтойгоор тооцно. NVIDIA, AMD GPU эсвэл CPU дээр ажилладаг бөгөөд Rust-аар бичигдсэн.",
+ "body_mn": "GTOpen нь no-limit hold'em покерын GTO стратегийг өөрийн компьютер дээр тооцдог нээлттэй эхтэй солвер юм. Heads-up postflop модыг яг шийдэж, node locking, flop, turn, river тайлан гаргана. Preflop-ийг 2-9 тоглогчтойгоор rake, ante, straddle, ICM-тэй тооцно. Онлайн гарын түүхээс хэрэглэгчийн загвар бий болгож, exploitative тал дээр ажиллана.\n\nApp нь браузерт локал серверээр ажиллаж, NVIDIA (CUDA), AMD (HIP) GPU эсвэл CPU дээр ажиллана. README-д RTX 3090 дээр 1.35 сая node-той flop модыг 0.3% pot нарийвчлалтайгаар 7-11 секундэд шийддэг гэжээ. Үүнийг өөрөө гүйцэтгэх тохиолдолд Rust 1.98 болон Git шаардлагатай.\n\nХөгжүүлэгчдэд энэ нь шууд веб эсвэл API хэрэгсэл биш ч Rust-ийн том төслийн жишээ болно. Windows, Mac-ийн татлага өгсөн. Харин Linux дээр өөрөө build хийх шаардлагатай. Покер судлаачид болон Rust сонирхогчдод тохиромжтой.",
+ "published": "2026-12-30T08:01:00Z",
+ "added": "2026-12-30T08:01:00Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 3
+}
