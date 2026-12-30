@@ -138,5 +138,65 @@
    "ai": "claude:claude-haiku-5-5",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "545cf4382ac8547d",
+   "subtopic": "ai-devtools",
+   "source": "Hacker News",
+   "source_label": "Hacker News",
+   "url": "https://www.jonathanlhuang.com/llms/",
+   "image": "",
+   "title": "How LLMs work, an intuitive and visual guide",
+   "summary_en": "Article URL: https://www.jonathanlhuang.com/llms/ Comments URL: https://news.ycombinator.com/item?id=51120884 Points: 204 # Comments: 27",
+   "title_mn": "LLM хэрхэн ажилладаг тухай ойлгомжтой бөгөөд дүрсэлсэн гарын авлага",
+   "summary_mn": "Энэхүү нийтлэлд хэлний загварууд (LLM) бичвэрийг хэрхэн дараагийн үгээр нь таамаглаж сурдаг тухай болон bigram загвараас эхлээд трансформер архитектур хүртэлх зарчмыг энгийнээр тайлбарлажээ.",
+   "body_mn": "Бидний ашигладаг хиймэл оюун ухааны загварууд өгөгдсөн үгэнд тохирох дараагийн үгийг таамаглах замаар ажилладаг. Үүнийг ойлгох хамгийн энгийн жишээ бол биграм хэлний загвар юм. Энэ нь тухайн үгийн араас ямар үг орох магадлалыг хүснэгтэлж, түүнийгээ ашиглан дараагийн токенийг сонгодог байна.\n\nГэвч зөвхөн нэг үг буюу токенийг харах нь хангалтгүй байдаг тул загварууд илүү олон үгийн түүх буюу контекстийг ашигладаг. Гэхдээ өнгөрсөн үгсийн тоог нэмэгдүүлэх тусам магадлалын хүснэгтийн хэмжээ асар ихээр өсч, өмнө нь таарч байгаагүй өгөгдөл дээр гацах сул талтай.\n\nОрчин үеийн трансформерт суурилсан LLM загварууд нь энэхүү асуудлыг шийдэж, бүх үгсийн санд тархсан магадлалын тархалтыг үүсгэдэг. Энэ нь хөгжүүлэгчдэд хиймэл оюун ухааны суурь зарчим, загварын дотоод ажиллагааг илүү гүнзгий ойлгоход тусалдаг ач холбогдолтой юм.",
+   "published": "2026-12-30T16:38:29Z",
+   "added": "2026-12-30T18:30:59Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "2a81737dba8c4f73",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "Online Tech Tips",
+   "url": "https://www.online-tech-tips.com/anthropic-removes-claude-device-fingerprinting-test/",
+   "image": "https://www.online-tech-tips.com/wp-content/uploads/2026/12/anthropic-removes-claude-device-fingerprinting-test-featured.webp",
+   "title": "Anthropic ends Claude device test and starts deleting its data",
+   "summary_en": "Anthropic ends a Claude device test and starts deleting collected data. See affected accounts, legal exceptions, and desktop updates that remove the code.",
+   "title_mn": "Anthropic Claude Desktop апп дахь төхөөрөмж шалгах кодыг устгаж эхэллээ",
+   "summary_mn": "Anthropic компани Claude Desktop апп дотор байршуулсан маргаан дагуулсан төхөөрөмжийн мэдээлэл шалгах кодыг шинэчлэлтээрээ албан ёсоор хасаж, цуглуулсан мэдээллээ устгаж байгаагаа мэдэгдлээ.",
+   "body_mn": "Anthropic саяхан гаргасан Claude Desktop-ийн шинэчлэлтээрээ (Windows болон macOS дээр 20.3155.2 хувилбар) хэрэглэгчдийн дунд эсэргүүцэл үүсгэсэн төхөөрөмжийн мэдээлэл цуглуулах кодыг бүрмөсөн авч хаяжээ. Энэхүү нууц шалгагч код нь зохиомол дансны өсөлт болон зөвшөөрөлгүй борлуулагчдын эсрэг чиглэсэн хууран мэхлэлтээс урьдчилан сэргийлэх зорилготой байсан ч хэрэглэгчдийн хувийн нууцад халдсан гэсэн шүүмжлэлд өртсөн юм.\n\nКомпанийн зүгээс уг шалгалт нь чат, баримт бичиг, бичсэн текстийг огт ушаагүй бөгөөд цугларсан өгөгдлийг хууль эрх зүйн шаардлагатай зарим тохиолрлоос бусад үед бүрмөсөн устгаж байгаагаа мэдэгджээ. Энэхүү туршилт нь Free, Pro, Max болон Ultra хэрэглэгчдийн 10 хүрэхгүй хувийн төхөөрөмжид нөлөөлсөн ба API болон Claude Code хэрэглэгчдийг хамруулаагүй байна.\n\nХөгжүүлэгчид болон хэрэглэгчид Claude Desktop болон гар утасны апп-уудаа албан ёсны сувгаар аль болох хурдан шинэчлэх шаардлагатай бөгөөд энэ нь апп-ын ил тод байдал болон хэрэглэгчийн итгэлцлийг сэргээхэд чухал алхам болж байна.",
+   "published": "2026-12-30T17:57:17Z",
+   "added": "2026-12-30T18:30:59Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "902b5e2f0aee101c",
+   "subtopic": "qwen",
+   "source": "Qwen (Google News)",
+   "source_label": "remio",
+   "url": "https://www.remio.ai/articles/qwen-audio-4-tts-tops-english-speech-rankings",
+   "image": "https://static.wixstatic.com/media/8fc0e9_5db70af7dbc24609b8935d0ed60f2132~mv2.png/v1/fit/w_2500,h_1330,al_c/8fc0e9_5db70af7dbc24609b8935d0ed60f2132~mv2.png",
+   "title": "Qwen-Audio-4-TTS Tops English Speech Rankings With Different Qualifications",
+   "summary_en": "Qwen-Audio-4-TTS tops English speech rankings, tying its predecessor in Provider Voice while API access remains limited to Aliyun rather than global deployment",
+   "title_mn": "Alibaba-гийн Qwen-Audio-4-TTS Англи хэлний ярианы үнэлгээнд тэргүүлжээ",
+   "summary_mn": "Alibaba-гийн шинэ Qwen-Audio-4-TTS загвар нь Artificial Analysis ярианы жагсаалтын Provider Voice болон Controlled Voice төрлүүдэд англи хэлний чанараараа тэргүүн байр эзэлжээ.",
+   "body_mn": "Artificial Analysis байгууллагын гаргасан шинэ үнэлгээгээр Alibaba-гийн Qwen-Audio-4-TTS загвар нь англи хэл дээрх текстээс яриа руу хөрвүүлэх (TTS) чадвараараа хоёр гол жагсаалтыг тэргүүлсэн байна. Provider Voice төрөлд уг загвар нь өмнөх хувилбар болох Qwen-Audio-3.1-TTS-Plus-тай ижил түвшинд үнэлэгдсэн бол Controlled Voice төрөлдөө бага зэрэг илүү гарчээ.\n\nГэсэн хэдий ч Хятад хэлний үнэлгээний хувьд Qwen загвар Seed TTS 3.0 болон MOSS загваруудын дараа гуравдугаар байранд оржээ. Мөн уг загварын глобал API хэрэглээ нь одоогоор Aliyun платформоор дамжин хязгаарлагдмал хэвээр байгаа нь хөгжүүлэгчдэд шууд нэвтрэх боломжийг бага зэрэг хүндрүүлж байна.\n\nЭнэхүү амжилт нь дуу хоолой боловсруулах болон ярианы хиймэл оюун бүтээж буй хөгжүүлэгчдэд анхаарах ёстой чухал үзүүлэлт болж байна. Загварын сонголт хийхдээ хөгжүүлэгчид хэрэглэгчдийн сонсох орчин болон хүссэн хоолойн онцлогт тохируулан нарийн үнэлгээ хийх шаардлагатай юм.",
+   "published": "2026-12-30T18:11:54Z",
+   "added": "2026-12-30T18:30:59Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
  }
 ]
