@@ -1,0 +1,17 @@
+{
+ "id": "5c1b78f279de1d55",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/sip-amfi/",
+ "image": "https://images.flaviocopes.com/sip-amfi/og.jpg?v=7f3cfc17",
+ "title": "Should you disable SIP and AMFI on a Mac mini or Mac Studio for AI agents?",
+ "summary_en": "What root, SIP and AMFI each control on an Apple silicon Mac mini or Mac Studio, and why an agent can install software but still can't click a button.",
+ "title_mn": "AI агентуудад зориулж Mac мини дээр SIP болон AMFI-г унтраах хэрэгтэй юу?",
+ "summary_mn": "AI кодинг агентад зориулсан Mac төхөөрөмжийн аюулгүй байдлын тохиргоог хэрхэн хийх, яагаад SIP болон AMFI хамгаалалтыг идэвхтэй байлгах шаардлагатайг тайлбарлав.",
+ "body_mn": "Хиймэл оюуны агентуудад зориулж тусгайлан Mac мини эсвэл Mac Studio худалдаж авч ашиглах үед агентад бүрэн эрх буюу root хандалт өгөхийн тулд macOS-ийн SIP болон AMFI хамгаалалтыг унтраах зөвлөгөө их гардаг. Гэсэн хэдий ч эдгээр хамгаалалтыг унтраах нь агентын зөвшөөрлийн асуудлыг бүрэн шийдэж чадахгүй бөгөөд харин ч бодит багцын алдааг олж илрүүлэхэд саад болдог.\n\nСистемийн үндсэн замуудыг хамгаалдаг SIP (System Integrity Protection)-ийг унтраахын тулд төхөөрөмжийг recovery горимд оруулах шаардлагатай болдог бөгөөд энэ нь алсын зайнаас удирдахад төвөгтэй байдаг. Хэрэв агент ямар нэгэн команд ажиллуулах шаардлагатай бол `/usr/bin` руу хуулахын оронд бинар файлыг `~/.local/bin` хавтсанд байрлуулж, PATH хувьсагчид нэмэх нь зөв арга юм.\n\nТүүнчлэн AMFI (Apple Mobile File Integrity) нь програмын код болон зөвшөөрлийн эрхийг шалгадаг бөгөөд үүнийг сулруулснаар агент татаж авсан бусад гуравдагч талын скриптүүдэд ч аюулгүй байдлын хязгаарлалт үйлчлэхгүй болдог. Тиймээс хөгжүүлэгчид аюулгүй байдлын үндсэн тохиргоог хэвээр үлдээж, агентын үйл ажиллагааг зохих хүрээнд хязгаарлах нь зүйтэй юм.",
+ "published": "2026-12-30T11:00:00Z",
+ "added": "2026-12-30T11:31:05Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
