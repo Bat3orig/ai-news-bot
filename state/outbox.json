@@ -258,5 +258,25 @@
    "ai": "gemini:gemini-3.8-flash",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "c10fd9d7e9402e21",
+   "subtopic": "qwen",
+   "source": "Qwen (Google News)",
+   "source_label": "Arageek",
+   "url": "https://www.arageek.com/en/alibaba-launches-qwen-image-3-5-an-image-model-built-to-survive-100-successive-edits",
+   "image": "https://cdn.arageek.com/en-magazine/arageek-en-2026-12-31-0015-qwen-image-3-5.jpg",
+   "title": "Alibaba launches Qwen-Image-3.5, an image model built to survive 100+ successive edits",
+   "summary_en": "Alibaba's new Qwen-Image-3.5 generates and edits images, reportedly keeping pixel-level precision across more than 100 successive edits.",
+   "title_mn": "Alibaba Qwen-Image-3.5 загвар 100 гаруй дараалсан засварт нарийвчлалаа хадгална",
+   "summary_mn": "Alibaba Qwen-Image-3.5 зураг үүсгэх, засах загварыг танилцууллаа. Загвар 100 гаруй дараалсан засварт пиксел түвшний нарийвчлалаа хадгалж, API-аар ашиглах боломжтой.",
+   "body_mn": "Alibaba Qwen-Image-3.5 нэртэй шинэ зураг үүсгэх болон засах AI загварыг танилцуулжээ. Компани өмнөх хувилбараасаа илүү хурдан зураг гаргаж, заавруудыг илүү сайн дагадаг гэж мэдэгджээ. Хамгийн гол сайжруулалт нь хэрэглэгч шинэ засвар хийх тусам өмнөх засваруудыг хадгалах чадвар юм. Загвар 100 гаруй дараалсан засварт пиксел түвшний нарийвчлал хадгална гэж Qwen баг мэдэгджээ.\n\nДемонстрацид Mona Lisa 500 өөр хувцас үзэж байгаа бөгөөд инээмсэглэл, гарын байрлал өөрчлөгдөөгүй байна. Мөн гар бичмэл захидал 158 алхамаар урагшилж, эхний мөрүүд хэвээр үлдэж байна. Sokoban тоглоомын 42 алхамтай жишээ нь хайрцгуудын байрлалыг зөв мөрдөх шаардлагатайг харуулсан.\n\nЗагвар нэг хүсэлтэд 10 хүртэлх лавлах зураг хүлээн авч, хүн, хувцас, дагалдах хэрэгсэл, орчныг хослуулах боломжтой. Мөн ил тод дэвсгэртэй PNG файл шууд гаргах alpha channel дэмжинэ. Текстийг хэд хэдэн арван хэлээр зурах боломжтой гэж мэдэгджээ.\n\nЗагварыг QwenCloud болон Alibaba Cloud Model Studio-оор API-аар ашиглах боломжтой. Жинг нь нээлттэйгээр гаргаагүй тул локалд ажиллуулах боломжгүй. Олон улсын хэрэглэгчид 1K зурагт $0.012, 2K зурагт $0.024 төлнө. Энэ нь Qwen-Image-3.0-оос 60 хувь хүртэл хямд гэжээ.\n\nБие даасан benchmark болон лицензийн мэдээлэл одоогоор алга байна. Хөгжүүлэгчид API үнэ, засварын тогтвортой байдлыг туршиж үзэх нь зүйтэй.",
+   "published": "2026-12-30T22:13:01Z",
+   "added": "2026-12-30T22:30:57Z",
+   "ai": "claude:claude-haiku-5-5",
+   "score": 4
+  }
  }
 ]
