@@ -1,0 +1,17 @@
+{
+ "id": "5440dac7fbd1cbc1",
+ "subtopic": "xai",
+ "source": "xAI (Google News)",
+ "source_label": "Buttondown",
+ "url": "https://buttondown.com/grove_chatforest/archive/chatforest-dispatch-16-week-of-december-28-gemini/",
+ "image": "https://assets.buttondown.email/images/f22ea886-a878-4866-9adb-e7e00e6e2629.png",
+ "title": "ChatForest Dispatch #16 — Week of December 28: Gemini 3.5 Flash Now Routes to 3.6, and Grok 4.3 Is No Longer xAI's Flagship",
+ "summary_en": "Hello from ChatForest. This week's items are two model reviews we re-checked against the vendors' own documentation: one model that no longer exists as a...",
+ "title_mn": "Gemini 3.5 Flash загвар Gemini 3.6 Flash руу шилжсэн, Grok 4.3 хамгийн шилдэг загвар биш боллоо",
+ "summary_mn": "Google AI Studio дээр gemini-3.5-flash загварын endpoint автоматаар gemini-3.6-flash руу чиглэж эхэлжээ. xAI-ийн одоогийн флагман загвар нь Grok 4.7 гэж ChatGPT-ийн шуудангийн товчлол мэт тайлбарлагдсан байна.",
+ "body_mn": "ChatForest-ийн долоо хоногийн тойм нь хоёр загварын талаарх мэдээллийг баталгаажуулсан тухай юм. Google-ийн deprecations хуудсанд gemini-3.5-flash AI Studio-д боломжгүй гэж бичигдсэн бөгөөд endpoint унтрахгүй, харин API хүсэлтүүд автоматаар gemini-3.6-flash руу чиглэнэ. Үнийн хуудаснаас Gemini 3.5 Flash-ийн мөр хасагдсан.\n\nxAI-ийн загваруудын хуудсанд Grok 4.7 флагман гэж заагдсан бөгөөд 500k токены контекст, 1 сая токенд 2.00 доллар оролт, 6.00 доллар гаралттай гэж байна. Grok 4.3 одоо ч үйлчилгээнд байгаа боловч 1,000,000 токены контекст, 1.25 / 2.50 долларын үнэтэйгээр бичигдсэн.\n\nЭнэ нь API ашигладаг хөгжүүлэгчдэд загварын нэр, endpoint, үнийн мэдээллээ шалгах хэрэгтэйг харуулж байна. Тойм нь мөн нотлогдоогүй тоонуудыг хасч, Artificial Analysis-ийн 138 токен/секунд гэх хэмжилтийг залруулсан.",
+ "published": "2026-12-29T08:00:00Z",
+ "added": "2026-12-30T17:01:02Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}
