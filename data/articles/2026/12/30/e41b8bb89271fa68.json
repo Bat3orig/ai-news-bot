@@ -1,0 +1,17 @@
+{
+ "id": "e41b8bb89271fa68",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/research-visuals/",
+ "image": "https://images.flaviocopes.com/research-visuals/og.jpg?v=c0fe6eb4",
+ "title": "Testing Google's research-visuals agent skill",
+ "summary_en": "I installed Google DeepMind's open-source research-visuals agent skill and tested its three visual paths: 2x HTML/SVG charts, transparent Nano Banana 3 cutaways with HTML labels, and direct maps.",
+ "title_mn": "Google-ийн research-visuals skill-ийг туршиж үзсэн нь",
+ "summary_mn": "Google DeepMind нээлттэй эх хэлбэрээр гаргасан research-visuals agent skill нь AI диаграмм, график үүсгэхэд тодорхой дүрмээр ажилладаг. Flavio Copes үүнийг гурван туршилтаар шалгажээ.",
+ "body_mn": "Google DeepMind-ийн research-visuals нь судалгааны тайланд зориулсан визуал үүсгэх agent skill юм. Энэ нь Apache-2.0 лицензтэй google-gemini/demolab репозиторт байрлана. Skill нь гурван файлтай: 30 мөрийн үндсэн заавар, nano-banana-3 API-ийн тайлбар, 161 мөрийн Python скрипт. Скрипт нь гадны сангүй, стандарт сангаар ажилладаг.\n\nSkill нь бүх визуалыг зураг үүсгэгч загвар руу явуулдаггүй. Харин график, диаграмм зэрэг тоотой зүйлийг HTML/SVG-ээр гаргадаг. Зураг, cutout зэрэгт image загвар ашиглана. GEMINI_API_KEY байхгүй бол HTML/SVG зам автомат fallback болдог.\n\nЗохиогч дэд тенизийн кабелийн сэдвээр туршилт хийж, submarine кабель, LEO болон GEO хиймэл дагуулыг харьцуулах графикийг гурван аргаар гаргасан. Хөгжүүлэгчдэд энэ нь AI агентад загвар, визуал чанарын дүрмээ өгөх жишээ болно. Харин Google-ийн 97.5% гэх санал нэгдэл нь тэдний дотоод үнэлгээ тул бие даан шалгах хэрэгтэй.",
+ "published": "2026-12-30T14:00:00Z",
+ "added": "2026-12-30T14:31:02Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 4
+}
