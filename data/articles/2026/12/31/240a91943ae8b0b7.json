@@ -1,0 +1,17 @@
+{
+ "id": "240a91943ae8b0b7",
+ "subtopic": "qwen",
+ "source": "Qwen (Google News)",
+ "source_label": "MarkTechPost",
+ "url": "https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/",
+ "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-992881-2-scaled.png",
+ "title": "Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models",
+ "summary_en": "Alibaba releases Qwen-Audio-4: full-duplex Live voice at $0.039 per minute, 153-language ASR, and 138-language TTS through hosted APIs.",
+ "title_mn": "Alibaba Qwen-Audio-4 Live, ASR, TTS дуут загваруудыг API-аар гаргалаа",
+ "summary_mn": "Alibaba Qwen-Audio-4 цуврал 3 API дуут загвар гаргасан: Live, ASR, TTS. Live сессийн үнэ секундэд $0.00065, минутад $0.039. Загваруудыг QwenCloud-аас ашиглах боломжтой.",
+ "body_mn": "Alibaba-ийн Qwen баг 2026 оны 12-р сарын 30-нд Qwen-Audio-4 цувралыг гаргасан. Энэ нь бодит цагийн яриа хийдэг Qwen-Audio-4-Live, дуу таних Qwen-Audio-4-ASR, яриа үүсгэдэг Qwen-Audio-4-TTS гэсэн 3 API загвараас бүрдэнэ.\n\nLive загвар нь хоёр давхар бүтэцтэй: урд талын дуут загвар энгийн хүсэлтэд хариулж, хүнд ажлыг ард талын reasoning загварт шилжүүлдэг. Хэрэглэгч ажлыг үргэлжлүүлэн яриагаа хийж, даалгавраа өөрчилж эсвэл цуцлах боломжтой. Хөгжүүлэгч 3 делегацийн горимоос сонгох ёстой. Standby горим бүтээгдэхүүний идэвхгүй үед сессийн үнэлгээг хагасаар бууруулна.\n\nLive-ийн үнэ секундэд $0.00065, минутад $0.039 гэж заасан. Ард талын reasoning загварууд тусад нь тооцогдоно. Хятад дахь дотоод үнэ минутад RMB 0.18-аас эхэлдэг.\n\nAlibaba мэдээлснээр Live 6 FDB метрикийн 5-д нь 1-р байранд орсон. ASR 16 гол хэл дээр дундаж алдааны түвшин өмнөх үеэсээ 42.2%-иар буурсан гэжээ. TTS-ийн DRAMA-Eval үр дүн: хятад дээр 2.16%, англи дээр 3.69% үгийн алдаа.\n\nМөн Alibaba нь post-training-ийн зарим хэсгийг өөрийн Zhenwu 810 чип дээр хийсэн гэжээ. Загваруудын ID: qwen-audio-4-live, qwen-audio-4-asr, qwen-audio-4-tts.\n\nХөгжүүлэгчдэд дуут апп бүтээх API гарлаа. Үнэ, метрикүүдийг бие даасан эх сурвалжаас шалгах хэрэгтэй.\n\nДэлгэрэнгүйг Qwen Live developer guide-аас үзнэ үү.\n\nЭнэ нь дуут интерфейстэй апп хөгжүүлэгчдэд ач холбогдолтой.",
+ "published": "2026-12-31T08:32:43Z",
+ "added": "2026-12-31T09:30:53Z",
+ "ai": "claude:claude-haiku-5-5",
+ "score": 5
+}
