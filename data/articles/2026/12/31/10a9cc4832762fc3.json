@@ -1,0 +1,17 @@
+{
+ "id": "10a9cc4832762fc3",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/commix",
+ "image": "https://opengraph.githubassets.com/1/commixproject/commix",
+ "title": "Command injection tester that keeps going when the target stays silent",
+ "summary_en": "You've found a parameter that looks injectable. You send a payload. Nothing comes back. Is the target sanitizing input, or is it just not echoing output? That silence is the worst part of command injection testing — you can't tell a dead end from a live one. Commix, short for command injection explo... GitHub Repository: https://github.com/commixproject/commix",
+ "title_mn": "Commix: Хариу өгөхгүй байгаа байг шалгах комманд оруулах эмзэгцэл шалгагч",
+ "summary_mn": "Commix нь Python хэл дээр бичигдсэн бөгөөд комманд болон код оруулах эмзэгдлийг илрүүлж ашиглах автомат пентестийн хэрэгсэл юм. Үр дүн харагдахгүй үед out-of-band аргаар гүйцэтгэлийг баталгаажуулж, өгөгдлийг гадагшлуулах чадвартай.",
+ "body_mn": "Commix буюу command injection exploiter нь програмын оролт дээр комманд оруулах болон код оруулах эмзэгдлийг автоматаар илрүүлж, шалгах зориулалттай нээлттэй эх сурвалж бүхий CLI хэрэгсэл юм. Анастасиос Стасинопулосын бүтээсэн энэхүү хэрэгсэл нь Python 3.7 болон түүнээс дээш хувилбар дээр ажилладаг байна.\n\nЭнэхүү хэрэгсэл нь үр дүнд суурилсан, boolean болон хугацаанд суурилсан, файлд суурилсан гэх мэт дөрвөн үндсэн арга техникийг дэмждэг. Хэрэв зорилтот систем ямар нэгэн хариу буцаахгүйгээр чимээгүй байвал out-of-band (--oob) аргаар коммандын гүйцэтгэлийг нотолж, HTTP/S эсвэл DNS сүлжээгээр үр дүнг дамжуулж гаргаж ирдэг.\n\nЗөвхөн комманд гүйцэтгэхээс гадна PHP, Python, Ruby, JavaScript, PowerShell, Perl, Lua зэрэг хэл дээр код оруулах эмзэгдлийг мөн шалгах боломжтой. Мөн GET, POST параметрүүд, HTTP толгой хэсэг, cookies, мөн JSON, XML, GraphQL бүтцүүдийг хамрах өргөн хүрээтэй оролтын гадаргуутай.\n\nЭмзэгдлийг илрүүлсний дараа интерактив shell рүү шилжих, файлын солилцоо хийх, Windows бүртгэлийн санг унших, нууц үгийн хаэш задлах зэрэг олон үйлдлийг нэг дороос хийх боломжийг олгодог. Аюулгүй байдлын туршилт хийдэг хөгжүүлэгчид болон пентестерүүдэд зайлшгүй байх ёстой хэрэгслүүдийн нэг юм.",
+ "published": "2026-12-31T01:43:37Z",
+ "added": "2026-12-31T03:00:59Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

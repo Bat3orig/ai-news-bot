@@ -1,0 +1,17 @@
+{
+ "id": "c84ed87cdb5fe978",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/claude-code-infrastructure-showcase",
+ "image": "https://opengraph.githubassets.com/1/diet103/claude-code-infrastructure-showcase",
+ "title": "Claude Code skills that actually activate: hooks, skill-rules.json, and 6 months of iteration",
+ "summary_en": "You've written a skill file. You've told Claude Code about it. And it just... sits there, never loading when you need it. If you've spent any time with skills, you know the gap between \"I documented this\" and \"Claude actually uses it\" is where most setups quietly fall apart. The [Claude Code Infrast... GitHub Repository: https://github.com/diet103/claude-code-infrastructure-showcase",
+ "title_mn": "Claude Code Infrastructure Showcase: Claude Code сургалт болон автоматжуулалтын лавлах сан",
+ "summary_mn": "Claude Code Infrastructure Showcase нь Claude Code-ын skill болон hook-уудыг өөрийн төсөлд хэрхэн автоматаар идэвхжүүлэх талаарх туршлага дээр суурилсан лавлах сан юм. TypeScript микросервиз дээр 6 сарын турш туршиж боловсруулсан тохиргоонуудыг багтаажээ.",
+ "body_mn": "Claude Code ашиглах явцад бичсэн skill файл маань шаардлагатай үед ачаалагдахгүй байх асуудал олон хөгжүүлэгчдэд тулгардаг. Claude Code Infrastructure Showcase нь TypeScript микросервиз төсөлд 6 сарын турш туршиж сайжруулсан тохиргоо болон скриптүүдийг өөрийн төсөлд хуулж ашиглахад зориулан гаргасан лавлах сан юм.\n\nЭнэхүү төсөл нь автомат skill идэвхжүүлэлт, Claude Code-ын шинэ prompt бүрийн өмнө болон дараа ажилладаг hook скриптүүд, мөн аль skill-ийг ямар файл эсвэл prompt дээр ачаалахыг тохируулах skill-rules.json файлуудаас бүрдэнэ. macOS, Linux болон WSL2 орчинд ажиллах ба Bash скрипт болон Node.js дээр суурилсан байдаг.\n\nСуулгах явцыг хялбар болгох үүднээс `npx tsx setup.ts` суулгагч шийдлийг багтаасан байна. Энэ нь технологийн стек автоматаар илрүүлж (React, Express, Prisma гэх мэт), шаардлагатай тохиргоог хийж, 8 төрлийн эрүүл мэндийн шалгалт (health check) гүйцэтгэсний дараа амжилттай болсныг мэдэгддэг.\n\nХөгжүүлэгчид энэхүү төслийн тусламжтайгаар Claude Code-той ажиллах ажлын урсгалаа сайжруулж, skill файлууд ямар ч сааталгүйгээр зөв цагтаа ажиллах нөхцөлийг бүрдүүлэх боломжтой.",
+ "published": "2026-12-31T01:39:37Z",
+ "added": "2026-12-31T03:00:59Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

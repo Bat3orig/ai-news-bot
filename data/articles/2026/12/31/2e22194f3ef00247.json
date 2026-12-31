@@ -1,0 +1,17 @@
+{
+ "id": "2e22194f3ef00247",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/nv-uefi-unlocker",
+ "image": "https://opengraph.githubassets.com/1/physicsdolphin/nv-uefi-unlocker",
+ "title": "This USB tool unlocks half-speed Tensor paths on GeForce cards, no VBIOS flash",
+ "summary_en": "If you've got a GTX 16, RTX 20, 30, or 40 series card, there's a decent chance some of its tensor compute paths are running at half speed straight from the factory. You could flash a modified VBIOS to fix it, but that's the kind of thing that turns a working GPU into a paperweight. nv-uefi-unlocker ... GitHub Repository: https://github.com/physicsdolphin/nv-uefi-unlocker",
+ "title_mn": "nv-uefi-unlocker: GeForce график картын Tensor хурдыг нээх UEFI багаж",
+ "summary_mn": "nv-uefi-unlocker бол VBIOS флаш хийх шаардлагагүйгээр GTX 16, RTX 20, 30 болон 40 цуврал NVIDIA график картуудын Tensor тооцооллын хурдыг нээх зориулалттай USB UEFI урьдчилан ачаалах багаж юм.",
+ "body_mn": "Зарим NVIDIA GeForce график картууд үйлдвэрээсээ Tensor тооцооллын замдаа хязгаарлалттай буюу хагас хурдаар ажилладаг байдаг. Үүнийг засахын тулд өөрчилсөн VBIOS флаш хийх шаардлагатай болдог нь картынхаа ажиллагааг эвдэх эрсдэлтэй. nv-uefi-unlocker бол флаш хийх шаардлагагүйгээр USB флаш дискнээс ачаалж, үйлдлийн систем ачаалагдахаас өмнө график картын төлвийг өөрчлөх замаар хурдны хязгаарлалтыг арилгадаг багаж юм.\n\nУг хэрэгсэл нь GTX 16, RTX 20, RTX 30 болон RTX 40 цувралын зөөврийн болон суурин компьютер дээрх картуудыг дэмждэг. UEFI/DXE ачааллын үе шатанд ажиллаж, volatile (түр зуурын) төлвийг өөрчилдөг тул компьютерээ унтрааж асаахад л үйлдвэрийн горимд буцаж орох аюулгүй шийдэл юм.\n\nТуршилтын үр дүнгээр FP16, BF16, TF32 Tensor дамжуулах чадвар 2.6 дахин өсч, FP8 хүртэл 1.9 дахин нэмэгдэж, зураг болон видео үүсгэх хурд 14–75%-иар өссөн байна. Мөн LLM загварын ажиллах хурдыг тодорхой хэмжээгээр сайжруулдаг байна.\n\nКартын аюулгүй байдлыг хангах үүднээс зөвхөн хэвийн ажиллах боломжтой TPC хэсгүүдийг сэргээдэг бөгөөд хэрэглэгчид виртуал эсвэл физик GPU дээр AI болон machine learning ажлуудаа илүү өндөр хурдаар гүйцэтгэх боломжийг олгоно.",
+ "published": "2026-12-31T01:41:11Z",
+ "added": "2026-12-31T03:00:59Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

@@ -1,0 +1,17 @@
+{
+ "id": "efd1fa5af33db6e1",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/trapman",
+ "image": "https://opengraph.githubassets.com/1/colombo-77/trapman",
+ "title": "An endless honeypot maze for AI attack agents, in Node",
+ "summary_en": "You've probably seen it by now: autonomous attack agents that crawl, probe, and pivot their way through a network, burning through tokens and compute while they map out whatever they can reach. The question is what you point them at. Trapman is a honeypot maze that gives them somewhere to go — and n... GitHub Repository: https://github.com/colombo-77/trapman",
+ "title_mn": "Trapman: Хиймэл оюуны халдлагын агентуудад зориулсан Node.js honeypot систем",
+ "summary_mn": "Trapman бол автоном халдлагын агентуудыг төөрүүлж, токен болон тооцооллын нөөцийг нь шавхах зорилготой honeypot сүлжээний төсөл юм. Энэ нь Node дээр ямар ч гадны хамааралгүйгээр ажиллаж, 13 төрлийн хуурамч үйлчилгээ үзүүлдэг.",
+ "body_mn": "Автоном халдлагын агентууд сүлжээгээр скандаж, өгөгдөл хайж явахдаа серверүүдийн токен болон нөөцийг их хэмжээгээр зарцуулдаг. Trapman бол ийм агентуудыг төөрүүлж, төгсгөлгүй хонгилоор явуулах зорилготой deterministic honeynet систем юм.\n\nУг систем нь ямар нэгэн бодит систем, өгөгдлийн сан эсвэлshell агуулагддаггүй ба зохиомол тээврийн компанийн сүлжээг дуурайдаг. Веб сайт, түншийн API, эх кодыг байршуулах сервер, payment gateway болон өгөгдлийн санг багтаасан 13 төрлийн үйлчилгээг агуулдаг. Үйлчилгээ бүр дараагийн руу хөтлөх хуурамч хаяг эсвэл токен алдаж байдаг тул агентууд зогсолтгүй ажиллахад хүрдэг.\n\nЭнэхүү төсөл нь ямар ч гадны хамааралгүйгээр Node.js дээр бичигдсэн бөгөөд Node 20 болон түүнээс дээш хувилбар шаарддаг. Бүх хост, бүртгэл, токеонууд нь файлд хадгалагдахгүйгээр нууц түлхүүрээс тооцоологддог тул дахин ачаалсны дараа төлөв алдагдах асуудал гарахгүй.\n\nХөгжүүлэгчид өөрсдийн сүлжээ болон агентуудын ажиллагааг шалгах зорилгоор энэхүү нээлттэй эх сурвалжтай төслийг ашиглаж болох юм.",
+ "published": "2026-12-31T01:38:38Z",
+ "added": "2026-12-31T03:00:59Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

@@ -1,0 +1,17 @@
+{
+ "id": "aad5391bf35df3c1",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/speech-studio",
+ "image": "https://opengraph.githubassets.com/1/timoncool/speech-studio",
+ "title": "Offline voice studio in Rust with no Python, no torch, no CUDA wheels",
+ "summary_en": "You've probably been here: you find a promising text-to-speech project, follow the install instructions, and forty minutes later you're debugging a Python environment conflict while a 4 GB CUDA wheel downloads in the background. Speech Studio takes a different route. It's a fully native voice studio... GitHub Repository: https://github.com/timoncool/speech-studio",
+ "title_mn": "Speech Studio: Python-гүй, torch-гүй offline дуу хоолой боловсруулах Rust хэрэгсэл",
+ "summary_mn": "Speech Studio нь Python болон CUDA wheel шаардалгүйгээр Windows, macOS, Linux дээр ажилладаг Rust болон C++ хэл дээр бичигдсэн native дуу хоолойн студи юм. Энэ нь текст яриа болгох, бичлэгийг текст рүү хөрвүүлэх, мөн MCP дэмжлэгтэйгээр Claude Code, Cursor зэрэг агенттай холбогдох боломжтой.",
+ "body_mn": "Speech Studio нь текст яриа болгох, дуу хоолойг текст рүү хөрвүүлэх, хиймэл оюуны агенттай шууд ярилцах боломжийг олгодог бие даасан native аппликейшн юм. Уг хэрэгсэл нь Python, torch, CUDA wheel зэрэг төвөгтэй хамаарлуудыг шаардалгүйгээр, Rust болон C++ хэл дээр бичигдсэн байдгаараа онцлогтой. GGUF болон ONNX форматтай загваруудыг ашигладаг бөгөөд CUDA, Vulkan, Metal дээр ажиллана.\n\nЭнэхүү хэрэгсэл нь текстээс яриа үүсгэх, аудио бичлэгийг хувааж тэмдэглэгээ хийх, мөн микрофоноор дамжуулан хиймэл оюуны агенттай бодит цаг хугацаанд ярилцах гурван үндсэн горимтой. Орос хэлний дүрмийн онцгой зохицуулалт, зөв өргөлтийг дэмждэг нь олон хэл дээр ажилладаг хөгжүүлэгчдэд том давуу тал болно. Мөн локал орчинд бүрэн ажиллаж, мэдээллийг гадагш алдахгүй байхыг чухалчилжээ.\n\nХөгжүүлэгчдэд зориулсан хамгийн сонирхолтой хэсэг нь Model Context Protocol (MCP) дэмжлэг юм. Апп ажиллаж байх үедээ локал порт дээр MCP цэг үүсгэдэг тул Claude Code, Cursor, Codex зэрэг агентууд аудио төсөл үүсгэх, дуу хоолой удирдах үйлдлүүдийг хийх боломжтой болдог. Нэмэлт үйлчилгээ болох OpenRouter эсвэл Gemini үйлчилгээнүүдийг хүсвэл сонгож ашиглаж болох ч үндсэн тохиргоогоороо бүрэн офлайн ажилладаг.\n\nЭхний удаад ажиллах үедээ шаардлагатай загварууд болон ffmpeg-ийг автоматаар татаж суулгадаг тул Hugging Face дээрээс файлуудыг гараар хайх шаардлагагүй. NVIDIA GPU ашиглахад илүү тохиргоотой бүтээгдсэн энэхүү хэрэгсэл нь дуу хоолой боловсруулах ажлыг хялбарчлах зорилготой хөгжүүлэгчдэд маш хэрэгтэй шийдэл юм.",
+ "published": "2026-12-31T01:42:37Z",
+ "added": "2026-12-31T03:00:59Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

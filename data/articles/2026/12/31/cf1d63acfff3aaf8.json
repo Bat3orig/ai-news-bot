@@ -1,0 +1,17 @@
+{
+ "id": "cf1d63acfff3aaf8",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/open-intelligent-ui",
+ "image": "https://opengraph.githubassets.com/1/wzc520pyfm/open-intelligent-ui",
+ "title": "Generative UI without a component catalog: the model draws, UI SDK supplies behavior",
+ "summary_en": "Most generative UI approaches hand the model a fixed set of components and let it arrange them. That's fine until you want a shape nobody registered yet — then you're writing a new component before the interface can exist. Open Intelligent UI takes the opposite bet: let the model draw the interface,... GitHub Repository: https://github.com/wzc520pyfm/open-intelligent-ui",
+ "title_mn": "Open Intelligent UI: Компонент каталоггүйгээр хиймэл оюун шууд UI зурах арга",
+ "summary_mn": "Open Intelligent UI бол загвар компонент каталогоос сонгох биш, харин шууд markup бичиж UI зурах архитектуртай төсөл юм. UI SDK нь зан төлөв болон widget-ийн логикийг хангаж, DESIGN.md файар дамжуулан загварын дизайн өөрчлөх боломжийг олгодог.",
+ "body_mn": "Хиймэл оюун ухаанд суурилсан UI үүсгэх ихэнх аргууд нь загварт бэлэн компонент каталоги өгч, түүгээрээ угсруулах арга барилыг ашигладаг. Open Intelligent UI нь үүний эсрэгээр хиймэл оюунд интерфейсийг өөрөө зурах боломжийг олгож, UI SDK-аар дамжуулан зөвхөн зан төлөв (behavior)-ийг хангадаг.\n\nЗагвар нь MDX төрлийн markup бичиж, renderer нь үүнийг шууд амьд интерфейс болгон хувиргадаг. Tabs, Dialog, Select зэрэг элементүүдэд шаардлагатай клавиатурын дэмжлэг, фокус менежмент болон хүртээмжийн логикийг UI SDK хангадаг байна. Дизайн нэгдмэл байдлыг хангахын тулд DESIGN.md файлд тодорхойлсон дизайн токенуудыг CSS хувьсагч болон системийн сануулга (system prompt) болгон хувиргадаг.\n\nЭнэхүү төсөл нь paper, noir, heritage, signal гэсэн дөрвөн үндсэн дизайныг дэмждэг бөгөөд файл солих замаар өнгө төрхийг бүхэлд нь өөрчлөх боломжтой. Борлуулалтын дашборд, спринт самбар зэрэг демо жишээнүүд нь бэлэн компонент буюу бодит IUI markup хэлбэрээр хэрэгжсэн байдаг нь хөгжүүлэгчдэд яг яаж ажилладагийг тодорхой харуулна.\n\nУг төсөл нь каталогид суурилсан хязгаарлалтыг даван туулж, бүтээгдэхүүний өвөрмөц шаардлагад нийцсэн интерфейсийг хялбар бүтээх шинэ боломжийг олгож байна.",
+ "published": "2026-12-31T01:39:06Z",
+ "added": "2026-12-31T03:00:59Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

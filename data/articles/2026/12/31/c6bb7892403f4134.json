@@ -1,0 +1,17 @@
+{
+ "id": "c6bb7892403f4134",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/niri",
+ "image": "https://opengraph.githubassets.com/1/niri-wm/niri",
+ "title": "A Wayland compositor that tiles windows in columns on an infinite strip",
+ "summary_en": "If you've ever opened one more terminal and watched your entire carefully arranged tiling layout collapse into a mess of resized, squished windows, you know the pain. Most tiling window managers treat your screen as a fixed-size puzzle — adding a piece means rearranging everything else. niri takes a... GitHub Repository: https://github.com/niri-wm/niri",
+ "title_mn": "niri: Баруун тийш хязгааргүй гүйдэг баганан tiling Wayland compositor",
+ "summary_mn": "niri бол цонхнуудыг багана хэлбэрээр баруун тийш хязгааргүй үргэлжлэх зурваст байрлуулдаг Wayland compositor юм. Шинэ цонх нээхэд бусад цонхны хэмжээ өөрчлөгддөггүй scrollable-tiling загвартай.",
+ "body_mn": "Уламжлалт tiling цонх менежерүүд нь дэлгэцийг тогтмол хэмжээтэй пазл шиг хуваадаг тул шинэ цонх нээх бүрт бусад цонхны хэмжээ өөрчлөгддөг сул талтай. niri бол цонхнуудыг баруун тийш хязгааргүй үргэлжлэх баганан зурваст байрлуулж, хулгана эсвэл клавиатураар гүйлгэж харах боломжийг олгодог Wayland compositor юм.\n\nУг компоситор нь монитор бүрд бие даасан цонхны зурвас олгодог бөгөөд GNOME загварын динамик ажлын талбаруудыг (workspaces) дэмждэг. Мөн монитор салгаж залгах үед ажлын талбарын байрлал хадгалагдаж үлддэг нь олон монитортой ажиллахад тохиромжтой. Дэлгэцийн агшин авах хэрэгсэл, мэдрэгчтэй самбарын жестүүд, цонхны tab-ууд болон градиент хүрээнүүдийг Oklab/Oklch өнгөний орон зайд дэмждэг.\n\nniri нь дэлгэцийн бичлэг хийх үед хувийн шинж чанартай цонхнуудыг нуухprivacy хяналттай бөгөөд дэлгэц уншигч (screen reader) програмуудыг дэмжих зорилготойгоороо давуу талтай. Хөгжүүлэгчид болон линукс хэрэглэгчид илүү тогтвортой, хэмжээ нь шахцалддаггүй цонхны удирдлагыг сонирхож байвал туршиж үзэхэд тохиромжтой төсөл юм.",
+ "published": "2026-12-31T01:40:11Z",
+ "added": "2026-12-31T03:00:59Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

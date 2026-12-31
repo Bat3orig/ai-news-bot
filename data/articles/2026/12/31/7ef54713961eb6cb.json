@@ -1,0 +1,17 @@
+{
+ "id": "7ef54713961eb6cb",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/opensnitch",
+ "image": "https://opengraph.githubassets.com/1/evilsocket/opensnitch",
+ "title": "An application firewall for GNU/Linux that prompts you on outbound connections",
+ "summary_en": "You've set up your outbound firewall rules, blocked the obvious stuff, and you're feeling pretty good about it. Then some process you didn't even know existed opens a connection to a server you've never heard of, and your firewall happily lets it through because the port was allowed. That's the gap ... GitHub Repository: https://github.com/evilsocket/opensnitch",
+ "title_mn": "OpenSnitch: GNU/Linux үйлдлийн системд зориулсан интерактив програм хангамжийн галт хана",
+ "summary_mn": "OpenSnitch бол Linux системд ямар нэгэн програм интернэт рүү холбогдох оролдлого хийх бүрд хэрэглэгчээс зөвшөөрөл хүсдэг گرافк интерфэйстэй програм хангамжийн галт хана юм.",
+ "body_mn": "Linux систем дээр ямар нэгэн үл мэдэгдэх програм эсвэл процесс интернэтэд холбогдох үед уламжлалт галт хана нь порт нээлттэй бол зүгээр л нэвтрүүлдэг сул талтай. OpenSnitch бол энэхүү асуудлыг шийдэж, ямар програм гадагშ холбогдох гэж байгааг бодит цаг хугацаанд харуулан зөвшөөрөл эсвэл хориг тавих боломжийг олгодог галт хана юм.\n\nЭнэхүү төсөл нь Go хэлээр бичигдсэн daemon болон Python дээр суурилсан GUI хэсгээс бүрддэг. Хэрэглэгчид GUI интерфэйсээр дамжуулан холболтын дэлгэрэнгүйг харах, системийн хэмжээнд зар сурталчилгаа, хортой сайтуудын хаягийг блок хийх блоклох жагсаалт ашиглах боломжтой. Мөн nftables дүрэм тохируулах болон олон node-уудыг нэг төвлөрсөн интерфэйсээс удирдах боломжтой юм.\n\nСистемийн аюулгүй байдлыг сайжруулах, ямар процесс хаашаа холбогдож байгааг хянах хүсэлтэй хөгжүүлэгчид болон систем админуудын хувьд OpenSnitch нь маш хэрэгтэй нээлттэй эх сурвалжтай хэрэгсэл юм.",
+ "published": "2026-12-31T01:41:43Z",
+ "added": "2026-12-31T03:00:59Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

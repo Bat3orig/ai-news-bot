@@ -1,0 +1,17 @@
+{
+ "id": "034490df2ca42ddc",
+ "subtopic": "gh-oss",
+ "source": "Open Source Projects",
+ "source_label": "Open Source Projects",
+ "url": "https://www.opensourceprojects.dev/post/wet-pixels",
+ "image": "https://opengraph.githubassets.com/1/deadinternetstudios/wet-pixels",
+ "title": "Pixel art sprites that also work as lit 3D objects in Godot",
+ "summary_en": "You've drawn the sprite. You've exported the sheet. And then you realize your pixel art looks completely flat once the scene has a day-night cycle, because every shadow in your drawing is baked in and nothing in the engine knows how to light it. Wet Pixels is an attempt to fix that — it keeps your p... GitHub Repository: https://github.com/deadinternetstudios/wet-pixels",
+ "title_mn": "Wet Pixels: Godot хөдөлгөөнт дүрсэнд зориулсан 3D гэрэлтүүлэгтэй пиксель арт агентын skill",
+ "summary_mn": "Wet Pixels бол пиксель арт зургийг Godot хөдөлгөөнт дүрсэнд бодит цагийн 3D гэрэлтүүлэг болон цаг агаарын нөлөөлөлтэйгээр ажиллах боломжийг олгодог хиймэл оюуны агент skill юм. Claude Code болон бусад агентуудаар дамжуулан зурах, анимаци хийх болон спрайт экспортлох боломжтой.",
+ "body_mn": "Пиксель арт хэв маягийн тоглоомууд өдрийн болон шөнийн циклийн үед гэрэл сүүдрийн тохируулга хийхэд хүндрэлтэй байдаг нь зураг дээрх сүүдэр урьдчилан баригдсан байдагтай холбоотой. Wet Pixels бол пиксель артыг 2D canvas дээр хэвээр нь үлдээж, Godot хөдөлгөөнт дүрсэнд бодит цагийн 3D гэрэлтүүлэг болон цаг агаарын нөлөөллийг үзүүлэх боломжийг олгодог төсөл юм.\n\nЭнэхүү төсөл нь агент skill хэлбэрээр бүтээгдсэн бөгөөд Claude Code эсвэл Codex зэрэг хөгжүүлэлтийн агентуудад суулгаж удирдах боломжтой. Тухайлбал `/pixel` команд ашиглан зурах, анимаци хийх, sprite sheet export хийх зэрэг үйлдлийг Godot програмыг шууд нээхгүйгээр команд мөрөөс гүйцэтгэх боломжтой.\n\nЭнэхүү багаж нь пиксель артын түгээмэл асуудлууд болох хэмжээ зөрөх, өнгө алдах, гэрэлтүүлэг хавтгай байх зэрэг асуудлыг шийддэг. Зуг зурах явцад paint, normal, сүүдэр болон тусгалыг ялгаж салгаж өгдөг тул хөдөлгөөнт дүрс дээр гэрэл сүүдэр шилжихэд зураг өөрөө чанараа алдахгүй хэвээр үлдэнэ.\n\nМөн Godot-оос гадна PNG, JSON эсвэл WebP форматаар бусад хөдөлгөөнт дүрсний систем рүү экспортлох боломжтой тул пиксель арт тоглоом хөгжүүлэгчдэд маш хэрэгтэй хэрэгсэл юм.",
+ "published": "2026-12-31T01:40:39Z",
+ "added": "2026-12-31T03:00:59Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
