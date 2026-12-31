@@ -1,0 +1,17 @@
+{
+ "id": "b4bb59fdcee20c08",
+ "subtopic": "anthropic",
+ "source": "Hacker News",
+ "source_label": "Hacker News",
+ "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+ "image": "https://opengraph.githubassets.com/fd42daa305925e1abad1b1bb3d8ac66d348517e0b24468d835a136ed7227901b/DavidBellamy/claude-sift-beacon-evidence",
+ "title": "Claude Sift Beacon Evidence",
+ "summary_en": "Article URL: https://github.com/DavidBellamy/claude-sift-beacon-evidence Comments URL: https://news.ycombinator.com/item?id=51130170 Points: 168 # Comments: 58",
+ "title_mn": "Claude Desktop апп хувийн чатын гарчиг болон төхөөрөмжийн мэдээллийг гуравдагч талд илгээж байжээ",
+ "summary_mn": "macOS үйлдлийн систем дэх Claude Desktop аппын кэш файлаас гуравдагч талын Sift Science фрод хяналтын хэрэгсэл нууцлаг байдлаар ажиллаж байсныг илрүүлжээ. Энэхүү хэрэгсэл нь хэрэглэгчийн төхөөрөмжийн мэдээллээс гадна хувийн чатын гарчгуудыг plaintext хэлбэрээр илгээж байсан байна.",
+ "body_mn": "Судлаачид macOS дээрх Claude Desktop аппын local cache файлаас Chromium Simple Cache өгөгдлийг задлан шинжилж, Anthropic компани Sift Science үйлчилгээг ашиглаж байсныг тогтоожээ. Уг үйлчилгээ нь s-cdn.anthropic.com гэсэн домейноор дамжин CNAME cloaking буюу нэр хувиргах аргыг ашиглан ажиллаж байсан аж.\n\nШинжилгээгээр Sift-ийн page-view beacon нь хэрэглэгчийн хувийн чатын гарчиг (эрүүл мэндийн хувийн асуулт зэрэг), хэрэглэгчийн UUID болон 75 орчим төхөөрөмж болон хөтчийн төхөөрөмжийн үзүүлэлтүүдийг (fingerprint) plaintext хэлбэрээр хүлээн авч байсныг харуулжээ. Гэхдээ мессежийн үндсэн бичвэр энэхүү өгөгдөлд ороогүй байна.\n\nAnthropic компани Sift үйлчилгээг ердийн фрод болон зохисгүй хэрэглээг илрүүлэх зорилгоор ашигладаг дэд процессор гэж жагсаасан байдаг. Хэдий тийм боловч энэхүү нууцлаг илгээлт нь хэрэглэгчдийн дунд хувийн нууцлалын талаар томоохон эргэлзээ, шүүмжлэлийг дагуулж байна.",
+ "published": "2026-12-31T08:50:46Z",
+ "added": "2026-12-31T10:30:54Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
