@@ -1,0 +1,17 @@
+{
+ "id": "8f079301dfbcf29f",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/gemini-file-slicing/",
+ "image": "https://images.flaviocopes.com/gemini-file-slicing/og.jpg?v=a978a4f2",
+ "title": "How to cut token costs with Gemini API file slicing",
+ "summary_en": "Slice PDFs, Office files, spreadsheets, audio, and video server-side in the Gemini Interactions API so you only pay tokens for the pages, cells, and layers you read.",
+ "title_mn": "Gemini API-ийн файл хэрчих боломжийг ашиглан токен зардлыг 90% хүртэл бууруулах арга",
+ "summary_mn": "Google Gemini Interactions API-д сервер талын файл зүсэх боломж нэмэгдсэнээр бүтэн баримт бичгийн зөвхөн хэрэгтэй хуудас, хүснэгтийг дуудаж зардал хэмнэх боломжтой боллоо.",
+ "body_mn": "Google-ийн Gemini Interactions API-д томоохон хэмжээний PDF, Word болон Excel файлуудаас зөвхөн шаардлагатай хуудас эсвэл нүдний мужийг серверийн түвшинд зүсэж (file slicing) авах боломж нэмэгдлээ. Ингэснээр хөгжүүлэгчид олон хуудастай тайлангаас ганцхан график эсвэл хүснэгтийн нэг мөрийг уншуулахын тулд бүтэн файлыг өөрсдөө хувааж янзлах шаардлагагүй болж байна.\n\nТуршилтаар 20 хуудастай PDF баримтаас нэг л графикийн хуудсыг татаж ажиллахад оролтын токен (input tokens) 89-94 хувиар буурчээ. Түүнчлэн 3 табтай Excel хүснэгтээс ганц мужийг зүсэж авахад 93.4%-ийн токен хэмнэсэн байна. Уг үйлдэлд Files API ашиглан файлыг эхлээд нэг удаа байршуулаад, дараа нь Gemini-д аль хуудас, ажлын хуудасны муж болон өнгөт давхаргыг авахыг зааж өгдөг.\n\nХөгжүүлэгчдийн анхаарах нэг чухал зүйл нь Gemini 4 Hydrogen зэрэг загварууд PDF файлын хуудас бүрийн зураг болон текстийг анхдагчаар хоёуланг нь тооцож давхар токен нэхдэг явдал юм. Хэрэв зөвхөн зураглал хэрэгтэй бол content_layers: ['page_image'] гэж тохируулан токеноо хэмнэх боломжтой.",
+ "published": "2026-12-31T14:00:00Z",
+ "added": "2026-12-31T14:30:49Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

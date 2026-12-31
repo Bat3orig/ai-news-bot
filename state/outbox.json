@@ -1,1 +1,42 @@
-[]
+[
+ {
+  "kind": "article",
+  "article": {
+   "id": "8f079301dfbcf29f",
+   "subtopic": "vibe-coding",
+   "source": "Flavio Copes",
+   "source_label": "Flavio Copes",
+   "url": "https://flaviocopes.com/gemini-file-slicing/",
+   "image": "https://images.flaviocopes.com/gemini-file-slicing/og.jpg?v=a978a4f2",
+   "title": "How to cut token costs with Gemini API file slicing",
+   "summary_en": "Slice PDFs, Office files, spreadsheets, audio, and video server-side in the Gemini Interactions API so you only pay tokens for the pages, cells, and layers you read.",
+   "title_mn": "Gemini API-ийн файл хэрчих боломжийг ашиглан токен зардлыг 90% хүртэл бууруулах арга",
+   "summary_mn": "Google Gemini Interactions API-д сервер талын файл зүсэх боломж нэмэгдсэнээр бүтэн баримт бичгийн зөвхөн хэрэгтэй хуудас, хүснэгтийг дуудаж зардал хэмнэх боломжтой боллоо.",
+   "body_mn": "Google-ийн Gemini Interactions API-д томоохон хэмжээний PDF, Word болон Excel файлуудаас зөвхөн шаардлагатай хуудас эсвэл нүдний мужийг серверийн түвшинд зүсэж (file slicing) авах боломж нэмэгдлээ. Ингэснээр хөгжүүлэгчид олон хуудастай тайлангаас ганцхан график эсвэл хүснэгтийн нэг мөрийг уншуулахын тулд бүтэн файлыг өөрсдөө хувааж янзлах шаардлагагүй болж байна.\n\nТуршилтаар 20 хуудастай PDF баримтаас нэг л графикийн хуудсыг татаж ажиллахад оролтын токен (input tokens) 89-94 хувиар буурчээ. Түүнчлэн 3 табтай Excel хүснэгтээс ганц мужийг зүсэж авахад 93.4%-ийн токен хэмнэсэн байна. Уг үйлдэлд Files API ашиглан файлыг эхлээд нэг удаа байршуулаад, дараа нь Gemini-д аль хуудас, ажлын хуудасны муж болон өнгөт давхаргыг авахыг зааж өгдөг.\n\nХөгжүүлэгчдийн анхаарах нэг чухал зүйл нь Gemini 4 Hydrogen зэрэг загварууд PDF файлын хуудас бүрийн зураг болон текстийг анхдагчаар хоёуланг нь тооцож давхар токен нэхдэг явдал юм. Хэрэв зөвхөн зураглал хэрэгтэй бол content_layers: ['page_image'] гэж тохируулан токеноо хэмнэх боломжтой.",
+   "published": "2026-12-31T14:00:00Z",
+   "added": "2026-12-31T14:30:49Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "ec029e0c4a555fdd",
+   "subtopic": "vibe-coding",
+   "source": "Flavio Copes",
+   "source_label": "Flavio Copes",
+   "url": "https://flaviocopes.com/rank-on-chatgpt/",
+   "image": "https://images.flaviocopes.com/rank-on-chatgpt/og.jpg?v=00f7e893",
+   "title": "How to rank and be mentioned on ChatGPT",
+   "summary_en": "How ChatGPT decides which sites to search, rank, and recommend, why personalization changes every answer, and what helps your site or product get mentioned.",
+   "title_mn": "ChatGPT Search хэрхэн ажилладаг ба төслөө хэрхэн зөв эрэмбэлүүлэх вэ?",
+   "summary_mn": "OpenAI-аас ChatGPT search хайлтын эрэмбэлэлт болон санал болгох механизмын баримтжуулалтыг гаргалаа. Төслөө таниулахад юуг анхаарах хэрэгтэйг энд өгүүлжээ.",
+   "body_mn": "OpenAI компани ChatGPT search-ийн эрэмбэлэлт, санал болгох зарчим болон хувийн тохиргооны талаарх албан ёсны зааврыг нийтэллээ. Хөгжүүлэгчид болон бүтээгдэхүүн бүтээгчдийн хувьд хиймэл оюун ухааны хайлтад өөрсдийн санал болгож буй сан, хэрэгслийг хэрхэн зөв холбогдож харагддаг болгох талаарх практик мэдээлэл энд тусгагджээ.\n\nChatGPT нь хэрэглэгчийн асуултыг шууд хайлтын систем рүү явуулдаггүй бөгөөд тухайн хэрэглэгчийн байршил, ярианы түүх, Memory дээр үндэслэн нарийвчилсан дэд хайлтууд болгон задалдаг байна. Жишээлбэл, хөгжүүлэгч аналитик хэрэгсэл хайхад систем cookie шаарддаггүй эсвэл VPS дээр өөрөө байршуулах боломжтой хувилбаруудаар салгаж хайдаг байна. Үүний үр дүнд ерөнхий нүүр хуудаснаас илүүтэй тодорхой нэг асуудлыг шийдсэн тусдаа хуудастай төслүүд эхэнд гарч ирдэг.\n\nЭрэмбэлэлтэд хамааралтай байдал (Relevance), шинэлэг байдал (Recency), болон зорилго (Intent) гэсэн гурван үндсэн хүчин зүйл нөлөөлдөг. Хэрэв таны санал болгож буй бүтээгдэхүүн, API эсвэл сангийн баримтжуулалт хуучирсан байвал загвар сүүлийн үеийн мэдээлэл бүхий бусад хуудсыг сонгож эх сурвалжаар ашигладаг тул мэдээллээ шинэ байлгах нь чухал юм.",
+   "published": "2026-12-31T14:00:00Z",
+   "added": "2026-12-31T14:30:49Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 4
+  }
+ }
+]
