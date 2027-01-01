@@ -1,0 +1,17 @@
+{
+ "id": "dc644cee13359704",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/optimize-mac-for-agents/",
+ "image": "https://images.flaviocopes.com/optimize-mac-for-agents/og.jpg?v=e8d98702",
+ "title": "How to optimize your Mac for coding agents",
+ "summary_en": "I tested the viral macOS optimization checklists on a 48 GB M4 Pro running parallel coding agents, separated real wins from folklore, and measured the bottlenecks those threads missed.",
+ "title_mn": "Mac төхөөрөмжийг хиймэл оюуны кодчлолын агентуудад зориулан хэрхэн оновчлох вэ?",
+ "summary_mn": "Сүлжээнд тархсан Mac-ийн оновчлолын зөвлөгөөнүүдийг шалгахад далд фолдеруудыг Spotlight-аас хасах нь үр дүнгүй худал яриа болох нь батлагджээ. Харин бодит туршилтаар ~/.codex өгөгдлийн сан, төслийн харагдах фолдеруудыг индекслэлтээс хасах нь бодит үр дүн өгч байна.",
+ "body_mn": "Хөгжүүлэгчдийн дунд Mac компьютерийг Claude Code болон Codex зэрэг агентуудад бэлдэх 5 минутын зөвлөмжүүд эрчимтэй тархсан ч бодит тестээр тэдгээрийн тал хувь нь үндэслэлгүй болох нь тогтоогдов. M4 Pro чиптэй машин дээр хийсэн шалгалтаар далд лавлахууд дангаараа SSD дээр 39.3 GB зай эзэлж, тэр дундаа ~/.codex доторх thread_history_1.sqlite өгөгдлийн сан 4.4 GB хүрсэн байжээ.\n\nТүгээмэл зөвлөгөө болох ~/.claude, ~/.codex фолдеруудыг Spotlight хайлтаас гараар хасах нь бодит байдал дээр илүүц үйлдэл юм. Учир нь macOS-ийн Spotlight нь анхнаасаа цэгээр (.) эхэлсэн далд фолдеруудыг индексжүүлдэггүй. Харин агентууд npm install эсвэл build хийхэд олон мянган файл үүсдэг ~/dev, ~/www, ~/Projects болон Xcode DerivedData зэрэг бодит хавтаснуудаа Spotlight-ийн тохиргооны Search Privacy хэсэгт гараар нэмэх нь процессор болон дискийн ачааллыг бодитоор бууруулна.\n\nТүүнчлэн түр зуурын төслүүд болон туршилтын фолдеруудын нэрийг .noindex өргөтгөлөөр төгсгөх (жишээ нь ~/dev/scratch.noindex) нь Spotlight-ийг алгасуулах хурдан шийдэл болдог. Мөн түүнчлэн системийн гүйцэтгэлийг шалгахдаа сохоор тохиргоо өөрчлөхөөс өмнө CLI команд ашиглан диск болон санах ойн бодит хэрэглээгээ хэмжиж байхыг зөвлөжээ.",
+ "published": "2027-01-01T11:00:00Z",
+ "added": "2027-01-01T11:30:45Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}
