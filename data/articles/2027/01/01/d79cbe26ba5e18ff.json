@@ -1,0 +1,17 @@
+{
+ "id": "d79cbe26ba5e18ff",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/chatgpt-subscription-personal-tools/",
+ "image": "https://images.flaviocopes.com/chatgpt-subscription-personal-tools/og.jpg?v=3792533b",
+ "title": "How to build personal tools on your ChatGPT subscription",
+ "summary_en": "Four official ways to power your own scripts, CLI tools, and small apps with a ChatGPT Plus or Pro plan: Pro API credits, Sign in with ChatGPT, Codex CLI and SDK, and ChatGPT Sites or MCP.",
+ "title_mn": "ChatGPT захиалгын багцаа ашиглан хувийн хөгжүүлэлтийн хэрэгсэл бүтээх арга",
+ "summary_mn": "ChatGPT Plus болон Pro багцын төлбөрийг ашиглан API төлбөргүйгээр хувийн скрипт, CLI хэрэгсэл холбох аргуудыг дэлгэрэнгүй тайлбарлалаа. Pro хэрэглэгчид сар бүрийн API кредит авах боломжтой бол Plus хэрэглэгчид Sign in with ChatGPT болон Responses API ашиглаж болно.",
+ "body_mn": "Сар бүр ChatGPT Plus ($20) эсвэл Pro ($200) төлдөг хөгжүүлэгчид тусдаа тооцоотой API нээхгүйгээр өөрийн захиалгын эрхээр жижиг CLI хэрэгсэл, автомат скрипт ажиллуулах хэд хэдэн боломж бий. Хэрэв та Pro эсвэл Business багцтай бол OpenAI-ийн тохиргоо дотор багцын үнэтэй тэнцэх API кредит бэлэн байдаг бөгөөд үүнийг ердийн OPENAI_API_KEY хэлбэрээр Node.js, Cloudflare Worker эсвэл серверийн орчинд шууд ашиглаж болно.\n\nХарин сарын $20-ын Plus эрхтэй хэрэглэгчдийн хувьд API кредит дагалддаггүй тул албан ёсны Sign in with ChatGPT болон олон нийтийн OpenAI Responses API (api.openai.com/v1/responses) ашиглах шийдэл тохиромжтой. Энэхүү урсгал нь хэрэглэгчийн компьютер дээр локалоор ажилладаг апп-д зориулагдсан бөгөөд тусгай партнер зөвшөөрөл шаардлагагүйгээр OAuth 2.0 PKCE механизмаар баталгаажуулалт хийдэг.\n\nДэсктоп болон React интерфэйс бүтээхэд зориулан OpenAI компани нээлттэй эхийн Sign in with ChatGPT DevKit санг GitHub дээр нийтэлсэн байна. Энд баталгаажуулалт болон креденшл хадгалах @siwc/local, нэвтрэх товчлуур ба ашиглалтын хяналт бүхий @siwc/react багцууд багтсан тул хөгжүүлэгчид өдөр тутам хэрэглэдэг туслах хэрэгслүүдээ шууд өөрийн ChatGPT эрхтэйгээ холбох боломжтой.",
+ "published": "2027-01-01T14:00:00Z",
+ "added": "2027-01-01T14:30:49Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 5
+}
