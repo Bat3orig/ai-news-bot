@@ -1,0 +1,17 @@
+{
+ "id": "555921723a93e6f4",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/skip-tests-before-merge/",
+ "image": "https://images.flaviocopes.com/skip-tests-before-merge/og.jpg?v=8cb74d07",
+ "title": "Should you stop running your full test suite before merging to main?",
+ "summary_en": "Skipping slow end-to-end tests before merging and relying on fast rollbacks speeds up teams. Here is where that works, and where coding agents change the math.",
+ "title_mn": "Код бичих агентуудын үед main салбар луу нэгтгэх тестүүдийг хэрхэн зохион байгуулах вэ?",
+ "summary_mn": "Хиймэл оюунт агентууд ашиглаж байх үед main салбар эвдрэх нь олон агентыг буруу ажиллахад хүргэдэг. Иймээс PR нэгтгэхээс өмнө хурдан статик шалгалтууд гүйлгэж, бүрэн тестийг merge хийсний дараа ажиллуулах нь үр дүнтэйг зөвлөжээ.",
+ "body_mn": "Хөгжүүлэгчдийн баг өдөрт олон тооны pull request (PR) нэгтгэх үед 20-30 минут үргэлжлэх бүтэн тестийн дараалал асар их цаг хулгайлдаг. Үүний шийдэл болгон PR дээр зөвхөн төрөл шалгах, линт хийх болон засагдсан файлуудад хамаарах нэгж тестүүдийг (жишээ нь Vitest --changed тушаалаар) 1-2 минутад гүйлгэж, бүрэн интеграцийн тестүүдийг main руу орсны дараа ажиллуулах аргыг туршиж болно.\n\nЭнэ арга хурдан хэдий ч AI coding agent ашигладаг багуудад шинэ эрсдэл бий болгодог. Хүний инженер main дээр алдаатай тест байвал Slack шалгаад үл тоон ажлаа үргэлжлүүлж чаддаг бол, coding agent эвдэрсэн кодоос эхлэх үедээ хамааралгүй алдааг засах гэж олон цаг болон токен дэмий үрдэг.\n\nИймээс хоёр түвшний тест ашиглахдаа автомат revert хийх ботуудыг бэлдэж, main дээр алдаа гармагц даруй буцаах дэд бүтцийг хамт бий болгох хэрэгтэй. Мөн oxlint зэрэг хурдан хэрэгслүүдийг PR-ийн босго шалгуур болгосноор хурд болон тогтвортой байдлын тэнцвэрийг хадгална.",
+ "published": "2027-01-01T16:00:00Z",
+ "added": "2027-01-01T16:30:52Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

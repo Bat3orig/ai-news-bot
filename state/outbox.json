@@ -58,5 +58,45 @@
    "ai": "gemini:gemini-3.8-flash",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "b32b3bdce0f31280",
+   "subtopic": "xai",
+   "source": "xAI (Google News)",
+   "source_label": "Crypto Briefing",
+   "url": "https://cryptobriefing.com/grok-5-javascript-3d-engine-flight-sim/",
+   "image": "https://static.cryptobriefing.com/wp-content/uploads/2027/01/01103835/library-musk-says-grok-5-built-a-javascript-3d-engine-running-a-.jpg",
+   "title": "Musk says Grok 5 built a JavaScript 3D engine running a flight sim at over 120 fps",
+   "summary_en": "Elon Musk shared a demo of Grok 5 building a WebGPU JavaScript 3D engine that ran a Jasper flight simulation in Chrome at over 120 fps.",
+   "title_mn": "Grok 5 броузер дээр 120 fps хурдтай ажиллах JavaScript 3D хөдөлгүүр бичжээ",
+   "summary_mn": "Илон Маскийн хуваалцсан демо бичлэгт Grok 5 загвар цөөн өгүүлбэртэй промптоор WebGPU технологи дээр суурилсан бүрэн 3D нислэгийн симуляторыг цэвэр JavaScript дээр үүсгэсэн байна.",
+   "body_mn": "xAI компанийн Grok 5 загвар нь Chrome броузер дотор 120+ fps хурдтай ажилладаг 3D хөдөлгүүр болон нислэгийн нарийвчилсан симуляторыг богино текст промптоор кодлон гаргасан үзүүлэнг Илон Маск хуваалцлаа. Уг симуляторыг @tetsuoai нэртэй хэрэглэгч бүтээсэн бөгөөд цэвэр JavaScript болон WebGPU ашигласан байна.\n\nУг демо төсөл нь Канадын Рокки уулс болон Жаспер бүсийн LiDAR өгөгдлийг ашиглаж, физик тооцоолол, усны цацралт, дууны эффект бүхий гидроплан онгоцыг бүтээжээ. Үүнээс гадна тухайн үзэгдэлд ойролцоогоор 450,000 мод болон ray-traced гэрэлтүүлэг багтсан нь өндөр үзүүлэлттэй тоглоомын төхөөрөмж дээр ажилладаг график чадварыг броузерын таб дотор харуулсан байна.\n\nБүтээн байгуулагчийн мэдээлснээр уг төслийг хэдхэн цагийн дотор ямар ч Blender гэх мэт уламжлалт 3D хэрэгсэлгүйгээр зөвхөн кодоор бүтээжээ. Гэхдээ хөндлөнгийн шинжээчид энэхүү демог өөр өөр техник хангамж дээр бие даан шалгаж баталгаажуулаагүй байгааг сануулж байна.",
+   "published": "2027-01-01T15:38:41Z",
+   "added": "2027-01-01T16:30:52Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "555921723a93e6f4",
+   "subtopic": "vibe-coding",
+   "source": "Flavio Copes",
+   "source_label": "Flavio Copes",
+   "url": "https://flaviocopes.com/skip-tests-before-merge/",
+   "image": "https://images.flaviocopes.com/skip-tests-before-merge/og.jpg?v=8cb74d07",
+   "title": "Should you stop running your full test suite before merging to main?",
+   "summary_en": "Skipping slow end-to-end tests before merging and relying on fast rollbacks speeds up teams. Here is where that works, and where coding agents change the math.",
+   "title_mn": "Код бичих агентуудын үед main салбар луу нэгтгэх тестүүдийг хэрхэн зохион байгуулах вэ?",
+   "summary_mn": "Хиймэл оюунт агентууд ашиглаж байх үед main салбар эвдрэх нь олон агентыг буруу ажиллахад хүргэдэг. Иймээс PR нэгтгэхээс өмнө хурдан статик шалгалтууд гүйлгэж, бүрэн тестийг merge хийсний дараа ажиллуулах нь үр дүнтэйг зөвлөжээ.",
+   "body_mn": "Хөгжүүлэгчдийн баг өдөрт олон тооны pull request (PR) нэгтгэх үед 20-30 минут үргэлжлэх бүтэн тестийн дараалал асар их цаг хулгайлдаг. Үүний шийдэл болгон PR дээр зөвхөн төрөл шалгах, линт хийх болон засагдсан файлуудад хамаарах нэгж тестүүдийг (жишээ нь Vitest --changed тушаалаар) 1-2 минутад гүйлгэж, бүрэн интеграцийн тестүүдийг main руу орсны дараа ажиллуулах аргыг туршиж болно.\n\nЭнэ арга хурдан хэдий ч AI coding agent ашигладаг багуудад шинэ эрсдэл бий болгодог. Хүний инженер main дээр алдаатай тест байвал Slack шалгаад үл тоон ажлаа үргэлжлүүлж чаддаг бол, coding agent эвдэрсэн кодоос эхлэх үедээ хамааралгүй алдааг засах гэж олон цаг болон токен дэмий үрдэг.\n\nИймээс хоёр түвшний тест ашиглахдаа автомат revert хийх ботуудыг бэлдэж, main дээр алдаа гармагц даруй буцаах дэд бүтцийг хамт бий болгох хэрэгтэй. Мөн oxlint зэрэг хурдан хэрэгслүүдийг PR-ийн босго шалгуур болгосноор хурд болон тогтвортой байдлын тэнцвэрийг хадгална.",
+   "published": "2027-01-01T16:00:00Z",
+   "added": "2027-01-01T16:30:52Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 4
+  }
  }
 ]
