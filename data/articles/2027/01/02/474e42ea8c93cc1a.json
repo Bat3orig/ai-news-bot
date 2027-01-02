@@ -1,0 +1,17 @@
+{
+ "id": "474e42ea8c93cc1a",
+ "subtopic": "vibe-coding",
+ "source": "Flavio Copes",
+ "source_label": "Flavio Copes",
+ "url": "https://flaviocopes.com/mac-mini-reboot-lockout/",
+ "image": "https://images.flaviocopes.com/mac-mini-reboot-lockout/og.jpg?v=fba4383c",
+ "title": "Why restarting a remote Mac mini locks you out (and how to prevent it)",
+ "summary_en": "Why rebooting a headless Mac mini while traveling locks you out, and how to prevent it with fdesetup authrestart, Tailscale key expiry, and a launchd watchdog.",
+ "title_mn": "Аяллаар явж байхдаа алсын Mac mini-гээ дахин асааж холболтоо алдахгүйн тулд юу анхаарах вэ?",
+ "summary_mn": "Алсын Mac mini-гээ дахин асаасны дараа FileVault болон сүлжээний тохиргооноос болж холболт тасардаг асуудал болон түүнээс хэрхэн урьдчилан сэргийлэх талаар зөвлөгөө.",
+ "body_mn": "Гэртээ эсвэл оффистоо кодыг хөгжүүлэх зорилгоор Mac mini ажиллуулдаг хүмүүс алсын зайнаас холбогдож ажиллах үедээ гэнэт холболт тасрах эрсдэлтэй тулгардаг. Ялангуяа аялал эсвэл хол газар яваа үед төхөөрөмжөө дахин асаахад систем бүрэн ачаалж амжихгүй байх, эсвэл FileVault диск шифрлэлтээс шалтгаалан SSH болон Tailscale үйлчилгээнүүд ажиллахгүй болох тохиолдол гардаг.\n\nmacOS систем дахин асаах үед үндсэн гурван үе шатыг дамждаг. Эхний үе шатанд FileVault диск шифрлэгдсэн хэвээр байх ба хэрэглэгч нууц үгээ оруулаагүй тохиолдолд сүлжээ холбогдохгүй, хэрэглэгчийн фолдер руу хандах боломжгүй байдаг. Хоёрдугаар шатанд системийн түвшний LaunchDaemons болон SSH асах боловч хэрэглэгчийн GUI сесс ачаалагдаагүй байна. Гуравдугаар шатанд бүх зүйл бүрэн ажиллаж эхэлнэ.\n\nЭнэ төрлийн асуудлаас урьдчилан сэргийлэхийн тулд явахаасаа өмнө бодит дахин ачаалалт хийж шалгах, Tailscale node key хугацааг шалгах хэрэгтэй. Мөн FileVault асаалттай үед ухаалаг залгуураар тог тасалж асаахад Mac mini түгжигдсэн дэлгэц дээрээ зогсох тул урьдчилан сэргийлэх арга хэмжээнүүдийг заавал туршиж үзэх нь чухал юм.",
+ "published": "2027-01-02T11:00:00Z",
+ "added": "2027-01-02T11:31:00Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
