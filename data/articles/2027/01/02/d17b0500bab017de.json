@@ -1,0 +1,17 @@
+{
+ "id": "d17b0500bab017de",
+ "subtopic": "gh-python",
+ "source": "GitHub Trending Python",
+ "source_label": "GitHub Trending Python",
+ "url": "https://github.com/NVIDIA/SkillEvaluator",
+ "image": "https://opengraph.githubassets.com/2ba5aa68302102632f9662a005542734153bfbb655598b7aa7babd126523a4a2/NVIDIA/SkillEvaluator",
+ "title": "NVIDIA/SkillEvaluator",
+ "summary_en": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository. https://docs.nvidia.com/skills/skillevaluator/ Evaluate and improve AI agent skills and plugins: quality, security, overlap, compatibility, and real impact across agents 📺 Livestream: Ask the Experts: Evaluating Agent Skills SkillEvaluator checks AI…",
+ "title_mn": "NVIDIA/SkillEvaluator: AI agent чадвар болон plugin шалгах хэрэгсэл",
+ "summary_mn": "SkillEvaluator нь AI agent-уудын зааварчилгаа болон plugin-уудын чанарыг шалгаж, гүйцэтгэлд үзүүлэх нөлөөг хэмждэг NVIDIA-ийн хэрэгсэл юм. Энэ нь CI процесс руу хялбархан нэгдэж, статикт суурилсан 500 гаруй дүрэм болон шалгалтуудыг гүйцэтгэдэг.",
+ "body_mn": "Энэхүү хэрэгсэл нь агентын чадваруудыг нэгтгэхээс өмнө чанар, аюулгүй байдал, лиценз болон код интеграцчлалын хувьд зөв эсэхийг шалгах зорилготой юм. Python 3.12–3.14 орчинд uv эсвэл pip ашиглан суулгах боломжтой бөгөөд терминал эсвэл CI орчинд шууд ажиллана.\n\nSkillEvaluator нь ямар нэгэн LLM түлхүүр шаардахгүйгээр 500 гаруй статик дүрэм дээр үндэслэн аюулгүй байдлын шалгалт хийдэг. Мөн SkillSpector, Gitleaks, Bandit, Semgrep зэрэг түгээмэл сканеруудыг ашиглан кодыг нарийвчлан шалгадаг байна.\n\nХөгжүүлэгчид үүнийг Claude Code, Codex зэрэг агент хэрэгслүүдэд холбож, агентынхаа гүйцэтгэлийг үнэлэх боломжтой. NVIDIA-ийн баталгаажуулсан чадварын шугам хоолойн (Verified Skills pipeline) нэг хэсэг болгон бүтээгдсэн болно.",
+ "published": "2027-01-02T08:31:06Z",
+ "added": "2027-01-02T08:31:06Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

@@ -1,0 +1,17 @@
+{
+ "id": "7a1d62686dbba2ad",
+ "subtopic": "gh-js",
+ "source": "GitHub Trending JavaScript",
+ "source_label": "GitHub Trending JavaScript",
+ "url": "https://github.com/dgreenheck/ez-tree",
+ "image": "https://opengraph.githubassets.com/468f6acdde707c649bd48181fef8315d3cf698b4994d58152f48cab8a61ca5e3/dgreenheck/ez-tree",
+ "title": "dgreenheck/ez-tree",
+ "summary_en": "Procedural tree generator written with JavaScript and Three.js https://www.eztree.dev EZ-Tree About EZ-Tree is a procedural tree generator with dozens of tunable parameters. The standalone tree generation code is published as a library and can be imported into your own application for dynamically generating trees on demand. Additionally, there is a standalone web app which allows you to create trees within the browser and export as .PNG or .GLB files. App https://eztree.dev Installation npm i @dgreenheck/ez-tree Usage // Create new instance const tree = new Tree(); // Set parameters…",
+ "title_mn": "dgreenheck/ez-tree: JavaScript болон Three.js ашигласан мод генератор",
+ "summary_mn": "EZ-Tree нь олон тооны тохируулж болох параметрүүд бүхий процедур мод үүгэх сан болон вэб аппликейшн юм. Хөгжүүлэгчид үүнийг өөрсдийн апп-даа импортлон ашиглаж, вэб дээр мод үүсгээд PNG эсвэл GLB формат руу экспортлох боломжтой.",
+ "body_mn": "Уг сан нь JavaScript болон Three.js сан дээр суурилсан бөгөөд динамикаар мод болон ургамал үүсгэх шаардлагатай вэб тоглоом эсвэл 3D визуализацийн төслүүдэд зориулагдсан. Хөгжүүлэгчид модны холтос, мөчир, навчны параметрүүдийг дураараа өөрчилж, хүссэн хэлбэр дүрсийг гаргах боломжтой.\n\nСистемийн онцлох нэг чадвар нь олон мод бүхий сценүүдэд зориулсан түвшний нарийвчлалын систем буюу LOD (Level of Detail) юм. Энэ нь камерын зай болон байрлалаас хамааран модны олон өнцөгтийг автоматаар багасгаж, гүйцэтгэлийг өндөр түвшинд хадгалдаг.\n\nВэб дээр суурилсан бие даасан аппликейшнийг ашиглан хэрэглэгчид браузер дотроо мод загварчилж, үр дүнг GLB эсвэл PNG файлаар татаж авах боломжтой. 3D вэб хөгжүүлэлт хийж буй хөгжүүлэгчдэд маш хэрэгтэй хэрэгсэл юм.",
+ "published": "2027-01-02T08:31:06Z",
+ "added": "2027-01-02T08:31:06Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
