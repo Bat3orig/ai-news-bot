@@ -2,206 +2,6 @@
  {
   "kind": "article",
   "article": {
-   "id": "d550a2e07d1d4a31",
-   "subtopic": "anthropic",
-   "source": "Anthropic (Google News)",
-   "source_label": "3D Printing Industry",
-   "url": "https://3dprintingindustry.com/news/anthropic-launches-claude-3d-builds-to-turn-text-prompts-into-3d-printable-models-290761/",
-   "image": "https://3dprintingindustry.com/app/uploads/2026/12/5f8e43799282d455ccef48b076d757967e30734d.jpg",
-   "title": "Anthropic Launches Claude 3D Builds to Turn Text Prompts into 3D Printable Models",
-   "summary_en": "AI research company Anthropic launched Claude 3D Builds, a beta tool that turns a written description, photo, sketch or CAD file into a 3D model ready for printing. It is open to subscribers on the…",
-   "title_mn": "Anthropic Claude 3D Builds хэрэгслийг танилцууллаа",
-   "summary_mn": "Anthropic компани текстийн тайлбар, зураг эсвэл CAD файлыг 3D хэвлэх загвар болгон хувиргадаг Claude 3D Builds хэрэгслийг бета хэлбэрээр гаргалаа. Уг хэрэгсэл нь Claude Pro, Max болон Ultra багцын хэрэглэгчдэд нээлттэй бөгөөд физикийн симуляци болон стресс тест хийх боломжтой.",
-   "body_mn": "Anthropic компани бичвэр тайлбар, зураг, ноорог эсвэл CAD файлыг 3D хэвлэх боломжтой загвар болгон хувиргадаг Claude 3D Builds нэртэй шинэ бета хэрэгслийг албан ёсоор гаргалаа. Уг шинэ боломж нь Claude Pro, Max, Ultra төлөвлөгөөний хэрэглэгчдэд нээлттэй бөгөөд ямар нэгэн CAD-ын туршлага шаардахгүйгээр шууд ажиллах юм.\n\nЭнэхүү хэрэгсэл нь Claude апп дотор интерактив байдлаар ажилладаг бөгөөд геометр үүсгэхээс гадна загварыг физикийн симуляциар шалгах, суурь стресс тооцоолол хийх, угсрах заавар бүхий эд ангийн жагсаалт гаргах чадвартай. Энэ нь Claude Opus 5.6 болон Claude Sonnet 5.6 загваруудын дүрслэлийн үндэслэл, орон зайн мэдлэгт суурилжээ.\n\nХэрэглэгчид хүссэн загвараа бичиж эсвэл файл оруулсны дараа STL, 3MF болон STEP форматаар экспортлох боломжтой. STEP формат нь хөгжүүлэгчдэд өөр CAD програм руу шилжихэд тохиромжтой боловч хэлбэрийн түүх хадгалагдахгүй зэрэг хязгаарлалтуудтай. Мөн зэвсэг болон зохиогчийн эрхтэй баатруудын загвар гаргахыг хатуу хориглосон байна.\n\nЭнэхүү шинэ боломж нь хиймэл оюун ухааныг бүтээгдэхүүн загварчлал, инженерчлэлд ашиглах шинэ гарцыг нээж өгч байгаагаараа хөгжүүлэгчдэд чухал ач холбогдолтой юм. Хэдийгээр стресс тест болон симуляциуд нь бүрэн инженерчлэлийн баталгаа биш ч гэсэн анхан шатны загвар бүтээхэд цаг хэмнэх чухал хэрэгсэл болж чадна.",
-   "published": "2027-01-01T13:43:28Z",
-   "added": "2027-01-01T14:00:54Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 5
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "d79cbe26ba5e18ff",
-   "subtopic": "vibe-coding",
-   "source": "Flavio Copes",
-   "source_label": "Flavio Copes",
-   "url": "https://flaviocopes.com/chatgpt-subscription-personal-tools/",
-   "image": "https://images.flaviocopes.com/chatgpt-subscription-personal-tools/og.jpg?v=3792533b",
-   "title": "How to build personal tools on your ChatGPT subscription",
-   "summary_en": "Four official ways to power your own scripts, CLI tools, and small apps with a ChatGPT Plus or Pro plan: Pro API credits, Sign in with ChatGPT, Codex CLI and SDK, and ChatGPT Sites or MCP.",
-   "title_mn": "ChatGPT захиалгын багцаа ашиглан хувийн хөгжүүлэлтийн хэрэгсэл бүтээх арга",
-   "summary_mn": "ChatGPT Plus болон Pro багцын төлбөрийг ашиглан API төлбөргүйгээр хувийн скрипт, CLI хэрэгсэл холбох аргуудыг дэлгэрэнгүй тайлбарлалаа. Pro хэрэглэгчид сар бүрийн API кредит авах боломжтой бол Plus хэрэглэгчид Sign in with ChatGPT болон Responses API ашиглаж болно.",
-   "body_mn": "Сар бүр ChatGPT Plus ($20) эсвэл Pro ($200) төлдөг хөгжүүлэгчид тусдаа тооцоотой API нээхгүйгээр өөрийн захиалгын эрхээр жижиг CLI хэрэгсэл, автомат скрипт ажиллуулах хэд хэдэн боломж бий. Хэрэв та Pro эсвэл Business багцтай бол OpenAI-ийн тохиргоо дотор багцын үнэтэй тэнцэх API кредит бэлэн байдаг бөгөөд үүнийг ердийн OPENAI_API_KEY хэлбэрээр Node.js, Cloudflare Worker эсвэл серверийн орчинд шууд ашиглаж болно.\n\nХарин сарын $20-ын Plus эрхтэй хэрэглэгчдийн хувьд API кредит дагалддаггүй тул албан ёсны Sign in with ChatGPT болон олон нийтийн OpenAI Responses API (api.openai.com/v1/responses) ашиглах шийдэл тохиромжтой. Энэхүү урсгал нь хэрэглэгчийн компьютер дээр локалоор ажилладаг апп-д зориулагдсан бөгөөд тусгай партнер зөвшөөрөл шаардлагагүйгээр OAuth 2.0 PKCE механизмаар баталгаажуулалт хийдэг.\n\nДэсктоп болон React интерфэйс бүтээхэд зориулан OpenAI компани нээлттэй эхийн Sign in with ChatGPT DevKit санг GitHub дээр нийтэлсэн байна. Энд баталгаажуулалт болон креденшл хадгалах @siwc/local, нэвтрэх товчлуур ба ашиглалтын хяналт бүхий @siwc/react багцууд багтсан тул хөгжүүлэгчид өдөр тутам хэрэглэдэг туслах хэрэгслүүдээ шууд өөрийн ChatGPT эрхтэйгээ холбох боломжтой.",
-   "published": "2027-01-01T14:00:00Z",
-   "added": "2027-01-01T14:30:49Z",
-   "ai": "gemini:gemini-3.8-flash",
-   "score": 5
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "ebd7cd308a3d8986",
-   "subtopic": "xai",
-   "source": "xAI (Google News)",
-   "source_label": "Tesla North",
-   "url": "https://teslanorth.com/2027/01/01/grok-5-three-js-3d-graphics-benchmark/",
-   "image": "https://cdn.teslanorth.com/wp-content/uploads/2027/01/grok-5-starship-booster-3d-render-1200x675.webp",
-   "title": "Grok 5 vs Claude and GPT: Who Builds Better 3D Scenes?",
-   "summary_en": "Grok 5 is first in a blind 3D graphics test decided by human voters, ahead of Claude and GPT. See the scores, costs and why it could change.",
-   "title_mn": "Grok 5 загвар Three.js дээрх 3D график үүсгэлтийн үнэлгээг тэргүүлж эхэллээ",
-   "summary_mn": "Хэрэглэгчдийн сохор үнэлгээгээр шалгаруулдаг threejseval жагсаалтад Grok 5 Max загвар 2,359 оноогоор Claude Opus 5.6 болон GPT-6.3-ийг ардаа орхин тэргүүлж эхлэв. Нэг 3D орчныг үүсгэх зардал нь ч өрсөлдөгчдөөсөө хямд гарчээ.",
-   "body_mn": "SpaceX Super Intelligence-ийн саяхан танилцуулсан Grok 5 загвар хөтөч дээр 3D график дүрслэл үүсгэх чадвараараа гуравдагч жагсаалтыг тэргүүлж эхэллээ. Хэрэглэгчдийн сохор тестэд суурилсан threejseval сайтын үнэлгээгээр Grok 5 Max нь 2,359 оноо авч, Claude Opus 5.6 High (2,274) болон GPT-6.3 Astra High (2,253)-ийн өмнө бичигджээ.\n\nТус платформ дээрх 16 Three.js даалгавраас Grok 5 нь Эйфелийн цамхаг, шатрын хөлөг, Boeing 747 зэрэг 9 даалгаварт хамгийн өндөр үнэлгээ авсан байна. Харин сонирхолтой нь SpaceX-ийн Falcon 9 пуужинг дүрслэх даалгаварт GPT загвар илүү сайн гүйцэтгэл үзүүлжээ. Мөн зардлын хувьд Grok 5 нэг дүрслэлд дунджаар $0.69 зарцуулж байгаа нь GPT ($0.98) болон Claude ($1.90)-тай харьцуулахад харьцангуй хямд байна.\n\nGrok 5 дөнгөж бета шатандаа яваа бөгөөд гуравдагч санал асуулгын сонголтын тоо хараахан хангалттай олон болоогүй байгаа тул жагсаалтын эрэмбэ цаашид өөрчлөгдөх магадлалтай. Одоогоор Grok 5 загварыг турших эрх зөвхөн Ultra захиалагчид болон хаалттай бета хэрэглэгчдэд нээлттэй байна.",
-   "published": "2027-01-01T15:01:00Z",
-   "added": "2027-01-01T15:30:51Z",
-   "ai": "gemini:gemini-3.8-flash",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "b32b3bdce0f31280",
-   "subtopic": "xai",
-   "source": "xAI (Google News)",
-   "source_label": "Crypto Briefing",
-   "url": "https://cryptobriefing.com/grok-5-javascript-3d-engine-flight-sim/",
-   "image": "https://static.cryptobriefing.com/wp-content/uploads/2027/01/01103835/library-musk-says-grok-5-built-a-javascript-3d-engine-running-a-.jpg",
-   "title": "Musk says Grok 5 built a JavaScript 3D engine running a flight sim at over 120 fps",
-   "summary_en": "Elon Musk shared a demo of Grok 5 building a WebGPU JavaScript 3D engine that ran a Jasper flight simulation in Chrome at over 120 fps.",
-   "title_mn": "Grok 5 броузер дээр 120 fps хурдтай ажиллах JavaScript 3D хөдөлгүүр бичжээ",
-   "summary_mn": "Илон Маскийн хуваалцсан демо бичлэгт Grok 5 загвар цөөн өгүүлбэртэй промптоор WebGPU технологи дээр суурилсан бүрэн 3D нислэгийн симуляторыг цэвэр JavaScript дээр үүсгэсэн байна.",
-   "body_mn": "xAI компанийн Grok 5 загвар нь Chrome броузер дотор 120+ fps хурдтай ажилладаг 3D хөдөлгүүр болон нислэгийн нарийвчилсан симуляторыг богино текст промптоор кодлон гаргасан үзүүлэнг Илон Маск хуваалцлаа. Уг симуляторыг @tetsuoai нэртэй хэрэглэгч бүтээсэн бөгөөд цэвэр JavaScript болон WebGPU ашигласан байна.\n\nУг демо төсөл нь Канадын Рокки уулс болон Жаспер бүсийн LiDAR өгөгдлийг ашиглаж, физик тооцоолол, усны цацралт, дууны эффект бүхий гидроплан онгоцыг бүтээжээ. Үүнээс гадна тухайн үзэгдэлд ойролцоогоор 450,000 мод болон ray-traced гэрэлтүүлэг багтсан нь өндөр үзүүлэлттэй тоглоомын төхөөрөмж дээр ажилладаг график чадварыг броузерын таб дотор харуулсан байна.\n\nБүтээн байгуулагчийн мэдээлснээр уг төслийг хэдхэн цагийн дотор ямар ч Blender гэх мэт уламжлалт 3D хэрэгсэлгүйгээр зөвхөн кодоор бүтээжээ. Гэхдээ хөндлөнгийн шинжээчид энэхүү демог өөр өөр техник хангамж дээр бие даан шалгаж баталгаажуулаагүй байгааг сануулж байна.",
-   "published": "2027-01-01T15:38:41Z",
-   "added": "2027-01-01T16:30:52Z",
-   "ai": "gemini:gemini-3.8-flash",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "555921723a93e6f4",
-   "subtopic": "vibe-coding",
-   "source": "Flavio Copes",
-   "source_label": "Flavio Copes",
-   "url": "https://flaviocopes.com/skip-tests-before-merge/",
-   "image": "https://images.flaviocopes.com/skip-tests-before-merge/og.jpg?v=8cb74d07",
-   "title": "Should you stop running your full test suite before merging to main?",
-   "summary_en": "Skipping slow end-to-end tests before merging and relying on fast rollbacks speeds up teams. Here is where that works, and where coding agents change the math.",
-   "title_mn": "Код бичих агентуудын үед main салбар луу нэгтгэх тестүүдийг хэрхэн зохион байгуулах вэ?",
-   "summary_mn": "Хиймэл оюунт агентууд ашиглаж байх үед main салбар эвдрэх нь олон агентыг буруу ажиллахад хүргэдэг. Иймээс PR нэгтгэхээс өмнө хурдан статик шалгалтууд гүйлгэж, бүрэн тестийг merge хийсний дараа ажиллуулах нь үр дүнтэйг зөвлөжээ.",
-   "body_mn": "Хөгжүүлэгчдийн баг өдөрт олон тооны pull request (PR) нэгтгэх үед 20-30 минут үргэлжлэх бүтэн тестийн дараалал асар их цаг хулгайлдаг. Үүний шийдэл болгон PR дээр зөвхөн төрөл шалгах, линт хийх болон засагдсан файлуудад хамаарах нэгж тестүүдийг (жишээ нь Vitest --changed тушаалаар) 1-2 минутад гүйлгэж, бүрэн интеграцийн тестүүдийг main руу орсны дараа ажиллуулах аргыг туршиж болно.\n\nЭнэ арга хурдан хэдий ч AI coding agent ашигладаг багуудад шинэ эрсдэл бий болгодог. Хүний инженер main дээр алдаатай тест байвал Slack шалгаад үл тоон ажлаа үргэлжлүүлж чаддаг бол, coding agent эвдэрсэн кодоос эхлэх үедээ хамааралгүй алдааг засах гэж олон цаг болон токен дэмий үрдэг.\n\nИймээс хоёр түвшний тест ашиглахдаа автомат revert хийх ботуудыг бэлдэж, main дээр алдаа гармагц даруй буцаах дэд бүтцийг хамт бий болгох хэрэгтэй. Мөн oxlint зэрэг хурдан хэрэгслүүдийг PR-ийн босго шалгуур болгосноор хурд болон тогтвортой байдлын тэнцвэрийг хадгална.",
-   "published": "2027-01-01T16:00:00Z",
-   "added": "2027-01-01T16:30:52Z",
-   "ai": "gemini:gemini-3.8-flash",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "1213d8288622b0c1",
-   "subtopic": "xai",
-   "source": "xAI (Google News)",
-   "source_label": "WeRSM",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBocFN5LXRmcTV0SlkzU0UyUHJCYUJ6MEI1WFB1UU5UZVdON2NvMDk0bVNXU3RwQ0NYVU5WVGdwY0JoYk5mRUJ1aEl5N1k4cjZ6TDdyYWlnMXFVYnZud3l4aEloNE9xLXM?oc=5",
-   "image": "",
-   "title": "Grok 5 Beta: Benchmarks, Cost and Limited Access",
-   "summary_en": "",
-   "title_mn": "",
-   "summary_mn": "",
-   "body_mn": "",
-   "published": "2026-12-31T08:00:00Z",
-   "added": "2027-01-01T17:00:55Z",
-   "ai": "",
-   "score": null
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "c97a673a5fe0be43",
-   "subtopic": "anthropic",
-   "source": "Anthropic (Google News)",
-   "source_label": "Geeky Gadgets",
-   "url": "https://www.geeky-gadgets.com/claude-3d-builds-cad-test/",
-   "image": "https://www.geeky-gadgets.com/wp-content/uploads/2026/12/claude-3d-builds-camera-dock.jpg",
-   "title": "New Claude 3D Builds Generates Printable CAD Files from Text",
-   "summary_en": "Anthropic Claude 3D Builds speeds up mechanical CAD workflows from days to hours. A test designing a DJI Action 6 wall mount reveals its simulation limits.",
-   "title_mn": "",
-   "summary_mn": "",
-   "body_mn": "",
-   "published": "2027-01-01T07:05:55Z",
-   "added": "2027-01-01T17:00:55Z",
-   "ai": "",
-   "score": null
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "257c50309aa03111",
-   "subtopic": "anthropic",
-   "source": "Anthropic (Google News)",
-   "source_label": "Yahoo Tech",
-   "url": "https://tech.yahoo.com/ai/claude/articles/anthropic-shared-claude-chat-titles-163119199.html",
-   "image": "https://s.yimg.com/lo/mysterio/api/d83686095b68a5dcda4b7433f843958e7f390dfc213d83816da8d073288bb9dc/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgadget_review_articles_822%2F82b5116cec62ae3d3bec5a0f131186d0.jpg",
-   "title": "Anthropic Shared Claude Chat Titles With Fraud Vendor for Over Two Years",
-   "summary_en": "Anthropic shared Claude chat titles with fraud vendor Sift for over two years; full conversations were not exposed, but metadata was sent unintentionally.",
-   "title_mn": "",
-   "summary_mn": "",
-   "body_mn": "",
-   "published": "2027-01-01T16:31:19Z",
-   "added": "2027-01-01T17:00:55Z",
-   "ai": "",
-   "score": null
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "dbf2ec03f604af6e",
-   "subtopic": "anthropic",
-   "source": "Anthropic (Google News)",
-   "source_label": "The Cool Down",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOM0ZPYzZtaFNUc1ZxX0daa0lLTlh3M0ctd3dCdzdYcExGNFhBT3hDQ0NIMTVELU5qVTh4WVg2aDBqTmZMdHVfNGFZMWYyRFEteUVDWjRsSnBXV1cyajdpcWtSOXp0cUIyVWtkSkRhaWhCSW43TjhzMS14RGdybEY3TmUxN3BWQ0ZjWENaRWpseTg3dw?oc=5",
-   "image": "",
-   "title": "Hidden module in Claude Desktop raises privacy concerns after Anthropic confirms secretive test",
-   "summary_en": "",
-   "title_mn": "",
-   "summary_mn": "",
-   "body_mn": "",
-   "published": "2027-01-01T16:39:00Z",
-   "added": "2027-01-01T17:00:55Z",
-   "ai": "",
-   "score": null
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "8122bd61c5cb091b",
-   "subtopic": "xai",
-   "source": "xAI (Google News)",
-   "source_label": "Crypto Briefing",
-   "url": "https://cryptobriefing.com/musk-grok-5-browser-game-no-engine/",
-   "image": "https://static.cryptobriefing.com/wp-content/uploads/2027/01/01114153/library-musk-says-grok-5-built-a-browser-game-in-a-few-hours-wit.jpg",
-   "title": "Musk says Grok 5 built a browser game in a few hours without a game engine",
-   "summary_en": "Elon Musk says xAI's Grok 5 built a browser game in a few hours without a game engine, using only HTML and JavaScript in reported demos.",
-   "title_mn": "",
-   "summary_mn": "",
-   "body_mn": "",
-   "published": "2027-01-01T16:41:58Z",
-   "added": "2027-01-01T17:00:55Z",
-   "ai": "",
-   "score": null
-  }
- },
- {
-  "kind": "article",
-  "article": {
    "id": "1f8716c6cfdacd3e",
    "subtopic": "anthropic",
    "source": "Hacker News",
@@ -257,6 +57,26 @@
    "added": "2027-01-01T21:00:54Z",
    "ai": "",
    "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "0e36a018a7a9aeca",
+   "subtopic": "ai-devtools",
+   "source": "Hacker News",
+   "source_label": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51147014",
+   "image": "",
+   "title": "Ask HN: What tools are you using to avoid AI lock in?",
+   "summary_en": "If 2026 has taught us anything, it's that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic's recent fall from grace people are also re-learning that relying on a single vendor for critical business functions is a recipe for disaster. Furthermore, there is also a tremendous amount of volatility in the market. More capable models are being introduced every few weeks, there's talk of banning open weight models and then there's the omnipresent specter of a mass wave of bankruptcies…",
+   "title_mn": "AI үйлчилгээ үзүүлэгчээс хараат бус байхын тулд хөгжүүлэгчид ямар хэрэгслүүд ашиглаж байна вэ?",
+   "summary_mn": "2026 оны турш хиймэл оюуны салбарт гарсан өөрчлөлтүүд, ялангуяа зарим компаниудын нэр хүнд унасан явдал нь хөгжүүлэгчдийг нэг үйлчлүүлэгчээс хэт хараат байхаас сэргийлэх арга замыг хайхад хүргэж байна. Зах зээлийн тогтворгүй байдал болон шинэ загварууд тасралтгүй гарч байгаа энэ үед хөгжүүлэгчид ямар хэрэгсэл ашиглаж байгаа талаар хэлэлцүүлэг өрнөжээ.",
+   "body_mn": "Хиймэл оюуны хөгжүүлэлтийн агент болон хэрэгслүүд бизнесийн чухал дэд бүтцийн салшгүй хэсэг болж хувирлаа. Гэсэн хэдий ч нэг vendor-оос бүх зүйлээ хамааралтай болгох нь том эрсдэл дагуулж байгааг саяхны үйл явдлууд харууллаа. Зах зээл дээр хэдэн долоо хоног тутамд илүү хүчирхэг загварууд гарч ирж байгаа бөгөөд нээлттэй жинтэй загваруудыг хориглох тухай яриа болон хөөс хагарах эрсдэл мөн л анхаарал татаж байна.\n\nЭнэ нөхцөл байдалд хөгжүүлэгчид ямар нэгэн нэг компаниас хараат бус байхын тулд олон төрлийн загвар хослуулан ашиглах, абстракцийн давхарга үүсгэх зэрэг аргуудыг хэрэглэж байна. Тухайлбал, агентуудыг солих боломжтой болгох, нээлттэй эх сурвалжтай шийдлүүдийг түлхүү ашиглах нь хараат байдлаас гарах гол гарц болж байна.\n\nЭнэхүү хэлэлцүүлэг нь хөгжүүлэгчдэд ямар нэгэн ганц экосистемд баригдалгүйгээр урт хугацаанд тогтвортой ажиллах дэд бүтцийг хэрхэн зөв төлөвлөх талаар бодоход чухал түлхэц болж байна.",
+   "published": "2027-01-01T14:12:19Z",
+   "added": "2027-01-02T00:00:58Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 3
   }
  }
 ]
